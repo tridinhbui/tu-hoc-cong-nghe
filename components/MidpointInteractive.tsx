@@ -7,6 +7,7 @@ import { useLessonCompletion } from "@/lib/lesson-completion-context";
 import { getMidpointDone, saveMidpointDone } from "@/lib/progress";
 import { useI18n } from "@/lib/i18n/context";
 import { btnPrimary, textLink } from "@/components/ui/system";
+import QuizQuestionText from "@/components/QuizQuestionText";
 
 interface MidpointInteractiveProps {
   question: QuizQuestion;
@@ -57,7 +58,9 @@ export default function MidpointInteractive({
         </span>
       </div>
 
-      <p className="text-ink-heading font-semibold mb-3 sm:mb-4">{question.question}</p>
+      <div className="text-ink-heading font-semibold mb-3 sm:mb-4">
+        <QuizQuestionText text={question.question} />
+      </div>
 
       <div className="space-y-2 mb-3 sm:mb-4">
         {question.options.map((opt, i) => (

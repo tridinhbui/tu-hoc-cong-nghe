@@ -28,6 +28,7 @@ import { selectMorningReview } from "@/lib/morning-review";
 import { useI18n } from "@/lib/i18n/context";
 import { format } from "@/lib/i18n";
 import { Sys, panel, tabClass, btnPrimary, btnSecondary, textLink } from "@/components/ui/system";
+import QuizQuestionText from "@/components/QuizQuestionText";
 
 /** Mã định vị mono ở đầu trang: chính đường dẫn của route, không phải nhãn dịch. */
 const ROUTE_CODE = "THCN://APP/ON-TAP-CAU-SAI";
@@ -377,9 +378,9 @@ export default function OnTapCauSaiClient() {
                               </span>
                             </div>
 
-                            <p className="font-bold text-base sm:text-lg text-ink-max leading-7">
-                              {currentCardItem.question}
-                            </p>
+                            <div className="font-bold text-base sm:text-lg text-ink-max leading-7">
+                              <QuizQuestionText text={currentCardItem.question} />
+                            </div>
 
                             <div className="space-y-2">
                               {currentCardItem.options.map((opt, oi) => {
@@ -578,7 +579,9 @@ export default function OnTapCauSaiClient() {
                       )}
                     </div>
 
-                    <p className="font-bold text-ink-max leading-7">{item.question}</p>
+                    <div className="font-bold text-ink-max leading-7">
+                      <QuizQuestionText text={item.question} />
+                    </div>
 
                     <div className="space-y-2">
                       {item.options.map((opt, oi) => {

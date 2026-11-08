@@ -14,6 +14,7 @@ import { format } from "@/lib/i18n";
 import { useQuizKeys } from "@/lib/use-quiz-keys";
 import { getCurrentUserId } from "@/lib/current-user";
 import { Sys, StatusDot, btnPrimary, btnSecondary, textLink, quizKey, quizOption, type QuizOptionState } from "@/components/ui/system";
+import QuizQuestionText from "@/components/QuizQuestionText";
 
 /** Mã định vị mono ở đầu trang: chính đường dẫn của route, không phải nhãn dịch. */
 const ROUTE_CODE = "THCN://APP/KIEM-TRA";
@@ -478,7 +479,9 @@ export default function KiemTraPage() {
               </div>
             </div>
 
-            <p className="font-bold text-lg leading-7 select-text text-ink-max">{q.question}</p>
+            <div className="font-bold text-lg leading-7 select-text text-ink-max">
+              <QuizQuestionText text={q.question} />
+            </div>
 
             <div className="space-y-2">
               {q.options.map((opt, oi) => {

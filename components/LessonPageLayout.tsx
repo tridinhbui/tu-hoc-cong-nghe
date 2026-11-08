@@ -44,6 +44,7 @@ import { format } from "@/lib/i18n";
 import { getCurrentUser } from "@/lib/current-user";
 import { XP_PER_LESSON } from "@/lib/levels";
 import { btnPrimary, btnSecondary, Sys, StatusDot } from "@/components/ui/system";
+import QuizQuestionText from "@/components/QuizQuestionText";
 
 export type { QuizQuestion };
 
@@ -1166,7 +1167,9 @@ export default function LessonPageLayout({ lesson, quiz, children, stageTipsInBo
                         </span>
                       )}
                     </div>
-                    <p className="select-text text-lg font-bold leading-7 text-ink-max">{q.question}</p>
+                    <div className="select-text text-lg font-bold leading-7 text-ink-max">
+                      <QuizQuestionText text={q.question} />
+                    </div>
                   </div>
 
                   {/* Phương án: hàng vuông viền 1px, rãnh chữ cái mono bên

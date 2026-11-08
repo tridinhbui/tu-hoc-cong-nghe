@@ -18,6 +18,7 @@ import { useQuizKeys } from "@/lib/use-quiz-keys";
 import { format } from "@/lib/i18n";
 import type { Dictionary } from "@/lib/i18n/dictionaries/vi";
 import { Sys, panel, btnPrimary, btnSecondary, tabClass } from "@/components/ui/system";
+import QuizQuestionText from "@/components/QuizQuestionText";
 
 /** Biểu tượng từng chặng trong danh sách thi vượt.
  *
@@ -887,7 +888,9 @@ export default function StageSkipExamPanel({ userId, fullPage = false }: { userI
                       key={d.token}
                       className={`${panel} p-4 space-y-2`}
                     >
-                      <p className="text-sm font-bold text-ink">{q.question}</p>
+                      <div className="text-sm font-bold text-ink">
+                        <QuizQuestionText text={q.question} />
+                      </div>
                       <p className="text-xs font-bold text-alert-strong">
                         {picked === undefined
                           ? t.stageSkip.reviewNotAnswered
