@@ -1,0 +1,816 @@
+[
+ {
+  "slug": "viet-pipeline-dau-tien",
+  "id": 1931,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 4,
+   "T6": 3
+  },
+  "total": 87.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[1] code caption",
+    "quote": "test và build phải checkout, cài thư viện lại từ đầu vì mỗi job một máy",
+    "why_wrong": "In the YAML shown, build only checks out and runs docker build; it never installs libraries (no setup-node / npm ci). Only test reinstalls.",
+    "fix": "\"test phải checkout và npm ci lại từ đầu, build phải checkout lại...\""
+   },
+   {
+    "where": "sections[5] scenario node 'gop'",
+    "quote": "Chỉ còn một máy, các bước vẫn chạy tuần tự, nên không nhanh hơn.",
+    "why_wrong": "The starting pipeline is already fully serial via needs, so merging into one job removes three runner start-ups and repeated checkout/npm ci; it is somewhat faster, not equal. The real cost is losing parallelism and per-job failure visibility.",
+    "fix": "\"Nhanh hơn chút vì bớt khởi động máy, nhưng mất hẳn khả năng chạy song song...\""
+   },
+   {
+    "where": "quiz[2] explanation",
+    "quote": "deploy nêu build, build nêu lint, cả hai đều xanh",
+    "why_wrong": "The question only states lint green and test red; build's result is never given, so the explanation asserts a premise the question did not supply.",
+    "fix": "Add \"build xanh\" to the question stem."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "sections: lead, code, callout, exercise, flow, scenario, closing - no heading block",
+    "note": "No headings at all; the four concepts live as bold run-ins inside one five-paragraph lead, so headings cannot form an argument outline."
+   },
+   {
+    "criterion": "T6/voice",
+    "evidence": "flow step 'test và build chạy song song' / 'deploy chờ cả hai' / 'Điều kiện nhánh'",
+    "note": "Flow re-tells the code comments and the lead nearly line by line; adds no new mechanism."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "scenario 'if' ending: \"Đường tới hạn giờ là lint rồi tới job dài hơn trong test và build\"",
+    "note": "Drops deploy from the critical path it is describing."
+   }
+  ],
+  "strengths": "Trigger/job/step/needs taught as a dependency graph with critical-path arithmetic that is correct everywhere, plus an exercise whose explanation honestly notes the tied second path.",
+  "voice": "Natural Vietnamese with English CI terms kept, but the whole body is one dense lead with no headings and the flow duplicates it."
+ },
+ {
+  "slug": "doc-thong-bao-loi-va-stack-trace",
+  "id": 1941,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 4,
+   "T6": 3
+  },
+  "total": 87.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[4] explanation",
+    "quote": "Câu trả lời nằm ngay dòng trên - os.environ.get trả None khi chưa đặt APP_CONFIG",
+    "why_wrong": "The question shows only the traceback; cau_hinh.py source, os.environ.get and APP_CONFIG appear nowhere. The explanation states as fact a cause the learner was never given.",
+    "fix": "Either show the two lines of cau_hinh.py in the question, or phrase it as \"ví dụ, nếu raw lấy từ os.environ.get...\""
+   },
+   {
+    "where": "quiz[4] question traceback",
+    "quote": "File \"/app/main.py\", line 4, in khoi_dong\\n    cfg = doc_cau_hinh()",
+    "why_wrong": "Minor: Python 3.13 (the version named) prints ~~~^^ caret lines under partial-line calls, as the lesson's own code block shows; the quiz trace omits them. Not wrong in substance.",
+    "fix": "Optional: add the caret lines or say the trace is shortened."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "sections: lead, code, conceptTable, exercise, flow, scenario, closing - no heading block",
+    "note": "No headings; mechanism sits in a five-paragraph lead."
+   },
+   {
+    "criterion": "shape §2",
+    "evidence": "no callout block in sections",
+    "note": "No in-body 'Sai lầm thường gặp'/'Bẫy' callout; the '?.' masking trap exists only in a flow detail."
+   },
+   {
+    "criterion": "voice (repeat)",
+    "evidence": "explanation, diagram, lead para 5, flow, keyTakeaways[0-1], summary.formula all say \"đọc thông điệp → bỏ khung thư viện → khung đầu tiên của bạn\"",
+    "note": "Same procedure stated six times; flow adds little beyond the annotated code block."
+   }
+  ],
+  "strengths": "Real, verified Node/Python traces side by side (the Python one reproduces exactly on 3.13.7, json line 339 checks out) and an exercise that parses both frame shapes.",
+  "voice": "Clear and collegial with stack/frame/source map kept in English, but the read-the-first-own-frame rule is repeated across too many fields."
+ },
+ {
+  "slug": "go-loi-bang-log-va-ma-yeu-cau",
+  "id": 1943,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 85.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[0] lead",
+    "quote": "Lọc theo tên người dùng thì hỏng ngay ở dịch vụ thứ hai, vì nó không biết người dùng là ai.",
+    "why_wrong": "Stated as universal; downstream services often do receive a user id (JWT, header). The real problem is that it is not on every line and one user has many requests, as the opening explanation says.",
+    "fix": "\"...thường hỏng ở dịch vụ sau, vì không phải dịch vụ nào cũng ghi người dùng, và một người có nhiều yêu cầu.\""
+   },
+   {
+    "where": "explanation (opening)",
+    "quote": "Mã yêu cầu (request id, hay trace id)",
+    "why_wrong": "Equates request id with OpenTelemetry trace id; the lead calls it correlation id. A trace id is a related but distinct concept (with spans), so the equivalence is loose.",
+    "fix": "\"(request id / correlation id; trong tracing là trace id)\""
+   },
+   {
+    "where": "sections[4] flow step 3",
+    "quote": "Khi gọi dịch vụ thanh toán, mã đi theo header x-request-id.",
+    "why_wrong": "The lesson's code forwards the id to xuatVe (dịch vụ xuất vé), not payment; small inconsistency between text and code.",
+    "fix": "\"Khi gọi dịch vụ xuất vé...\""
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "exercise hint: \"Log từ nhiều dịch vụ không đến theo thứ tự: sắp lại theo luc.\"",
+    "note": "a1's lines are already in luc order in the data (only c3 is out of order), so a solution without sort passes; the sorting skill is not tested. Set-dedupe is also untested (one error line)."
+   },
+   {
+    "criterion": "T5 / taught-in-quiz",
+    "evidence": "quiz[3] correct: \"Thêm log ở những điểm quyết định còn thiếu, triển khai, và chờ lần sau\"",
+    "note": "The add-log/redeploy/wait loop appears only in the quiz explanation, not in the body."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "sections: lead, code, paragraph, exercise, flow, scenario, closing - no heading",
+    "note": "No headings; structured logging, levels, boundaries and secrets packed into one four-paragraph block."
+   },
+   {
+    "criterion": "voice (repeat)",
+    "evidence": "whyItMatters: \"biến hàng triệu dòng rời rạc thành câu chuyện của đúng một yêu cầu bị lỗi\" / closing: \"biến hàng triệu dòng log thành câu chuyện của đúng một người dùng\"",
+    "note": "Closing repeats whyItMatters nearly verbatim (§2 rule 3); flow step 5 says it a third time."
+   }
+  ],
+  "strengths": "Runnable child-logger code with its exact JSON output, and a mixed-log quiz question that genuinely tests filtering by id.",
+  "voice": "Concrete and natural with request id/header/metrics kept in English, but the closing recycles whyItMatters and the body has no headings."
+ },
+ {
+  "slug": "chi-phi-va-cache-cho-llm",
+  "id": 1912,
+  "scores": {
+   "T1": 2,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 78.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[2] explanation",
+    "quote": "toLowerCase hạ cả chữ có dấu (\"HOÀN\" thành \"hoàn\"), nên cặp đầu cho cùng một khoá.",
+    "why_wrong": "correct is 2 (the \"  HOÀN TIỀN   mấy ngày? \" pair). The first pair (option 0) is the trailing-question-mark pair, which does NOT give the same key. The positional reference was evidently written before balanceLessonQuizzes reordered options, so the explanation now asserts a wrong option is correct.",
+    "fix": "Replace \"cặp đầu\" with a content reference: \"nên cặp có chữ hoa và khoảng trắng thừa cho cùng một khoá.\""
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "heading \"Chuẩn hoá khoá: trúng nhiều hơn, không trả nhầm\" followed by exercise, callout, then the prompt-caching layout code",
+    "note": "The prompt-caching prefix block sits under the normalization heading; the topic jumps back to something introduced two blocks earlier."
+   },
+   {
+    "criterion": "voice (repeat)",
+    "evidence": "quiz[0] explanation: \"Đổi prompt_version hay model_id mà khoá không đổi thì cache tiếp tục trả kết quả của bản cũ\" vs paragraph: \"...thì cache tiếp tục trả câu trả lời của bản cũ\"",
+    "note": "Quiz explanations copy body sentences; the 50%/80% and 'trước giờ trưa' alert appears in paragraph, quiz[4] and flow."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "flow 'Một câu hỏi lặp lại đi qua các lớp giữ chi phí'",
+    "note": "Flow restates the layer-ordering paragraph step by step without adding mechanism."
+   }
+  ],
+  "strengths": "Cost arithmetic is correct throughout ($0.009 + $0.0045 = $0.0135, $135 to $94.50; 6,000 × 2 = 12,000 with true distractor arithmetic), and response cache vs prompt caching vs semantic cache is clearly separated.",
+  "voice": "Precise with token/cache/prompt caching kept in English, but somewhat long, with quiz explanations repeating body sentences."
+ },
+ {
+  "slug": "image-nho-va-an-toan",
+  "id": 1922,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 85.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[6] flow step 4",
+    "quote": "Chỉ node_modules và dist được chép sang.",
+    "why_wrong": "The lesson's Dockerfile also copies package.json (and the caption says three COPY layers). Text and code disagree.",
+    "fix": "\"Chỉ package.json, node_modules và dist được chép sang.\""
+   },
+   {
+    "where": "quiz[2] explanation",
+    "quote": "Hôm nay là Node 22, tháng sau có thể là 24",
+    "why_wrong": "node:latest tracks the Current line, odd majors included, so it would move 22 → 23, not straight to 24. Illustrative, but imprecise.",
+    "fix": "\"tháng sau có thể là bản lớn tiếp theo\" (as the body already says)."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "exercise explanation: \"kiểm 'có dòng USER ở đâu đó' là sai\"",
+    "note": "The test data never separates the two: dfTot has USER after the last FROM and dfXau has none, so the naive 'any USER line' check also produces the expected output. The rule the exercise stresses is untested; a fixture with USER only in the build stage is needed."
+   },
+   {
+    "criterion": "voice (repeat)",
+    "evidence": "quiz[1], quiz[2], quiz[4] explanations, e.g. \"Ít gói hơn nghĩa là ít lỗ hổng phải vá và ít công cụ cho kẻ...\"",
+    "note": "Three quiz explanations copy body paragraph sentences instead of teaching something new about the wrong options."
+   },
+   {
+    "criterion": "shape §2",
+    "evidence": "callout label \"Quét lỗ hổng\"",
+    "note": "No labelled 'Bẫy'/'Sai lầm' callout in body; the delete-in-later-layer trap is a bold run-in inside the lead."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "single heading \"Nhỏ rồi, còn phải ít quyền và dựng lại được y hệt\"",
+    "note": "Layers and multi-stage builds live in a four-paragraph lead; only one heading."
+   }
+  ],
+  "strengths": "The layer model is explained as the cause of both the leaked-secret trap and why multi-stage builds work, backed by a correctly commented Dockerfile and a precise multi-stage leakage quiz question.",
+  "voice": "Clear, mechanism-first Vietnamese with layer/build secret/distroless kept in English, but quiz explanations recycle body sentences."
+ },
+ {
+  "slug": "sql-nang-cao-join-va-window-function",
+  "id": 1496,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 75.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[5] comparison.right",
+    "quote": "cùng chi nhánh, và nếu có ORDER BY thì chỉ tới dòng hiện tại",
+    "why_wrong": "The default frame with ORDER BY is RANGE ... CURRENT ROW, which includes tied peer rows, not just rows up to the current one. Not shown in the example (months have no ties), but a learner who runs SUM ... ORDER BY revenue on the HN ties gets 210 on both 80 rows. This is a simplification the lesson does not flag (minor).",
+    "fix": "Add 'tới dòng hiện tại (kể cả các dòng hoà với nó)' or name ROWS vs RANGE in one clause."
+   },
+   {
+    "where": "quiz[0] options[3]",
+    "quote": "LEFT JOIN sẽ tự động loại bỏ những dòng có giá trị rỗng ở cột khóa của bảng bên phải",
+    "why_wrong": "One reading of this is partly true: right-table rows whose key is NULL never match, so they never appear in a LEFT JOIN result. The distractor is ambiguous instead of plainly wrong (minor; the keyed answer is still the best one). The EN explanation then says 'nulls in the right-hand key are exactly what LEFT JOIN preserves', which is true only of NULLs that unmatched left rows produce in the output.",
+    "fix": "Reword the distractor so it is clearly wrong, e.g. 'loại các dòng bên trái không tìm thấy dòng khớp bên phải'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6/voice",
+    "evidence": "\"Đây là lỗi âm thầm nguy hiểm nhất trong SQL, vì kết quả vẫn là một bảng trông hoàn toàn bình thường\" / callout \"Bảng kết quả trông hoàn toàn bình thường.\" / quiz[4] \"kết quả vẫn trông hoàn toàn bình thường\"",
+    "note": "The 'silent, looks normal' idea is said four times across explanation, the callout (twice) and the quiz. The duplication example also appears in both explanation and callout."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "code caption carries execution order, 'không viết được WHERE rnk = 1', WITH filtering, LAG and share-of-total",
+    "note": "About 150 words of new concepts sit in a caption. The lesson has only two headings, and LAG and percent-share are never shown running."
+   },
+   {
+    "criterion": "T1/voice",
+    "evidence": "\"window function là câu hỏi xuất hiện thường xuyên nhất\"; application \"bạn đã qua phần lớn câu hỏi SQL trong phỏng vấn\"",
+    "note": "Unsupported superlatives."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[2] \"Đổi tên các cột của bảng kết quả sang tiếng Việt trước khi xuất ra tệp báo cáo\"",
+    "note": "Close to a filler distractor. 'Xóa dòng trùng' is also a classic ROW_NUMBER() window use, which weakens the contrast."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "chart expr \"that*x\" vs \"that\"",
+    "note": "The chart is two straight lines and adds little to the 330-vs-180 worked example. The diagram is a generic list of labels."
+   },
+   {
+    "criterion": "EN translation",
+    "evidence": "EN quiz[0..4].explanation add sentences such as \"Neither form is faster by construction, neither needs a primary key on the left...\"",
+    "note": "The EN explanations refute the distractors and the VI ones do not. This is content drift, not a key mismatch. All 5 quiz questions, the practicePrompt and openingOptions carry the same meaning at the Vietnamese correct index. All 10 section types line up (lead, heading, conceptTable, callout, heading, comparison, code, sim, chart, closing). Decimals are English style (3.50, 100.0)."
+   }
+  ],
+  "strengths": "The duplication trap is worked through with real numbers (180 becomes 330, 3 rows become 5, COUNT gives 3 vs 2), the window-function SQL output was verified on SQLite 3.50.4, and the code-reading quiz question carries true arithmetic in its distractors.",
+  "voice": "Clear, natural Vietnamese with English SQL terms kept, but the 'silent bug that looks normal' line is repeated and the code caption is overloaded."
+ },
+ {
+  "slug": "may-ao-lam-gi-tu-ma-nguon-toi-lenh-may",
+  "id": 1471,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 80.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "practicePrompt options[0] + explanation",
+    "quote": "Đường gọi vốn đơn điệu về kiểu nay có hai kiểu, nên tối ưu gắn thẳng bị huỷ ... kéo theo huỷ tối ưu và mất inlining",
+    "why_wrong": "This contradicts the lesson's own body: 'chỗ gọi đa hình (polymorphic) phải rẽ nhánh theo từng bố cục, và từ năm bố cục trở lên - V8 gọi là megamorphic - thì thường không gắn thẳng được nữa'. With two maps the site deopts once and is then reoptimized as polymorphic, and TurboFan still inlines polymorphic sites. The keyed option is still the best of the four, so this is non-critical.",
+    "fix": "Say 'bị huỷ tối ưu một lần và biên dịch lại với giả định rộng hơn' and drop 'mất inlining' for the two-type case."
+   },
+   {
+    "where": "sections[9] scenario node 'do' choice",
+    "quote": "Phép đo thiếu giai đoạn làm nóng",
+    "why_wrong": "The symptom is first-use slowness hidden inside a 20-call average. Adding a warm-up phase would hide the first call even more. The node the choice leads to ('tách các lần gọi đầu') and the good ending ('báo riêng lần đầu') are about separating the phases, so the choice label contradicts the path it leads to.",
+    "fix": "Label it 'Phép đo trộn lần gọi đầu (còn thông dịch) với các lần đã biên dịch'."
+   },
+   {
+    "where": "sections[6] paragraph",
+    "quote": "Trình biên dịch trước (AOT) như của C hay Go sinh lệnh máy trước khi chạy, nên chỉ được tối ưu theo thứ CÓ THỂ xảy ra",
+    "why_wrong": "PGO (profile-guided optimization) exists for both C (GCC/Clang) and Go (since 1.21). The unqualified contrast is overstated (minor).",
+    "fix": "Add 'trừ khi dùng PGO, và khi đó hồ sơ là của một lần chạy mẫu chứ không phải lần đang chạy'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6/voice",
+    "evidence": "summary.action \"Kiểm xem phép đo hiệu năng của bạn có giai đoạn làm nóng không.\" vs application.message \"Kiểm xem phép đo hiệu năng của bạn có giai đoạn làm nóng không, và nó dài bao nhiêu lượt lặp.\"",
+    "note": "Near-verbatim repeat. whyItMatters, subtitle and summary.keyIdea also all restate 'những lớp bạn không nhìn thấy'."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "sections[6] paragraph with four bold-labelled sub-paragraphs (Vì sao phải đặt cược / Gắn thẳng / Huỷ tối ưu / Hệ quả)",
+    "note": "About 350 words in one block, with the HotSpot thresholds (35/325 byte) and the megamorphic count arriving all at once. It is dense rather than stepped."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "exercise: starter `warm = costs` -> solution `warm = costs[WARMUP:]`",
+    "note": "A one-token slice. The task passes the starter and fails it correctly, but it tests list slicing more than understanding the JIT. The other practice block (scenario) is collapsed."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] options[3] \"Vì nó giảm số lượng khung ngăn xếp (stack frame) cần tạo ra\"",
+    "note": "This is also a true direct benefit, and the explanation does not refute it."
+   }
+  ],
+  "strengths": "Every concrete claim checked out: the V8 trace in the code caption (Node 24.7: 'MAGLEV ... hot and stable', then 'deopt-eager, reason: wrong map', total 12000012), the HotSpot 35/325-byte inlining limits, the megamorphic threshold at five maps and the CPython 3.13 experimental JIT, and the lesson explains why, when and the limits.",
+  "voice": "Natural, peer-to-peer Vietnamese with English terms paired correctly (inlining, deoptimization, monomorphic), but some blocks are very dense and the summary/application repeat each other."
+ },
+ {
+  "slug": "bon-chi-so-cach-doi-lam-viec",
+  "id": 172,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 2
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[3]",
+    "quote": "correct: \"Vì bối cảnh khác nhau, và so sánh biến chúng thành mục tiêu bị tối ưu riêng\"; distractor \"Vì các đội làm việc trên hệ thống có độ phức tạp khác nhau nên không công bằng\"; explanation \"Ba lý do kia đều thật nhưng chúng có thể giảm bớt bằng cách chuẩn hoá định nghĩa\"",
+    "why_wrong": "Different system complexity IS a 'bối cảnh khác nhau', so the distractor is a subset of the keyed option. Standardising definitions cannot remove differences in system complexity, so the explanation's refutation is false for that option. A learner who understood the material can be marked wrong.",
+    "fix": "Make the distractor plainly different from the keyed claim (or drop 'bối cảnh khác nhau' from the key), and stop claiming all three distractors are fixable by standardising definitions."
+   },
+   {
+    "where": "practicePrompt explanation",
+    "quote": "Phản đối thẳng thì bỏ mất một mục tiêu hợp lý",
+    "why_wrong": "This calls a 'double deployment frequency' target reasonable, which contradicts the lesson's own closing ('đừng đặt mục tiêu cho từng con số') and quiz[4]'s explanation ('Đặt mục tiêu cho từng cái là cách nhanh nhất để mất giá trị đó').",
+    "fix": "Say 'bỏ mất ý định hợp lý phía sau (muốn giao nhanh hơn)' instead of calling the target itself reasonable."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6/voice",
+    "evidence": "\"Mỗi cặp là đối trọng của cặp kia\" appears in realWorldExample, quiz[1] option + explanation, keyTakeaways, the paragraph after the comparison, and feynman.oneLiner",
+    "note": "One idea repeated six times. realWorldExample is nearly a copy of the comparison block, and whyItMatters ≈ lead ≈ summary.keyIdea."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "quiz[3]/[4] test 'không so giữa các đội'; the body only says it in closing: \"Đừng so giữa các đội\"",
+    "note": "The concept is tested on reasons (context, Goodhart across teams) that the body never teaches."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "paragraph under heading \"Đo riêng một nhóm thì nhóm kia trượt\" also holds **Tính thử cho một tháng** and **Giới hạn của chúng**",
+    "note": "The worked example and the limits sit under a heading about something else."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "main body visuals: conceptTable, comparison; feynman is collapsed",
+    "note": "There is no chart or flow showing the speed/stability relationship. The diagram is a generic list."
+   },
+   {
+    "criterion": "T1 (omission)",
+    "evidence": "\"Bốn chỉ số DORA\"",
+    "note": "Current DORA reports add reliability (2021) and rework rate (2024). A one-line note would keep this from going stale."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "lead \"và đó là điều đáng ngạc nhiên nhất về chúng\"",
+    "note": "Filler."
+   }
+  ],
+  "strengths": "The month worked example is correct and actionable (40/20 = 2 per day, 3/40 = 7.5%, median of 20/45/100 minutes = 45) and names the data sources, and the lesson keeps 'rollback still counts as a failure' straight between CFR and restore time.",
+  "voice": "Readable and natural, with DORA terms kept in English, but heavily repetitive across fields."
+ },
+ {
+  "slug": "cac-tang-kiem-thu",
+  "id": 66,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 86.25,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1 (minor)",
+    "evidence": "\"chỉ bài đầu cuối thấy nút Thanh toán bị che mất\"",
+    "note": "Component and visual-regression tests can catch this too. A slight absolute, not scored as an error."
+   },
+   {
+    "criterion": "T6/voice",
+    "evidence": "subtitle, whyItMatters, lead, summary.keyIdea \"chỉ có giá trị khi nó nhanh và đáng tin tới mức người ta thật sự chạy\", closing \"Bộ kiểm thử tốt là bộ được chạy\"",
+    "note": "The same thesis is stated five times. realWorldExample duplicates the flaky callout. The phrase \"biến mọi lần dọn mã thành một khoản chi phí, và dần dần không ai dọn nữa\" appears in both the code caption and the practicePrompt explanation."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "caption: \"Một bài bám vào cách làm, ví dụ kiểm rằng hàm đã gọi một hàm phụ tinh_nguong() đúng một lần\"",
+    "note": "The implementation-coupled counter-example, tested in quiz[2] and the practicePrompt, is only described and never shown as code. There is no exercise although the lesson has runnable code."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "sections[4] paragraph with six sub-paragraphs (Tốc độ / Độ mong manh / Độ rõ / Đổi lại / Giới hạn)",
+    "note": "Dense. The pyramid's limits and the trophy are packed into the tail of one block."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[2] \"Bài kiểm thử nên khẳng định điều gì?\", quiz[4] \"Bộ kiểm thử chạy quá lâu dẫn tới hậu quả gì?\"",
+    "note": "Recall-level questions. The code-reading question (quiz[0]) is good: verified AssertionError on the second assert."
+   }
+  ],
+  "strengths": "The pyramid is derived from three costs that rise together (speed, fragility, signal clarity), its limits are stated (ice-cream cone, Kent C. Dodds' testing trophy), and both the runnable code and the code-reading quiz were verified ('test_phi_van_chuyen: qua'; AssertionError at the second assert).",
+  "voice": "Natural colleague-to-colleague Vietnamese with English terms paired (unit test, flaky, testing trophy), let down by restating its thesis in every field."
+ },
+ {
+  "slug": "ham-dong-goi-mot-viec",
+  "id": 11,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[0] explanation (and distractor options[1])",
+    "quote": "Gọi hàm thực ra tốn thêm một chút chi phí chứ không nhanh hơn",
+    "why_wrong": "In CPython, the lesson's own language, the same loop runs faster inside a function than at module level, because locals use fast slot access instead of dict lookups for globals. Measured on Python 3.13.7: module 0.265 s vs function 0.109 s for 5M iterations. The distractor 'Chương trình chạy nhanh hơn vì trình dịch tối ưu tốt hơn cho mã nằm trong hàm' is therefore partly true, and the explanation teaches the opposite. The keyed 'lợi ích lớn nhất' is still right, so this is non-critical.",
+    "fix": "Rewrite the distractor so it is plainly false (e.g. 'bộ nhớ giảm vì mã trong hàm được nén') and drop or qualify the speed claim in the explanation."
+   },
+   {
+    "where": "subtitle",
+    "quote": "Cách duy nhất để một chương trình lớn lên mà không sụp",
+    "why_wrong": "Modules, types and classes also do this. The 'duy nhất' is an overclaim (minor).",
+    "fix": "\"Cách đầu tiên ...\""
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "exercise expectedOutput is 5 printed lines; hint 2: \"Viết def chao(ten): với return \\\"Xin chào, \\\" + ten.strip().title() + \\\"!\\\", xoá ba đoạn chép, rồi for ten in khach: print(chao(ten)).\"",
+    "note": "Hint 2 is the full solution. The output can also be reached with no function at all, by fixing the three copies and pasting two more print lines, which is exactly the anti-skill the lesson warns against. Starter fails and solution passes (verified)."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "openingOptions[3] \"Trình soạn thảo sẽ báo lỗi trùng lặp và từ chối lưu tệp mã nguồn lại\"",
+    "note": "An absurd distractor. quiz[1] 'Càng nhiều càng tốt' and quiz[2] (a definition) are weak too. quiz[4] is a good code-reading question (55 verified, with true distractor arithmetic)."
+   },
+   {
+    "criterion": "T6/voice",
+    "evidence": "explanation \"Khi quy định thuế đổi, bạn sửa ba chỗ và quên chỗ thứ tư, rồi chương trình cho hai kết quả khác nhau tuỳ đường người dùng đi vào\" vs sections[2] \"Quy định thuế đổi, bạn sửa ba chỗ, quên chỗ thứ tư - và chương trình cho hai kết quả khác nhau tuỳ đường người dùng đi vào\"",
+    "note": "Near-verbatim. The tinhTongDonHang paragraph and the practicePrompt explanation are also near-verbatim, as are whyItMatters and the lead ('công cụ đầu tiên ... quan trọng nhất'). summary.keyIdea ≈ closing[0] ≈ realWorldExample."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "no limit / when-not section",
+    "note": "It never says when not to extract a function (premature abstraction, two call sites that will diverge), so 'khi nào/giới hạn' is missing."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading → comparison → paragraph → list → exercise; the parameter-count rule appears in both the conceptTable and the list",
+    "note": "Ends in a list-like run, and the '> 5 tham số' idea is said twice."
+   }
+  ],
+  "strengths": "Concrete and tied together: the runnable phi_giao_hang code shows its output (20, 30) and explains how return hands the value back, the chart is the same function with sliders, and the scenario walks the four-copies tax bug through to the hidden side effect.",
+  "voice": "Plain, natural Vietnamese suited to a fundamentals lesson, but several sentences are copied between fields almost word for word."
+ },
+ {
+  "slug": "sap-xep-tron-va-sap-xep-nhanh",
+  "id": 254,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 3,
+   "T4": 4,
+   "T5": 4,
+   "T6": 3
+  },
+  "total": 86.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "closing.lines[0] (and realWorldExample.description)",
+    "quote": "Thư viện chuẩn hiện đại là bản lai của cả ba: sắp xếp nhanh cho phần lớn việc, sắp xếp chèn cho mảng con nhỏ, và một thuật toán có bảo đảm",
+    "why_wrong": "Overgeneralised and unhedged in the closing. That describes introsort/pdqsort (C++ std::sort, Go, Rust sort_unstable), but Python list.sort, Java Arrays.sort for objects and V8 Array.prototype.sort use Timsort, which is merge-based (merge + insertion), not quicksort. realWorldExample hedges with 'thường' but still says quicksort does most of the work.",
+    "fix": "Say 'many standard libraries' and name both families: introsort/pdqsort (quick + insertion + heap) for unstable in-memory sorts; Timsort (merge + insertion) where a stable sort is required, which also reinforces the lesson's stability point."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Body uses 'mốc' throughout; exercise and quiz Q1 use 'chốt' ('chốt là a[0]', 'cái giá của chốt tồi')",
+    "note": "Two Vietnamese words for pivot, and the English term 'pivot' never appears to tie them together."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'tận dụng bộ đệm rất tốt' / 'thân thiện bộ đệm'",
+    "note": "§6 lists 'bộ đệm' on its own as a fail; it should be 'cache'."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters 'bậc độ phức tạp chưa quyết định xong lựa chọn' repeated in callout 'bằng chứng rõ nhất rằng bậc độ phức tạp chưa quyết định xong lựa chọn'; whyItMatters/lead both 'khuôn hình ... xuất hiện lại ở rất nhiều bài toán khác'",
+    "note": "Near-verbatim repetition across fields."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "callout 'Cùng bậc, khác lựa chọn' runs to four paragraphs of complexity bounds",
+    "note": "Dense. The only visual block, feynman, sits in the collapsed section, so the main body has no flow/chart showing partitioning or merging."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q2 distractor 'Khi dữ liệu đã được sắp xếp ngược, vì khi đó mốc nào cũng rơi vào phần tử lớn nhất của đoạn'",
+    "note": "With the lesson's own first-element pivot this is literally a worst case. The explanation handles it, but the option can be argued correct."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "'Bản dùng thật phân hoạch TẠI CHỖ (cách Lomuto hoặc Hoare)'",
+    "note": "In-place partitioning is named as the reason quicksort wins but is never shown step by step. The caveat in §4.9 is met in prose only."
+   }
+  ],
+  "strengths": "Code-reading quiz (14 comparisons, verified) and a pivot exercise whose count (125249 to 3753, verified) depends on understanding pivot choice, plus an honest note that the didactic version is not in place.",
+  "voice": "Clear, argumentative headings and natural Vietnamese, let down by mixed mốc/chốt terminology, 'bộ đệm' without 'cache', and a few repeated sentences."
+ },
+ {
+  "slug": "danh-sach-kiem-suc-khoe-nghe-nghiep",
+  "id": 384,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "flow step 'Chọn đúng một'.detail",
+    "quote": "Mục điểm thấp nhất, hoặc mục rẻ nhất để sửa.",
+    "why_wrong": "Contradicts the lesson's own decision rule. The practicePrompt explanation says 'chọn nó bất kể điểm là sửa chỗ đang ổn', and the exercise encodes 'lowest score, tie goes to the one-time fix'. The flow offers 'cheapest' as an equal alternative.",
+    "fix": "'Mục điểm thấp nhất; hoà điểm thì chọn mục chỉ cần làm một lần.'"
+   },
+   {
+    "where": "flow step 'Hỏi bốn câu'.detail",
+    "quote": "Mỗi câu một cái gật hoặc lắc đầu, đừng viết luận.",
+    "why_wrong": "Yes/no answers contradict the next step 'Chấm điểm thật', the 1–5 scores in the exercise, and the paragraph's trend argument ('4, 4, 3, 2 qua bốn tuần'). A yes/no answer cannot produce a lowest score or a trend.",
+    "fix": "'Mỗi câu chấm một điểm từ 1 đến 5, đừng viết luận.'"
+   },
+   {
+    "where": "quiz[1].explanation",
+    "quote": "Vì mức kiểm soát mới là yếu tố dự báo nên câu hỏi phải nhắm vào đó. Câu về số giờ ... đo sai thứ",
+    "why_wrong": "Overstated. Burnout research (e.g. Maslach & Leiter's areas of worklife) treats workload and control as separate drivers. Control is a strong predictor, but hours are not 'the wrong thing'. No caveat is given.",
+    "fix": "'Mức kiểm soát dự báo kiệt sức tốt hơn số giờ đơn thuần' and keep workload as a secondary signal."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "exercise has no 'explanation' field; a single test case",
+    "note": "§5 requires the exercise explanation to say why the starter is wrong. A wrong tie rule ('pick the later item', e.g. min over reversed keys) also outputs 'thân thể', so the output does not prove the one-time tie-break."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q5 correct option 'Nâng màn hình lên ngang tầm mắt, vì nó tốn ít tiền và chỉ phải làm đúng một lần'",
+    "note": "The correct option carries its own justification (AGENTS rule 1). Q4 option 0 ('không biết thứ nào mang lại hiệu quả') is also defensible, and the explanation concedes it is 'vấn đề thật'."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'danh sách kiểm chạy đều hiệu quả hơn sự cảnh giác' appears in whyItMatters, opening explanation, paragraph, summary.formula, flow step 5, keyTakeaways, realWorldExample",
+    "note": "The same idea repeated about seven times. 'Nâng màn hình... làm một lần rồi có tác dụng mãi' appears about six times, and 'làm cả bốn cùng lúc... không duy trì được cái nào' four times."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "scenario sua_het: 'Đến thứ Tư thì thất bại cái nào cũng bỏ dở.'",
+    "note": "Ungrammatical Vietnamese. Its four actions (tập, nghỉ giải lao, ngủ sớm, nhật ký) are also not the lesson's four checklist items."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading → conceptTable → heading → comparison → exercise → flow",
+    "note": "List-like blocks chained with only headings between them. The flow mostly restates the conceptTable and comparison."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "exercise: 'chon = min(diem, key=lambda muc: (diem[muc], muc not in lam_mot_lan))'",
+    "note": "A Python tuple-key toy bolted onto a career-health lesson. It practises min() tie-breaking, not running the checklist."
+   }
+  ],
+  "strengths": "The callout explains why these risks are missed (day-over-day comparison hides slow drift), gives a real limit (see a doctor for weeks of numbness), and the four questions are concrete and checkable.",
+  "voice": "Readable, but the core sentences recur across almost every field, and the flow contradicts the body on both scoring and selection."
+ },
+ {
+  "slug": "trung-binh-cua-cac-trung-binh-dung-hay-sai-khi-gop-bao-cao",
+  "id": 2633,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 4
+  },
+  "total": 93.75,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q1 'A: 100 đơn, trung bình 500 nghìn. B: 400 đơn, trung bình 300 nghìn' with answer 340",
+    "note": "Identical to the worked example in the paragraph, scenario and aiLab, so it tests recall of 340, not transfer. Only practicePrompt and Q4 use new numbers."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q2 'Khi mỗi nhóm có tổng tiền trên 100 triệu'; Q3 'lấy trung bình lớn nhất vì đó là chi nhánh bán tốt nhất'",
+    "note": "Near-absurd distractors that no learner would actually pick."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "only one heading in sections: 'Vì sao nhóm đông phải nặng hơn'",
+    "note": "Headings cannot form a chain of argument; the rest flows through paragraphs."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "opening explanation 'Cộng chia đôi chỉ đúng khi hai chi nhánh có số đơn bằng nhau'",
+    "note": "Omits the equal-means case that Q2 and the paragraph correctly add. Minor inconsistency."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "closing 'Bài sau: dự án nhỏ, báo cáo tuần từ ba nguồn số liệu.'",
+    "note": "Links to the next lesson by label, not content."
+   }
+  ],
+  "strengths": "All arithmetic checks out (340, 460, 320, 280, 520, 331, the −60 deviation formula). It derives when halving is harmless, separates 'average per branch' from 'average per order', ties in spreadsheet AVERAGE, and ends with a Simpson's-paradox mix-effect limit plus a live slider chart.",
+  "voice": "Plain, colleague-to-colleague Vietnamese with 'weighted average' and 'Simpson's paradox' kept in English; dense in places but not padded."
+ },
+ {
+  "slug": "ghi-chu-ve-ban-de-tra-loi-dung-giong",
+  "id": 2248,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[4].explanation",
+    "quote": "Chờ công cụ tự sửa là không thể.",
+    "why_wrong": "Too absolute. The lesson itself says tools may remember across chats ('phần nó ghi nhớ giữa các cuộc, nếu công cụ có tính năng này - bài 8'), and memory features can adapt over time. Unreliable is not impossible; Q6 says 'không chắc', which is the accurate wording.",
+    "fix": "'Chờ công cụ tự sửa thì không chắc và không kiểm được.'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "list: nghề+việc / viết cho ai / giọng / độ dài / điều cần tránh; keyTakeaways & formula: 'nghề, việc hằng ngày, giọng văn, độ dài, điều cần tránh'; application: 'nghề, việc hằng ngày, đối tượng bạn viết cho, giọng văn, độ dài'",
+    "note": "The 'five lines' change from field to field. The application step drops 'điều cần tránh', which the body calls 'dòng hay bị bỏ nhất và đắt nhất khi thiếu'."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "'Tôi ghét sếp cũ và muốn công cụ hiểu chuyện đó'; 'vì bản giới thiệu tốt nào cũng dài đúng 100 chữ'; 'Không dùng phần giới thiệu nữa, vĩnh viễn'; 'Vì năm là con số chuẩn'",
+    "note": "Many distractors are eliminated on sight. Q2, Q6, opening and practicePrompt all test the same 'be specific, no sensitive data' point."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "callout 'Bài này chưa đối chiếu tài liệu chính thức nên không hướng dẫn nút bấm'",
+    "note": "Never names the real feature ('custom instructions' / profile or saved preferences), so the learner cannot find it in their own tool."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "feynman oneLiner 'là tờ giấy ba điều đưa thợ' vs five rows and 'năm dòng'",
+    "note": "The analogy's count does not match the lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "diagram, list, flow ('Chọn năm điều → Gạch điều nhạy cảm → Dán → Thử') and summary.formula all restate the same steps",
+    "note": "Padding for an 'Dễ' topic billed at 17 minutes."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "one heading only: 'Mỗi dòng chốt một điều công cụ sẽ phải đoán'",
+    "note": "There is no chain of headings."
+   }
+  ],
+  "strengths": "The aiLab shows the cost of a missing 'avoid' line concretely (the assistant invents a 3-day refund), and the body explains why the lines matter: the tool fills gaps with the most common pattern, adding lines has diminishing returns, and long chats drift.",
+  "voice": "Natural and concrete, but the same five-step idea is repeated across diagram, list, flow and summary, and the English term 'custom instructions' is missing."
+ },
+ {
+  "slug": "dan-qua-dai-tro-ly-lan-lon-yeu-cau",
+  "id": 2363,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 80.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[1] question + explanation",
+    "quote": "'Luôn trả lời trong 24 giờ' và 'Chỉ trả lời vào giờ hành chính' ... Hai dòng ra hai yêu cầu không cùng thực hiện được",
+    "why_wrong": "The quiz version drops 'kể cả cuối tuần', which the body and aiLab include. Without it the two rules are compatible on most weekdays and clash only for messages near weekends or holidays, so 'không cùng thực hiện được' overstates it. A drafting assistant also does not control send time, so it is an odd rule for the assistant to 'choose' between.",
+    "fix": "Use the body's wording ('Luôn trả lời trong 24 giờ, kể cả cuối tuần'), or pick a content conflict the assistant really acts on, e.g. 'xưng anh/chị' vs 'xưng Quý khách'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "chart series 'Bản dặn đã rút gọn' plotted over x = 'Số dòng dặn dò' from 10 to 60, expr '10 - (x - 10) * roi * 0.3'",
+    "note": "A shortened prompt drawn at 60 lines makes no sense. The curve is an invented linear formula; the caption admits it is illustrative, but it does not show the real mechanism."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'dòng cuối bản dặn cũng là ở giữa' repeated in opening explanation, quiz[0].explanation, keyTakeaways[0] and the paragraph",
+    "note": "A good insight said four times."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'bản dặn' used throughout, never glossed",
+    "note": "The common English term (system prompt / instructions) never appears."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q1 'Trợ lý cố tình bỏ qua dòng nào mà bạn viết bằng chữ nhỏ'; Q3 'vì chúng đã nằm đó lâu nhất'",
+    "note": "Several weak distractors. The aiLab spot-the-error task is good practice."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "aiLab segment 'Chỉ trả lời vào giờ hành chính, không soạn thư ngoài giờ.'",
+    "note": "Timing rules are something a drafting assistant cannot act on, so the flagship contradiction example is unrealistic."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "one heading only: 'Trợ lý đọc hết bản dặn, nhưng không làm theo đều mọi dòng'",
+    "note": "The structure comes from bold labels inside one paragraph, not from a chain of headings."
+   }
+  ],
+  "strengths": "It correctly qualifies 'lost in the middle' (a tendency, better in newer models), explains why the last line of a prompt is really in the middle, shows how duplicates become contradictions over edits, and gives limits: nondeterminism, re-running old failures several times, and keeping must-never-miss rules in human review.",
+  "voice": "Corrects the 'lazy reader' misconception in natural Vietnamese, but repeats its key insight and leaves out the English term for a system prompt."
+ }
+]

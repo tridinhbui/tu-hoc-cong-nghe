@@ -551,7 +551,7 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
             "Sai. Mỗi nhà cung cấp có bộ tách từ riêng nên cùng một câu cho số token khác nhau. Cần con số chính xác thì đọc trường usage trong phản hồi hoặc dùng API đếm token của nhà cung cấp.",
         },
         { text: "API không có trạng thái: mô hình không nhớ lượt trước, nên ứng dụng phải gửi lại lịch sử hội thoại ở mỗi lượt." },
-        { text: "Vì lịch sử được gửi lại, lượt hội thoại thứ 30 tốn gấp khoảng mười lần lượt đầu, dù người dùng chỉ gõ một câu ngắn." },
+        { text: "Vì lịch sử được gửi lại, lượt hội thoại thứ 30 tốn gần gấp chín lần lượt đầu, dù người dùng chỉ gõ một câu ngắn." },
         {
           text: "Đặt nhiệt độ về 0 là cách chắc chắn nhất để mô hình không bịa, vì khi đó nó chỉ nói điều đúng.",
           error:
@@ -569,7 +569,7 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat_dau",
       nodes: {
         bat_dau: {
-          text: "Ứng dụng của bạn lưu bản tóm tắt cuộc họp do mô hình viết. Hôm nay một người dùng phàn nàn: bản tóm tắt dừng giữa câu. Bạn mở log phản hồi và thấy văn bản trông hoàn toàn bình thường. Bạn kiểm tra gì trước?",
+          text: "Ứng dụng của bạn lưu bản tóm tắt cuộc họp do mô hình viết. Hôm nay một người dùng phàn nàn: bản tóm tắt dừng giữa câu. Bạn mở log: phản hồi HTTP 200, không có dòng lỗi nào, và đoạn văn đọc trôi chảy cho tới chỗ dừng. Bạn kiểm tra gì trước?",
           choices: [
             { label: "Đọc nội dung văn bản trong phản hồi xem có lạ không", next: "doc_noi_dung" },
             { label: "Xem lý do dừng và số token đầu ra trong phản hồi", next: "xem_ly_do" },
@@ -621,7 +621,7 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat_dau",
       nodes: {
         bat_dau: {
-          text: "Hệ thống phân loại ticket yêu cầu mô hình trả JSON có hai trường: category và priority. Hôm nay một đầu ra thiếu priority. Mã của bạn làm gì?",
+          text: "Hệ thống phân loại ticket yêu cầu mô hình trả JSON có ba trường: intent, priority và summary. Hôm nay một đầu ra thiếu priority. Mã của bạn làm gì?",
           choices: [
             { label: "Gán priority = 1 để hệ thống chạy tiếp", next: "dien_mac_dinh" },
             { label: "Báo lỗi cụ thể và gọi lại mô hình, kèm thông báo thiếu trường nào", next: "goi_lai" },
@@ -637,10 +637,10 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         goi_lai: {
-          text: "Lần gọi lại, mô hình trả đủ cả hai trường. Nhưng đầu ra thứ ba hôm nay có category là \"thanh_toan_gap\", không nằm trong danh sách bạn định nghĩa. Bạn xử lý ra sao?",
+          text: "Lần gọi lại, mô hình trả đủ cả ba trường. Nhưng đầu ra thứ ba hôm nay có intent là \"thanh_toan_gap\", không nằm trong danh sách bạn định nghĩa. Bạn xử lý ra sao?",
           choices: [
             { label: "Kiểm giá trị thuộc tập cho phép, sai thì coi như đầu ra lỗi", next: "kiem_enum" },
-            { label: "Chấp nhận vì JSON hợp lệ và có đủ hai trường", next: "chi_kiem_parse" },
+            { label: "Chấp nhận vì JSON hợp lệ và có đủ ba trường", next: "chi_kiem_parse" },
           ],
         },
         chi_kiem_parse: {
@@ -669,11 +669,11 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
   "chi-phi-va-do-tre-llm": [
     {
       type: "scenario",
-      title: "Tính năng tóm tắt tăng chi phí gấp ba",
+      title: "Hoá đơn LLM tăng gấp ba trong một tháng",
       start: "bat_dau",
       nodes: {
         bat_dau: {
-          text: "Hoá đơn LLM tháng này gấp ba tháng trước, dù số người dùng chỉ tăng nhẹ. Giá dưới đây chỉ là giá giả định. Bạn tìm nguyên nhân bằng cách nào?",
+          text: "Hoá đơn LLM tháng này gấp ba tháng trước, dù số người dùng chỉ tăng nhẹ. Bạn tìm nguyên nhân bằng cách nào?",
           choices: [
             { label: "Đổi sang mô hình rẻ nhất rồi xem hoá đơn có giảm không", next: "doi_mo_hinh" },
             { label: "Tính lại: token vào x giá vào cộng token ra x giá ra, theo từng tính năng", next: "tinh_lai" },
@@ -689,7 +689,7 @@ export const R21_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         tinh_lai: {
-          text: "Bạn phát hiện đầu ra của tính năng tóm tắt dài gấp đôi trước, vì ai đó đổi prompt thành \"viết chi tiết\". Giá ra thường cao hơn giá vào, nên đầu ra dài kéo hoá đơn lên nhanh. Bạn xử lý thế nào?",
+          text: "Bạn phát hiện tóm tắt là tính năng tốn nhất, và đầu ra của nó dài gần gấp năm trước (từ khoảng 150 lên 700 token mỗi bản), vì ai đó đổi prompt thành \"viết chi tiết\". Giá ra thường cao hơn giá vào nhiều lần, nên khi trước đó token ra đã chiếm khoảng một nửa hoá đơn, phần ấy tăng gần gấp năm là đủ đẩy cả hoá đơn lên xấp xỉ gấp ba. Bạn xử lý thế nào?",
           choices: [
             { label: "Đặt trần độ dài đầu ra và yêu cầu tóm tắt ngắn gọn", next: "tran_dau_ra" },
             { label: "Giữ nguyên, tăng ngân sách cho tháng sau", next: "tang_ngan_sach" },

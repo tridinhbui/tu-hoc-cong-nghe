@@ -64,7 +64,7 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "tang-k": {
-          text: "Bot nhận nhiều đoạn hơn nhưng điều kiện loại trừ đã bị cắt đôi giữa hai đoạn, không đoạn nào chứa ý trọn vẹn nên không đoạn nào được chấm cao. Prompt thì dài ra và tốn tiền hơn.",
+          text: "Với top-k 20, cả hai mảnh có thể cùng được lấy về, nhưng chúng nằm tách rời giữa 18 đoạn khác trong prompt, và mô hình không chắc nối được ngoại lệ với quy tắc. Prompt dài gấp gần bảy lần và tốn tiền hơn, còn lỗi gốc là ý bị cắt đôi thì vẫn nguyên.",
           ending: "bad",
         },
         "nho-hon": {
@@ -163,7 +163,7 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "rrf": {
-          text: "RRF chỉ nhìn thứ hạng nên không cần quy đổi thang điểm. Đoạn E-4021 lên đầu, các câu hỏi bằng lời thường vẫn giữ kết quả tốt. Bạn rerank mười ứng viên và chỉ đưa ba đoạn vào prompt.",
+          text: "RRF chỉ nhìn thứ hạng nên không cần quy đổi thang điểm. Đoạn E-4021 lên đầu, các câu hỏi bằng lời thường vẫn giữ kết quả tốt. Bạn rerank khoảng 30 ứng viên đã gộp và chỉ đưa ba đoạn đứng đầu vào prompt.",
           ending: "good",
         },
       },
@@ -192,8 +192,8 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       task: "Một đồng nghiệp gửi bản nháp báo cáo đánh giá hệ thống RAG trên 50 câu hỏi vàng. Bấm những câu suy luận sai hoặc đo sai, rồi nộp.",
       segments: [
         { text: "Bộ câu hỏi vàng gồm 50 câu lấy từ câu hỏi thật của nhân viên, đoạn đúng do người nắm chính sách gán." },
-        { text: "Recall@5 là 0,72: trong 100 đoạn đúng cần tìm, top-5 lấy về được 72." },
-        { text: "Tính precision@5 bằng số đoạn đúng trong top-5 chia cho tổng số đoạn đúng, nên ta gọi nó là recall.", error: "Chia cho tổng số đoạn đúng mới là recall. Precision chia cho k. Báo cáo đang gọi tên nhầm công thức." },
+        { text: "Recall@5 gộp chung (micro) là 0,72: trong 100 đoạn đúng của 50 câu, top-5 lấy về được 72." },
+        { text: "Precision@5 được tính bằng số đoạn đúng trong top-5 chia cho tổng số đoạn đúng của câu hỏi.", error: "Chia cho tổng số đoạn đúng là công thức của recall@5. Precision@5 chia cho k = 5: trong năm đoạn lấy về, bao nhiêu đoạn đúng. Báo cáo đang gán nhầm công thức cho tên." },
         { text: "Vì 18 câu trả lời sai, ta kết luận phải đổi mô hình sinh sang bản lớn hơn.", error: "Chưa tách lỗi truy xuất và lỗi sinh. Nếu đoạn đúng không được lấy về thì mô hình lớn hơn cũng không cứu được." },
         { text: "Faithfulness hỏi từng khẳng định trong câu trả lời có được ngữ cảnh ủng hộ không, nên một câu đúng sự thật vẫn có thể bị tính là không bám nguồn." },
       ],
@@ -206,7 +206,7 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Trợ lý của bạn có công cụ huy_don(ma_don). Mô hình trả về lời gọi với ma_don là \"DH-102; DROP TABLE don\". Mã của bạn chuẩn bị thực thi hàm. Bạn đang viết khâu nằm giữa lời gọi và hàm thật.",
+          text: "Trợ lý của bạn có công cụ huy_don(ma_don); hàm thật phía sau, viết từ lâu, ghép ma_don thẳng vào câu SQL bằng nối chuỗi. Mô hình trả về lời gọi với ma_don là \"A-102; DROP TABLE don\". Mã của bạn chuẩn bị thực thi hàm. Bạn đang viết khâu nằm giữa lời gọi và hàm thật.",
           choices: [
             { label: "Chạy luôn vì mô hình đã sinh ra theo schema", next: "chay-luon" },
             { label: "Kiểm đối số như dữ liệu từ người dùng rồi mới chạy", next: "validate" },
@@ -222,7 +222,7 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "validate": {
-          text: "Validate từ chối chuỗi sai dạng vì mã đơn phải khớp mẫu DH-số. Bạn cần quyết định gửi gì ngược lại cho mô hình.",
+          text: "Validate từ chối chuỗi sai dạng vì mã đơn phải khớp mẫu chữ hoa-số như A-102. Bạn cần quyết định gửi gì ngược lại cho mô hình.",
           choices: [
             { label: "Gửi tool_result có đúng id, đánh dấu lỗi và nêu lý do", next: "tra-loi" },
             { label: "Bỏ qua lời gọi, không gửi gì để phiên tiếp tục", next: "bo-qua" },
@@ -246,7 +246,7 @@ export const R22_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Agent hỗ trợ khách của bạn có lần chạy 40 lượt, đốt token cả đêm. Bạn mở mã vòng lặp: while True, gọi mô hình, nếu có tool_use thì chạy công cụ. Một công cụ tìm kiếm cứ trả lỗi tạm thời, và mô hình cứ gọi lại.",
+          text: "Agent hỗ trợ khách của bạn có lần chạy 40 lượt, đốt token cả đêm. Bạn mở mã vòng lặp: while (true), gọi mô hình, nếu có tool_use thì chạy công cụ. Một công cụ tìm kiếm cứ trả lỗi tạm thời, và mô hình cứ gọi lại.",
           choices: [
             { label: "Thêm giới hạn số bước tối đa vào vòng lặp", next: "gioi-han" },
             { label: "Dặn trong prompt \"đừng gọi quá 5 lần\"", next: "dan-prompt" },

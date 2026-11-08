@@ -126,7 +126,7 @@ export const P05_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       rows: [
         ["Chia theo gì", "Chia ngay giữa, không nhìn dữ liệu", "Chia theo nhỏ hơn hay lớn hơn mốc"],
         ["Việc nặng ở đâu", "Bước ghép hai chồng đã xếp", "Bước chia quanh mốc; ghép lại không tốn gì"],
-        ["Cần thêm chỗ để bài không", "Có, một chồng phụ cỡ n", "Không, xếp ngay tại chỗ"],
+        ["Cần thêm chỗ để bài không", "Có, một chồng phụ cỡ n", "Không cần chồng phụ, xếp ngay tại chỗ (chỉ tốn ngăn xếp đệ quy)"],
         ["Chọn mốc/chia xấu thì sao", "Không bao giờ xấu: luôn chia đều", "Mốc luôn là lá bài nhỏ nhất thì mỗi lần chỉ tách được một tờ, thành bậc hai"],
       ],
       oneLiner: "Trộn: chia dễ, ghép khó, đảm bảo n log n. Nhanh: chia khó, ghép miễn phí, nhanh hơn thường ngày nhưng phụ thuộc cách chọn mốc.",

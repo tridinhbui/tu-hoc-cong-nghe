@@ -888,23 +888,23 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
     emoji: "🗄️",
     track: "professional",
     whyItMatters:
-      "SQL cơ bản đủ để lấy dữ liệu ra. SQL nâng cao là thứ phân biệt người phải xuất ra Excel rồi xử lý tiếp với người lấy đúng kết quả cuối cùng ngay từ truy vấn. Trong phỏng vấn vị trí phân tích dữ liệu, window function là câu hỏi xuất hiện thường xuyên nhất.",
+      "SQL cơ bản đủ để lấy dữ liệu ra. SQL nâng cao là thứ phân biệt người phải xuất ra Excel rồi xử lý tiếp với người lấy đúng kết quả cuối cùng ngay từ truy vấn. Câu SQL trong phỏng vấn phân tích dữ liệu hay đòi xếp hạng hoặc lũy kế trong từng nhóm, và đó đúng là bài toán của window function.",
     openingQuestion:
       "Sau khi JOIN hai bảng, tổng doanh thu tăng lên so với bảng gốc. Điều này có nghĩa gì?",
     openingOptions: [
-      "Phép JOIN đã lấy thêm được doanh thu bị thiếu ở bảng gốc",
+      "JOIN đã lấy thêm doanh thu bị thiếu ở bảng gốc",
       "Khóa ghép không duy nhất ở bảng bên phải",
       "Đã dùng nhầm INNER JOIN thay vì LEFT JOIN",
       "Cần thêm mệnh đề GROUP BY để gộp lại",
     ],
     correctOption: 1,
     explanation:
-      "JOIN không tạo ra dữ liệu mới. Khi tổng tăng lên, nguyên nhân gần như luôn là một giá trị khóa xuất hiện nhiều lần ở bảng bên phải, khiến mỗi dòng bên trái được nhân lên tương ứng. Ví dụ điển hình: ghép bảng đơn hàng với bảng khách hàng, mà một khách hàng có ba dòng địa chỉ - thế là mỗi đơn hàng của khách đó thành ba dòng. Đây là lỗi âm thầm nguy hiểm nhất trong SQL, vì kết quả vẫn là một bảng trông hoàn toàn bình thường.",
+      "JOIN không tạo ra dữ liệu mới. Khi tổng tăng lên, nguyên nhân gần như luôn là một giá trị khóa xuất hiện nhiều lần ở bảng bên phải, khiến mỗi dòng bên trái được nhân lên tương ứng. Chọn nhầm INNER hay LEFT không giải thích được: với khóa bên phải duy nhất, INNER JOIN chỉ bỏ bớt dòng và LEFT JOIN giữ nguyên số dòng, nên tổng chỉ có thể giảm hoặc giữ nguyên. Thêm GROUP BY sau đó cũng không chữa được, vì SUM vẫn cộng cả các bản sao.",
     diagram: [
-      { label: "INNER: chỉ dòng khớp cả hai bên", arrow: true },
-      { label: "LEFT: giữ hết bên trái", arrow: true },
-      { label: "Kiểm tra số dòng trước và sau", arrow: true },
-      { label: "Window: tính theo nhóm, giữ nguyên dòng" },
+      { label: "Trước khi ghép: COUNT(*) và COUNT(DISTINCT khóa) ở bảng phải", arrow: true },
+      { label: "Bằng nhau thì ghép; lệch thì gộp phía nhiều bằng GROUP BY trước", arrow: true },
+      { label: "Sau khi ghép: số dòng và tổng một cột giá trị phải khớp trước", arrow: true },
+      { label: "Cần tính theo nhóm mà giữ từng dòng: window function" },
     ],
     realWorldExample: {
       company: "Xếp hạng khách hàng theo doanh thu trong từng chi nhánh",
@@ -918,11 +918,11 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
           "LEFT JOIN giữ lại mọi dòng của bảng bên trái, kể cả khi không tìm thấy dòng khớp bên phải",
           "LEFT JOIN thực hiện nhanh hơn vì cơ sở dữ liệu chỉ cần quét qua đúng một bảng duy nhất mà thôi",
           "LEFT JOIN yêu cầu cột khóa ở bảng bên trái bắt buộc phải là khóa chính của bảng đó",
-          "LEFT JOIN sẽ tự động loại bỏ những dòng có giá trị rỗng ở cột khóa của bảng bên phải",
+          "LEFT JOIN sẽ tự động loại bỏ những dòng bên trái không tìm thấy dòng nào khớp ở bảng bên phải",
         ],
         correct: 0,
         explanation:
-          "Khác biệt này quyết định kết quả. Nếu bạn muốn biết khách hàng nào chưa từng mua gì, chỉ LEFT JOIN mới trả lời được - INNER JOIN đã loại họ khỏi kết quả ngay từ đầu.",
+          "Khác biệt này quyết định kết quả. Nếu bạn muốn biết khách hàng nào chưa từng mua gì, chỉ LEFT JOIN mới trả lời được - INNER JOIN đã loại họ khỏi kết quả ngay từ đầu. Không kiểu nào nhanh hơn theo cấu tạo, không kiểu nào đòi cột khóa bên trái là khóa chính, và bỏ những dòng bên trái không khớp chính là việc của INNER JOIN - đúng điều LEFT JOIN sinh ra để không làm.",
       },
       {
         question: "Điểm khác nhau cốt lõi giữa GROUP BY và window function là gì?",
@@ -934,33 +934,34 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
         ],
         correct: 1,
         explanation:
-          "Đây là lý do window function tồn tại. Khi bạn cần vừa thấy từng giao dịch vừa thấy tổng của nhóm chứa nó, GROUP BY không làm được vì nó đã gộp mất chi tiết.",
+          "Đây là lý do window function tồn tại. Khi bạn cần vừa thấy từng giao dịch vừa thấy tổng của nhóm chứa nó, GROUP BY không làm được vì nó đã gộp mất chi tiết. Window function chạy được trên cột ngày tháng và chuỗi cũng như cột số, xử lý giá trị rỗng không kém GROUP BY, và không cần JOIN nào đi kèm.",
       },
       {
         question: "Bài toán nào phù hợp nhất với window function?",
         options: [
           "Tính doanh thu lũy kế theo từng tháng, đồng thời vẫn giữ được dòng chi tiết của mỗi tháng",
           "Đếm tổng số dòng hiện đang có trong một bảng dữ liệu lớn của cơ sở dữ liệu",
-          "Xóa tất cả những dòng bị trùng lặp hoàn toàn ở mọi cột trong một bảng dữ liệu",
-          "Đổi tên các cột của bảng kết quả sang tiếng Việt trước khi xuất ra tệp báo cáo",
+          "Tính tổng doanh thu của từng chi nhánh, mỗi chi nhánh một dòng trong bảng báo cáo",
+          "Ghép bảng đơn hàng với bảng khách hàng để lấy thêm tên khách cho từng đơn hàng",
         ],
         correct: 0,
         explanation:
-          "Lũy kế, xếp hạng trong nhóm, và so sánh với dòng liền trước là ba nhóm bài toán kinh điển. Điểm chung: cần một phép tính trên nhóm nhưng vẫn phải giữ chi tiết từng dòng.",
+          "Lũy kế, xếp hạng trong nhóm, so sánh với dòng liền trước và tỷ trọng trong nhóm là bốn bài toán kinh điển. Điểm chung: cần một phép tính trên nhóm nhưng vẫn phải giữ chi tiết từng dòng. Tổng mỗi chi nhánh một dòng là việc của GROUP BY, đếm dòng là COUNT(*), còn lấy tên khách cho từng đơn là việc của JOIN - không bài nào cần giữ chi tiết bên cạnh kết quả của nhóm.",
       },
       {
-        question: "Cách kiểm tra nhanh xem một phép JOIN có nhân bản dòng hay không?",
+        question:
+          "Bảng t có bốn dòng (team, score): (A, 10), (A, 30), (B, 20), (B, 20).\n```\nSELECT team, score,\n       SUM(score) OVER (PARTITION BY team) AS total\nFROM t;\n```\nKết quả có bao nhiêu dòng, và cột total của nhóm A là bao nhiêu?",
         options: [
-          "So sánh số dòng của kết quả với số dòng của bảng bên trái trước khi thực hiện phép ghép",
-          "Kiểm tra xem cột khóa ghép có được đánh chỉ mục trong cơ sở dữ liệu hay là chưa",
-          "Chạy lại đúng truy vấn đó thêm một lần nữa rồi đối chiếu hai kết quả xem có giống hệt nhau không",
-          "Đếm số cột của bảng kết quả và so với tổng số cột của cả hai bảng nguồn cộng lại",
+          "4 dòng; cả hai dòng của nhóm A đều có total = 40",
+          "2 dòng; nhóm A có total = 40 (gộp như khi GROUP BY team)",
+          "4 dòng; dòng (A, 10) có total = 10 (cộng dồn tới dòng đó)",
+          "4 dòng; dòng (A, 10) có total = 80 (= 10 + 30 + 20 + 20)",
         ],
         correct: 0,
         explanation:
-          "Với LEFT JOIN theo một khóa duy nhất, số dòng phải giữ nguyên. Nhiều hơn nghĩa là khóa bên phải bị trùng - kiểm tra bằng cách đếm số giá trị duy nhất của cột khóa đó.",
+          "Window function không gộp dòng: 4 dòng vào, 4 dòng ra. PARTITION BY team chia thành hai cửa sổ, và vì không có ORDER BY nên mỗi dòng nhận tổng của CẢ cửa sổ mình: 10 + 30 = 40 cho cả hai dòng A. Con số 10 là thứ bạn nhận được nếu viết thêm ORDER BY score - khi đó SUM thành tổng cộng dồn. Con số 80 là tổng cả bảng, tức OVER () không có PARTITION BY. Còn 2 dòng là kết quả của GROUP BY team, chính phép mà window function sinh ra để tránh.",
       },
-    
+
     {
       "question": "Cách kiểm tra nhanh xem một phép ghép bảng có nhân bản dòng hay không là gì?",
       "options": [
@@ -970,7 +971,7 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
         "Đếm số giá trị khác nhau trong cột khóa của bảng bên trái"
       ],
       "correct": 0,
-      "explanation": "Phép ghép không tạo ra dữ liệu, nên tổng doanh thu sau khi ghép phải bằng trước khi ghép. Lệch nghĩa là một khóa nào đó xuất hiện nhiều lần ở bảng bên phải - và đây là lỗi khó chịu vì kết quả vẫn trông hoàn toàn bình thường."
+      "explanation": "Phép ghép không tạo ra dữ liệu, nên tổng doanh thu sau khi ghép phải bằng trước khi ghép. Tổng tăng nghĩa là một khóa nào đó xuất hiện nhiều lần ở bảng bên phải. Hai bảng khác số dòng là chuyện hoàn toàn bình thường; chỗ trùng gây hại là khóa bên phải chứ không phải bên trái; còn chạy lại bằng kiểu ghép khác thì đổi luôn câu hỏi, nên hai kết quả lệch nhau không cho biết dòng nào bị nhân."
     }
     ],
     keyTakeaways: [
@@ -978,20 +979,20 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
       "JOIN không tạo ra dữ liệu: tổng tăng lên nghĩa là khóa bên phải bị trùng",
       "Luôn so số dòng trước và sau khi JOIN",
       "GROUP BY gộp dòng, window function giữ nguyên dòng - đó là lý do nó tồn tại",
-      "Lũy kế, xếp hạng trong nhóm, so với dòng trước: ba bài toán kinh điển của window function",
+      "Lũy kế, xếp hạng trong nhóm, so với dòng trước, tỷ trọng trong nhóm: bốn bài toán kinh điển của window function",
     ],
     practicePrompt: {
       question:
-        "Bạn cần biết mỗi giao dịch chiếm bao nhiêu phần trăm tổng doanh thu của chi nhánh nó thuộc về, và vẫn phải giữ danh sách từng giao dịch. Dùng gì?",
+        "Bạn cần biết mỗi giao dịch chiếm bao nhiêu phần trăm tổng doanh thu của chi nhánh nó thuộc về, và vẫn phải giữ danh sách từng giao dịch - trong một truy vấn, không ghép thêm bảng nào. Dùng gì?",
       options: [
-        "GROUP BY theo chi nhánh rồi ghép ngược kết quả trở lại bảng giao dịch",
+        "GROUP BY theo chi nhánh để có tổng, rồi JOIN ngược kết quả đó vào lại bảng giao dịch",
         "Window function tính tổng theo chi nhánh, rồi lấy giá trị từng dòng chia cho tổng đó",
-        "Xuất ra Excel và dùng bảng tổng hợp động",
-        "Chạy một truy vấn riêng cho từng chi nhánh rồi nối kết quả lại",
+        "Xuất mọi giao dịch ra Excel rồi tính tỷ trọng bằng bảng tổng hợp động (pivot table)",
+        "Chạy một truy vấn riêng cho từng chi nhánh rồi nối các kết quả lại bằng UNION",
       ],
       correct: 1,
       explanation:
-        "Cách GROUP BY rồi ghép ngược cũng ra đúng kết quả, nhưng phải viết hai bước và mở thêm một cơ hội ghép sai. Window function làm đúng việc này trong một bước: tổng được tính theo phân vùng chi nhánh nhưng gắn vào từng dòng, nên phép chia thực hiện ngay tại chỗ.",
+        "Cách GROUP BY rồi ghép ngược cũng ra đúng số, nhưng nó cần thêm một phép JOIN - đúng thứ câu hỏi loại trừ, và là thêm một cơ hội ghép sai. Window function làm đúng việc này trong một bước: tổng được tính theo phân vùng chi nhánh nhưng gắn vào từng dòng, nên phép chia thực hiện ngay tại chỗ.",
     },
     summary: {
       keyIdea: "Window function cho phép tính trên nhóm mà không mất chi tiết từng dòng",
@@ -1002,7 +1003,7 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
       title: "Việc cần làm",
       message:
         "Viết một truy vấn trả lời: trong mỗi tháng, khách hàng nào có doanh thu cao nhất và chiếm bao nhiêu phần trăm doanh thu tháng đó. Bài này dùng cả JOIN, cả window function xếp hạng và cả window function tính tổng theo phân vùng.",
-      secondary: "Nếu làm được bài này, bạn đã qua phần lớn câu hỏi SQL trong phỏng vấn phân tích dữ liệu.",
+      secondary: "Kiểm lại một tháng bằng tay: mẫu số dùng để tính tỷ trọng của tháng đó phải bằng tổng doanh thu tính thẳng từ bảng đơn hàng - lệch là phép JOIN đã nhân bản dòng.",
     },
     sections: [
       {
@@ -1011,7 +1012,7 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
       },
       {
         type: "heading",
-        text: "Bốn kiểu JOIN và câu hỏi tương ứng",
+        text: "Mỗi kiểu JOIN trả lời một câu hỏi khác nhau",
       },
       {
         type: "conceptTable",
@@ -1027,7 +1028,7 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
       {
         type: "callout",
         label: "Cái bẫy nhân bản dòng",
-        text: "Đây là lỗi SQL tốn kém nhất trong thực tế vì nó không báo lỗi. Bạn ghép bảng đơn hàng với bảng khách hàng để lấy thêm tên khách, nhưng bảng khách hàng có nhiều dòng cho một mã khách - mỗi địa chỉ một dòng chẳng hạn. Kết quả: mỗi đơn hàng biến thành nhiều dòng, và mọi phép tổng sau đó đều bị thổi lên. Cách phòng: trước khi ghép, đếm số dòng và số giá trị duy nhất của cột khóa ở bảng bên phải. Hai con số phải bằng nhau.",
+        text: "Cái bẫy này không sinh ra thông báo lỗi nào: bảng kết quả đủ cột, đủ tên khách, chỉ có con số tổng là sai. Cơ chế rất đơn giản: JOIN tạo ra một dòng kết quả cho mỗi CẶP dòng khớp khóa. Một dòng bên trái khớp với hai dòng bên phải thì thành hai dòng - JOIN không biết bạn chỉ muốn lấy thêm tên khách.\nVí dụ ba đơn hàng: đơn 1 của khách K1 trị giá 100, đơn 2 của K1 trị giá 50, đơn 3 của K2 trị giá 30 - tổng 180. Bảng khách hàng lưu mỗi địa chỉ một dòng, và K1 có hai địa chỉ. Ghép để lấy tên khách, đơn 1 và đơn 2 mỗi đơn thành hai dòng: 3 dòng thành 5, và tổng thành 100 × 2 + 50 × 2 + 30 = 330.\n**Cách phòng:** trước khi ghép, chạy SELECT COUNT(*), COUNT(DISTINCT customer_id) FROM customers. Ở ví dụ trên nó ra 3 và 2 - khóa bị trùng. Hai con số bằng nhau thì bảng bên phải mới an toàn để ghép. Khi quan hệ một-nhiều là thật, như một đơn có nhiều dòng sản phẩm, hãy gộp phía nhiều bằng GROUP BY trước rồi mới ghép, hoặc chọn đúng một dòng cho mỗi khóa (địa chỉ chính).",
       },
       {
         type: "heading",
@@ -1037,21 +1038,19 @@ export const DATA_TOOLS_LESSONS: Lesson[] = [
         type: "comparison",
         left: {
           label: "GROUP BY",
-          text: "Gộp nhiều dòng thành một dòng kết quả cho mỗi nhóm. Chi tiết từng giao dịch biến mất. Phù hợp khi bạn chỉ cần con số tổng hợp.",
+          text: "Gộp mọi dòng cùng nhóm thành một dòng kết quả: năm dòng doanh thu của hai chi nhánh thành hai dòng tổng. Chi tiết từng tháng biến mất, và mỗi cột trong SELECT phải hoặc nằm trong GROUP BY, hoặc là một phép gộp. Phù hợp khi bạn chỉ cần con số tổng hợp.",
         },
         right: {
           label: "Window function",
-          text: "Tính giá trị trên nhóm nhưng gắn kết quả vào từng dòng, giữ nguyên số dòng. Phù hợp khi cần vừa thấy chi tiết vừa thấy bối cảnh của nhóm chứa nó.",
+          text: "Với từng dòng, nhìn qua một cửa sổ gồm các dòng liên quan - cùng chi nhánh, và nếu có ORDER BY thì chỉ tới dòng hiện tại, kể cả các dòng hoà giá trị ORDER BY với nó - tính một giá trị rồi gắn vào chính dòng đó. Năm dòng vào, năm dòng ra. Phù hợp với bốn bài toán: xếp hạng trong nhóm, lũy kế theo thời gian, so với dòng liền trước, và tỷ trọng của từng dòng trong nhóm.",
         },
       },
       {
-        type: "list",
-        items: [
-          "Xếp hạng trong nhóm: ai đứng đầu ở từng chi nhánh, từng tháng, từng nhóm sản phẩm",
-          "Lũy kế theo thời gian: doanh thu cộng dồn từ đầu năm tới từng tháng",
-          "So với dòng liền trước: tăng trưởng tháng này so với tháng trước, ngay trong truy vấn",
-          "Tỷ trọng trong nhóm: mỗi giao dịch chiếm bao nhiêu phần trăm tổng của chi nhánh nó thuộc về",
-        ],
+        type: "code",
+        language: "sql",
+        caption:
+          "Đã chạy trên SQLite 3.50; đây là cú pháp SQL chuẩn, chạy được trên PostgreSQL, MySQL 8 và SQL Server. PARTITION BY chia bảng thành các cửa sổ - mỗi chi nhánh một cửa sổ. ORDER BY quyết định thứ tự BÊN TRONG cửa sổ: với RANK() và LAG() đó là thứ tự xếp hạng hay thứ tự tháng, với SUM() nó biến tổng cả nhóm thành tổng cộng dồn. Cột pct dùng SUM không có ORDER BY nên mọi dòng HN chia cho cùng 210. Window function chạy SAU khi FROM, WHERE và GROUP BY đã xong, nên không viết được WHERE rnk = 1: muốn lấy người đứng đầu mỗi chi nhánh, bọc truy vấn trong WITH rồi lọc ở ngoài.",
+        code: "-- Bảng sales (branch, month, revenue), 5 dòng:\n--   HN  1  50  |  HN  2  80  |  HN  3  80\n--   HCM 1  70  |  HCM 2  40\n\nSELECT branch, month, revenue,\n       -- xếp hạng doanh thu, tính riêng trong từng chi nhánh\n       RANK() OVER (PARTITION BY branch ORDER BY revenue DESC) AS rnk,\n       -- cộng dồn theo tháng, cũng tính lại từ đầu ở mỗi chi nhánh\n       SUM(revenue) OVER (PARTITION BY branch ORDER BY month) AS running_total,\n       -- so với tháng liền trước; tháng đầu không có tháng trước nên ra NULL\n       revenue - LAG(revenue) OVER (PARTITION BY branch ORDER BY month) AS vs_prev,\n       -- tỷ trọng (%) trong chi nhánh: SUM không có ORDER BY là tổng cả cửa sổ\n       ROUND(revenue * 100.0 / SUM(revenue) OVER (PARTITION BY branch), 1) AS pct\nFROM sales\nORDER BY branch, month;\n\n-- → branch | month | revenue | rnk | running_total | vs_prev | pct\n-- → HCM    |   1   |    70   |  1  |       70      |   NULL  | 63.6\n-- → HCM    |   2   |    40   |  2  |      110      |    -30  | 36.4\n-- → HN     |   1   |    50   |  3  |       50      |   NULL  | 23.8\n-- → HN     |   2   |    80   |  1  |      130      |     30  | 38.1\n-- → HN     |   3   |    80   |  1  |      210      |      0  | 38.1\n-- 5 dòng vào, 5 dòng ra. Hai tháng HN hoà 80 nên cùng hạng 1,\n-- và hạng kế tiếp là 3 chứ không phải 2 (DENSE_RANK mới cho 2).",
       },
       {
         type: "closing",

@@ -3,27 +3,27 @@
   "title": "Data, Lesson 6: Advanced SQL - joining tables and computing over windows",
   "subtitle": "The four kinds of JOIN, the row-duplication trap, and the family of functions that solves ranking and running totals",
   "duration": "12 min",
-  "whyItMatters": "Basic SQL is enough to pull data out. Advanced SQL is what separates the person who exports to Excel and carries on there from the person who gets the final answer straight out of the query. In data analyst interviews, window functions are the single most frequently asked topic.",
+  "whyItMatters": "Basic SQL is enough to pull data out. Advanced SQL is what separates the person who exports to Excel and carries on there from the person who gets the final answer straight out of the query. SQL questions in data analyst interviews often ask for a ranking or a running total within each group, which is exactly the problem window functions solve.",
   "openingQuestion": "After joining two tables, total revenue is higher than in the original table. What does that mean?",
   "openingOptions": [
-    "The JOIN picked up revenue that was missing from the original table",
+    "The JOIN picked up revenue missing from the original table",
     "The join key is not unique on the right-hand table",
     "INNER JOIN was used by mistake instead of LEFT JOIN",
     "A GROUP BY clause is needed to collapse the rows again"
   ],
-  "explanation": "A JOIN does not create new data. When a total goes up, the cause is almost always a key value appearing more than once on the right-hand table, so each left-hand row gets multiplied accordingly. The classic case: joining an orders table to a customers table where one customer has three address rows - and every order of that customer becomes three rows. This is the most dangerous silent bug in SQL, because the result is still a table that looks entirely normal.",
+  "explanation": "A JOIN does not create new data. When a total goes up, the cause is almost always a key value appearing more than once on the right-hand table, so each left-hand row gets multiplied accordingly. Picking INNER instead of LEFT cannot explain it: with a unique right-hand key, INNER JOIN can only drop rows and LEFT JOIN keeps the row count, so the total can only fall or stay the same. Adding a GROUP BY afterwards does not cure it either, because SUM still adds up every copy.",
   "diagram": [
     {
-      "label": "INNER: only rows that match on both sides"
+      "label": "Before joining: COUNT(*) and COUNT(DISTINCT key) on the right table"
     },
     {
-      "label": "LEFT: keep everything on the left"
+      "label": "Equal: join; different: aggregate the many side with GROUP BY first"
     },
     {
-      "label": "Check the row count before and after"
+      "label": "After joining: row count and the total of a value column must match"
     },
     {
-      "label": "Window: compute per group, keep every row"
+      "label": "Need a per-group figure while keeping every row: a window function"
     }
   ],
   "realWorldExample": {
@@ -37,9 +37,9 @@
         "LEFT JOIN keeps every row of the left table, even with no match on the right",
         "LEFT JOIN performs faster because the database scans only one table instead of two",
         "LEFT JOIN requires the key column on the left table to be that table's primary key",
-        "LEFT JOIN automatically drops rows with a null in the right table's key column"
+        "LEFT JOIN automatically drops left-table rows that find no matching row on the right"
       ],
-      "explanation": "This difference decides the answer you get. If you want to know which customers have never bought anything, only a LEFT JOIN can tell you - an INNER JOIN removed them from the result before you started. Neither form is faster by construction, neither needs a primary key on the left, and nulls in the right-hand key are exactly what LEFT JOIN preserves rather than discards."
+      "explanation": "This difference decides the answer you get. If you want to know which customers have never bought anything, only a LEFT JOIN can tell you - an INNER JOIN removed them from the result before you started. Neither form is faster by construction, neither needs a primary key on the left, and dropping left-hand rows with no match is what INNER JOIN does - the very thing LEFT JOIN exists not to do."
     },
     {
       "question": "What is the core difference between GROUP BY and a window function?",
@@ -54,22 +54,22 @@
     {
       "question": "Which problem is a window function best suited to?",
       "options": [
-        "Delete every row that duplicates another across all columns of a table",
+        "Compute total revenue per branch, with one row per branch in the report",
         "Count the total number of rows currently held in a large database table",
         "Compute cumulative revenue by month while keeping each month's detail row",
-        "Rename the result columns into Vietnamese before exporting the report"
+        "Join orders to customers to pick up the customer name for each order"
       ],
-      "explanation": "Running totals, ranking within a group, and comparison with the previous row are the three classic families. What they share: a calculation over a group is needed while every detail row must survive. Deleting duplicates, counting rows and renaming columns are all things plain SQL already does without any window at all."
+      "explanation": "Running totals, ranking within a group, comparison with the previous row and share of the group are the four classic families. What they share: a calculation over a group is needed while every detail row must survive. A total per branch with one row each is a job for GROUP BY, counting rows is COUNT(*), and picking up each order's customer name is a JOIN - none of them needs the detail kept beside the group's result."
     },
     {
-      "question": "How do you quickly check whether a JOIN has duplicated rows?",
+      "question": "Table t has four rows (team, score): (A, 10), (A, 30), (B, 20), (B, 20).\n```\nSELECT team, score,\n       SUM(score) OVER (PARTITION BY team) AS total\nFROM t;\n```\nHow many rows come back, and what is the total column for group A?",
       "options": [
-        "Count the result's columns and compare with both source tables' columns added up",
-        "Check whether the join key column has been indexed in the database or not",
-        "Run exactly the same query a second time and check the two results match",
-        "Compare the result's row count with the left table's row count before the join"
+        "4 rows; row (A, 10) has total = 80 (= 10 + 30 + 20 + 20)",
+        "2 rows; group A has total = 40 (collapsed as with GROUP BY team)",
+        "4 rows; row (A, 10) has total = 10 (a running sum up to that row)",
+        "4 rows; each of the two group A rows has total = 40"
       ],
-      "explanation": "With a LEFT JOIN on a unique key, the row count must stay the same. More rows means the right-hand key is duplicated - confirm it by counting the distinct values of that key column. Column counts, indexes and re-running the query all stay identical whether the duplication happened or not, so none of them can detect it."
+      "explanation": "A window function does not collapse rows: 4 rows in, 4 rows out. PARTITION BY team splits the table into two windows, and because there is no ORDER BY each row receives the total of its WHOLE window: 10 + 30 = 40 for both A rows. The 10 is what you would get by adding ORDER BY score - SUM then becomes a running total. The 80 is the total of the entire table, i.e. OVER () with no PARTITION BY. And 2 rows is the result of GROUP BY team, the very operation window functions exist to avoid."
     },
     {
       "question": "What is the fastest way to tell whether a table merge has multiplied rows?",
@@ -79,7 +79,7 @@
         "Re-run the query with a different join type and compare the two results",
         "Count how many distinct values there are in the left table's join key column"
       ],
-      "explanation": "A merge does not create data, so total revenue after the merge must equal total revenue before it. A discrepancy means some key appears more than once on the right-hand table - and this bug is nasty precisely because the result still looks perfectly normal. The two tables having different row counts is entirely normal, and it is the right-hand key, not the left one, whose duplication does the damage."
+      "explanation": "A merge does not create data, so total revenue after the merge must equal total revenue before it. A total that goes up means some key appears more than once on the right-hand table. The two tables having different row counts is entirely normal; it is the right-hand key, not the left one, whose duplication does the damage; and re-running with a different join type changes the question itself, so two differing results do not tell you which rows were multiplied."
     }
   ],
   "keyTakeaways": [
@@ -87,17 +87,17 @@
     "A JOIN creates no data: a total going up means the right-hand key is duplicated",
     "Always compare the row count before and after a JOIN",
     "GROUP BY collapses rows, a window function keeps them - that is why it exists",
-    "Running totals, ranking within a group, comparison with the previous row: the three classic window function problems"
+    "Running totals, ranking within a group, comparison with the previous row, share of the group: the four classic window function problems"
   ],
   "practicePrompt": {
-    "question": "You need to know what percentage of its branch's total revenue each transaction represents, while still keeping the list of individual transactions. What do you use?",
+    "question": "You need to know what percentage of its branch's total revenue each transaction represents, while still keeping the list of individual transactions - in one query, without joining any extra table. What do you use?",
     "options": [
-      "GROUP BY branch, then join the result back onto the transaction table",
+      "GROUP BY branch to get the totals, then JOIN that result back onto the transaction table",
       "A window function totalling by branch, then divide each row by that total",
-      "Export to Excel and use a pivot table",
-      "Run a separate query per branch and union the results"
+      "Export every transaction to Excel and compute the shares with a pivot table",
+      "Run a separate query per branch and stitch the results together with UNION"
     ],
-    "explanation": "GROUP BY followed by a join back does produce the right answer, but it takes two steps and opens one more chance to join incorrectly. A window function does exactly this in one step: the total is computed over the branch partition yet attached to every row, so the division happens right there."
+    "explanation": "GROUP BY followed by a join back does produce the right numbers, but it needs an extra JOIN - exactly what the question rules out - and one more chance to join incorrectly. A window function does exactly this in one step: the total is computed over the branch partition yet attached to every row, so the division happens right there."
   },
   "summary": {
     "keyIdea": "Window functions let you compute over a group without losing the detail of each row",
@@ -107,7 +107,7 @@
   "application": {
     "title": "What to do",
     "message": "Write a query that answers: in each month, which customer produced the most revenue and what share of that month's revenue was it. This one needs a JOIN, a ranking window function and a window function totalling over a partition, all at once.",
-    "secondary": "If you can do this exercise, you have covered most of the SQL asked in data analysis interviews."
+    "secondary": "Check one month by hand: the denominator used for that month's shares must equal the total revenue computed straight from the orders table - a gap means the JOIN multiplied rows."
   },
   "sections": [
     {
@@ -116,7 +116,7 @@
     },
     {
       "type": "heading",
-      "text": "Four kinds of JOIN and the question each one answers"
+      "text": "Each kind of JOIN answers a different question"
     },
     {
       "type": "conceptTable",
@@ -144,7 +144,7 @@
     {
       "type": "callout",
       "label": "The row-duplication trap",
-      "text": "This is the most expensive SQL bug in practice because it raises no error. You join the orders table to the customers table to pick up customer names, but the customers table has several rows per customer code - one per address, say. The result: every order turns into several rows, and every total downstream is inflated. The defence: before joining, count the rows and the distinct key values on the right-hand table. Those two numbers must be equal."
+      "text": "This trap raises no error at all: the result has every column and every customer name, and only the total is wrong. The mechanism is simple: a JOIN produces one result row for every PAIR of rows whose keys match. A left-hand row that matches two right-hand rows becomes two rows - the JOIN has no idea you only wanted to pick up the customer's name.\nTake three orders: order 1 from customer K1 worth 100, order 2 from K1 worth 50, order 3 from K2 worth 30 - a total of 180. The customers table stores one row per address, and K1 has two addresses. Join to pick up the customer name and orders 1 and 2 each become two rows: 3 rows turn into 5, and the total becomes 100 × 2 + 50 × 2 + 30 = 330.\n**The defence:** before joining, run SELECT COUNT(*), COUNT(DISTINCT customer_id) FROM customers. In the example above it returns 3 and 2 - the key is duplicated. Only when the two numbers are equal is the right-hand table safe to join. When the one-to-many relationship is real, such as one order with many line items, aggregate the many side with GROUP BY first and join afterwards, or pick exactly one row per key (the primary address)."
     },
     {
       "type": "heading",
@@ -154,21 +154,17 @@
       "type": "comparison",
       "left": {
         "label": "GROUP BY",
-        "text": "Collapses many rows into one result row per group. The detail of each transaction disappears. Right choice when all you need is the aggregate figure."
+        "text": "Collapses all rows of a group into one result row: five revenue rows from two branches become two total rows. The month-by-month detail disappears, and every column in SELECT must either appear in GROUP BY or be an aggregate. Right choice when all you need is the aggregate figure."
       },
       "right": {
         "label": "Window function",
-        "text": "Computes a value over the group but attaches the result to each row, leaving the row count untouched. Right choice when you need the detail and the context of its group together."
+        "text": "For each row, looks through a window of related rows - the same branch, and with ORDER BY only up to the current row, including rows tied with it on the ORDER BY value - computes a value and attaches it to that very row. Five rows in, five rows out. Right choice for four problems: ranking within a group, running totals over time, comparison with the previous row, and each row's share of its group."
       }
     },
     {
-      "type": "list",
-      "items": [
-        "Ranking within a group: who is top in each branch, each month, each product family",
-        "Running totals over time: revenue accumulated from the start of the year to each month",
-        "Comparison with the previous row: this month's growth against last month's, right inside the query",
-        "Share within a group: what percentage of its branch's total each transaction represents"
-      ]
+      "type": "code",
+      "caption": "Run on SQLite 3.50; this is standard SQL syntax and runs on PostgreSQL, MySQL 8 and SQL Server. PARTITION BY splits the table into windows - one window per branch. ORDER BY sets the order INSIDE each window: for RANK() and LAG() it is the ranking order or the month order, for SUM() it turns the group total into a running total. The pct column uses SUM with no ORDER BY, so every HN row divides by the same 210. A window function runs AFTER FROM, WHERE and GROUP BY have finished, so you cannot write WHERE rnk = 1: to get the top seller in each branch, wrap the query in WITH and filter outside it.",
+      "code": "-- Table sales (branch, month, revenue), 5 rows:\n--   HN  1  50  |  HN  2  80  |  HN  3  80\n--   HCM 1  70  |  HCM 2  40\n\nSELECT branch, month, revenue,\n       -- rank by revenue, computed separately inside each branch\n       RANK() OVER (PARTITION BY branch ORDER BY revenue DESC) AS rnk,\n       -- running total by month, also restarting in each branch\n       SUM(revenue) OVER (PARTITION BY branch ORDER BY month) AS running_total,\n       -- change against the previous month; the first month has none, so NULL\n       revenue - LAG(revenue) OVER (PARTITION BY branch ORDER BY month) AS vs_prev,\n       -- share (%) of the branch: SUM with no ORDER BY is the whole window's total\n       ROUND(revenue * 100.0 / SUM(revenue) OVER (PARTITION BY branch), 1) AS pct\nFROM sales\nORDER BY branch, month;\n\n-- → branch | month | revenue | rnk | running_total | vs_prev | pct\n-- → HCM    |   1   |    70   |  1  |       70      |   NULL  | 63.6\n-- → HCM    |   2   |    40   |  2  |      110      |    -30  | 36.4\n-- → HN     |   1   |    50   |  3  |       50      |   NULL  | 23.8\n-- → HN     |   2   |    80   |  1  |      130      |     30  | 38.1\n-- → HN     |   3   |    80   |  1  |      210      |      0  | 38.1\n-- 5 rows in, 5 rows out. The two HN months tie at 80 and share rank 1,\n-- so the next rank is 3, not 2 (DENSE_RANK would give 2)."
     },
     {
       "type": "sim",

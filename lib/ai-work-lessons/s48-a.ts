@@ -781,76 +781,76 @@ export const S48_A_LESSONS: Lesson[] = [
       "Rút bản dặn gọn lại, bỏ dòng thừa và đưa quy tắc quan trọng lên đầu",
       "Thêm dòng 'QUAN TRỌNG!!!' ngay sau dòng mã đơn để nó để ý hơn",
       "Dán lại cả bản dặn thêm một lần nữa ở cuối cho chắc",
-      "Thêm vào bản dặn mười quy tắc mới để bao quát mọi trường hợp",
+      "Hỏi trợ lý vì sao nó quên, rồi sửa theo đúng lời nó giải thích",
     ],
     correctOption: 0,
     explanation:
-      "Bản dặn càng dài thì quy tắc nằm giữa và cuối càng dễ bị bỏ sót, nhất là khi có dòng thừa hay dòng mâu thuẫn. Rút gọn và đưa quy tắc quan trọng lên đầu sửa được gốc rễ. Thêm chữ in hoa chỉ làm bản dặn ồn hơn mà không giải quyết chuyện quá dài. Dán lặp lại làm dài thêm và dễ tạo mâu thuẫn giữa hai bản. Thêm quy tắc mới thì bản dặn dài hơn nữa, đi ngược hướng cần sửa.",
+      "Bản dặn càng dài thì quy tắc chìm ở giữa càng dễ bị bỏ sót, nhất là khi có dòng thừa hay dòng mâu thuẫn. Rút gọn và đưa quy tắc quan trọng lên đầu sửa được gốc rễ. Thêm chữ in hoa chỉ làm bản dặn ồn hơn mà không giải quyết chuyện quá dài. Dán lặp lại làm dài thêm và dễ tạo mâu thuẫn giữa hai bản. Còn lời trợ lý tự giải thích vì sao nó quên là một phỏng đoán nghe hợp lý, không phải phép đo: nó không quan sát được cách chính nó dựa vào từng dòng.",
     diagram: [
       { label: "Bản dặn dài ba trang, nhiều quy tắc", arrow: true },
-      { label: "Quy tắc giữa và cuối bị bỏ sót, có dòng trùng hoặc mâu thuẫn", arrow: true },
+      { label: "Quy tắc chìm ở giữa bị bỏ sót, có dòng trùng hoặc mâu thuẫn", arrow: true },
       { label: "Gạch dòng thừa, gộp dòng trùng, đưa điều quan trọng lên đầu", arrow: true },
       { label: "Bản dặn nửa trang, thử lại trên các thư từng bị sót" },
     ],
     realWorldExample: {
       company: "Tình huống minh hoạ",
       description:
-        "Tình huống minh hoạ: một trợ lý soạn thư của phòng hỗ trợ có bản dặn 60 dòng, trong đó có hai dòng mâu thuẫn về giờ làm việc và một dòng quy tắc mã đơn nằm ở cuối. Sau khi chị phụ trách gạch các dòng thừa, sửa mâu thuẫn và đưa quy tắc mã đơn lên đầu, bản dặn còn 15 dòng. Trong mười thư thử, số thư có mã đơn tăng từ 6 lên 10.",
+        "Tình huống minh hoạ: một trợ lý soạn thư của phòng hỗ trợ có bản dặn 60 dòng, trong đó có hai dòng mâu thuẫn về cách xưng hô và một dòng quy tắc mã đơn nằm ở cuối. Sau khi chị phụ trách gạch các dòng thừa, sửa mâu thuẫn và đưa quy tắc mã đơn lên đầu, bản dặn còn 15 dòng. Chị chạy mười thư thử, mỗi thư ba lần, trước và sau khi sửa: số lần có mã đơn tăng từ 18/30 lên 29/30 lần chạy.",
     },
     quiz: [
       q(
         "Vì sao quy tắc ở cuối bản dặn dài hay bị bỏ sót?",
         [
           "Quy tắc càng chìm trong nhiều dòng thì càng dễ bị bỏ qua",
-          "Trợ lý chỉ đọc dòng đầu tiên và bỏ qua mọi dòng còn lại",
-          "Công cụ tự cắt bản dặn ở dòng thứ mười cho nhẹ hơn",
-          "Trợ lý cố tình bỏ qua dòng nào mà bạn viết bằng chữ nhỏ",
+          "Trợ lý đọc lướt bản dặn dài và bỏ qua những trang cuối",
+          "Bản dặn ba trang vượt giới hạn đọc nên phần cuối bị cắt",
+          "Thư của khách luôn được ưu tiên hơn mọi dòng trong bản dặn",
         ],
-        "Khi có quá nhiều quy tắc, những quy tắc ở giữa và cuối dễ bị lu mờ; đó là lý do cần bản dặn gọn. Trợ lý không chỉ đọc dòng đầu, công cụ không cắt cố định ở dòng thứ mười, và nó không cố tình bỏ qua chữ nhỏ vì nó không có ý đồ như vậy."
+        "Một quy tắc chìm giữa nhiều dòng khác được làm theo kém ổn định hơn, và dòng cuối bản dặn thực ra cũng nằm giữa, vì sau nó còn tài liệu và thư của khách. Trợ lý không đọc lướt hay bỏ trang: mọi chữ được đưa vào cùng lúc. Ba trang còn rất xa giới hạn độ dài của công cụ nên không có gì bị cắt. Và thư của khách không đè hết bản dặn - nếu vậy thì không quy tắc nào được làm theo, kể cả dòng đầu."
       ),
       q(
-        "Hai dòng trong bản dặn: 'Luôn trả lời trong 24 giờ' và 'Chỉ trả lời vào giờ hành chính'. Đó là vấn đề gì?",
+        "Hai dòng trong bản dặn: 'Xưng anh/chị với khách cho gần gũi' và 'Luôn gọi khách là Quý khách'. Đó là vấn đề gì?",
         [
           "Hai dòng mâu thuẫn, trợ lý không biết theo dòng nào",
-          "Hai dòng bổ sung nhau nên trợ lý sẽ hiểu ngay ý bạn",
-          "Hai dòng quá ngắn nên phải viết thêm mỗi dòng ba câu",
-          "Hai dòng đúng hết, vì cứ có dòng nào thì làm theo dòng đó",
+          "Không sao, dòng viết sau luôn được ưu tiên hơn dòng trước",
+          "Không sao, trợ lý sẽ tự hiểu là xưng tuỳ theo từng khách",
+          "Chỉ là dòng trùng, vì cả hai cùng nói về cách xưng hô",
         ],
-        "Hai dòng ra hai yêu cầu không cùng thực hiện được, nên trợ lý phải đoán chọn một. Chúng không bổ sung nhau. Kéo dài mỗi dòng không gỡ được mâu thuẫn. Và 'cứ có dòng nào thì làm theo dòng đó' không phải cách bản dặn chạy, vì nó cố gắng theo cả hai cùng lúc."
+        "Một bức thư phải chọn một cách xưng, nên hai dòng này buộc trợ lý đoán, và kết quả có thể đổi giữa các thư hoặc trộn cả hai trong cùng một thư. Không có luật 'dòng sau thắng' đáng tin: vị trí có ảnh hưởng nhưng không cố định. Trợ lý cũng không tự suy ra một quy tắc 'tuỳ khách' mà bạn chưa hề viết. Và đây không phải dòng trùng: trùng là một ý nói hai lần, còn ở đây là hai ý ngược nhau."
       ),
       q(
         "Dòng nào nên giữ lại khi rút bản dặn còn nửa trang?",
         [
           "Quy tắc ảnh hưởng thật tới thư, như luôn ghi mã đơn",
-          "Những dòng bạn viết đầu tiên, vì chúng đã nằm đó lâu nhất",
+          "Những dòng nhắc lại một quy tắc, vì lặp lại thì trợ lý nhớ hơn",
           "Những dòng dài nhất, vì chúng chứa nhiều thông tin nhất cho trợ lý",
           "Những dòng khen trợ lý, vì nó làm việc tốt hơn khi được khen",
         ],
-        "Tiêu chí giữ là dòng ảnh hưởng thật tới kết quả. Giữ theo thứ tự viết hay độ dài không liên quan tới tầm quan trọng. Dòng khen không đưa thông tin gì cho công việc."
+        "Tiêu chí giữ là dòng ảnh hưởng thật tới kết quả. Nhắc lại một quy tắc không làm nó mạnh hơn một cách đáng tin, chỉ thêm dòng và thành mâu thuẫn khi bạn sửa một bản mà quên bản kia. Độ dài của dòng không nói gì về tầm quan trọng. Dòng khen không đưa thông tin gì cho công việc."
       ),
       q(
         "Một bản dặn 60 dòng cho kết quả tốt nhưng bạn chưa chắc dòng nào thật sự cần. Cách kiểm an toàn nhất?",
         [
           "Bỏ từng nhóm dòng, thử lại trên các thư cũ, dòng nào bỏ đi làm thư tệ hơn thì giữ",
-          "Xoá ngẫu nhiên một nửa số dòng rồi dùng luôn cho cả phòng mà không cần thử lại trên thư cũ nào",
-          "Hỏi trợ lý xem dòng nào nó thích và xoá những dòng còn lại",
+          "Xoá một nửa số dòng trông ít quan trọng nhất, rồi dùng luôn cho cả phòng mà không thử lại",
+          "Hỏi trợ lý xem dòng nào nó thấy cần, rồi xoá những dòng nó không nhắc tới",
           "Giữ nguyên toàn bộ, vì dòng nào đã viết thì chắc phải có lý do",
         ],
-        "Bỏ dần và thử trên thư cũ là cách đo được: dòng nào không ảnh hưởng thì bỏ. Xoá ngẫu nhiên rồi dùng ngay có thể mất quy tắc quan trọng. Trợ lý không 'thích' dòng nào theo nghĩa cần thiết. Giữ tất cả thì bản dặn vẫn dài và dễ bị sót."
+        "Bỏ dần và thử trên thư cũ là cách đo được: dòng nào không ảnh hưởng thì bỏ. Xoá theo cảm giác rồi dùng ngay có thể mất một quy tắc trông nhỏ mà quan trọng, như 'không hứa ngày giao'. Trợ lý không tự biết dòng nào làm thư tốt hơn: câu trả lời của nó là một phỏng đoán, không phải phép đo. Giữ tất cả thì bản dặn vẫn dài và dễ bị sót."
       ),
       q(
         "Bạn thấy quy tắc cần có quá nhiều dòng để rút gọn. Nên làm gì?",
         [
           "Tách thành hai trợ lý, mỗi trợ lý một việc với bản dặn ngắn",
-          "Gộp tất cả vào một đoạn văn dài liền không xuống dòng",
-          "Đổi sang chữ in đậm cho mọi dòng để trợ lý chú ý tới tất cả các dòng như nhau",
+          "Chuyển bớt quy tắc sang tệp đính kèm cho bản dặn ngắn lại",
+          "In đậm mọi dòng để trợ lý chú ý tới tất cả như nhau",
           "Bỏ bớt việc cho trợ lý và tự làm tay hết phần còn lại",
         ],
-        "Bản dặn dài thường là dấu hiệu một trợ lý đang ôm hai việc. Tách ra giúp mỗi bản dặn ngắn và rõ. Gộp thành một khối làm khó đọc hơn. In đậm mọi dòng thì không dòng nào nổi bật. Và bỏ việc rồi tự làm tay thì mất lợi ích của trợ lý."
+        "Bản dặn dài thường là dấu hiệu một trợ lý đang ôm hai việc. Tách ra giúp mỗi bản dặn ngắn và rõ. Chuyển quy tắc sang tệp đính kèm không bớt được dòng nào: trợ lý vẫn đọc tệp đó cùng lúc, và quy tắc giờ chìm giữa tài liệu. In đậm mọi dòng thì không dòng nào nổi bật. Và bỏ việc rồi tự làm tay thì mất lợi ích của trợ lý."
       ),
     ],
     keyTakeaways: [
-      "Bản dặn càng dài, quy tắc giữa và cuối càng dễ bị bỏ sót.",
+      "Bản dặn càng dài, mỗi quy tắc càng phải tranh ảnh hưởng với nhiều dòng hơn, nên quy tắc chìm ở giữa dễ bị bỏ sót.",
       "Dòng trùng và dòng mâu thuẫn khiến trợ lý phải đoán.",
       "Giữ dòng ảnh hưởng thật tới thư, đưa quy tắc quan trọng lên đầu.",
       "Kiểm bằng cách bỏ dần nhóm dòng và thử lại trên thư cũ.",
@@ -863,16 +863,16 @@ export const S48_A_LESSONS: Lesson[] = [
         "Đưa quy tắc lên đầu và gạch các dòng thừa, mâu thuẫn",
         "Viết lại quy tắc đó bằng chữ in hoa ở cuối bản dặn",
         "Thêm mười dòng giải thích vì sao không được hứa ngày giao",
-        "Bỏ quy tắc đó đi vì nó nằm quá xa để trợ lý thấy",
+        "Chép quy tắc lên đầu và giữ cả dòng 37 cho chắc",
       ],
       correct: 0,
       explanation:
-        "Đưa quy tắc lên đầu và dọn dòng thừa giảm số thứ tranh sự chú ý của trợ lý. In hoa ở cuối vẫn để quy tắc chìm trong bản dài. Thêm dòng giải thích làm bản dặn dài hơn. Và bỏ quy tắc thì trợ lý sẽ hứa ngày giao, là đúng điều chị muốn tránh.",
+        "Đưa quy tắc lên đầu và dọn dòng thừa giảm số thứ tranh sự chú ý của trợ lý. In hoa ở cuối vẫn để quy tắc chìm trong bản dài. Thêm dòng giải thích làm bản dặn dài hơn. Và chép lên đầu mà vẫn giữ dòng 37 là tạo một cặp dòng trùng: lần sau sửa một dòng mà quên dòng kia, chúng thành mâu thuẫn.",
     },
     summary: {
       keyIdea: "Bản dặn gọn và đưa điều quan trọng lên đầu thì trợ lý làm đúng nhiều quy tắc hơn bản dặn dài.",
       formula: "Bỏ dòng thừa + gỡ dòng mâu thuẫn + đưa quy tắc quan trọng lên đầu = bản dặn nửa trang chạy tốt.",
-      commonMistake: "Mỗi lần trợ lý sót một điều lại thêm một dòng nhắc, rồi bản dặn dài thêm và sót điều khác.",
+      commonMistake: "Viết lại quy tắc bị sót bằng chữ in hoa và dấu chấm than, thay vì gỡ những dòng đang tranh chỗ với nó.",
       action: "Đếm số dòng bản dặn của bạn và gạch thử mười dòng không ảnh hưởng tới thư.",
     },
     application: {
@@ -884,7 +884,7 @@ export const S48_A_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Bạn thêm dòng nhắc mỗi khi trợ lý sót, và bản dặn cứ dài thêm. Bài này chỉ ra vì sao càng dài thì càng sót, cách tìm chỗ rối và cách rút bản dặn còn nửa trang.",
+        text: "Bản dặn (system prompt, trong cài đặt nhiều công cụ ghi là instructions) là phần bạn viết sẵn để trợ lý đọc trước mọi bức thư. Bài này chỉ ra vì sao bản dặn càng dài thì trợ lý càng sót, cách tìm chỗ rối và cách rút nó còn nửa trang.\nĐiều đầu tiên cần bỏ là hình ảnh trợ lý \"lười đọc\". Trợ lý không bỏ trang nào: mọi chữ trong bản dặn đều được đưa vào cùng lúc với thư của khách. Cái không đều là mức nó **dựa vào** từng dòng khi viết câu trả lời. Một bản dặn dài là hàng chục dòng cùng tranh nhau ảnh hưởng tới một bức thư, và dòng nào chìm thì dễ thua.",
       },
       {
         type: "feynman",
@@ -900,27 +900,23 @@ export const S48_A_LESSONS: Lesson[] = [
         ],
         oneLiner: "Ít dòng mà rõ thì trợ lý làm theo nhiều hơn là nhiều dòng mà rối.",
       },
-      { type: "heading", text: "Ba kiểu dòng làm rối bản dặn" },
+      { type: "heading", text: "Trợ lý đọc hết bản dặn, nhưng không làm theo đều mọi dòng" },
       {
-        type: "list",
-        items: [
-          "Dòng trùng: nói cùng một ý hai ba lần bằng chữ khác nhau.",
-          "Dòng mâu thuẫn: hai yêu cầu không thể cùng thực hiện.",
-          "Dòng hô hào: 'hãy cố gắng', 'phải thật xuất sắc' mà không có gì đo được.",
-        ],
+        type: "paragraph",
+        text: "**Vị trí.** Các nhóm nghiên cứu đã đo được hiện tượng này trên nhiều mô hình ngôn ngữ: thông tin nằm ở giữa một văn bản dài thường được dùng kém hơn thông tin ở đầu hoặc ở cuối, hay được gọi là \"lạc ở giữa\" (lost in the middle). Mức độ khác nhau theo từng công cụ và các đời mô hình mới đã đỡ hơn, nên hãy coi đây là xu hướng chứ không phải luật cố định. Một chi tiết hay bị bỏ qua: dòng cuối bản dặn không phải là cuối những gì trợ lý đọc. Sau nó còn tài liệu đính kèm và thư của khách, nên dòng \"luôn ghi mã đơn\" ở cuối trang ba thực ra nằm ở giữa. Đó là lý do quy tắc quan trọng nên đứng ngay sau phần vai.\n**Dòng trùng.** Nói một ý hai lần bằng hai cách (\"ghi mã đơn ở dòng đầu\" và \"nhớ ghi mã đơn đầu thư nhé\") không làm ý đó mạnh hơn một cách đáng tin. Nó làm bản dặn dài thêm, và tới khi bạn sửa một bản mà quên bản kia, hai dòng trùng thành hai dòng mâu thuẫn.\n**Dòng mâu thuẫn.** \"Xưng anh/chị với khách cho gần gũi\" và \"luôn gọi khách là Quý khách\" không cùng làm được trong một bức thư. Trợ lý buộc phải chọn một, và bạn không biết nó sẽ chọn dòng nào, có khi mỗi thư một kiểu.\n**Dòng hô hào.** \"Hãy cố gắng hết sức, phải thật xuất sắc\" không chứa việc gì để làm khác đi, cũng không có gì để bạn kiểm. Nó chỉ chiếm chỗ của một quy tắc thật.",
       },
       {
         type: "chart",
         title: "Số dòng dặn dò so với số quy tắc trợ lý làm đúng",
-        caption: "Số liệu minh hoạ, không phải đo từ một công cụ cụ thể: kéo thanh trượt để thấy khi bản dặn rối hơn thì số quy tắc làm đúng giảm nhanh hơn, và bản dặn đã rút gọn giảm chậm hơn.",
+        caption: "Số liệu minh hoạ, không phải đo từ một công cụ cụ thể. Hai đường cùng 10 quy tắc thật; đường dưới là bản dặn có thêm dòng trùng, mâu thuẫn và hô hào, kéo thanh trượt để thấy bản càng rối thì càng dốc. Đường trên là bản chỉ còn quy tắc thật, vẫn dốc nhẹ vì dài thì quy tắc phải tranh chỗ. Rút gọn là đi hai bước cùng lúc: sang trái (ít dòng hơn) và lên đường trên (sạch hơn), ví dụ từ 60 dòng rối xuống 15 dòng sạch. Con số thật tuỳ công cụ, nội dung và vị trí của từng quy tắc.",
         kind: "line",
         xLabel: "Số dòng dặn dò",
         yLabel: "Số quy tắc làm đúng trên 10 quy tắc",
         x: { from: 10, to: 60, step: 10 },
         params: [{ id: "roi", label: "Mức độ rối của bản dặn", min: 0.02, max: 0.15, step: 0.01, value: 0.08 }],
         series: [
-          { label: "Bản dặn giữ nguyên", expr: "max(0, 10 - (x - 10) * roi)" },
-          { label: "Bản dặn đã rút gọn", expr: "max(0, 10 - (x - 10) * roi * 0.3)" },
+          { label: "Bản dặn rối (có dòng trùng, mâu thuẫn)", expr: "max(0, 10 - (x - 10) * roi)" },
+          { label: "Bản dặn sạch (chỉ quy tắc thật)", expr: "max(0, 10 - (x - 10) * 0.02)" },
         ],
       },
       {
@@ -943,22 +939,15 @@ export const S48_A_LESSONS: Lesson[] = [
           { text: "Vai: bạn là trợ lý soạn nháp thư trả lời khách cho phòng hỗ trợ, nhân viên sẽ đọc trước khi gửi." },
           { text: "Luôn ghi mã đơn ở dòng đầu tiên của thư." },
           { text: "Hãy cố gắng hết sức, phải thật xuất sắc và khiến khách hoàn toàn hài lòng.", error: "Dòng hô hào, không có gì đo được nên trợ lý không biết phải làm khác đi điều gì." },
-          { text: "Chỉ trả lời vào giờ hành chính, không soạn thư ngoài giờ.", error: "Mâu thuẫn với dòng ngay sau: trợ lý không thể vừa làm ngoài giờ vừa chỉ làm giờ hành chính." },
-          { text: "Luôn trả lời khách trong vòng 24 giờ, kể cả cuối tuần.", error: "Mâu thuẫn với dòng trước về giờ làm việc, khiến trợ lý đoán một trong hai." },
+          { text: "Xưng \"anh/chị\" với khách cho thân thiện, gần gũi.", error: "Mâu thuẫn với dòng ngay sau: một bức thư không thể vừa xưng anh/chị vừa gọi khách là Quý khách." },
+          { text: "Luôn mở thư bằng \"Kính gửi Quý khách\" và giữ cách xưng đó tới cuối thư.", error: "Mâu thuẫn với dòng trước về cách xưng hô, khiến trợ lý đoán một trong hai." },
           { text: "Nhớ ghi mã đơn đầu thư nhé, rất quan trọng, đừng quên mã đơn.", error: "Trùng với dòng 'luôn ghi mã đơn' ở trên; lặp lại nhiều lần chỉ làm bản dặn dài thêm." },
           { text: "Thư dưới 100 chữ, nêu hướng xử lý trước, hỏi lại nếu thiếu thông tin." },
         ],
       },
       {
-        type: "comparison",
-        left: {
-          label: "Bản dặn ba trang",
-          text: "Quy tắc giữa và cuối bị chìm. Có dòng trùng, dòng mâu thuẫn. Mỗi lần sót lại thêm dòng nhắc, bản dặn dài thêm và sót điều khác.",
-        },
-        right: {
-          label: "Bản dặn nửa trang",
-          text: "Quy tắc quan trọng ở đầu, không trùng, không mâu thuẫn. Khi sót bạn biết đang thiếu chỗ nào và dễ sửa.",
-        },
+        type: "paragraph",
+        text: "Rút gọn làm bớt số dòng tranh nhau, nhưng không phải lời bảo đảm. Cùng một bản dặn, trợ lý có thể làm đúng ở lần này và sót ở lần sau, vì mỗi lần trả lời một khác. Nên phép kiểm là chạy lại đúng những thư từng bị sót, mỗi thư vài lần, cộng thêm vài thư trước đây vẫn ổn, để chắc rằng lúc gạch bạn không gạch nhầm một quy tắc đang chạy tốt.\nNếu đã rút tới mức chỉ còn quy tắc thật mà bản dặn vẫn dài, đó thường là dấu hiệu một trợ lý đang ôm hai việc: tách thành hai trợ lý, mỗi bên một bản dặn ngắn. Và quy tắc nào không được sót dù một lần, như mã đơn trên thư gửi khách, thì đừng chỉ trông vào bản dặn: đưa nó vào bước người đọc lại trước khi gửi.",
       },
       {
         type: "scenario",
@@ -980,7 +969,7 @@ export const S48_A_LESSONS: Lesson[] = [
             text: "Bản dặn còn 18 dòng. Chị kiểm tra lại thế nào?",
             choices: [
               { label: "Dùng luôn cho cả phòng vì đã rút gọn rồi", next: "bad_skip" },
-              { label: "Chạy lại mười thư cũ, đếm số thư có mã đơn trước và sau", next: "good" },
+              { label: "Chạy lại mười thư cũ, mỗi thư vài lần, đếm số lần có mã đơn trước và sau", next: "good" },
             ],
           },
           bad_skip: {
@@ -988,7 +977,7 @@ export const S48_A_LESSONS: Lesson[] = [
             ending: "bad",
           },
           good: {
-            text: "Mười thư cũ đều ghi mã đơn và dòng 'không hứa ngày giao' vẫn còn. Chị lưu bản dặn mới kèm ghi chú những dòng đã bỏ.",
+            text: "Qua ba lượt chạy, cả mười thư cũ đều ghi mã đơn và dòng 'không hứa ngày giao' vẫn còn. Chị lưu bản dặn mới kèm ghi chú những dòng đã bỏ.",
             ending: "good",
           },
         },
@@ -996,8 +985,8 @@ export const S48_A_LESSONS: Lesson[] = [
       {
         type: "closing",
         lines: [
-          "Ít dòng, không mâu thuẫn, quy tắc quan trọng ở đầu.",
-          "Bài sau: dựng trợ lý trả lời thư khách đầu tiên trong 20 phút.",
+          "Trợ lý không lười đọc; bản dặn dài chỉ có nhiều dòng tranh nhau hơn, nên bớt dòng là bớt đối thủ cho quy tắc quan trọng.",
+          "Bài sau dựng trợ lý trả lời thư khách đầu tiên trong 20 phút, và bản dặn của nó sẽ bắt đầu từ nửa trang, không phải ba trang.",
         ],
       },
     ],

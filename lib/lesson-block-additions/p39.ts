@@ -487,7 +487,7 @@ export const P39_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         "print(f\"Tính nhầm gấp: {all_avg / warm_avg:.1f} lần\")",
       ),
       expectedOutput: L("Trung bình cả lượt chạy: 8.8 ms", "Trung bình sau làm nóng: 1.0 ms", "Tính nhầm gấp: 8.8 lần"),
-      hints: ["Phần đo sau làm nóng là các phần tử từ vị trí WARMUP trở đi."],
+      hints: ["Trung bình sau làm nóng chỉ được tính trên những lần gọi đã chạy mã biên dịch. Trong danh sách costs, lần gọi đầu tiên như vậy nằm ở vị trí nào?"],
     },
     {
       type: "chart",

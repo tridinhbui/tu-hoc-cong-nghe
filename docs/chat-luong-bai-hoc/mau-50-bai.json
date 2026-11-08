@@ -1,0 +1,352 @@
+[
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 282,
+  "slug": "select-loc-sap-xep-va-gioi-han",
+  "difficulty": "Trung bình",
+  "prose": 279
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 298,
+  "slug": "tong-ket-dua-san-pham-ra-ngoai",
+  "difficulty": "Trung bình",
+  "prose": 125
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 233,
+  "slug": "bieu-mau-va-du-lieu-nguoi-dung",
+  "difficulty": "Trung bình",
+  "prose": 289
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 225,
+  "slug": "doi-tuong-va-json",
+  "difficulty": "Trung bình",
+  "prose": 285
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 206,
+  "slug": "mo-hinh-hop-le-vien-dem",
+  "difficulty": "Trung bình",
+  "prose": 280
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 221,
+  "slug": "javascript-chay-o-dau",
+  "difficulty": "Trung bình",
+  "prose": 250
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 11,
+  "slug": "ham-dong-goi-mot-viec",
+  "difficulty": "Trung bình",
+  "prose": 283
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 261,
+  "slug": "chon-cau-truc-va-thuat-toan-theo-bai-toan",
+  "difficulty": "Trung bình",
+  "prose": 169
+ },
+ {
+  "region": "A-personal-core(1-10)",
+  "id": 283,
+  "slug": "chi-muc-trong-co-so-du-lieu",
+  "difficulty": "Trung bình",
+  "prose": 243
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 384,
+  "slug": "danh-sach-kiem-suc-khoe-nghe-nghiep",
+  "difficulty": "Dễ",
+  "prose": 129
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 1237,
+  "slug": "doc-code-nguoi-khac-va-nhan-xet-co-ich",
+  "difficulty": "Trung bình",
+  "prose": 254
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 391,
+  "slug": "nghe-giai-doan-giua",
+  "difficulty": "Trung bình",
+  "prose": 155
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 1855,
+  "slug": "bao-mat-tai-khoan-lam-viec",
+  "difficulty": "Dễ",
+  "prose": 251
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 1830,
+  "slug": "giai-phau-mot-workflow-tu-dong",
+  "difficulty": "Dễ",
+  "prose": 208
+ },
+ {
+  "region": "B-personal-mid(11-29)",
+  "id": 306,
+  "slug": "dinh-gia-dich-vu-freelance",
+  "difficulty": "Trung bình",
+  "prose": 181
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2248,
+  "slug": "ghi-chu-ve-ban-de-tra-loi-dung-giong",
+  "difficulty": "Dễ",
+  "prose": 150
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2360,
+  "slug": "dan-mot-lan-dung-mai-cho-viec-lap-lai",
+  "difficulty": "Dễ",
+  "prose": 133
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2721,
+  "slug": "o-cung-day-vi-sao-may-bao-day-du-luong",
+  "difficulty": "Dễ",
+  "prose": 135
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2549,
+  "slug": "du-an-nho-bieu-mau-ket-noi-bang-theo-doi",
+  "difficulty": "Dễ",
+  "prose": 90
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2147,
+  "slug": "du-tru-dat-hang-tu-lich-su-ban-don-gian",
+  "difficulty": "Dễ",
+  "prose": 147
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2633,
+  "slug": "trung-binh-cua-cac-trung-binh-dung-hay-sai-khi-gop-bao-cao",
+  "difficulty": "Trung bình",
+  "prose": 120
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2653,
+  "slug": "dashboard-day-hai-muoi-o-chi-so-tim-o-nao-khong-ai-dung",
+  "difficulty": "Trung bình",
+  "prose": 169
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2493,
+  "slug": "lich-tuan-chan-gio-lam-viec-sau",
+  "difficulty": "Trung bình",
+  "prose": 89
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2298,
+  "slug": "thoi-quen-kiem-tra-truoc-khi-dua-cau-tra-loi-vao-bao-cao",
+  "difficulty": "Trung bình",
+  "prose": 155
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2412,
+  "slug": "tinh-chi-phi-that-cua-mot-cong-cu-dung-cho-ca-phong",
+  "difficulty": "Trung bình",
+  "prose": 115
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2096,
+  "slug": "soat-bai-quang-ba-co-noi-qua",
+  "difficulty": "Trung bình",
+  "prose": 153
+ },
+ {
+  "region": "C-personal-AI-work(30-66)",
+  "id": 2285,
+  "slug": "bam-vao-trich-dan-de-ve-trang-goc",
+  "difficulty": "Dễ",
+  "prose": 156
+ },
+ {
+  "region": "C2-vibecoding(67)",
+  "id": 2748,
+  "slug": "chay-bo-thu-doc-bao-loi-va-sua-tung-cho-mot",
+  "difficulty": "Trung bình",
+  "prose": 184
+ },
+ {
+  "region": "C2-vibecoding(67)",
+  "id": 2742,
+  "slug": "noi-ro-dieu-khong-duoc-doi-khi-giao-viec-cho-ai",
+  "difficulty": "Dễ",
+  "prose": 79
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 118,
+  "slug": "to-chuc-phan-chieu-kien-truc",
+  "difficulty": "Trung bình",
+  "prose": 167
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 62,
+  "slug": "phu-thuoc-va-ghim-phien-ban",
+  "difficulty": "Trung bình",
+  "prose": 145
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 108,
+  "slug": "dung-chung-hay-nhan-ban",
+  "difficulty": "Khó",
+  "prose": 155
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 113,
+  "slug": "duong-gang-va-phu-thuoc-noi-tiep",
+  "difficulty": "Trung bình",
+  "prose": 150
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 66,
+  "slug": "cac-tang-kiem-thu",
+  "difficulty": "Trung bình",
+  "prose": 149
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 128,
+  "slug": "tiem-lenh",
+  "difficulty": "Khó",
+  "prose": 164
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 111,
+  "slug": "nhat-quan-cuoi-cung",
+  "difficulty": "Khó",
+  "prose": 166
+ },
+ {
+  "region": "D-prof-core(1-9)",
+  "id": 172,
+  "slug": "bon-chi-so-cach-doi-lam-viec",
+  "difficulty": "Trung bình",
+  "prose": 143
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1254,
+  "slug": "kiem-soat-noi-bo-va-danh-gia-rui-ro-lam-dung",
+  "difficulty": "Khó",
+  "prose": 104
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1471,
+  "slug": "may-ao-lam-gi-tu-ma-nguon-toi-lenh-may",
+  "difficulty": "Khó",
+  "prose": 128
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1223,
+  "slug": "cong-cu-giam-thiet-hai-khi-phu-thuoc-ngoai-hong",
+  "difficulty": "Khó",
+  "prose": 144
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1282,
+  "slug": "quy-trinh-xac-minh-tu-sang-loc-toi-bao-cao",
+  "difficulty": "Khó",
+  "prose": 124
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1245,
+  "slug": "tu-luan-diem-ky-thuat-toi-quyet-dinh-trien-khai",
+  "difficulty": "Khó",
+  "prose": 81
+ },
+ {
+  "region": "E-prof-other(10-32)",
+  "id": 1442,
+  "slug": "chuyen-kho-ma-sang-chuan-moi",
+  "difficulty": "Trung bình",
+  "prose": 150
+ },
+ {
+  "region": "E2-prof-builder(33-41)",
+  "id": 1920,
+  "slug": "container-la-gi-va-khong-phai-la-gi",
+  "difficulty": "Trung bình",
+  "prose": 99
+ },
+ {
+  "region": "E2-prof-builder(33-41)",
+  "id": 1900,
+  "slug": "mo-hinh-de-doa-cho-ung-dung-llm",
+  "difficulty": "Trung bình",
+  "prose": 247
+ },
+ {
+  "region": "E2-prof-builder(33-41)",
+  "id": 1912,
+  "slug": "chi-phi-va-cache-cho-llm",
+  "difficulty": "Trung bình",
+  "prose": 77
+ },
+ {
+  "region": "E2-prof-builder(33-41)",
+  "id": 1922,
+  "slug": "image-nho-va-an-toan",
+  "difficulty": "Trung bình",
+  "prose": 91
+ },
+ {
+  "region": "E2-prof-builder(33-41)",
+  "id": 1901,
+  "slug": "prompt-injection-gian-tiep-va-phong-thu-nhieu-lop",
+  "difficulty": "Khó",
+  "prose": 277
+ },
+ {
+  "region": "F-bonus",
+  "id": 1229,
+  "slug": "chi-so-phi-chuc-nang-la-gi",
+  "difficulty": "Dễ",
+  "prose": 249
+ },
+ {
+  "region": "F-bonus",
+  "id": 1047,
+  "slug": "on-tap-quy-loi-ich-tuong-lai-ve-hien-tai",
+  "difficulty": "Trung bình",
+  "prose": 165
+ }
+]

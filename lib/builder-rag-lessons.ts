@@ -33,7 +33,7 @@ export const BUILDER_RAG_LESSONS: Lesson[] = [
     ],
     correctOption: 1,
     explanation:
-      "Yêu cầu có ba tính chất: kiến thức riêng, thay đổi thường xuyên, và phải dẫn nguồn. RAG (Retrieval-Augmented Generation) đáp cả ba: tài liệu được đánh chỉ mục một lần, mỗi câu hỏi chỉ lấy vài đoạn liên quan đưa vào prompt, và vì biết đoạn nào được dùng nên trích được nguồn. Fine-tune đưa kiến thức vào trọng số - không trích nguồn được, và phải huấn luyện lại mỗi lần tài liệu đổi. Nhồi cả kho vào prompt, dù vừa cửa sổ, thì mỗi câu hỏi trả tiền cho hàng triệu token và mô hình dễ bỏ sót chi tiết nằm giữa ngữ cảnh dài. Prompt tóm tắt thì mất đúng chi tiết người hỏi cần.",
+      "Yêu cầu có ba tính chất: kiến thức riêng, thay đổi thường xuyên, và phải dẫn nguồn. RAG (Retrieval-Augmented Generation) đáp cả ba: tài liệu được đánh chỉ mục một lần, mỗi câu hỏi chỉ lấy vài đoạn liên quan đưa vào prompt, và vì biết đoạn nào được dùng nên trích được nguồn. Fine-tune đưa kiến thức vào trọng số - không trích nguồn được, và phải huấn luyện lại mỗi lần tài liệu đổi. Nhồi cả kho vào prompt, dù vừa cửa sổ, thì mỗi câu hỏi trả tiền cho hàng triệu token đầu vào - prompt caching giảm khoản này nhưng không xoá nó, cũng không xoá độ trễ - và mô hình dễ bỏ sót chi tiết nằm giữa ngữ cảnh dài. Prompt tóm tắt thì mất đúng chi tiết người hỏi cần.",
     diagram: [
       { label: "Index: chia tài liệu thành đoạn, tạo embedding, lưu kèm metadata", arrow: true },
       { label: "Retrieve: câu hỏi → tìm top-k đoạn giống nhất", arrow: true },
@@ -41,9 +41,9 @@ export const BUILDER_RAG_LESSONS: Lesson[] = [
       { label: "Trả lời kèm id đoạn đã dùng làm trích nguồn" },
     ],
     realWorldExample: {
-      company: "Tình huống: nhóm hỗ trợ kỹ thuật một sản phẩm phần mềm",
+      company: "Facebook AI Research (nay là Meta AI), bài báo đặt tên RAG, 2020",
       description:
-        "Nhóm có kho bài hướng dẫn và ghi chú phát hành. Họ thử fine-tune trước; mô hình nói đúng giọng sản phẩm nhưng vẫn trả lời theo phiên bản cũ và không chỉ ra được bài nào. Chuyển sang RAG: ghi chú phát hành mới được đánh chỉ mục trong vài phút sau khi đăng, và mỗi câu trả lời kèm đường dẫn tới đúng bài để nhân viên hỗ trợ kiểm trước khi gửi khách.",
+        "Lewis và cộng sự đặt tên RAG trong bài \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". Họ cắt Wikipedia thành các đoạn 100 từ, lưu vector của từng đoạn, rồi cho mô hình sinh đọc vài đoạn tìm được ở mỗi câu hỏi. Một thí nghiệm trong bài cho thấy đúng lợi thế của việc để kiến thức nằm ngoài trọng số: thay chỉ mục Wikipedia cuối 2016 bằng chỉ mục cuối 2018 là mô hình trả lời được tên các nhà lãnh đạo mới nhậm chức trong khoảng đó, không huấn luyện lại gì.",
     },
     quiz: [
       {
@@ -73,38 +73,39 @@ export const BUILDER_RAG_LESSONS: Lesson[] = [
       {
         question: "Cửa sổ ngữ cảnh đủ chứa cả kho 2.000 trang. Vì sao vẫn nên dùng RAG?",
         options: [
-          "Vì mô hình từ chối xử lý prompt dài hơn một vài trăm trang tài liệu",
-          "Vì prompt dài làm mô hình trả lời bằng ngôn ngữ khác với câu hỏi",
+          "Vì mô hình lặng lẽ bỏ phần sau của mọi prompt dài hơn vài trăm trang",
+          "Vì kho đã nhồi vào prompt sẽ được mô hình nhớ luôn, khó gỡ khi tài liệu đổi",
           "Vì RAG luôn cho câu trả lời đúng hơn trong mọi loại câu hỏi",
           "Mỗi câu hỏi trả tiền cho cả kho, chậm hơn, và dễ sót chi tiết",
         ],
         correct: 3,
         explanation:
-          "Chi phí và độ trễ tỷ lệ với số token đầu vào: nhồi cả kho là trả cho toàn bộ kho ở MỖI câu hỏi. Chất lượng cũng không tự tăng theo độ dài - thông tin nằm giữa một ngữ cảnh rất dài dễ bị bỏ qua hơn thông tin nằm gần đầu hoặc cuối. RAG không \"luôn đúng hơn\"; nó là cách rẻ và kiểm được hơn cho đa số câu hỏi tra cứu.",
+          "Chi phí và độ trễ tỷ lệ với số token đầu vào: nhồi cả kho là trả cho toàn bộ kho ở MỖI câu hỏi. Prompt caching làm phần lặp lại rẻ hơn nhiều nhưng không về 0, và phải tạo lại mỗi lần kho đổi. Chất lượng cũng không tự tăng theo độ dài - thông tin nằm giữa một ngữ cảnh rất dài dễ bị bỏ qua hơn thông tin ở đầu hoặc cuối. Một prompt nằm trong cửa sổ thì không bị cắt, và nội dung prompt không đọng lại trong mô hình sau lần gọi. RAG cũng không \"luôn đúng hơn\"; nó là cách rẻ và kiểm được hơn cho đa số câu hỏi tra cứu.",
       },
       {
-        question: "Bước nào của RAG chạy MỘT lần cho mỗi phiên bản tài liệu, không phải mỗi câu hỏi?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nconst chunks = [\n  { id: \"hr#2\", text: \"nghi phep nam 12 ngay\" },\n  { id: \"hr#3\", text: \"nghi phep dang ky truoc 3 ngay\" },\n  { id: \"it#1\", text: \"cap may tinh qua cong noi bo\" },\n];\nconst q = new Set(\"nghi phep bao nhieu ngay\".split(\" \"));\nconst top = chunks\n  .map((c) => ({ id: c.id, s: c.text.split(\" \").filter((w) => q.has(w)).length }))\n  .sort((a, b) => b.s - a.s)\n  .slice(0, 2);\nconsole.log(top.map((c) => c.id + \":\" + c.s).join(\" \"));\n```",
         options: [
-          "Chia đoạn và tạo embedding cho từng đoạn của tài liệu",
-          "Tạo embedding cho câu hỏi của người dùng trước khi tìm",
-          "Tìm top-k đoạn giống câu hỏi trong cơ sở dữ liệu vector",
-          "Ghép các đoạn tìm được vào prompt để mô hình trả lời",
+          "hr#2:3 hr#3:3 (cả hai đoạn có 3 từ chung với câu hỏi)",
+          "hr#2:3 (chỉ đoạn trả lời được câu hỏi mới có điểm)",
+          "hr#3:7 hr#2:5 (đếm số từ của đoạn thay vì từ chung)",
+          "hr#2:3 hr#3:3 it#1:0 (bỏ qua slice(0, 2))",
         ],
         correct: 0,
         explanation:
-          "Pha index (chia đoạn, tạo embedding, lưu) chạy khi tài liệu được thêm hoặc sửa. Pha truy vấn - embedding câu hỏi, tìm top-k, ghép prompt, sinh - chạy ở mỗi câu hỏi. Tách hai pha giúp tính chi phí: index là chi phí theo kho, truy vấn là chi phí theo lượt dùng.",
+          "Điểm là số từ của đoạn có mặt trong câu hỏi: \"nghi\", \"phep\", \"ngay\" có ở cả hr#2 lẫn hr#3, nên cả hai được 3; sort ổn định giữ thứ tự gốc khi bằng điểm, và it#1 (điểm 0) bị slice(0, 2) cắt. Chỗ đáng nhớ là điểm hoà: đếm từ không phân biệt được đoạn trả lời câu hỏi (12 ngày) với đoạn chỉ cùng chủ đề (đăng ký trước 3 ngày). Bài 3 thay cách chấm này bằng embedding.",
       },
       {
         question: "Trợ lý RAG trả lời sai. Việc đầu tiên nên kiểm là gì?",
         options: [
           "Đổi sang mô hình sinh lớn hơn và chạy lại cùng câu hỏi đó",
           "Các đoạn được truy xuất có chứa thông tin đúng hay không",
-          "Tăng nhiệt độ lấy mẫu để mô hình trả lời đa dạng hơn",
+          "Index lại cả kho bằng một mô hình embedding mới hơn",
           "Viết thêm vào prompt hệ thống câu \"hãy trả lời chính xác\"",
         ],
         correct: 1,
         explanation:
-          "Câu trả lời RAG sai vì một trong hai lý do: đoạn đúng không được lấy về (lỗi truy xuất), hoặc được lấy về mà mô hình dùng sai (lỗi sinh). Nhìn các đoạn được truy xuất cho biết ngay là lỗi nào. Đổi mô hình lớn hơn không giúp gì nếu đoạn đúng chưa bao giờ nằm trong prompt.",
+          "Câu trả lời RAG sai vì một trong hai lý do: đoạn đúng không được lấy về (lỗi truy xuất), hoặc được lấy về mà mô hình dùng sai (lỗi sinh). Nhìn các đoạn được truy xuất cho biết ngay là lỗi nào. Đổi mô hình lớn hơn không giúp gì nếu đoạn đúng chưa bao giờ nằm trong prompt; index lại bằng embedding khác thì tốn cả kho mà có thể lỗi nằm ở bước sinh. Cả hai là đoán nguyên nhân trước khi nhìn.",
       },
     ],
     keyTakeaways: [
@@ -142,7 +143,7 @@ export const BUILDER_RAG_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Chặng này xây một hệ thống hỏi-đáp trên tài liệu riêng, từ việc chia đoạn tới đánh giá. Bài đầu trả lời câu hỏi trước tiên: vì sao kiến trúc này, thay vì hai cách trông đơn giản hơn.",
+        text: "Mô hình ngôn ngữ chỉ biết hai thứ: những gì đã nằm trong trọng số lúc huấn luyện, và những gì có trong prompt của đúng lần gọi đó. Quy trình nội bộ hay ghi chú phát hành tuần trước của công ty bạn không nằm ở chỗ thứ nhất, nên muốn mô hình dùng chúng thì phải đưa vào chỗ thứ hai - giống thủ thư mở đúng trang sách trước khi trả lời.\nBài này trả lời: đưa vào bằng cách nào để rẻ, cập nhật được và kiểm được - và vì sao câu trả lời thường là tìm vài đoạn đúng trước khi hỏi (RAG), chứ không phải nhồi cả kho hay fine-tune.",
       },
       {
         type: "feynman",
@@ -156,27 +157,27 @@ export const BUILDER_RAG_LESSONS: Lesson[] = [
         ],
         oneLiner: "RAG là thủ thư tìm đúng trang trước, rồi mới trả lời - và chỉ cho bạn trang đó.",
       },
-      { type: "heading", text: "Ba cách đưa kiến thức riêng vào mô hình" },
+      { type: "heading", text: "Có ba chỗ để đặt kiến thức riêng, và chỗ đặt quyết định bạn sửa, kiểm được gì" },
       {
         type: "conceptTable",
-        title: "So sánh nhanh",
+        title: "Ba cách đưa kiến thức riêng vào mô hình",
         concepts: [
-          { vi: "Nhồi cả tài liệu", en: "Long-context stuffing", def: "Đưa toàn bộ tài liệu vào prompt. Đơn giản, hợp khi tài liệu nhỏ; chi phí và độ trễ tăng theo kích thước kho ở mỗi câu hỏi." },
+          { vi: "Nhồi cả tài liệu", en: "Long-context stuffing", def: "Đưa toàn bộ tài liệu vào prompt. Đơn giản, hợp khi tài liệu nhỏ; chi phí và độ trễ tăng theo kích thước kho ở mỗi câu hỏi (prompt caching giảm, không xoá)." },
           { vi: "Tinh chỉnh", en: "Fine-tuning", def: "Huấn luyện thêm để đổi trọng số. Hợp để dạy định dạng, giọng, phân loại; không trích nguồn, phải chạy lại khi kiến thức đổi." },
           { vi: "Truy xuất rồi sinh", en: "Retrieval-Augmented Generation", def: "Lấy vài đoạn liên quan mỗi lần hỏi. Cập nhật bằng cách đánh chỉ mục lại, trích nguồn được, chi phí theo số đoạn lấy về." },
         ],
       },
-      { type: "heading", text: "Luồng tối thiểu, chạy được" },
+      { type: "heading", text: "RAG thắng ở câu hỏi tra cứu vì kiến thức nằm ngoài mô hình" },
       {
         type: "paragraph",
-        text: "Đoạn mã dưới đây là RAG bỏ đi mọi thứ trừ khung xương. Truy xuất ở đây dùng đếm từ chung cho dễ đọc - bài 3 thay nó bằng embedding. Phần sinh không gọi mô hình thật; nó chỉ in ra prompt sẽ được gửi đi, vì đó là thứ bạn cần nhìn thấy khi gỡ lỗi.",
+        text: "**Vì sao đưa đoạn vào prompt là đủ.** Mô hình đọc và diễn đạt lại được văn bản nằm trong prompt dù chưa từng thấy nó lúc huấn luyện - cùng khả năng giúp nó tóm tắt một email bạn dán vào. RAG (Retrieval-Augmented Generation, truy xuất rồi sinh) dựa đúng vào điều này: kiến thức nằm trong một kho bạn kiểm soát, và mỗi lần hỏi chỉ vài đoạn liên quan được chép vào prompt. Sửa tài liệu rồi index lại là câu trả lời đổi ngay; biết đoạn nào đã vào prompt là trích được nguồn.\n**Vì sao fine-tune không làm được hai việc đó.** Fine-tune trải kiến thức vào hàng tỷ trọng số. Không có chỗ nào trong trọng số ứng với \"điều 4.2 của quy chế\", nên mô hình không chỉ ra được nguồn, và muốn bỏ một điều khoản hết hiệu lực thì phải huấn luyện lại rồi hy vọng nó quên. Fine-tune hợp để dạy hành vi - định dạng, giọng văn - hơn là nạp dữ kiện hay đổi.\n**Vì sao không nhồi cả kho, dù cửa sổ đủ lớn.** Giả sử mỗi trang khoảng 500 token: kho 2.000 trang là khoảng 1.000.000 token đầu vào cho MỖI câu hỏi, trong khi 5 đoạn × 300 token chỉ là 1.500 - ít hơn khoảng 670 lần. Prompt caching (nhà cung cấp lưu sẵn phần đầu prompt lặp lại giữa các lần gọi) làm phần lặp đó rẻ hơn nhiều, nhưng không về 0, cache hết hạn sau một thời gian, và phải tạo lại mỗi khi kho đổi. Chất lượng cũng không tự tăng theo độ dài: nghiên cứu \"Lost in the Middle\" (Liu và cộng sự, 2023) đo được mô hình dùng thông tin nằm giữa một ngữ cảnh dài kém hơn thông tin ở đầu hoặc cuối.\n**Hai pha, hai loại chi phí.** Pha index (chia đoạn, tạo embedding, lưu kèm metadata) chạy khi tài liệu được thêm hoặc sửa - chi phí theo kho. Pha truy vấn (tìm top-k, dựng prompt, sinh) chạy ở mỗi câu hỏi - chi phí theo lượt dùng. Đoạn mã dưới đây là khung xương của cả hai: truy xuất dùng đếm từ chung cho dễ đọc, còn phần sinh chỉ in ra prompt sẽ gửi đi, vì đó là thứ bạn cần nhìn khi gỡ lỗi.",
       },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Index → retrieve → dựng prompt. Truy xuất bằng đếm từ chung chỉ để minh hoạ.",
-        code: `// 1. Index: mỗi đoạn có id và nguồn
+        caption: "hr-01#3 lọt top-2 với 3 từ chung dù không nói gì về số ngày phép: đếm từ chỉ biết hai đoạn dùng chung chữ, không biết đoạn nào trả lời câu hỏi. Bài 3 thay cách chấm này bằng embedding; khung index → retrieve → prompt giữ nguyên.",
+        code: `// 1. Index: mỗi đoạn có id và nguồn (chạy một lần cho mỗi phiên bản tài liệu)
 const chunks = [
   { id: "hr-01#2", source: "So tay nhan su", text: "nhan vien chinh thuc duoc nghi phep nam 12 ngay" },
   { id: "hr-01#3", source: "So tay nhan su", text: "nghi phep phai dang ky truoc 3 ngay lam viec" },
@@ -184,7 +185,7 @@ const chunks = [
 ];
 const words = (s) => s.toLowerCase().split(/\\s+/);
 
-// 2. Retrieve: chấm điểm từng đoạn, lấy top-k
+// 2. Retrieve (mỗi câu hỏi): điểm = số từ chung, bỏ đoạn điểm 0, lấy top-k
 function retrieve(question, k) {
   const q = new Set(words(question));
   return chunks
@@ -194,15 +195,22 @@ function retrieve(question, k) {
     .slice(0, k);
 }
 
-// 3. Generate: dựng prompt từ các đoạn đã lấy
+// 3. Generate: dựng prompt từ các đoạn đã lấy (ở đây chỉ in, không gọi mô hình)
 const question = "nghi phep nam duoc bao nhieu ngay";
-const context = retrieve(question, 2).map((c) => \`[\${c.id}] \${c.text}\`).join("\\n");
-console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau hoi: " + question);`,
+const top = retrieve(question, 2);
+console.log(top.map((c) => c.id + " = " + c.score).join(", "));
+// → hr-01#2 = 5, hr-01#3 = 3
+const context = top.map((c) => \`[\${c.id}] \${c.text}\`).join("\\n");
+console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau hoi: " + question);
+// → Chi dung ngu canh duoi day. Trich id doan.
+// → [hr-01#2] nhan vien chinh thuc duoc nghi phep nam 12 ngay
+// → [hr-01#3] nghi phep phai dang ky truoc 3 ngay lam viec
+// → Cau hoi: nghi phep nam duoc bao nhieu ngay`,
       },
       {
         type: "callout",
-        label: "Không phải \"thêm bộ nhớ cho mô hình\"",
-        text: "Mô hình không nhớ gì giữa các lần gọi. Mọi kiến thức nó dùng để trả lời nằm trong đúng cái prompt bạn vừa in ra. Nếu đoạn đúng không có ở đó, câu trả lời đúng chỉ có thể là trùng hợp.",
+        label: "Sai lầm thường gặp: nghĩ RAG \"thêm bộ nhớ\" cho mô hình",
+        text: "Mô hình không nhớ gì giữa các lần gọi. Mọi kiến thức nó dùng để trả lời nằm trong đúng cái prompt bạn vừa in ra - nên khi câu trả lời sai, việc đầu tiên là đọc prompt đó, không phải đổi sang mô hình lớn hơn.",
       },
       {
         type: "comparison",
@@ -213,7 +221,7 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
         type: "closing",
         lines: [
           "RAG là một đường ống: chất lượng câu trả lời không vượt được chất lượng đoạn được lấy về.",
-          "Bài sau: bước đầu của đường ống - chia tài liệu thành đoạn.",
+          "Bài sau mở bước đầu của đường ống: đoạn được cắt thế nào quyết định đoạn nào có thể được lấy về.",
         ],
       },
     ],
@@ -232,7 +240,7 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
     whyItMatters:
       "Hệ thống RAG chỉ lấy về được thứ đã được cắt ra thành đoạn. Một điều khoản bị cắt đôi giữa câu \"trừ trường hợp\" thì không mô hình nào trả lời đúng được. Chunking là quyết định rẻ nhất để sửa và đắt nhất để bỏ qua: nó ảnh hưởng tới mọi câu hỏi về sau.",
     openingQuestion:
-      "Quy định: \"Nhân viên được hoàn công tác phí 500.000 đ/ngày, trừ trường hợp đi cùng khách hàng.\" Cắt cố định 40 ký tự làm câu này rơi vào hai đoạn. Chuyện gì dễ xảy ra?",
+      "Quy định: \"Nhân viên được hoàn công tác phí 500.000 đ/ngày, trừ trường hợp đi cùng khách hàng.\" Cắt cố định mỗi 50 ký tự (tính từ đầu câu) chẻ câu này làm hai đoạn, ranh giới rơi đúng vào chữ \"trừ\". Chuyện gì dễ xảy ra?",
     openingOptions: [
       "Không sao, vì mô hình tự đoán được phần bị cắt từ ngữ cảnh chung",
       "Đoạn đầu được lấy về một mình, trả lời thiếu phần ngoại lệ",
@@ -249,9 +257,9 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
       { label: "Gắn metadata: nguồn, mục, ngày hiệu lực, quyền xem" },
     ],
     realWorldExample: {
-      company: "Tình huống: kho hướng dẫn API nội bộ",
+      company: "Anthropic, bài viết \"Contextual Retrieval\" (9/2024)",
       description:
-        "Một nhóm cắt tài liệu API theo 1.000 ký tự cố định. Câu hỏi \"tham số limit tối đa bao nhiêu\" liên tục bị trả lời sai vì bảng tham số bị cắt ngang, tên tham số nằm một đoạn, giá trị nằm đoạn sau. Chuyển sang cắt theo tiêu đề mục và giữ nguyên bảng trong một đoạn, lỗi nhóm này biến mất mà không phải đổi mô hình hay embedding.",
+        "Anthropic lấy ví dụ một đoạn cắt từ báo cáo tài chính: \"Doanh thu của công ty tăng 3% so với quý trước\". Đứng một mình, đoạn không nói công ty nào, quý nào, nên câu hỏi về doanh thu của đúng công ty đó khó tìm ra nó. Cách họ đề xuất: trước khi tạo embedding, ghép vào đầu mỗi đoạn một câu ngữ cảnh ngắn (đoạn thuộc tài liệu nào, nói về gì) do mô hình viết. Trên các bộ thử của họ, riêng bước này giảm khoảng 35% số lần đoạn đúng không lọt top-20 - cùng ý với ghép đường dẫn tiêu đề trong bài này, chỉ là tự động hơn.",
     },
     quiz: [
       {
@@ -267,16 +275,17 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
           "Một embedding là một điểm đại diện cho cả đoạn. Đoạn nói về mười chủ đề thì điểm đó nằm lưng chừng giữa mười chủ đề, không giống hẳn câu hỏi nào. Và khi lấy về, bạn trả token cho cả chương dù chỉ cần một câu. Ngược lại, đoạn quá nhỏ mất ngữ cảnh - nên có một khoảng vừa.",
       },
       {
-        question: "Chồng lấn (overlap) giữa các đoạn dùng để làm gì?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nconst w = \"a b c d e f g h\".split(\" \");\nconst size = 3, overlap = 1;\nconst out = [];\nfor (let s = 0; s < w.length; s += size - overlap) {\n  out.push(w.slice(s, s + size).join(\"\"));\n  if (s + size >= w.length) break;\n}\nconsole.log(out.join(\" | \"));\n```",
         options: [
-          "Tăng số đoạn để cơ sở dữ liệu vector tìm kiếm nhanh hơn",
-          "Giữ câu nằm ở ranh giới không bị cắt mất ngữ cảnh",
-          "Loại bỏ các đoạn trùng lặp giữa hai phiên bản tài liệu",
-          "Giúp mô hình sinh biết thứ tự các đoạn trong tài liệu gốc",
+          "abc | def | gh (= bước 3, quên trừ phần chồng lấn)",
+          "abc | cde | efg | gh (= bước 2, đoạn cuối còn 2 chữ)",
+          "abc | cde | efg (= nghĩ slice bỏ đoạn cuối thiếu chữ)",
+          "abc | bcd | cde | def | efg | fgh (= lấy chồng lấn làm bước)",
         ],
         correct: 1,
         explanation:
-          "Khi cắt theo kích thước, ranh giới rơi vào chỗ tuỳ ý. Chồng lấn lặp lại phần cuối đoạn trước ở đầu đoạn sau, nên một câu nằm ngay ranh giới vẫn xuất hiện trọn vẹn ở ít nhất một đoạn. Cái giá là nhiều đoạn hơn và kết quả truy xuất có thể trùng nội dung.",
+          "Bước nhảy là size − overlap = 2, nên các đoạn bắt đầu ở a, c, e, g và mỗi ranh giới có đúng một chữ chung (c, e, g). Ở s = 6, slice(6, 9) không báo lỗi khi vượt cuối mảng mà trả phần còn lại là g, h; rồi điều kiện 6 + 3 >= 8 dừng vòng lặp. Bỏ đoạn cuối ngắn là làm mất chữ h; lấy chồng lấn làm bước nhảy thì số đoạn tăng gấp rưỡi (6 thay vì 4) và một nửa số chữ (c, d, e, f) bị lưu ba lần.",
       },
       {
         question: "Kích thước đoạn 300 token, chồng lấn 50. Bước nhảy giữa điểm bắt đầu hai đoạn liên tiếp là bao nhiêu?",
@@ -350,22 +359,22 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
     sections: [
       {
         type: "lead",
-        text: "Chunking nghe như việc tiền xử lý nhàm chán. Thực tế đây là chỗ nhiều lỗi RAG bắt nguồn nhất, vì mọi bước sau chỉ làm việc với những gì bước này cắt ra.",
+        text: "Mỗi đoạn (chunk) bạn cắt ra là đơn vị duy nhất mà hệ thống tìm, chấm điểm và đưa vào prompt. Ý nào bị cắt đôi thì không đoạn nào chứa trọn nó - và không bước nào phía sau ghép lại được.\nBài này trả lời: cắt to hay nhỏ, cắt ở đâu, chồng lấn (overlap) bao nhiêu, và mỗi đoạn cần mang theo gì để về sau còn lọc được.",
       },
-      { type: "heading", text: "Hai cách chia" },
+      { type: "heading", text: "Chia theo cấu trúc trước, cắt cố định chỉ là dự phòng" },
       {
         type: "comparison",
-        left: { label: "Theo cấu trúc", text: "Tách theo tiêu đề, mục, đoạn văn, hàng bảng. Mỗi đoạn là một ý trọn vẹn. Cần bộ đọc hiểu định dạng (Markdown, HTML, PDF có cấu trúc)." },
-        right: { label: "Cố định kích thước", text: "Cắt mỗi N token hoặc ký tự, có chồng lấn. Chạy với mọi văn bản, nhưng ranh giới rơi vào chỗ tuỳ ý." },
+        left: { label: "Theo cấu trúc", text: "Tách theo tiêu đề, mục, đoạn văn. Bảng giữ trọn trong một đoạn (bảng dài thì lặp hàng tiêu đề ở mỗi phần). Mỗi đoạn là một ý trọn vẹn. Cần bộ đọc hiểu định dạng (Markdown, HTML, PDF có cấu trúc), và bỏ đầu trang, chân trang, mục lục tự động trước khi cắt." },
+        right: { label: "Cố định kích thước", text: "Cắt mỗi N token hoặc ký tự, có chồng lấn. Chạy với mọi văn bản, nhưng ranh giới rơi vào chỗ tuỳ ý. Dùng cho văn bản không có cấu trúc, hoặc cho mục quá dài sau khi đã chia theo cấu trúc." },
       },
       {
         type: "paragraph",
-        text: "Thực tế hay dùng kết hợp: chia theo cấu trúc trước, mục nào vẫn dài quá giới hạn thì cắt cố định với chồng lấn. Không có kích thước \"đúng\" chung cho mọi kho - câu hỏi ngắn về dữ kiện hợp đoạn nhỏ, câu hỏi cần giải thích hợp đoạn lớn hơn. Chọn bằng cách đo (bài 6), không bằng cách đoán.",
+        text: "**Một đoạn là một vector, nên đoạn to thì loãng.** Lúc index, mỗi đoạn được một mô hình embedding nén thành MỘT vector (một dãy số; bài sau mở nó ra) đại diện cho mọi thứ đoạn đó nói. Một chương 20 trang bàn mười chủ đề cho ra một vector nằm lưng chừng giữa mười chủ đề - không đủ gần câu hỏi nào để thắng một đoạn ngắn nói đúng một ý. Đó là nghĩa của \"loãng\". Đoạn to còn tốn token: lấy về để dùng một câu là trả tiền cho cả chương.\n**Đoạn quá nhỏ thì mồ côi.** Câu \"Mức này áp dụng từ 1/1\" đứng một mình không cho biết \"mức này\" là mức gì; vector của nó không gần câu hỏi về công tác phí, và mô hình đọc nó cũng không biết nó nói về đâu. Không có kích thước đúng chung cho mọi kho: câu hỏi dữ kiện ngắn hợp đoạn nhỏ, câu hỏi \"làm thế nào\" hợp đoạn lớn hơn - chọn bằng cách đo (bài 6), không bằng cách đoán.\n**Chồng lấn và cái giá của nó.** Khi buộc phải cắt cố định, đoạn sau bắt đầu lùi lại một phần so với chỗ đoạn trước kết thúc, nên bước nhảy = kích thước − chồng lấn. Với đoạn 300 token, chồng lấn 50, một tài liệu 10.000 token thành 40 đoạn thay vì 34 - khoảng 18% embedding và chỗ lưu nhiều hơn. Đổi lại, mọi câu dài không quá 51 token (chồng lấn + 1) chắc chắn nằm trọn trong ít nhất một đoạn. Câu dài hơn vẫn có thể bị chẻ, nên tăng chồng lấn không thay được việc cắt đúng ranh giới câu và mục.\n**Đoạn nhỏ vẫn mang được ngữ cảnh.** Ghép đường dẫn tiêu đề (\"Công tác phí > Ngoại lệ\") vào đầu nội dung giúp cả vector lẫn mô hình biết đoạn thuộc về đâu. Thứ không thuộc nội dung - ngày hiệu lực, nhóm được xem - đi vào metadata, để truy vấn lọc bằng điều kiện cứng TRƯỚC khi xếp hạng: bản hết hạn hay đoạn người hỏi không được xem không bao giờ thành ứng viên. Metadata không gắn lúc index thì về sau không lọc được, trừ khi index lại.",
       },
       {
         type: "code",
         language: "json",
-        caption: "Một đoạn sau khi index: nội dung kèm tiêu đề mục và metadata để lọc.",
+        caption: "Một đoạn sau khi index. Đường dẫn tiêu đề nằm trong text nên được tính vào embedding; ngày hiệu lực và nhóm được xem nằm trong metadata nên lọc được bằng điều kiện cứng, không phụ thuộc vào độ giống.",
         code: `{
   "id": "chinh-sach-cong-tac-phi-2026#4",
   "text": "Công tác phí > Ngoại lệ\\nKhông hoàn công tác phí khi đi cùng khách hàng và chi phí đã do khách chi trả.",
@@ -377,14 +386,7 @@ console.log("Chi dung ngu canh duoi day. Trich id doan.\\n" + context + "\\nCau 
   }
 }`,
       },
-      {
-        type: "list",
-        items: [
-          "Giữ nguyên bảng trong một đoạn; nếu bảng quá dài, lặp lại hàng tiêu đề ở mỗi phần.",
-          "Bỏ phần lặp vô nghĩa trước khi cắt: đầu trang, chân trang, mục lục tự động.",
-          "Id đoạn nên ổn định (tài liệu + vị trí), để trích nguồn và bộ câu hỏi vàng không vỡ khi index lại.",
-        ],
-      },
+      { type: "heading", text: "Chồng lấn chỉ có tác dụng khi bước nhảy đúng" },
       {
         type: "exercise",
         language: "javascript",
@@ -403,7 +405,7 @@ function chiaDoan(words, size, overlap) {
 }
 
 const kq = chiaDoan(tu, 4, 1);
-console.log("So doan:", kq.length);
+console.log("Số đoạn:", kq.length);
 kq.forEach((d, i) => console.log(i + ": " + d.join(" ")));`,
         solution: `const tu = ["w1", "w2", "w3", "w4", "w5", "w6", "w7", "w8", "w9", "w10"];
 
@@ -418,27 +420,29 @@ function chiaDoan(words, size, overlap) {
 }
 
 const kq = chiaDoan(tu, 4, 1);
-console.log("So doan:", kq.length);
+console.log("Số đoạn:", kq.length);
 kq.forEach((d, i) => console.log(i + ": " + d.join(" ")));`,
-        expectedOutput: `So doan: 3
+        expectedOutput: `Số đoạn: 3
 0: w1 w2 w3 w4
 1: w4 w5 w6 w7
 2: w7 w8 w9 w10`,
         hints: [
-          "Đoạn sau phải bắt đầu ở từ cuối cùng của đoạn trước khi overlap = 1.",
-          "Bước nhảy = kích thước − chồng lấn, không cộng thêm 1.",
+          "Với overlap = 1, đoạn 1 phải bắt đầu đúng ở từ cuối của đoạn 0. Đoạn 0 là w1..w4 (chỉ số 0..3), vậy đoạn 1 bắt đầu ở chỉ số nào?",
+          "Viết bước nhảy bằng size và overlap sao cho với size 4, overlap 1 nó ra đúng con số vừa tìm.",
         ],
+        explanation:
+          "Bước nhảy size − overlap + 1 = 4 bằng đúng kích thước đoạn, nên đoạn sau bắt đầu ngay sau đoạn trước: chồng lấn thực tế bằng 0 dù tham số ghi 1. Mã vẫn ra 3 đoạn và không báo lỗi gì - lỗi chỉ lộ ra khi in ranh giới, nên sau mỗi lần sửa bộ chia hãy in vài đoạn ra đọc. Với bước nhảy size − overlap = 3, w4 và w7 có mặt ở hai đoạn liền nhau, đúng một từ chung mỗi ranh giới.",
       },
       {
         type: "callout",
         label: "Đổi cách chia = index lại toàn bộ",
-        text: "Mọi embedding được tính trên đoạn cũ. Đổi kích thước hay chồng lấn nghĩa là tạo lại embedding cho cả kho - hãy thử trên một mẫu và đo trước khi chạy toàn bộ.",
+        text: "Mọi embedding được tính trên đoạn cũ. Đổi kích thước hay chồng lấn nghĩa là tạo lại embedding cho cả kho - hãy thử trên một mẫu và đo trước khi chạy toàn bộ. Sinh id đoạn từ tài liệu và vị trí trong cấu trúc (như chinh-sach-cong-tac-phi-2026#4), không từ số ngẫu nhiên, để index lại với cùng cách chia ra cùng id - trích nguồn cũ và bộ câu hỏi vàng ở bài 6 vẫn trỏ đúng chỗ.",
       },
       {
         type: "closing",
         lines: [
           "Đoạn tốt là đoạn đứng một mình vẫn hiểu được, và mang đủ metadata để lọc.",
-          "Bài sau: biến mỗi đoạn thành một vector và đo độ giống.",
+          "Bài sau mở cái vector mà mỗi đoạn trở thành - và cách đo hai vector giống nhau tới đâu.",
         ],
       },
     ],
@@ -474,22 +478,23 @@ kq.forEach((d, i) => console.log(i + ": " + d.join(" ")));`,
       { label: "Lấy top-k đoạn có điểm cao nhất" },
     ],
     realWorldExample: {
-      company: "Tình huống: nâng cấp mô hình embedding",
+      company: "OpenAI: text-embedding-ada-002 và text-embedding-3-small",
       description:
-        "Một nhóm nâng cấp mô hình embedding ở phía truy vấn trong một lần deploy, định index lại kho vào cuối tuần. Số chiều hai mô hình trùng nhau nên không có lỗi nào; chỉ có phản hồi \"trợ lý trả lời lạc đề\" tăng vọt trong hai ngày. Từ đó họ lưu tên và phiên bản mô hình embedding cạnh mỗi vector, và từ chối truy vấn nếu hai bên không khớp.",
+        "Hai mô hình embedding của OpenAI, ada-002 (2022) và text-embedding-3-small (2024), mặc định cùng trả vector 1.536 chiều. Một hệ thống đổi phía câu hỏi sang mô hình mới mà chưa index lại kho thì mọi truy vấn vẫn chạy, cột vector vẫn nhận đúng kích thước, không lỗi nào hiện ra - chỉ có thứ hạng mất nghĩa. Tài liệu của OpenAI cũng ghi các vector này đã được chuẩn hoá về độ dài 1, nên tích vô hướng cho đúng giá trị cosine mà tính nhanh hơn.",
     },
     quiz: [
       {
-        question: "Cosine similarity giữa hai vector đo cái gì?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nconst dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);\nconst q = [1, 1];\nconst doan = { d1: [2, 2], d2: [5, 1] };\nconst top = Object.keys(doan).sort((x, y) => dot(q, doan[y]) - dot(q, doan[x]));\nconsole.log(top[0]);\n```",
         options: [
-          "Khoảng cách giữa hai đầu mút vector, tính bằng đơn vị độ dài",
-          "Góc giữa hai vector, bỏ qua độ dài của chúng",
-          "Số chiều mà hai vector có giá trị khác không",
-          "Tích vô hướng, nên vector càng dài thì điểm càng cao",
+          "d2 (= tích vô hướng 6 lớn hơn 4, mã không chia độ dài)",
+          "d1 (= cùng hướng với q, cosine bằng 1 nên đứng đầu)",
+          "6 (= in điểm của đoạn đứng đầu thay vì tên đoạn)",
+          "d2 d1 (= in cả mảng đã xếp chứ không chỉ phần tử đầu)",
         ],
-        correct: 1,
+        correct: 0,
         explanation:
-          "cos(a, b) = (a · b) / (|a| × |b|): tích vô hướng chia cho tích độ dài. Phép chia đó bỏ ảnh hưởng của độ dài, chỉ còn hướng. Không chia thì một vector dài (thường là đoạn dài, lặp nhiều từ khoá) thắng chỉ vì dài - đúng lỗi bài tập dưới đây. Nếu mọi vector đã được chuẩn hoá về độ dài 1, tích vô hướng bằng cosine.",
+          "Mã xếp theo tích vô hướng: d1 = 1×2 + 1×2 = 4, d2 = 1×5 + 1×1 = 6, nên d2 đứng đầu và top[0] in ra d2. Theo cosine thì ngược lại: d1 cùng hướng tuyệt đối với q (cos = 1), còn d2 chỉ được 6 ÷ (√2 × √26) ≈ 0,83. Với vector chưa chuẩn hoá, tích vô hướng thưởng cho độ dài; chỉ khi mọi vector đã chuẩn hoá về độ dài 1 nó mới xếp giống cosine.",
       },
       {
         question: "q = [1, 0], d = [3, 4]. Cosine similarity bằng bao nhiêu?",
@@ -531,18 +536,18 @@ kq.forEach((d, i) => console.log(i + ": " + d.join(" ")));`,
         question: "Vì sao nên lưu tên và phiên bản mô hình embedding cạnh mỗi vector?",
         options: [
           "Để phát hiện và chặn việc so vector từ hai mô hình khác nhau",
-          "Vì cơ sở dữ liệu vector bắt buộc có trường này mới chịu lưu",
+          "Để đổi mô hình mà khỏi index lại, chỉ cần đổi phía câu hỏi",
           "Để tính lại cosine nhanh hơn khi đổi sang mô hình khác",
           "Để mô hình sinh biết đoạn này được index bằng mô hình nào",
         ],
         correct: 0,
         explanation:
-          "Trộn hai không gian vector không báo lỗi khi số chiều trùng - kết quả chỉ tệ đi âm thầm. Lưu phiên bản cạnh vector cho phép kiểm khi truy vấn, và cho phép index lại dần: đoạn nào còn phiên bản cũ thì chưa phục vụ truy vấn của mô hình mới.",
+          "Trộn hai không gian vector không báo lỗi khi số chiều trùng - kết quả chỉ tệ đi âm thầm. Lưu phiên bản không giúp tránh việc index lại - nó cho bạn biết đoạn nào còn phải index lại. Nó cho phép kiểm khi truy vấn, và cho phép index lại dần: đoạn nào còn phiên bản cũ thì chưa phục vụ truy vấn của mô hình mới.",
       },
     ],
     keyTakeaways: [
       "Embedding biến văn bản thành vector; văn bản cùng nghĩa cho vector cùng hướng.",
-      "Cosine = tích vô hướng ÷ tích độ dài; quên chia là vector dài luôn thắng.",
+      "Cosine = tích vô hướng ÷ tích độ dài; quên chia thì vector chưa chuẩn hoá được lợi nhờ độ dài.",
       "Câu hỏi và đoạn phải dùng cùng một mô hình embedding; đổi mô hình là index lại.",
       "Điểm tương đồng là thứ hạng tương đối, không phải xác suất đúng.",
       "Cơ sở dữ liệu vector = lưu vector + metadata và tìm gần nhất nhanh.",
@@ -575,34 +580,26 @@ kq.forEach((d, i) => console.log(i + ": " + d.join(" ")));`,
     sections: [
       {
         type: "lead",
-        text: "Bài 1 truy xuất bằng đếm từ chung. Cách đó hỏng ngay khi người hỏi dùng từ khác tài liệu. Embedding sửa đúng chỗ đó - với điều kiện bạn so vector đúng cách.",
+        text: "Bài 1 truy xuất bằng đếm từ chung, và đã thấy nó cho hai đoạn cùng điểm dù chỉ một đoạn trả lời câu hỏi. Nó còn hỏng hẳn khi người hỏi viết \"được off mấy ngày\" còn tài liệu viết \"nghỉ phép năm\": không có chữ nào chung để đếm. Embedding sửa đúng chỗ đó - so nghĩa thay vì so chữ.\nBài này trả lời: một đoạn văn thành vector thế nào, cosine similarity đo gì và không đo gì, và vì sao hai vector chỉ so được khi do cùng một mô hình sinh ra.",
       },
-      { type: "heading", text: "Vector và hướng" },
+      { type: "heading", text: "Cosine so hướng của hai vector, không so độ dài" },
       {
         type: "paragraph",
-        text: "Mô hình embedding (embedding model) nhận một đoạn văn, trả về một mảng số thực, thường vài trăm tới vài nghìn chiều. Nó được huấn luyện để hai đoạn cùng nghĩa cho hai vector gần cùng hướng. Bạn không cần biết từng chiều nghĩa là gì - chỉ cần so hướng.",
+        text: "**Từ đoạn văn thành vector.** Mô hình embedding (embedding model) nhận một đoạn văn, trả về một mảng số thực, thường vài trăm tới vài nghìn chiều. Nó được huấn luyện trên rất nhiều cặp văn bản cùng nghĩa và khác nghĩa, để cặp cùng nghĩa cho hai vector gần cùng hướng. Bạn không cần biết từng chiều nghĩa là gì - chỉ cần so hướng.\n**Cosine đo góc.** cos(a, b) = (a · b) ÷ (|a| × |b|): tích vô hướng chia cho tích hai độ dài, ra một số từ -1 tới 1. Lấy a = [2, 0], b = [1, 1]: tích vô hướng 2, |a| = 2, |b| = √2, cos ≈ 0,707 - góc 45°. Kéo dài b thành [2, 2]: tích vô hướng tăng gấp đôi lên 4, cosine vẫn 0,707. Phép chia bỏ đi độ dài, chỉ giữ hướng. Nhiều mô hình trả sẵn vector độ dài 1 (đã chuẩn hoá, normalized); khi đó tích vô hướng bằng đúng cosine và tính nhanh hơn - với điều kiện vector câu hỏi cũng đã chuẩn hoá.\n**Điểm cosine là thứ hạng, không phải xác suất.** 0,82 nghĩa là đoạn này cùng hướng với câu hỏi hơn các đoạn điểm thấp hơn, không phải \"82% khả năng đúng\". Mỗi mô hình có phân bố điểm riêng - có mô hình cho gần như mọi cặp văn bản trên 0,7 - nên ngưỡng lọc chép từ nơi khác hay từ mô hình cũ không có nghĩa; cần ngưỡng thì đo trên dữ liệu của bạn.\n**Gần nghĩa chưa chắc là trả lời.** Vector nắm chủ đề tốt hơn chi tiết. \"Được hoàn tiền khi tự sửa\" và \"không được hoàn tiền khi tự sửa\" thường có cosine rất cao vì cùng chủ đề, dù nghĩa ngược nhau; một mã như E-4021 gần như không mang nghĩa nào để nén. Bài 4 bù hai chỗ yếu này bằng tìm từ khoá và rerank.",
       },
-      {
-        type: "conceptTable",
-        title: "Các khái niệm",
-        concepts: [
-          { vi: "Vector nhúng", en: "Embedding", def: "Mảng số biểu diễn nghĩa của một đoạn văn trong không gian của một mô hình cụ thể." },
-          { vi: "Độ tương đồng cosine", en: "Cosine similarity", def: "Tích vô hướng chia tích độ dài; từ -1 tới 1, càng cao càng cùng hướng." },
-          { vi: "Chuẩn hoá", en: "Normalization", def: "Chia vector cho độ dài của nó để độ dài bằng 1; sau đó tích vô hướng bằng cosine." },
-          { vi: "Tìm gần đúng", en: "Approximate nearest neighbor", def: "Chỉ mục trả về các vector gần nhất mà không so từng cái; đổi chút độ chính xác lấy tốc độ." },
-        ],
-      },
+      { type: "heading", text: "Trong cơ sở dữ liệu: lọc bằng WHERE, xếp theo khoảng cách" },
       {
         type: "code",
         language: "sql",
-        caption: "Ý tưởng với pgvector: lọc metadata bằng WHERE, xếp theo khoảng cách cosine. Cú pháp toán tử xem tài liệu phiên bản bạn dùng.",
+        caption: "Trả về 5 đoạn có khoảng cách cosine nhỏ nhất - tức cosine similarity lớn nhất - trong các đoạn thoả WHERE. Điều kiện embedding_model chặn việc so vector của hai mô hình khác nhau. Với kho lớn, cột embedding thường có chỉ mục tìm gần đúng (approximate nearest neighbor, ví dụ HNSW) để không phải so với từng vector, đổi một chút độ chính xác lấy tốc độ. Giới hạn cần biết: với chỉ mục HNSW, điều kiện WHERE được áp lên các ứng viên mà chỉ mục đã quét ra, nên khi bộ lọc loại nhiều đoạn, câu này có thể trả ít hơn 5 dòng; pgvector từ 0.8 có chế độ quét lặp (iterative scan) để bù. Cú pháp toán tử xem tài liệu phiên bản pgvector bạn dùng.",
         code: `-- <=> là khoảng cách cosine (= 1 - cosine similarity) trong pgvector
 SELECT id, text
 FROM chunks
-WHERE embedding_model = 'model-v2'
-  AND effective_from <= CURRENT_DATE
-ORDER BY embedding <=> $1   -- $1: vector của câu hỏi
-LIMIT 5;`,
+WHERE embedding_model = 'model-v2'     -- chỉ so vector cùng mô hình với câu hỏi
+  AND effective_from <= CURRENT_DATE   -- điều kiện cứng, không nhờ độ giống
+ORDER BY embedding <=> $1              -- $1: vector của câu hỏi; nhỏ = gần
+LIMIT 5;
+-- → 5 dòng (id, text), đoạn gần câu hỏi nhất đứng đầu`,
       },
       {
         type: "exercise",
@@ -641,19 +638,21 @@ xep.forEach((r) => console.log(r.id, r.diem.toFixed(3)));`,
         expectedOutput: `B 1.000
 C 0.971`,
         hints: [
-          "Độ dài vector = căn bậc hai của tích vô hướng vector với chính nó.",
-          "cosine = dot(a, b) chia cho tích hai độ dài.",
+          "Tích vô hướng lớn lên khi vector dài ra. Cần chia cho thứ gì để chỉ còn lại hướng?",
+          "Độ dài của vector a là Math.sqrt(dot(a, a)) - và bạn cần độ dài của cả q lẫn đoạn, không chỉ một bên.",
         ],
+        explanation:
+          "Mã khởi đầu xếp theo tích vô hướng, nên C = [4, 1, 3] thắng với 7 chỉ vì các thành phần lớn, dù B mới cùng hướng tuyệt đối với q. Chia cho |q| × |đoạn| đưa mọi điểm về thang -1 tới 1: B được 1,000, C còn 0,971, A tụt về 0,500. Chia riêng cho |q| thì không đổi thứ hạng nào, vì |q| như nhau ở mọi đoạn - phải chia cả độ dài của đoạn.",
       },
       {
         type: "callout",
-        label: "Chuẩn hoá một lần lúc index",
-        text: "Nhiều hệ thống chuẩn hoá mọi vector về độ dài 1 ngay khi lưu, rồi dùng tích vô hướng cho nhanh. Cách đó đúng - miễn là vector câu hỏi cũng được chuẩn hoá. Chuẩn hoá một bên là tái tạo đúng lỗi trong bài tập.",
+        label: "Bẫy âm thầm nhất: so vector của hai mô hình khác nhau",
+        text: "Hai mô hình embedding là hai hệ toạ độ được huấn luyện độc lập: cùng số chiều không có nghĩa là cùng một hướng mang cùng một nghĩa. So vector câu hỏi của mô hình mới với vector đoạn của mô hình cũ thì phép tính vẫn chạy, cosine vẫn ra một con số, mà thứ hạng gần như ngẫu nhiên - không lỗi nào báo ra.\nVì vậy: lưu tên và phiên bản mô hình cạnh mỗi vector, lọc theo nó khi truy vấn như câu SQL ở trên, và đổi mô hình nghĩa là index lại cả kho trước khi chuyển câu hỏi sang mô hình mới.",
       },
       {
         type: "closing",
         lines: [
-          "Embedding cho tìm theo nghĩa; cosine so hướng, không so độ dài.",
+          "Embedding đổi việc tìm chữ thành việc so hướng: mạnh khi người hỏi nói khác tài liệu, yếu với phủ định và mã hiếm.",
           "Bài sau: vì sao chỉ vector thôi vẫn trượt, và cách ghép thêm từ khoá, rerank, lọc.",
         ],
       },
@@ -673,16 +672,16 @@ C 0.971`,
     whyItMatters:
       "Tìm bằng vector giỏi hiểu ý nhưng kém với thứ phải khớp chính xác: mã lỗi, mã sản phẩm, tên riêng, số hiệu điều khoản. Người dùng doanh nghiệp hỏi những thứ đó suốt ngày. Mấy kỹ thuật trong bài này là khác biệt giữa bản demo trả lời được câu hỏi mẫu và hệ thống trả lời được câu hỏi thật.",
     openingQuestion:
-      "Người dùng hỏi \"lỗi E-4012 là gì\". Tìm bằng vector trả về các đoạn nói chung về lỗi đăng nhập, không có đoạn chứa E-4012. Cách sửa nào nhắm đúng nguyên nhân?",
+      "Người dùng hỏi \"lỗi E-4021 là gì\". Tìm bằng vector trả về các đoạn nói chung về lỗi đăng nhập, không có đoạn chứa E-4021. Cách sửa nào nhắm đúng nguyên nhân?",
     openingOptions: [
-      "Tăng top-k từ 5 lên 50 để đoạn chứa E-4012 có cơ hội lọt vào",
+      "Tăng top-k từ 5 lên 50 để đoạn chứa E-4021 có cơ hội lọt vào",
       "Đổi sang mô hình embedding có nhiều chiều hơn để phân biệt mã lỗi",
       "Thêm tìm kiếm từ khoá (BM25) và gộp kết quả với tìm bằng vector",
       "Dặn mô hình sinh: nếu không thấy mã lỗi thì hãy đoán theo tiền tố",
     ],
     correctOption: 2,
     explanation:
-      "Embedding nén nghĩa; một chuỗi như E-4012 không có nhiều \"nghĩa\" để nén, nên vector của nó gần với mọi đoạn nói về lỗi. Tìm kiếm từ khoá như BM25 thì ngược lại: khớp chính xác token hiếm được điểm cao. Tìm kiếm lai (hybrid search) chạy cả hai và gộp thứ hạng, nên câu hỏi theo ý lẫn câu hỏi theo mã đều được phục vụ. Tăng top-k lên 50 có thể kéo được đoạn đúng vào, nhưng cùng với 49 đoạn nhiễu và chi phí token gấp mười. Nhiều chiều hơn không sửa được một điểm yếu mang tính bản chất.",
+      "Embedding nén nghĩa; một chuỗi như E-4021 không có nhiều \"nghĩa\" để nén, nên vector của nó gần với mọi đoạn nói về lỗi. Tìm kiếm từ khoá như BM25 thì ngược lại: khớp chính xác token hiếm được điểm cao. Tìm kiếm lai (hybrid search) chạy cả hai và gộp thứ hạng, nên câu hỏi theo ý lẫn câu hỏi theo mã đều được phục vụ. Tăng top-k lên 50 có thể kéo được đoạn đúng vào, nhưng cùng với 49 đoạn nhiễu và chi phí token gấp mười. Nhiều chiều hơn không sửa được một điểm yếu mang tính bản chất.",
     diagram: [
       { label: "Câu hỏi (có thể viết lại cho rõ)", arrow: true },
       { label: "Lọc metadata: quyền, ngày hiệu lực, sản phẩm", arrow: true },
@@ -690,9 +689,9 @@ C 0.971`,
       { label: "Rerank → giữ 3-8 đoạn tốt nhất cho prompt" },
     ],
     realWorldExample: {
-      company: "Tình huống: trợ lý tra cứu cho đội vận hành",
+      company: "BEIR, bộ thử truy xuất công bố năm 2021",
       description:
-        "Kỹ sư trực ca hỏi bằng mã cảnh báo và tên dịch vụ; tài liệu runbook viết bằng lời. Chỉ dùng vector thì câu hỏi theo mã trượt; chỉ dùng từ khoá thì câu hỏi \"dịch vụ thanh toán chậm\" trượt. Họ chạy cả hai, gộp thứ hạng, và thêm bộ lọc theo tên dịch vụ lấy từ metadata - phần lớn câu hỏi trượt trước đó có đoạn đúng nằm trong top-5.",
+        "Thakur và cộng sự gom 18 bộ dữ liệu truy xuất khác nhau (y sinh, tài chính, hỏi đáp kỹ thuật, kiểm chứng thông tin) để thử các mô hình trên dữ liệu chúng chưa từng được huấn luyện. Kết quả đi ngược kỳ vọng thời đó: BM25 - tìm theo từ khoá, có từ giữa thập niên 1990 - vẫn là mốc khó vượt, nhiều mô hình vector thua nó khi ra khỏi miền dữ liệu đã học; cách cho kết quả trung bình tốt nhất là lấy ứng viên bằng BM25 rồi rerank bằng cross-encoder, đổi lại tốn tính toán hơn nhiều. Đó là lý do hệ thống thật thường chạy cả hai cách tìm rồi mới rerank.",
     },
     quiz: [
       {
@@ -701,11 +700,11 @@ C 0.971`,
           "Câu trả lời luôn tốt hơn, vì mô hình có nhiều thông tin để chọn",
           "Chi phí token tăng, và đoạn nhiễu dễ lấn át đoạn đúng",
           "Cơ sở dữ liệu vector chậm đi gấp mười lần so với top-5",
-          "Mô hình từ chối trả lời vì ngữ cảnh chứa quá nhiều nguồn",
+          "Recall và precision cùng tăng vì có thêm nhiều đoạn đúng",
         ],
         correct: 1,
         explanation:
-          "Top-k lớn tăng recall nhưng mỗi đoạn thêm là token phải trả tiền và thêm cơ hội cho một đoạn gần đúng - bản cũ, sản phẩm khác - chen vào câu trả lời. Cách thường dùng là lấy nhiều ứng viên ở bước tìm (20-50), rồi rerank và chỉ đưa vài đoạn tốt nhất vào prompt.",
+          "Top-k lớn tăng recall nhưng mỗi đoạn thêm là token phải trả tiền và thêm cơ hội cho một đoạn gần đúng - bản cũ, sản phẩm khác - chen vào câu trả lời. Precision thì thường giảm: số đoạn đúng của một câu hỏi có hạn, còn mẫu số k tăng gấp mười. Cách thường dùng là lấy nhiều ứng viên ở bước tìm (20-50), rồi rerank và chỉ đưa vài đoạn tốt nhất vào prompt.",
       },
       {
         question: "Rerank khác bước tìm bằng vector ở điểm nào?",
@@ -720,35 +719,36 @@ C 0.971`,
           "Bước tìm bằng vector tạo embedding câu hỏi và đoạn riêng rẽ, nên nhanh và index trước được. Mô hình rerank (thường là cross-encoder) đọc câu hỏi và từng đoạn cùng lúc, chấm độ liên quan chính xác hơn nhưng tốn hơn nhiều - nên chỉ chạy trên vài chục ứng viên, không trên cả kho.",
       },
       {
-        question: "Reciprocal Rank Fusion (RRF) gộp hai danh sách kết quả bằng gì?",
+        question:
+          "Đoạn mã RRF này in ra gì?\n```\nconst K = 60;\nconst a = [\"x\", \"y\", \"z\"];\nconst b = [\"z\", \"w\", \"y\"];\nconst s = {};\nfor (const ds of [a, b]) {\n  ds.forEach((id, i) => { s[id] = (s[id] ?? 0) + 1 / (K + i + 1); });\n}\nconsole.log(Object.keys(s).sort((p, q) => s[q] - s[p]).slice(0, 2).join(\" \"));\n```",
         options: [
-          "Cộng điểm BM25 với điểm cosine rồi xếp theo tổng",
-          "Lấy trung bình điểm hai danh sách sau khi đưa về thang 0-1",
-          "Giữ danh sách có điểm đầu cao nhất, bỏ danh sách kia",
-          "Cộng 1 ÷ (hằng số + thứ hạng) của mỗi đoạn qua các danh sách",
+          "x z (= lấy đoạn hạng 1 của mỗi danh sách)",
+          "z x (= z có ở cả hai, x đứng đầu danh sách a)",
+          "x y (= chỉ đọc danh sách a vì nó chạy trước)",
+          "z y (= hai id có mặt ở cả hai danh sách đều đứng trên)",
         ],
         correct: 3,
         explanation:
-          "Điểm BM25 và cosine nằm trên hai thang không so được với nhau, nên cộng thẳng là để thang lớn hơn áp đảo. RRF chỉ dùng thứ hạng: mỗi đoạn được 1 ÷ (k + hạng) ở mỗi danh sách nó xuất hiện, với k là hằng số (60 hay được dùng). Đoạn đứng khá cao ở cả hai danh sách thắng đoạn chỉ đứng đầu một danh sách.",
+          "z được 1/63 + 1/61 ≈ 0,0323 và y được 1/62 + 1/63 ≈ 0,0320; x và w chỉ có ở một danh sách nên dừng ở 1/61 ≈ 0,0164 và 1/62 ≈ 0,0161. Với K = 60, hạng 1 chỉ hơn hạng 3 trong cùng danh sách khoảng 0,0005, còn có mặt thêm ở danh sách thứ hai cộng ít nhất 1/63 ≈ 0,0159. Vì vậy x - đứng đầu danh sách a - vẫn thua y, đoạn chỉ đứng hạng 2 và 3 nhưng được cả hai cách tìm đồng ý.",
       },
       {
-        question: "Trong hội thoại, người dùng hỏi tiếp \"thế còn bản 2026 thì sao?\". Vì sao nên viết lại câu hỏi trước khi truy xuất?",
+        question: "Người dùng vừa hỏi về chính sách công tác phí, rồi hỏi tiếp \"thế còn bản 2026 thì sao?\". Vì sao nên viết lại câu hỏi trước khi truy xuất?",
         options: [
           "Câu hỏi tiếp theo thiếu chủ đề; tìm theo nó sẽ lạc",
           "Để câu hỏi ngắn hơn và tiết kiệm token ở bước sinh câu trả lời",
-          "Vì mô hình embedding không nhận được câu hỏi có chứa dấu hỏi",
+          "Vì câu hỏi ngắn cho vector ngắn, nên bị cosine xếp thấp hơn",
           "Để dịch câu hỏi sang tiếng Anh cho khớp với mô hình embedding",
         ],
         correct: 0,
         explanation:
-          "\"Thế còn bản 2026\" không nhắc tới công tác phí hay bất kỳ chủ đề nào - vector của nó không gần đoạn nào có ích. Viết lại thành câu tự đứng được (\"chính sách công tác phí bản 2026 quy định gì\") bằng một lời gọi mô hình nhỏ, dựa trên lịch sử hội thoại, rồi mới tìm. Cái giá là thêm một lời gọi và độ trễ.",
+          "\"Thế còn bản 2026\" không nhắc tới công tác phí hay bất kỳ chủ đề nào - vector của nó không gần đoạn nào có ích. Viết lại thành câu tự đứng được (\"chính sách công tác phí bản 2026 quy định gì\") bằng một lời gọi mô hình nhỏ, dựa trên lịch sử hội thoại, rồi mới tìm. Cái giá là thêm một lời gọi và độ trễ. Câu ngắn tự nó không bị phạt - cosine bỏ qua độ dài vector; vấn đề là câu này không mang chủ đề nào.",
       },
       {
         question: "Người dùng chọn sản phẩm \"Gói Doanh nghiệp\" trên giao diện. Nên dùng thông tin đó thế nào?",
         options: [
-          "Thêm chữ \"Gói Doanh nghiệp\" vào câu hỏi để vector nghiêng về phía đó",
+          "Thêm chữ \"Gói Doanh nghiệp\" vào câu hỏi trước khi tạo vector",
           "Lọc metadata product = doanh-nghiep trước khi tìm",
-          "Đưa vào prompt để mô hình tự bỏ đoạn gói khác",
+          "Đưa tên gói vào prompt để mô hình tự bỏ đoạn gói khác",
           "Tìm như bình thường rồi rerank ưu tiên đoạn có nhắc tên gói",
         ],
         correct: 1,
@@ -786,17 +786,17 @@ C 0.971`,
       title: "Làm ngay hôm nay",
       message:
         "Đo recall@5 và recall@50 trên bộ câu hỏi của bạn. Khoảng cách lớn giữa hai số là tín hiệu rerank sẽ có ích; hai số cùng thấp là tín hiệu phải sửa chunking hoặc thêm tìm từ khoá.",
-      secondary: "Cách tính recall@k ở bài 6; bạn có thể quay lại sau.",
+      secondary: "Bài 6 dựng bộ câu hỏi vàng để hai con số này đo được lặp lại sau mỗi lần sửa.",
     },
     sections: [
       {
         type: "lead",
-        text: "Bài 3 cho một hệ thống tìm theo nghĩa. Bài này sửa những chỗ nó trượt trong thực tế: mã và tên riêng, câu hỏi nối tiếp, điều kiện đã biết trước, và cám dỗ tăng top-k.",
+        text: "Bài 3 cho một hệ thống tìm theo nghĩa. Trong thực tế nó trượt ở bốn chỗ: mã và tên riêng, câu hỏi nối tiếp thiếu chủ đề, điều kiện đã biết trước mà không dùng, và đoạn đúng đã tìm thấy nhưng đứng quá thấp.\nBài này trả lời: mỗi chỗ trượt sinh ra từ đâu, kỹ thuật nào nhắm đúng nó - và vì sao tăng top-k không phải lời giải cho chỗ nào cả.",
       },
-      { type: "heading", text: "Bốn kỹ thuật, bốn loại trượt" },
+      { type: "heading", text: "Mỗi kỹ thuật sửa một loại trượt, và thêm một khoản chi phí" },
       {
         type: "conceptTable",
-        title: "Mỗi kỹ thuật sửa một loại lỗi",
+        title: "Bốn kỹ thuật và loại trượt mỗi kỹ thuật nhắm vào",
         concepts: [
           { vi: "Tìm kiếm lai", en: "Hybrid search (BM25 + vector)", def: "Sửa trượt với mã lỗi, mã sản phẩm, tên riêng - thứ phải khớp chính xác." },
           { vi: "Xếp hạng lại", en: "Reranking", def: "Sửa trường hợp đoạn đúng đã được tìm thấy nhưng đứng thấp." },
@@ -806,16 +806,16 @@ C 0.971`,
       },
       {
         type: "paragraph",
-        text: "Đừng bật cả bốn cùng lúc. Mỗi kỹ thuật thêm độ trễ, chi phí và một chỗ có thể hỏng. Phân loại các câu hỏi trượt trước, rồi thêm đúng kỹ thuật nhắm vào loại trượt nhiều nhất, và đo lại.",
+        text: "**Vì sao vector trượt với mã, còn BM25 thì không.** Embedding nén nghĩa của cả đoạn vào một vector; chuỗi E-4021 gần như không mang nghĩa, nên vector của câu hỏi chứa nó gần mọi đoạn nói chung về lỗi. BM25 (tìm kiếm từ khoá) chấm theo từng từ khớp, và trọng số mỗi từ tăng khi từ đó hiếm trong kho (IDF, inverse document frequency). Trong kho 10.000 đoạn, một từ có ở 3 đoạn được IDF khoảng 7,96, một từ có ở 2.000 đoạn chỉ khoảng 1,61 - chênh gần năm lần. Mã lỗi hiếm nên khớp được nó là thắng. Ngược lại, câu hỏi diễn đạt khác tài liệu thì BM25 trượt còn vector bắt được. Tìm kiếm lai (hybrid search) chạy cả hai.\n**Vì sao rerank chính xác hơn bước tìm.** Bước tìm bằng vector là bi-encoder: đoạn được nén thành vector từ trước, khi chưa biết câu hỏi nào sẽ tới, nên nhanh và tính sẵn được. Mô hình rerank thường là cross-encoder: đọc câu hỏi và đoạn cùng lúc, nên thấy được đoạn trả lời đúng điều được hỏi hay chỉ cùng chủ đề. Cái giá là một lượt chạy mô hình cho MỖI cặp, không tính trước được - nên chỉ chạy trên 20-50 ứng viên. Giới hạn: rerank chỉ xếp lại những gì bước tìm đã đưa lên; đoạn đúng không nằm trong ứng viên thì không rerank nào cứu được. Hai con số cho biết bạn đang ở trường hợp nào: recall@k là phần đoạn đúng của một câu hỏi nằm trong k kết quả đầu, còn precision@k là phần trong k kết quả đó thực sự đúng (bài 6 dựng bộ câu hỏi để đo cả hai). Recall@50 cao mà recall@5 thấp nghĩa là đoạn đúng đã được tìm thấy nhưng đứng thấp - đúng việc của rerank; recall@50 cũng thấp thì phải sửa bước tìm.\n**Viết lại câu hỏi và lọc metadata sửa đầu vào, không sửa xếp hạng.** \"Thế còn bản 2026?\" không chứa chủ đề nào để tìm; một lời gọi mô hình nhỏ dựa trên lịch sử hội thoại viết nó thành câu tự đứng được (query rewriting), đổi lại thêm một lời gọi và độ trễ. Điều kiện đã biết chắc - sản phẩm người dùng đang chọn, ngày hiệu lực, quyền - thì lọc trong truy vấn TRƯỚC khi xếp hạng: đoạn sai điều kiện không bao giờ thành ứng viên, thay vì hy vọng nó bị xếp thấp. Lọc sau khi đã lấy top-k thì có thể không còn lại đoạn nào.\n**Đừng bật cả bốn cùng lúc.** Mỗi kỹ thuật thêm độ trễ, chi phí và một chỗ có thể hỏng. Phân loại các câu hỏi trượt trước, thêm đúng kỹ thuật nhắm vào loại trượt nhiều nhất, rồi đo lại.",
       },
-      { type: "heading", text: "Gộp hai danh sách bằng thứ hạng" },
+      { type: "heading", text: "Gộp hai danh sách bằng thứ hạng, vì điểm của chúng không cùng thang" },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Reciprocal Rank Fusion: chỉ dùng thứ hạng, nên không phải chuẩn hoá điểm BM25 và cosine về cùng thang.",
+        caption: "Reciprocal Rank Fusion (RRF, Cormack và cộng sự, 2009): mỗi đoạn được 1 ÷ (60 + hạng) ở mỗi danh sách nó có mặt, rồi cộng lại. Chỉ dùng thứ hạng, nên không phải quy điểm BM25 và điểm cosine về cùng một thang.",
         code: `const bm25 = ["d7", "d2", "d9", "d4"];   // xếp theo từ khoá
-const vector = ["d2", "d5", "d7", "d1"]; // xếp theo cosine
+const vector = ["d5", "d1", "d7", "d2"]; // xếp theo cosine
 const K = 60;
 
 const diem = {};
@@ -826,22 +826,27 @@ for (const ds of [bm25, vector]) {
 }
 Object.entries(diem)
   .sort((a, b) => b[1] - a[1])
-  .slice(0, 3)
-  .forEach(([id, s]) => console.log(id, s.toFixed(4)));`,
+  .forEach(([id, s]) => console.log(id, s.toFixed(4)));
+// → d7 0.0323
+// → d2 0.0318
+// → d5 0.0164
+// → d1 0.0161
+// → d9 0.0159
+// → d4 0.0156`,
       },
       {
         type: "paragraph",
-        text: "d2 và d7 có mặt ở cả hai danh sách nên vượt lên trên d5 - dù d5 đứng thứ hai bên vector. Đó là hành vi mong muốn: đoạn được cả hai cách tìm đồng ý thì đáng tin hơn.",
+        text: "d5 đứng đầu danh sách vector nhưng chỉ về thứ ba: d7 và d2 có mặt ở cả hai danh sách nên vượt lên. Lý do nằm ở hằng số 60: trong một danh sách, hạng 1 chỉ hơn hạng 2 khoảng 0,0003 (1/61 − 1/62), còn có mặt thêm ở danh sách thứ hai cộng ít nhất 0,0156 (1/64, hạng cuối của danh sách bốn đoạn). Đoạn được cả hai cách tìm đồng ý gần như luôn thắng đoạn chỉ một bên thích. Cái giá: RRF bỏ qua độ tự tin - một đoạn BM25 chấm vượt trội và một đoạn vừa đủ lọt top-4 chỉ khác nhau một hạng. Sáu đoạn theo đúng thứ tự này là đầu vào của bài tập rerank bên dưới.",
       },
       {
         type: "callout",
         label: "Top-k ở bước tìm khác top-k trong prompt",
-        text: "Hai con số này nên tách riêng. Tìm 30-50 ứng viên là rẻ; đưa 30-50 đoạn vào prompt thì không. Rerank là cây cầu giữa hai con số.",
+        text: "Hai con số này nên tách riêng. Tìm 30-50 ứng viên là rẻ; đưa 30-50 đoạn vào prompt thì không - 50 đoạn × 300 token là 15.000 token mỗi câu hỏi so với 1.500 cho 5 đoạn, và mỗi đoạn thêm là một cơ hội cho bản cũ hay sản phẩm khác chen vào câu trả lời. Rerank là cây cầu giữa hai con số.",
       },
       {
         type: "closing",
         lines: [
-          "Mỗi kỹ thuật truy xuất sửa một loại trượt - biết mình đang trượt loại nào trước khi thêm.",
+          "Kỹ thuật nào cũng tốn thêm độ trễ và tiền; thứ quyết định thêm cái nào là danh sách câu hỏi trượt đã được phân loại, không phải danh sách tính năng của thư viện.",
           "Bài sau: khi đoạn đúng đã nằm trong prompt, làm sao để câu trả lời bám vào nó.",
         ],
       },
@@ -866,7 +871,7 @@ Object.entries(diem)
       "Không có vấn đề gì, vì đoạn mật đã bị bỏ trước khi tới mô hình sinh",
       "Chậm hơn một chút, vì phải kiểm quyền cho năm đoạn thay vì một",
       "Mô hình sinh vẫn thấy đoạn mật trong bộ nhớ đệm của lần gọi trước",
-      "Lọc sau có thể bỏ hết đoạn hợp lệ, và rò rỉ qua thứ hạng, số lượng",
+      "Lọc sau có thể bỏ hết đoạn hợp lệ, và rò rỉ qua số lượng, độ trễ",
     ],
     correctOption: 3,
     explanation:
@@ -878,22 +883,23 @@ Object.entries(diem)
       { label: "Kiểm đầu ra: mọi [id] được trích có thật trong ngữ cảnh" },
     ],
     realWorldExample: {
-      company: "Tình huống: trợ lý tài liệu cho toàn công ty",
+      company: "Air Canada, vụ Moffatt kiện Air Canada (2024)",
       description:
-        "Bản đầu lọc quyền sau khi lấy top-10. Phòng pháp chế có nhiều hợp đồng rất giống câu hỏi thường gặp về điều khoản thanh toán, nên nhân viên kinh doanh liên tục nhận \"không tìm thấy\" dù sổ tay bán hàng có câu trả lời. Chuyển bộ lọc quyền vào truy vấn vector, cả lỗi chất lượng lẫn rủi ro rò rỉ được xử lý cùng lúc.",
+        "Chatbot trên trang của Air Canada nói với một hành khách rằng anh có thể mua vé thường rồi xin giá vé tang lễ (bereavement fare) trong vòng 90 ngày - trong khi trang chính sách của chính hãng ghi rằng giá này không áp dụng hồi tố cho chuyến đã bay. Toà giải quyết tranh chấp dân sự của British Columbia bác lập luận rằng chatbot tự chịu trách nhiệm về lời nó nói, và buộc hãng trả khoản chênh lệch. Hãng không công bố kiến trúc của bot; bài học vẫn đúng cho mọi trợ lý trả lời về chính sách: câu trả lời không bám vào văn bản hiện hành, kèm nguồn kiểm được, vẫn là lời công ty bạn đã nói.",
     },
     quiz: [
       {
-        question: "Vì sao yêu cầu trích id đoạn, ví dụ [hr-01#2], thay vì chỉ tên tài liệu?",
+        question:
+          "Đoạn mã kiểm trích dẫn này in ra gì?\n```\nconst daGui = new Set([\"a#1\", \"a#2\"]);\nconst traLoi = \"Nghỉ 12 ngày [a#1]. Cộng dồn tối đa 5 ngày [a#3]. Đăng ký trước 3 ngày [a#1].\";\nconst trich = [...traLoi.matchAll(/\\[([a-z0-9#]+)\\]/g)].map((m) => m[1]);\nconsole.log(trich.length, trich.filter((id) => !daGui.has(id)).length);\n```",
         options: [
-          "Người đọc mở đúng đoạn để kiểm, và hệ thống đối chiếu id",
-          "Vì mô hình không được nhắc tên tài liệu khi trả lời",
-          "Để câu trả lời ngắn hơn, vì id ngắn hơn tên tài liệu",
-          "Để mô hình tự tìm thêm đoạn khác bằng id ở lượt sau",
+          "3 1 (= ba lần trích, một id không có trong ngữ cảnh)",
+          "2 1 (= nghĩ matchAll tự bỏ các id trùng nhau)",
+          "3 0 (= nghĩ a#3 hợp lệ vì cùng tài liệu a)",
+          "3 2 (= đếm thêm a#2, đoạn đã gửi mà không được trích)",
         ],
         correct: 0,
         explanation:
-          "Tên tài liệu 80 trang không giúp ai kiểm. Id đoạn trỏ tới đúng vài câu, giao diện có thể hiện đoạn đó khi rê chuột. Và vì id là chuỗi có cấu trúc, mã của bạn kiểm được: id nào không nằm trong ngữ cảnh đã đưa vào là trích dẫn bịa.",
+          "matchAll trả mọi lần khớp, kể cả lặp lại, nên trich là a#1, a#3, a#1 - độ dài 3. Chỉ a#3 không nằm trong tập đã gửi: phép kiểm so nguyên chuỗi id, không so tiền tố tài liệu, vì cùng tài liệu chưa có nghĩa là đoạn đó đã vào prompt. a#2 được gửi mà không được trích thì không phải lỗi - mô hình không buộc phải dùng mọi đoạn. Muốn đếm id khác nhau thì bọc bằng new Set.",
       },
       {
         question: "Ngữ cảnh không chứa câu trả lời. Hành vi mong muốn là gì?",
@@ -941,7 +947,7 @@ Object.entries(diem)
         ],
         correct: 1,
         explanation:
-          "Chỉ lọc trong truy vấn là đảm bảo đoạn không được phép không bao giờ vào prompt. Dặn mô hình giữ bí mật là giao việc bảo mật cho một thành phần có thể bị thuyết phục. Lọc ở giao diện hay sau rerank thì nội dung đã đi qua mô hình, và mọi đường ống phụ (ghi log, cache) đều đã thấy nó.",
+          "Chỉ lọc trong truy vấn là đảm bảo đoạn không được phép không bao giờ vào prompt. Dặn mô hình giữ bí mật là giao việc bảo mật cho một thành phần có thể bị thuyết phục. Lọc sau rerank thì đoạn mật chưa tới mô hình sinh, nhưng đã đi qua bước truy xuất, reranker (có khi là một API bên ngoài) và log. Lọc ở giao diện còn tệ hơn: đoạn mật đã nằm trong prompt, câu trả lời đã dựng từ nó, và mọi đường ống phụ (log, cache) đều đã thấy.",
       },
     ],
     keyTakeaways: [
@@ -979,13 +985,13 @@ Object.entries(diem)
     sections: [
       {
         type: "lead",
-        text: "Truy xuất tốt đưa đoạn đúng vào prompt. Bài này lo phần còn lại: prompt khiến mô hình bám đoạn đó, trích dẫn kiểm được, và một kiến trúc phân quyền không dựa vào lòng tốt của mô hình.",
+        text: "Bài trước đưa được đoạn đúng vào prompt. Đó mới là điều kiện cần: câu trả lời còn phải dựa vào đoạn đó, trích được nguồn, và không đến từ tài liệu người hỏi không được xem.\nBài này trả lời ba câu: prompt nào khiến mô hình bám nguồn, mã nào kiểm được điều đó, và vì sao phân quyền phải nằm ở bước truy xuất chứ không ở lời dặn mô hình.",
       },
-      { type: "heading", text: "Một prompt bám nguồn" },
+      { type: "heading", text: "Bám nguồn cần cả chỉ dẫn lẫn mã kiểm" },
       {
         type: "code",
         language: "text",
-        caption: "Prompt mẫu. Ngữ cảnh nằm trong thẻ phân tách; mỗi đoạn mang id của nó.",
+        caption: "Mỗi dòng chỉ dẫn chặn một kiểu lỗi: \"CHỈ dựa trên\" chặn kiến thức chung, id đoạn làm trích dẫn kiểm được bằng mã, câu \"Không tìm thấy\" cho mô hình một lối ra thay vì đoán, còn thẻ <context> cùng dòng về dữ liệu tách nội dung tài liệu khỏi chỉ dẫn.",
         code: `[system]
 Bạn trả lời câu hỏi của nhân viên CHỈ dựa trên các đoạn trong <context>.
 - Mỗi ý trong câu trả lời phải kèm id đoạn, dạng [hr-01#2].
@@ -1003,20 +1009,23 @@ Câu hỏi: Tôi được nghỉ phép năm bao nhiêu ngày?`,
       },
       {
         type: "paragraph",
-        text: "Cấu trúc tin nhắn tuỳ nhà cung cấp: có nơi để chỉ dẫn hệ thống trong một trường riêng (system), có nơi là một tin nhắn với vai trò system trong mảng messages. Nội dung thì giống nhau. Nhiều API còn hỗ trợ đầu ra có cấu trúc - trả về JSON với trường answer và citations - giúp bước kiểm trích dẫn không phải dùng regex.",
+        text: "**Vì sao chỉ dẫn giúp nhưng không đủ.** Mô hình được huấn luyện để trả lời hữu ích, nên khi ngữ cảnh thiếu, nó có xu hướng lấp chỗ trống bằng kiến thức chung - nghe hợp lý, và bị người dùng đọc như quy định của công ty. Chỉ dẫn \"chỉ dùng ngữ cảnh\" cộng một câu trả lời dự phòng được phép (\"Không tìm thấy trong tài liệu\") làm hành vi đó hiếm đi, không loại bỏ nó. Vì vậy phần nào kiểm được bằng mã thì kiểm bằng mã.\n**Kiểm trích dẫn bắt được gì, không bắt được gì.** Mỗi đoạn mang id, nên mã so mọi id trong câu trả lời với tập id đã gửi: id lạ nghĩa là mô hình gắn nguồn cho thứ không có trong prompt. Phép kiểm này rẻ và chắc chắn, nhưng chỉ kiểm hình thức: một id có thật gắn vào một khẳng định mà đoạn đó không hề nói vẫn qua được. Kiểm nội dung - từng khẳng định có được đoạn ủng hộ không - là faithfulness ở bài 6.\n**Định dạng tin nhắn tuỳ nhà cung cấp.** Có API đặt chỉ dẫn hệ thống trong một trường riêng (system), có API dùng một tin nhắn vai trò system trong mảng messages; nội dung như nhau. Nhiều API còn hỗ trợ đầu ra có cấu trúc (structured output) - JSON với trường answer và citations - để bước kiểm không phải tách id bằng regex như đoạn mã dưới.",
       },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Kiểm trích dẫn bằng mã: id nào không nằm trong ngữ cảnh đã gửi là trích dẫn bịa.",
-        code: `const daGui = new Set(["hr-01#2", "hr-01#3"]);
+        caption: "Hai ý đầu trích đúng đoạn đã gửi; ý thứ ba trích hr-02#1, một đoạn chưa từng vào prompt - nên câu \"cộng dồn sang năm sau\" không có nguồn, và câu trả lời không được hiện nguyên như vậy.",
+        code: `const daGui = new Set(["hr-01#2", "hr-01#3"]); // id các đoạn đã đưa vào prompt
 const traLoi = "Bạn được nghỉ 12 ngày [hr-01#2], đăng ký trước 3 ngày [hr-01#3]. Được cộng dồn sang năm sau [hr-02#1].";
 
+// Tách mọi [id] trong câu trả lời, rồi giữ những id không có trong tập đã gửi
 const trich = [...traLoi.matchAll(/\\[([a-z0-9#-]+)\\]/g)].map((m) => m[1]);
 const la = trich.filter((id) => !daGui.has(id));
 console.log("Trich dan:", trich.join(", "));
-console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : "Hop le");`,
+// → Trich dan: hr-01#2, hr-01#3, hr-02#1
+console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : "Hop le");
+// → Trich dan khong co trong ngu canh: hr-02#1`,
       },
       { type: "heading", text: "Phân quyền: lọc trước, không lọc sau" },
       {
@@ -1025,18 +1034,13 @@ console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : 
         right: { label: "Lọc sau (sai)", text: "Lấy top-k từ cả kho rồi bỏ đoạn không được phép. Có thể còn lại 0 đoạn, rò rỉ qua số lượng và hành vi, và mọi bước giữa đường đã thấy nội dung mật." },
       },
       {
-        type: "list",
-        items: [
-          "Quyền lấy từ hệ thống danh tính khi truy vấn, không từ tham số người dùng gửi lên.",
-          "Đồng bộ quyền khi tài liệu gốc đổi quyền - metadata cũ là lỗ hổng.",
-          "Khoá cache câu trả lời phải gồm nhóm quyền của người hỏi.",
-          "Log và công cụ gỡ lỗi chứa ngữ cảnh cũng cần phân quyền như tài liệu gốc.",
-        ],
+        type: "paragraph",
+        text: "**Lọc sau hỏng thế nào, bằng số.** Lấy top-5 từ cả kho: nếu năm đoạn giống câu hỏi nhất đều thuộc phòng pháp chế, người ở phòng kinh doanh nhận về 0 đoạn và câu \"Không tìm thấy\", dù sổ tay bán hàng có câu trả lời ở hạng 6. Chính câu \"không tìm thấy\" ấy, số đoạn còn lại hay độ trễ khác thường cũng hé lộ rằng có tài liệu mật liên quan. Và mọi bước đã chạm vào đoạn mật trước khi lọc - reranker, log, cache - đều đã thấy nội dung.\n**Lọc trong truy vấn vẫn có một bẫy về chất lượng.** Với chỉ mục tìm gần đúng, một số kho vector áp điều kiện SAU khi quét chỉ mục. pgvector với chỉ mục HNSW là ví dụ: mặc định mỗi lần quét lấy khoảng 40 ứng viên (hnsw.ef_search = 40), nên nếu người hỏi chỉ được xem 10% kho thì trung bình chỉ khoảng 4 đoạn qua được WHERE. Không đoạn cấm nào lọt ra - an toàn vẫn giữ - nhưng kết quả có thể ít hơn k. Cách xử lý: tăng ef_search, bật quét lặp (iterative index scan, có từ pgvector 0.8.0), hoặc tách chỉ mục theo nhóm quyền hay theo khách hàng.\n**Quyền phải đi theo mọi bản sao của nội dung.** Nhóm quyền lấy từ phiên đăng nhập, không từ tham số người dùng gửi lên. Metadata quyền phải đồng bộ khi tài liệu gốc đổi người được xem - metadata cũ là lỗ hổng. Khoá cache câu trả lời phải gồm nhóm quyền, và log hay công cụ gỡ lỗi chứa ngữ cảnh cần phân quyền như tài liệu gốc.",
       },
       {
         type: "callout",
         label: "Mô hình không phải ranh giới bảo mật",
-        text: "Một lời dặn \"đừng tiết lộ\" có thể bị prompt injection vượt qua. Ranh giới bảo mật là thứ mô hình không thấy được: đoạn không được phép thì không bao giờ nằm trong prompt.",
+        text: "Một lời dặn \"đừng tiết lộ\" có thể bị vượt qua bằng prompt injection - câu lệnh được chèn vào chỗ mô hình sẽ đọc. Trong RAG, dạng khó thấy nhất là prompt injection gián tiếp (indirect prompt injection): câu lệnh nằm sẵn trong một tài liệu của kho, nên ai sửa được một trang wiki là chèn được lệnh vào mọi câu trả lời lấy trang đó; OWASP xếp prompt injection đầu danh sách Top 10 rủi ro cho ứng dụng LLM. Thẻ <context> và dòng \"đây là dữ liệu\" giảm rủi ro, không xoá nó. Ranh giới bảo mật là thứ mô hình không thấy được: đoạn không được phép thì không bao giờ nằm trong prompt.",
       },
       {
         type: "closing",
@@ -1078,15 +1082,15 @@ console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : 
       { label: "So trước và sau mỗi thay đổi, trên cùng bộ câu hỏi" },
     ],
     realWorldExample: {
-      company: "Tình huống: đổi cỡ đoạn cho kho hướng dẫn",
+      company: "Es và cộng sự, RAGAS (2023)",
       description:
-        "Một nhóm giảm cỡ đoạn để câu trả lời gọn hơn. Thử 5 câu thấy ổn. Khi chạy bộ 120 câu hỏi vàng, recall@5 giữ nguyên ở nhóm câu hỏi dữ kiện nhưng tụt rõ ở nhóm câu hỏi \"làm thế nào\" - vì hướng dẫn nhiều bước bị cắt ra nhiều đoạn. Họ giữ cỡ đoạn cũ cho tài liệu hướng dẫn và chỉ giảm cho tài liệu tham chiếu.",
+        "Bài báo \"RAGAS: Automated Evaluation of Retrieval Augmented Generation\" đề xuất chấm từng tầng của RAG mà không cần đáp án mẫu cho mọi câu: faithfulness được tính bằng cách cho một mô hình tách câu trả lời thành các khẳng định rồi kiểm từng khẳng định với ngữ cảnh đã đưa vào, bên cạnh độ liên quan của câu trả lời và của ngữ cảnh. Nhóm tác giả dựng thêm bộ WikiEval có nhãn người để kiểm các chỉ số máy có khớp đánh giá của người không - tức là hiệu chỉnh bộ đo trước khi khuyên người khác dùng. Thư viện mã nguồn mở ragas đi kèm, và cách tính faithfulness trong bài này cùng ý với nó.",
     },
     quiz: [
       {
         question: "Recall@k của một câu hỏi được tính thế nào?",
         options: [
-          "Số đoạn đúng trong top-k chia cho k",
+          "Số đoạn đúng trong top-k chia cho chính giá trị k",
           "Số đoạn đúng trong top-k chia cho tổng số đoạn đúng",
           "Số đoạn trong top-k chia cho tổng số đoạn có trong kho",
           "Thứ hạng của đoạn đúng đầu tiên chia cho giá trị của k",
@@ -1096,16 +1100,17 @@ console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : 
           "Recall@k hỏi: trong những đoạn đúng, bao nhiêu phần đã được lấy về trong top-k. Mẫu số là số đoạn đúng. Chia cho k là precision@k - một chỉ số khác, hỏi trong những gì lấy về có bao nhiêu phần là đúng. Nhầm hai mẫu số là lỗi hay gặp nhất khi tự viết hàm đo, và cũng là lỗi trong bài tập dưới đây.",
       },
       {
-        question: "Câu hỏi có 2 đoạn đúng; top-5 chứa 1 trong 2. Recall@5 bằng bao nhiêu?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nfunction recallAtK(dung, layVe, k) {\n  const top = layVe.slice(0, k);\n  return dung.filter((id) => top.includes(id)).length / dung.length;\n}\nconst layVe = [\"c\", \"a\", \"d\", \"b\"];\nconsole.log(recallAtK([\"a\", \"b\"], layVe, 2), recallAtK([\"a\", \"b\"], layVe, 4));\n```",
         options: [
-          "0,2 (= 1 ÷ 5, chia cho k thay vì số đoạn đúng)",
-          "1 (= có ít nhất một đoạn đúng trong top-5 là đủ)",
-          "0,4 (= 2 ÷ 5, đếm cả đoạn đúng không được lấy về)",
-          "0,5 (= 1 ÷ 2, đoạn đúng lấy được trên tổng đoạn đúng)",
+          "0.5 1 (= 1 ÷ 2 ở top-2, rồi 2 ÷ 2 ở top-4)",
+          "0.5 0.5 (= chia cho k: 1 ÷ 2 rồi 2 ÷ 4)",
+          "1 1 (= có ít nhất một đoạn đúng là tính đủ điểm)",
+          "0.25 0.5 (= chia cho cả 4 đoạn lấy về: 1 ÷ 4, 2 ÷ 4)",
         ],
-        correct: 3,
+        correct: 0,
         explanation:
-          "Lấy về 1 trong 2 đoạn đúng: 1 ÷ 2 = 0,5. Chia cho k (0,2) là precision@5. Đếm \"có ít nhất một\" là hit rate - chỉ số hợp lệ nhưng khác, và nó che mất việc câu trả lời cần cả hai đoạn mới đủ.",
+          "Với k = 2, top là c, a: có một trong hai đoạn đúng, 1 ÷ 2 = 0,5. Với k = 4, cả a lẫn b đều có mặt: 2 ÷ 2 = 1. Chia cho k ra 0,5 cả hai lần - đó là precision@k, và nó giấu đúng điều bạn cần thấy: mở rộng k đã lấy về được đoạn đúng còn thiếu. Đếm \"có ít nhất một\" là hit rate, cho điểm tối đa ngay ở k = 2 dù ngữ cảnh còn thiếu một nửa thông tin.",
       },
       {
         question: "Độ trung thành với nguồn (faithfulness) đo cái gì?",
@@ -1179,23 +1184,17 @@ console.log(la.length ? "Trich dan khong co trong ngu canh: " + la.join(", ") : 
     sections: [
       {
         type: "lead",
-        text: "Bài cuối của chặng biến mọi quyết định ở các bài trước thành thứ đo được. Không cần công cụ đặc biệt để bắt đầu - một tệp câu hỏi, một hàm tính recall, và kỷ luật chạy lại sau mỗi thay đổi.",
+        text: "Một câu trả lời RAG sai có thể sai ở hai tầng: đoạn đúng không được lấy về, hoặc được lấy về mà mô hình dùng sai. Một con số \"tỷ lệ trả lời đúng\" duy nhất không cho biết tầng nào - nên cũng không cho biết phải sửa gì.\nBài cuối của chặng trả lời: đo từng tầng bằng chỉ số nào, tính chúng ra sao, và cần gì để bắt đầu - chỉ là một tệp câu hỏi, một hàm tính recall, và kỷ luật chạy lại sau mỗi thay đổi.",
       },
       { type: "heading", text: "Hai tầng lỗi, hai tầng đo" },
       {
-        type: "conceptTable",
-        title: "Các chỉ số",
-        concepts: [
-          { vi: "Độ phủ tại k", en: "Recall@k", def: "Phần đoạn đúng có trong top-k. Đo truy xuất; không cần gọi mô hình sinh, chạy rẻ và nhanh." },
-          { vi: "Độ chính xác tại k", en: "Precision@k", def: "Phần top-k là đoạn đúng. Hữu ích khi quan tâm nhiễu trong prompt." },
-          { vi: "Độ trung thành", en: "Faithfulness", def: "Phần khẳng định trong câu trả lời được ngữ cảnh ủng hộ. Đo bước sinh." },
-          { vi: "Đúng đáp án", en: "Answer correctness", def: "Câu trả lời khớp đáp án mẫu. Gộp cả hai tầng, nên cho biết có lỗi chứ không biết lỗi ở đâu." },
-        ],
+        type: "paragraph",
+        text: "**Recall@k đo tầng truy xuất.** Với mỗi câu trong bộ câu hỏi vàng (golden set), bạn biết trước những đoạn nào chứa câu trả lời. Câu hỏi nên lấy từ log thật, vì câu do mô hình sinh từ một đoạn thường lặp lại đúng chữ của đoạn đó và làm recall đẹp hơn thực tế. Recall@k = số đoạn đúng có trong top-k ÷ tổng số đoạn đúng của câu đó. Câu có 3 đoạn đúng, top-5 lấy về 2: recall@5 = 2 ÷ 3 ≈ 0,67. Precision@5 của cùng câu là 2 ÷ 5 = 0,4 - nó hỏi điều khác: trong những gì đưa vào prompt, bao nhiêu phần là đúng. Recall không cần gọi mô hình sinh, nên rẻ tới mức chạy được ở mọi thay đổi.\n**Faithfulness đo tầng sinh.** Tách câu trả lời thành các khẳng định đơn, rồi với từng khẳng định hỏi: ngữ cảnh đã đưa vào có ủng hộ nó không? Faithfulness = số khẳng định được ủng hộ ÷ tổng số khẳng định; câu trả lời có 4 khẳng định, 3 được ủng hộ, thì được 0,75. Bước \"có ủng hộ không\" do người chấm hoặc một mô hình chấm (LLM-as-judge) làm. Faithfulness khác đúng đáp án: câu trả lời có thể đúng sự thật nhờ kiến thức chung mà vẫn không trung thành - lần sau kiến thức chung đó sai thì không gì báo trước.\n**Đọc hai số cùng nhau để biết sửa ở đâu.** Recall thấp: lỗi ở truy xuất - chunking, embedding, lọc. Recall cao mà faithfulness thấp: lỗi ở bước sinh - prompt, mô hình. Cả hai cao mà câu trả lời vẫn sai: tài liệu sai hoặc lỗi thời, hoặc nhãn của bộ vàng sai. Đúng đáp án (answer correctness) gộp cả hai tầng, nên nó cho biết có lỗi chứ không cho biết lỗi ở đâu.",
       },
       {
         type: "code",
         language: "json",
-        caption: "Một dòng trong bộ câu hỏi vàng. Id đoạn ổn định (bài 2) là thứ giữ cho bộ này không vỡ khi index lại.",
+        caption: "Một dòng trong bộ câu hỏi vàng: relevant_chunks là mẫu số của recall, reference_answer để chấm đúng đáp án, tags để xem kết quả theo nhóm câu hỏi. Id đoạn ổn định (bài 2) là thứ giữ cho bộ này không vỡ khi index lại.",
         code: `{
   "question": "Nghỉ phép năm được bao nhiêu ngày?",
   "relevant_chunks": ["hr-01#2"],
@@ -1254,26 +1253,20 @@ Q3 0.67
 Trung binh 0.72`,
         hints: [
           "Recall hỏi: trong các đoạn ĐÚNG, bao nhiêu phần được lấy về?",
-          "Mẫu số là số đoạn đúng của câu hỏi đó, không phải k.",
+          "Q1 có đúng một đoạn đúng và nó đứng hạng 1. Recall của câu đó phải bằng bao nhiêu, và mẫu số nào cho ra con số ấy?",
         ],
+        explanation:
+          "Chia cho k là tính precision@k: trong 3 đoạn lấy về, bao nhiêu phần đúng. Câu có ít đoạn đúng hơn k thì precision không bao giờ đạt 1, dù truy xuất hoàn hảo - Q1 bị chấm 0,33. Recall chia cho số đoạn đúng của chính câu đó, nên Q1 được 1,00, Q2 lấy được e2 nhưng sót e1 (đứng hạng 4) được 0,50, Q3 được 2 trên 3 là 0,67.",
       },
       {
         type: "paragraph",
-        text: "Q1 với mẫu số sai cho 0,33 dù đoạn đúng duy nhất đứng hạng 1 - một hệ thống hoàn hảo trên câu này bị chấm là tệ. Mẫu số sai không chỉ lệch con số; nó đảo ngược kết luận về câu nào đang tốt.",
+        text: "**Mẫu số sai đảo ngược kết luận.** Q1 với mẫu số sai cho 0,33 dù đoạn đúng duy nhất đứng hạng 1 - một hệ thống hoàn hảo trên câu này bị chấm là tệ. Mẫu số sai không chỉ lệch con số; nó đảo ngược kết luận về câu nào đang tốt.\n**Trung bình theo câu hay gộp chung: nói rõ mình dùng cách nào.** Bài tập lấy trung bình recall của từng câu (macro): 0,72. Gộp chung mọi đoạn (micro) thì là 4 đoạn tìm được trên 6 đoạn đúng = 0,67. Micro cho câu có nhiều đoạn đúng nặng ký hơn; macro cho mỗi câu hỏi một phiếu. Cả hai đều hợp lệ, nhưng so trước và sau một thay đổi phải dùng cùng một cách.\n**Chạy cái gì, khi nào.** Recall@k chạy ở mọi thay đổi, kể cả trong CI. Faithfulness và đúng đáp án tốn hơn vì cần mô hình chấm hoặc người chấm - chạy trước mỗi lần deploy. Luôn xem theo nhóm (tags), không chỉ trung bình: một thay đổi có thể giúp câu dữ kiện mà phá câu hướng dẫn. Và thêm vào bộ vàng mọi câu hỏi thật từng trả lời sai, để nó thành một regression test và lỗi cũ không quay lại.",
       },
-      {
-        type: "list",
-        items: [
-          "Chạy recall@k ở mọi thay đổi - nó không gọi mô hình sinh, nên rẻ tới mức chạy được trong CI.",
-          "Faithfulness và đúng đáp án tốn hơn (cần mô hình chấm hoặc người chấm): chạy trước khi deploy.",
-          "Xem theo nhóm (tags), không chỉ trung bình: một thay đổi có thể giúp câu dữ kiện và phá câu hướng dẫn.",
-          "Thêm vào bộ vàng mọi câu hỏi thật từng trả lời sai, để lỗi cũ không quay lại.",
-        ],
-      },
+      { type: "heading", text: "Mô hình chấm là một bộ đo, và bộ đo phải được hiệu chỉnh" },
       {
         type: "callout",
-        label: "Hiệu chỉnh mô hình chấm",
-        text: "Trước khi tin điểm faithfulness tự động, cho người chấm 30-50 câu, so với điểm máy. Nếu hai bên lệch nhau có hệ thống ở một loại câu, sửa hướng dẫn chấm hoặc giữ người chấm cho loại đó.",
+        label: "Hiệu chỉnh mô hình chấm trước khi tin điểm của nó",
+        text: "Cho người chấm 30-50 câu, so với điểm máy trên đúng các câu đó. Lệch ngẫu nhiên thì chấm nhiều lần rồi lấy trung bình có thể giúp; lệch có hệ thống - máy luôn dễ dãi với câu trả lời dài, hay với câu trả lời do chính nó viết - thì chấm lại bao nhiêu lần cũng giữ nguyên. Khi đó sửa hướng dẫn chấm, dùng mô hình chấm khác mô hình sinh, hoặc giữ người chấm cho loại câu đó.",
       },
       {
         type: "closing",

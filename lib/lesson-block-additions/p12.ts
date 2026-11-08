@@ -289,34 +289,50 @@ Họp gom lại: 5 giờ liền`,
       language: "python",
       title: "Chọn đúng một thứ cho tuần này",
       task:
-        "Cuối tuần bạn tự chấm bốn mục từ 1 đến 5 (5 là tốt nhất). Chương trình phải chọn mục có điểm thấp nhất, in điểm đó và tên mục. Mã đang chọn nhầm mục điểm cao nhất; sửa lại.",
-      starter: `diem = {"kiểm soát": 3, "đánh giá được": 4, "thân thể": 2, "khối liền mạch": 3}
+        "Mỗi cuối tuần bạn tự chấm bốn mục từ 1 đến 5 (5 là tốt nhất); cac_tuan chứa điểm của ba tuần. Luật của bài: chọn mục có điểm thấp nhất; nếu hai mục hoà điểm, ưu tiên mục chỉ cần làm một lần (nằm trong lam_mot_lan). Mã hiện chọn đúng điểm thấp nhất nhưng gặp hoà thì lấy mục đứng trước. Sửa dòng chọn cho đúng cả luật hoà, ở cả ba tuần.",
+      starter: `cac_tuan = [
+    {"kiểm soát": 2, "đánh giá được": 4, "thân thể": 2, "khối liền mạch": 3},
+    {"thân thể": 3, "kiểm soát": 4, "đánh giá được": 5, "khối liền mạch": 3},
+    {"kiểm soát": 4, "đánh giá được": 1, "thân thể": 3, "khối liền mạch": 4},
+]
+lam_mot_lan = {"thân thể"}
 
-chon = max(diem, key=diem.get)
-
-print("Điểm thấp nhất:", diem[chon])
-print("Tuần này chọn:", chon)
+for diem in cac_tuan:
+    chon = min(diem, key=diem.get)
+    print("Điểm thấp nhất:", diem[chon], "- chọn:", chon)
 `,
-      solution: `diem = {"kiểm soát": 3, "đánh giá được": 4, "thân thể": 2, "khối liền mạch": 3}
+      solution: `cac_tuan = [
+    {"kiểm soát": 2, "đánh giá được": 4, "thân thể": 2, "khối liền mạch": 3},
+    {"thân thể": 3, "kiểm soát": 4, "đánh giá được": 5, "khối liền mạch": 3},
+    {"kiểm soát": 4, "đánh giá được": 1, "thân thể": 3, "khối liền mạch": 4},
+]
+lam_mot_lan = {"thân thể"}
 
-chon = min(diem, key=diem.get)
-
-print("Điểm thấp nhất:", diem[chon])
-print("Tuần này chọn:", chon)
+for diem in cac_tuan:
+    # So theo cặp (điểm, có phải duy trì không): điểm thấp trước,
+    # hoà điểm thì False (mục làm một lần) đứng trước True.
+    chon = min(diem, key=lambda muc: (diem[muc], muc not in lam_mot_lan))
+    print("Điểm thấp nhất:", diem[chon], "- chọn:", chon)
 `,
-      expectedOutput: `Điểm thấp nhất: 2
-Tuần này chọn: thân thể`,
-      hints: ["Hàm min và max có cùng cách gọi: min(diem, key=diem.get) trả về khoá có giá trị nhỏ nhất."],
+      expectedOutput: `Điểm thấp nhất: 2 - chọn: thân thể
+Điểm thấp nhất: 3 - chọn: thân thể
+Điểm thấp nhất: 1 - chọn: đánh giá được`,
+      hints: [
+        "min(diem, key=diem.get) chỉ nhìn điểm, nên khi hai mục cùng điểm nó trả về mục gặp trước trong dict - ở tuần đầu là \"kiểm soát\".",
+        "key có thể trả về một cặp: Python so phần tử đầu trước, hoà thì so phần tử thứ hai. False nhỏ hơn True.",
+      ],
+      explanation:
+        "Mã khởi đầu sai vì nó chỉ so điểm: tuần đầu \"kiểm soát\" và \"thân thể\" cùng 2 điểm, và min() trả về khoá gặp trước, nên kết quả phụ thuộc thứ tự bạn gõ dict chứ không theo luật nào. Lời giải đổi key thành cặp (điểm, muc not in lam_mot_lan): điểm vẫn quyết trước, chỉ khi hoà mới xét phần tử thứ hai, và False (mục làm một lần) nhỏ hơn True. Ba tuần chặn ba cách hiểu sai: tuần một bắt lỗi 'lấy mục đứng trước', tuần hai (\"thân thể\" đứng đầu, hoà với \"khối liền mạch\") bắt lỗi 'hoà thì lấy mục đứng sau', và tuần ba bắt lỗi 'luôn chọn mục làm một lần bất kể điểm' - ở đó \"đánh giá được\" chỉ có 1 điểm nên phải được sửa trước dù kê màn hình rẻ hơn.",
     },
     {
       type: "flow",
       title: "Mười phút cuối tuần",
       steps: [
-        { label: "Hỏi bốn câu", detail: "Kiểm soát, khả năng đánh giá, thân thể, khối liền mạch. Mỗi câu một cái gật hoặc lắc đầu, đừng viết luận." },
-        { label: "Chấm điểm thật", detail: "Hỏi về quyền quyết định chứ không về số giờ, hỏi về khả năng giải thích chứ không về tỷ lệ dùng công cụ." },
-        { label: "Chọn đúng một", detail: "Mục điểm thấp nhất, hoặc mục rẻ nhất để sửa. Làm cả bốn cùng lúc thường là làm không cái nào." },
-        { label: "Gắn một ngày", detail: "Việc nào cũng cần một ngày cụ thể. Nâng màn hình ngang tầm mắt chỉ mất một lần và tự có tác dụng mãi." },
-        { label: "Mở lại tuần sau", detail: "Danh sách chạy đều hiệu quả hơn sự cảnh giác, vì nó không đòi bạn nhớ ra đúng lúc đang bận và mệt." },
+        { label: "Hỏi bốn câu", detail: "Kiểm soát, khả năng đánh giá, thân thể, khối liền mạch. Mỗi câu chấm một điểm từ 1 đến 5, đừng viết luận." },
+        { label: "Chấm điểm thật", detail: "Chấm theo tuần vừa qua chứ không theo tuần bạn mong có. Điểm chấm cho đẹp xoá mất xu hướng, mà xu hướng là thứ cảm giác không cho bạn thấy." },
+        { label: "Chọn đúng một", detail: "Mục điểm thấp nhất; hoà điểm thì chọn mục chỉ cần làm một lần." },
+        { label: "Gắn một ngày", detail: "Việc đã chọn cần một ngày cụ thể trong tuần tới. Không có ngày thì nó trôi về \"khi nào rảnh\", tức là không bao giờ." },
+        { label: "Mở lại tuần sau", detail: "Chấm lại bốn mục và so với tuần trước: một mục tụt hai tuần liền là xu hướng, không phải một ngày xấu." },
       ],
     },
   ],

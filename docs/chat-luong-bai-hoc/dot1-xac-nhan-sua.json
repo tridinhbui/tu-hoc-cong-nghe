@@ -1,0 +1,163 @@
+{
+ "fix_status": [
+  {
+   "slug": "llm-nhin-tu-phia-api",
+   "item": "quiz[1].explanation overclaimed 'không có khái niệm máy chủ lưu bao nhiêu lượt'",
+   "status": "fixed",
+   "current_quote": "Cửa sổ đếm token trong một lời gọi, không đếm lượt được lưu: kể cả khi nhà cung cấp có tính năng lưu hội thoại phía máy chủ, các lượt cũ vẫn được nạp lại vào ngữ cảnh và vẫn chiếm chỗ trong cùng cái trần đó."
+  },
+  {
+   "slug": "chi-phi-va-do-tre-llm",
+   "item": "scenario tinh_lai/bat_dau: output x2 cannot triple the bill",
+   "status": "fixed",
+   "current_quote": "đầu ra của nó dài gần gấp năm trước (từ khoảng 150 lên 700 token mỗi bản) ... khi trước đó token ra đã chiếm khoảng một nửa hoá đơn, phần ấy tăng gần gấp năm là đủ đẩy cả hoá đơn lên xấp xỉ gấp ba (checked: 0,5 + 0,5 × 4,67 ≈ 2,8)"
+  },
+  {
+   "slug": "chi-phi-va-do-tre-llm",
+   "item": "heading 'Mỗi đòn bẩy cắt một số hạng của phép tính' contradicted by streaming row",
+   "status": "fixed",
+   "current_quote": "Ba đòn bẩy cắt một số hạng của phép tính, đòn thứ tư chỉ cắt độ trễ cảm nhận"
+  },
+  {
+   "slug": "rag-chia-nho-tai-lieu-chunking",
+   "item": "openingQuestion: 40-char chunks split the 83-char sentence into 3, not 2",
+   "status": "fixed",
+   "current_quote": "Cắt cố định mỗi 50 ký tự (tính từ đầu câu) chẻ câu này làm hai đoạn, ranh giới rơi đúng vào chữ \"trừ\". (checked: 83 ký tự → 50 + 33; ký tự thứ 50 rơi giữa \"t|rừ\")"
+  },
+  {
+   "slug": "rag-chia-nho-tai-lieu-chunking",
+   "item": "quiz[1].explanation 'phần lớn chữ bị lưu ba lần'",
+   "status": "fixed",
+   "current_quote": "lấy chồng lấn làm bước nhảy thì số đoạn tăng gấp rưỡi (6 thay vì 4) và một nửa số chữ (c, d, e, f) bị lưu ba lần."
+  },
+  {
+   "slug": "rag-danh-gia-he-thong",
+   "item": "aiLab segment [2] self-contradictory sentence keyed as error",
+   "status": "fixed",
+   "current_quote": "Precision@5 được tính bằng số đoạn đúng trong top-5 chia cho tổng số đoạn đúng của câu hỏi."
+  },
+  {
+   "slug": "quyen-toi-thieu-cho-agent",
+   "item": "draft_email write:false vs conceptTable definition of write / summary formula",
+   "status": "fixed",
+   "current_quote": "Cờ write ở đây nghĩa là \"ghi ra ngoài hoặc không rút lại được\", không phải mọi thay đổi: draft_email có lưu một bản nháp, nhưng bản nháp chưa rời hộp thư và xoá được, nên nó tự chạy. (conceptTable: \"Cờ write trong mã dưới đây đánh dấu đúng loại cuối\"; formula: \"công cụ không mang cờ write, tức chỉ đọc hoặc ghi rút lại được - HOẶC có duyệt\")"
+  },
+  {
+   "slug": "eval-khong-phai-thu-vai-cau",
+   "item": "'muốn thấy thay đổi cỡ 3 điểm phải có cỡ trăm ca'",
+   "status": "fixed",
+   "current_quote": "Muốn thấy chắc một thay đổi cỡ 3 điểm thì cần vài trăm ca trở lên: so hai lần chạy là so hai con số cùng nhiễu, nên hiệu của chúng dao động cỡ ±4,2 điểm với 100 ca - một thay đổi 3 điểm vẫn chìm trong đó, và phải tới khoảng 770 ca mỗi bên nó mới vượt ngưỡng nhiễu thường dùng (95%). (checked: √2 × 3 = 4,24; 1,96²×2×0,09/0,03² ≈ 768)"
+  },
+  {
+   "slug": "quan-ly-phien-ban-prompt-va-mo-hinh",
+   "item": "realWorldExample: 'Bốn ngày sau họ bắt đầu quay về bản trước' (rollback began 28/4, three days after 25/4)",
+   "status": "fixed",
+   "current_quote": "Ngày 25/4/2025 OpenAI cập nhật GPT-4o trong ChatGPT; ... Chưa đầy một tuần sau, họ bắt đầu quay về bản trước."
+  },
+  {
+   "slug": "giam-sat-llm-trong-san-xuat",
+   "item": "opening explanation: 19 x 250 ms + 1 x 4,85 s distribution has nearest-rank p95 = 250 ms, so p95 would not show the tail",
+   "status": "fixed",
+   "current_quote": "Trung bình 480 ms có thể là mười tám yêu cầu 250 ms cộng một yêu cầu 1,8 giây và một yêu cầu 3,3 giây: (18 × 250 + 1.800 + 3.300) ÷ 20 = 480. ... theo hạng gần nhất, p95 của 20 mẫu là phần tử thứ 19, ở đây là 1,8 giây."
+  },
+  {
+   "slug": "du-an-bot-tai-lieu-noi-bo-ban-ky-su",
+   "item": "lead/heading/flow: 'ghép cả bốn bài của chặng', 'Bảy hộp, mỗi hộp dùng lại một bài', flow titled 'bảy hộp' with six query-path steps",
+   "status": "fixed",
+   "current_quote": "Dự án thứ nhất ghép bốn bài của chặng này với RAG và phân quyền từ các chặng trước ... | heading: Bảy hộp trên hai đường: nạp chạy nền, truy vấn chạy mỗi lần có người hỏi | flow: Một câu hỏi đi qua đường truy vấn của bot tài liệu"
+  },
+  {
+   "slug": "container-la-gi-va-khong-phai-la-gi",
+   "item": "quiz 2 explanation + paragraph: 'Máy ảo phải khởi động cả một nhân hệ điều hành trên phần cứng giả lập, việc tính bằng chục giây'",
+   "status": "fixed",
+   "current_quote": "Máy ảo truyền thống phải khởi động cả một hệ điều hành, thường mất hàng chục giây; microVM như Firecracker rút việc đó còn khoảng trăm mili giây, nhưng vẫn phải khởi động một nhân."
+  },
+  {
+   "slug": "dockerfile-va-bo-nho-dem-tung-lop",
+   "item": "code caption / flow / exercise: CMD, EXPOSE treated as cache steps under BuildKit",
+   "status": "fixed",
+   "current_quote": "Với BuildKit (bộ dựng mặc định từ Docker Engine 23), EXPOSE, CMD, ENTRYPOINT và LABEL chỉ ghi vào cấu hình image: sửa chúng không làm bước nào phía sau dựng lại. ENV và ARG thì khác ... | exercise: EXPOSE và CMD không có trong danh sách vì với BuildKit chúng chỉ là cấu hình, không phải bước dựng."
+  },
+  {
+   "slug": "du-an-dong-goi-mot-ung-dung",
+   "item": "exercise: savings measured against summing both stages ('như thể dựng một giai đoạn')",
+   "status": "fixed",
+   "current_quote": "In kích thước image cuối và phần trăm tiết kiệm so với dựng một giai đoạn (chỉ các lớp của giai đoạn dung, 1.555 MB) ... expectedOutput: Tiết kiệm so với một giai đoạn: 88%"
+  },
+  {
+   "slug": "cache-va-song-song-trong-pipeline",
+   "item": "caption / YAML comment / flow: main runs not cancelled so every commit gets a result",
+   "status": "fixed",
+   "current_quote": "Trên main, lần đang chạy không bị cắt ngang, nhưng mỗi nhóm concurrency chỉ giữ một lần đang chạy và một lần đang chờ: đẩy dồn ba commit thì lần chờ cũ bị lần mới thay, và commit ở giữa không có kết quả riêng (cần kết quả cho từng commit thì cho main nhóm theo github.sha)."
+  },
+  {
+   "slug": "bi-mat-va-quyen-trong-pipeline",
+   "item": "quiz[3].explanation: OIDC token 'sống vài phút ... hết hạn gần như ngay'",
+   "status": "fixed",
+   "current_quote": "cấp một mã thông báo chỉ sống trong thời hạn phiên đã cấu hình, thường từ vài phút tới khoảng một giờ."
+  },
+  {
+   "slug": "git-bisect-tim-commit-gay-loi",
+   "item": "code block [2] caption + trace: 'Chạy thật với git 2.39' trace did not reproduce",
+   "status": "fixed",
+   "current_quote": "Chạy thật với git 2.39.5 trên kho thử mô tả ở hai dòng đầu ... # Kho thử: 256 commit sau thẻ v2.3.0, mỗi commit cách nhau một phút. ... Cả phiên tốn 10 lần chạy cho 256 commit: 8 lần như khi mọi commit đều dựng được, cộng 2 lần rơi vào commit bị bỏ qua."
+  },
+  {
+   "slug": "git-bisect-tim-commit-gay-loi",
+   "item": "exercise explanation: Git 'tránh xa chỗ vừa bỏ qua'",
+   "status": "fixed",
+   "current_quote": "Git thật không có luật \"commit liền sau\": nó chọn một commit khác trong khoảng còn nghi ngờ theo cách giả ngẫu nhiên, có khi ngay cạnh chỗ vừa bỏ qua (trong lần chạy ở trên, bỏ 128 thì sang 129), có khi cách xa (rồi sang 80)."
+  }
+ ],
+ "new_problems": [
+  {
+   "slug": "rag-truy-xuat-tot-hon",
+   "where": "quiz[2].explanation (RRF code question)",
+   "quote": "còn có mặt thêm ở danh sách thứ hai cộng ít nhất 0,016",
+   "why": "Both lists in the question have 3 items, so the smallest second-list contribution is 1/63 ≈ 0,0159, which is below 0,016. Rounding slip; the body paragraph states the analogous bound correctly ('ít nhất 0,0156 (1/64)'). Does not affect the key (z y is right, verified by running).",
+   "severity": "minor"
+  },
+  {
+   "slug": "kiem-tat-dinh-cho-dau-ra-llm",
+   "where": "flow 'Một lô đầu ra đi qua bộ chấm tất định' steps [1]-[2] vs paragraph [5] and diagram",
+   "quote": "Chuẩn hoá hai phía: Cắt khoảng trắng, về chữ thường cho cả đầu ra lẫn nhãn ... → Áp quy tắc của từng ca: ... ca trích dữ liệu thì kiểm JSON parse được và đủ trường",
+   "why": "Diagram was corrected to 'Parse JSON và kiểm lược đồ trước' and the paragraph says 'Parse JSON và kiểm lược đồ (schema) trước', but the flow still lowercases outputs before the JSON check. Lowercasing before parse/schema would alter keys and values. This is the fix-list T1 defect, fixed in the diagram but still present in the flow.",
+   "severity": "minor"
+  },
+  {
+   "slug": "danh-gia-sau-khi-ra-mat",
+   "where": "flow steps [3]-[4] (and scenario node 'kho') vs paragraph [8]",
+   "quote": "Ca vào bộ, nếu muốn nó vẫn là phép đo trung thực thì vào phần giữ kín. ... Sửa và để CI xác nhận: ... CI xác nhận ca mới đạt và không nhóm nào tụt.",
+   "why": "Paragraph [8] was rewritten to say the two roles are exclusive ('Nếu muốn nó là phép đo trung thực, đặt vào phần giữ kín và đừng nhìn nó lúc sửa'), but the flow puts the case in the held-out part and then has you fix and check that same case passes, which is the 'nhìn nó lúc sửa' the paragraph warns against. The sibling lesson bo-du-lieu-vang-golden-set also marks re-running the held-out part after each change as the bad ending ('moi-lan').",
+   "severity": "minor"
+  },
+  {
+   "slug": "viet-vong-lap-agent-bang-ma",
+   "where": "summary.commonMistake",
+   "quote": "Coi mọi lượt không có tool_use là xong việc, nên câu trả lời bị cắt vì max_tokens hay phiên chạm trần vẫn được trình bày như đã hoàn thành.",
+   "why": "A session that hits the step cap ends on a turn that still contains tool_use, so 'phiên chạm trần' is not a consequence of treating no-tool_use turns as done. The lesson handles it separately (status max_steps). Only the max_tokens half follows from the stated mistake.",
+   "severity": "minor"
+  },
+  {
+   "slug": "bo-du-lieu-vang-golden-set",
+   "where": "realWorldExample (GSM1k)",
+   "quote": "Một số họ mô hình có độ chính xác trên bộ mới thấp hơn trên GSM8K tới khoảng 13 điểm phần trăm",
+   "why": "Unverified. The first arXiv version of Zhang et al. (2024) reports drops 'of up to 13%'. I believe a later revision may report a smaller maximum, about 8%, but I could not confirm that. The '~1.250 bài' figure matches.",
+   "severity": "minor"
+  },
+  {
+   "slug": "git-bisect-tim-commit-gay-loi",
+   "where": "sections[2] code caption",
+   "quote": "Commit thay thế được chọn giả ngẫu nhiên, và lựa chọn ấy phụ thuộc cả ngày giờ của các commit: dựng lại đúng kho này nhưng tạo cả 256 commit liền một mạch trong vài giây, Git chọn 127 ngay sau khi bỏ 128, và cả phiên chỉ còn 9 lần chạy.",
+   "why": "Rebuilt the described repo 10 times with git 2.39.5 (Apple Git-154), varying only the committer name (i.e. the hashes). With commits one minute apart: 3 of 5 builds gave 129 then 80 (one of them exactly the lesson's trace 128,129,80,168,212,190,179,185,182,183; two picked 184 instead of 185), one gave 127 (9 runs), one gave 129 then 176. With all commits in the same second: two builds gave 127, two gave 129 then 176, one gave 129 then 80 (10 runs). Git sorts skip candidates by distance and breaks ties by object id, so the choice tracks the commit hashes (which dates, author and content all change), not the dates as such. The trace in the lesson is genuine for one hash configuration, but the stated cause and the deterministic 'same-second build gives 127 and 9 runs' are not reliable.",
+   "severity": "minor"
+  },
+  {
+   "slug": "git-bisect-tim-commit-gay-loi",
+   "where": "flow step 'Git nhảy tới giữa'",
+   "quote": "Với 127 commit còn lại, git checkout commit ở giữa và báo khoảng 7 bước.",
+   "why": "The trace's '127 revisions left to test after this' is the count AFTER testing the checked-out commit; at that point 256 candidates remain, not 127. The flow reads the git message backwards (step 4 'Còn 127 commit thì cần thêm 7 lần' is consistent with git).",
+   "severity": "minor"
+  }
+ ]
+}

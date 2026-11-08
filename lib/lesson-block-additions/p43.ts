@@ -330,6 +330,8 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         "Duyệt từ tin cuối mảng về đầu và dừng ở tin đầu tiên làm tổng vượt ngân sách.",
         "Bắt đầu bộ đếm từ SYSTEM, vì system prompt luôn được gửi.",
       ],
+      explanation:
+        "Mã khởi đầu gửi lại cả 8 tin: 400 + 740 = 1.140 token, vượt ngân sách 1.000 - đúng điều xảy ra khi coi lịch sử là thứ cứ thế nối dài. Lời giải đi từ tin mới nhất về tin cũ và dừng ở tin đầu tiên không còn vừa: sáu tin gần nhất cộng system prompt là 930 token, thêm tin 90 token nữa thì thành 1.020. Đi từ cuối vì lượt gần đây là thứ người dùng đang nói tới; dừng hẳn thay vì nhảy qua tin lớn để nhét tin cũ hơn vào, vì một lịch sử có lỗ ở giữa làm mô hình đọc sai mạch hội thoại.",
     },
   ],
 
@@ -346,6 +348,8 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       expectedOutput:
         "a: dùng kết quả\nb: bị cắt, không lưu\nc: chạy công cụ rồi gọi tiếp\nd: dùng kết quả\nTổng: 1552 token vào, 640 token ra",
       hints: ["Tra việc cần làm theo stop_reason bằng một đối tượng, và cộng usage ở mọi vòng lặp chứ không chỉ khi end_turn."],
+      explanation:
+        "Mã khởi đầu mắc hai lỗi cùng một gốc là chỉ tin HTTP 200: nó in 'dùng kết quả' cho cả phản hồi b bị cắt ở max_tokens lẫn phản hồi c đang chờ chạy công cụ, và chỉ cộng token của lời gọi end_turn nên báo 352 token vào thay vì 1.552. Lời giải rẽ nhánh theo stop_reason, vì đó là trường duy nhất nói câu trả lời đã xong hay chưa, và cộng usage ở mọi lời gọi, vì nhà cung cấp tính tiền cả lời gọi bị cắt.",
     },
     {
       type: "flow",
@@ -374,7 +378,7 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         {
           label: "Lưu hoặc gọi tiếp",
           detail:
-            "Chỉ nội dung từ nhánh end_turn mới được lưu cho người dùng. Nhánh tool_use nối kết quả công cụ vào messages rồi quay lại bước đầu với lịch sử dài hơn một chút.",
+            "Chỉ nội dung từ nhánh end_turn hoặc stop_sequence mới được lưu cho người dùng. Nhánh tool_use nối kết quả công cụ vào messages rồi quay lại bước đầu với lịch sử dài hơn một chút.",
         },
       ],
     },
@@ -565,15 +569,17 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       title: "Khi không có đoạn đúng thì đừng gọi mô hình",
       task: "Hàm hoi chấm điểm mỗi đoạn bằng số từ của câu hỏi có mặt trong đoạn, rồi lấy k đoạn cao nhất. Mã hiện tại luôn lấy đủ k đoạn, kể cả đoạn điểm 0, và sẽ đưa chúng vào prompt. Sửa để bỏ đoạn điểm 0, và nếu không còn đoạn nào thì in rằng không có đoạn phù hợp và không gọi mô hình: khi đoạn đúng không có trong prompt, câu trả lời đúng chỉ có thể là trùng hợp.",
       starter:
-        "const docs = {\n  A: \"chính sách hoàn tiền hoàn tiền trong 7 ngày kể từ ngày nhận hàng\",\n  B: \"thời gian giao hàng nội thành là 2 ngày\",\n  C: \"bảo hành điện thoại 12 tháng\",\n  D: \"hoàn thiện hồ sơ trong 3 ngày\",\n};\n\nfunction diem(q, text) {\n  const t = new Set(text.split(\" \"));\n  return q.split(\" \").filter((w) => t.has(w)).length;\n}\n\nfunction hoi(q, k) {\n  const xep = Object.entries(docs)\n    .map(([id, t]) => [id, diem(q, t)])\n    .sort((a, b) => b[1] - a[1])\n    .slice(0, k);\n  console.log(\"\\\"\" + q + \"\\\" -> \" + xep.map(([id, d]) => id + \" (\" + d + \")\").join(\", \"));\n}\n\nhoi(\"hoàn tiền trong bao lâu\", 2);\nhoi(\"cách đổi mật khẩu\", 2);",
+        "const docs = {\n  A: \"chính sách hoàn tiền trong 7 ngày kể từ ngày nhận hàng\",\n  B: \"thời gian giao hàng nội thành là 2 ngày\",\n  C: \"bảo hành điện thoại 12 tháng\",\n  D: \"hoàn thiện hồ sơ trong 3 ngày\",\n};\n\nfunction diem(q, text) {\n  const t = new Set(text.split(\" \"));\n  return q.split(\" \").filter((w) => t.has(w)).length;\n}\n\nfunction hoi(q, k) {\n  const xep = Object.entries(docs)\n    .map(([id, t]) => [id, diem(q, t)])\n    .sort((a, b) => b[1] - a[1])\n    .slice(0, k);\n  console.log(\"\\\"\" + q + \"\\\" -> \" + xep.map(([id, d]) => id + \" (\" + d + \")\").join(\", \"));\n}\n\nhoi(\"hoàn tiền trong bao lâu\", 2);\nhoi(\"cách đổi mật khẩu\", 2);",
       solution:
-        "const docs = {\n  A: \"chính sách hoàn tiền hoàn tiền trong 7 ngày kể từ ngày nhận hàng\",\n  B: \"thời gian giao hàng nội thành là 2 ngày\",\n  C: \"bảo hành điện thoại 12 tháng\",\n  D: \"hoàn thiện hồ sơ trong 3 ngày\",\n};\n\nfunction diem(q, text) {\n  const t = new Set(text.split(\" \"));\n  return q.split(\" \").filter((w) => t.has(w)).length;\n}\n\nfunction hoi(q, k) {\n  const xep = Object.entries(docs)\n    .map(([id, t]) => [id, diem(q, t)])\n    .filter(([, d]) => d > 0)\n    .sort((a, b) => b[1] - a[1])\n    .slice(0, k);\n  if (xep.length === 0) {\n    console.log(\"\\\"\" + q + \"\\\" -> không có đoạn phù hợp, không gọi mô hình\");\n    return;\n  }\n  console.log(\"\\\"\" + q + \"\\\" -> \" + xep.map(([id, d]) => id + \" (\" + d + \")\").join(\", \"));\n}\n\nhoi(\"hoàn tiền trong bao lâu\", 2);\nhoi(\"cách đổi mật khẩu\", 2);",
+        "const docs = {\n  A: \"chính sách hoàn tiền trong 7 ngày kể từ ngày nhận hàng\",\n  B: \"thời gian giao hàng nội thành là 2 ngày\",\n  C: \"bảo hành điện thoại 12 tháng\",\n  D: \"hoàn thiện hồ sơ trong 3 ngày\",\n};\n\nfunction diem(q, text) {\n  const t = new Set(text.split(\" \"));\n  return q.split(\" \").filter((w) => t.has(w)).length;\n}\n\nfunction hoi(q, k) {\n  const xep = Object.entries(docs)\n    .map(([id, t]) => [id, diem(q, t)])\n    .filter(([, d]) => d > 0)\n    .sort((a, b) => b[1] - a[1])\n    .slice(0, k);\n  if (xep.length === 0) {\n    console.log(\"\\\"\" + q + \"\\\" -> không có đoạn phù hợp, không gọi mô hình\");\n    return;\n  }\n  console.log(\"\\\"\" + q + \"\\\" -> \" + xep.map(([id, d]) => id + \" (\" + d + \")\").join(\", \"));\n}\n\nhoi(\"hoàn tiền trong bao lâu\", 2);\nhoi(\"cách đổi mật khẩu\", 2);",
       expectedOutput:
         "\"hoàn tiền trong bao lâu\" -> A (3), D (2)\n\"cách đổi mật khẩu\" -> không có đoạn phù hợp, không gọi mô hình",
       hints: [
         "Lọc điểm lớn hơn 0 trước khi sắp xếp và cắt k đoạn.",
         "Thêm một nhánh riêng cho trường hợp danh sách sau khi lọc rỗng, và dùng return để không in dòng thứ hai.",
       ],
+      explanation:
+        "Mã khởi đầu luôn cắt đủ k đoạn, nên câu \"cách đổi mật khẩu\" vẫn nhận hai đoạn điểm 0 về hoàn tiền và giao hàng; đưa chúng vào prompt là mời mô hình trả lời từ ngữ cảnh không liên quan, hoặc bịa. Lọc điểm 0 trước khi cắt top-k làm danh sách rỗng khi kho không có gì khớp, và nhánh rỗng dừng sớm: không gọi mô hình thì không trả tiền cho một câu trả lời không có căn cứ. Ở câu thứ nhất, D lọt vào chỉ vì chung chữ \"hoàn\" và \"trong\" - đếm từ không hiểu nghĩa, đó là lý do bài 3 thay nó bằng embedding.",
     },
   ],
 
@@ -582,7 +588,7 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       type: "chart",
       title: "Kích thước đoạn quyết định số lần phải tạo embedding",
       caption:
-        "Số liệu minh hoạ: kích thước kho và độ chồng lấn chỉ để thấy hình dạng. Đoạn càng nhỏ thì kho càng nhiều đoạn, và chồng lấn làm số đoạn tăng thêm. Đổi kích thước hay chồng lấn nghĩa là tạo lại embedding cho toàn bộ kho.",
+        "Số liệu minh hoạ: kích thước kho và độ chồng lấn chỉ để thấy hình dạng. Đoạn càng nhỏ thì kho càng nhiều đoạn, và khoảng cách giữa hai đường nới ra khi đoạn nhỏ lại: cùng 50 token chồng lấn, đoạn 200 token tốn thêm khoảng một phần ba số đoạn, đoạn 1.000 token chỉ thêm khoảng 5%.",
       kind: "line",
       xLabel: "Kích thước đoạn (token)",
       yLabel: "Số đoạn trong kho",
@@ -603,11 +609,11 @@ export const P43_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       type: "feynman",
       title: "Embedding là hướng, không phải độ dài",
       intro:
-        "Hình dung mỗi quán ăn là một mũi tên trên bản đồ khẩu vị: một trục là độ cay, một trục là độ ngọt, một trục là độ béo. Hai quán cùng kiểu món thì hai mũi tên chỉ cùng hướng, dù một quán lớn hơn nhiều.",
+        "Hình dung mỗi quán ăn là một mũi tên trên bản đồ khẩu vị: một trục là độ cay, một trục là độ ngọt, một trục là độ béo. Hai quán cùng kiểu món thì hai mũi tên chỉ cùng hướng, dù một quán nêm mọi vị đậm gấp đôi quán kia - mũi tên dài gấp đôi mà hướng không đổi.",
       columns: ["Khái niệm", "Ví dụ đời thường", "Trong embedding"],
       rows: [
         ["Vector", "Mũi tên gồm ba điểm số cay, ngọt, béo", "Mảng số thực vài trăm tới vài nghìn chiều cho một đoạn văn"],
-        ["Cosine", "Hai quán chỉ cùng hướng khẩu vị thì giống nhau, dù một quán đông gấp mười", "Tích vô hướng chia tích độ dài, đo hướng chứ không đo độ lớn"],
+        ["Cosine", "Hai quán cùng hướng khẩu vị thì giống nhau, dù một quán nêm đậm gấp đôi", "Tích vô hướng chia tích độ dài, đo hướng chứ không đo độ lớn"],
         ["Chuẩn hoá", "Quy mọi mũi tên về cùng độ dài để chỉ còn so hướng", "Chia vector cho độ dài; phải áp cho cả vector câu hỏi, không chỉ cho kho"],
       ],
       oneLiner: "Embedding so hướng của hai đoạn văn, nên một vector dài không vì thế mà giống câu hỏi hơn.",

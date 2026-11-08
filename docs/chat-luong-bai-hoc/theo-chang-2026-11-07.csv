@@ -1,0 +1,108 @@
+track,stage,name,n,med_prose,pct_le1_para,pct_code,pct_exercise,pct_mistake,pct_codeq,med_quiz_expl
+personal,Chặng 1,Máy tính đơn giản hơn bạn nghĩ: hệ điều hành và dòng lệnh,9,255.0,33,78,67,33,0,254.0
+personal,Chặng 2,Git đơn giản hơn bạn nghĩ: cuốn nhật ký của dự án,8,296.5,12,100,50,25,0,264.0
+personal,Chặng 3,Lập trình đơn giản hơn bạn nghĩ: tư duy và ngôn ngữ đầu tiên,21,290.0,0,86,86,19,14,257.0
+personal,Chặng 4,Trang web đầu tiên đơn giản hơn bạn nghĩ: HTML và CSS,20,273.0,0,40,40,10,0,252.5
+personal,Chặng 5,JavaScript đơn giản hơn bạn nghĩ: cho trang web biết phản ứng,20,270.5,5,100,100,30,5,238.5
+personal,Chặng 6,Cấu trúc dữ liệu đơn giản hơn bạn nghĩ: sắp xếp để tìm cho nhanh,22,280.0,9,100,100,9,0,225.5
+personal,Chặng 7,API đơn giản như gọi món: ghép dịch vụ ngoài,10,241.0,20,100,100,10,0,209.5
+personal,Chặng 8,Cơ sở dữ liệu đơn giản hơn bạn nghĩ: lưu và truy vấn,10,252.5,0,100,100,40,0,212.0
+personal,Chặng 9,"Đưa sản phẩm lên mạng đơn giản hơn bạn nghĩ: triển khai, tên miền, bảo mật",13,233.0,23,85,85,8,0,208.0
+personal,Chặng 10,"Code review, kiểm thử và tài liệu",7,254.0,14,43,43,0,0,193.0
+personal,Chặng 11,Nghề lập trình & đầu tư vào bản thân,10,184.0,90,40,40,10,0,208.0
+personal,Chặng 12,"Linux, mạng & giao thức",10,165.0,100,100,90,10,10,217.5
+personal,Chặng 13,Đám mây đơn giản hơn bạn nghĩ: thuê hạ tầng thay vì tự xây,8,230.5,0,62,62,12,0,194.0
+personal,Chặng 14,Thị trường IT Việt Nam trong thực tế,10,180.0,100,60,60,10,0,269.0
+personal,Chặng 15,Blockchain & ứng dụng phi tập trung,8,177.0,100,38,38,12,0,251.5
+personal,Chặng 16,An toàn thông tin & phòng tấn công,8,188.5,88,38,38,12,0,199.0
+personal,Chặng 17,Ứng dụng di động thực chiến,8,184.5,100,50,50,0,0,265.5
+personal,Chặng 18,Những dự án lớn trong nghề,7,173.0,100,43,43,0,0,235.0
+personal,Chặng 19,Sức khoẻ nghề nghiệp và rủi ro con người,5,180.0,20,40,40,20,0,200.0
+personal,Chặng 20,Nghề công nghệ theo giai đoạn sự nghiệp,4,163.0,100,0,0,0,0,263.0
+personal,Chặng 21,Công cụ và vận hành,4,199.5,100,25,25,0,0,195.5
+personal,Chặng 22,Marketing với AI đơn giản hơn bạn nghĩ,6,98.5,100,17,17,0,0,253.0
+personal,Chặng 23,AI Agent đơn giản hơn bạn nghĩ,4,107.5,100,75,75,0,0,245.5
+personal,Chặng 24,Công nghệ trong công việc đơn giản hơn bạn nghĩ,6,200.0,83,50,33,0,0,241.0
+personal,Chặng 25,Dùng AI mỗi ngày ở chỗ làm,10,182.0,40,50,10,40,0,234.5
+personal,Chặng 26,Phân tích dữ liệu với AI đơn giản hơn bạn nghĩ,10,165.0,70,60,40,30,10,263.5
+personal,Chặng 27,Tự động hoá công việc đơn giản hơn bạn nghĩ,10,183.0,60,60,50,40,0,272.0
+personal,Chặng 28,"AI theo phòng ban: bán hàng, chăm sóc khách hàng, vận hành",10,252.5,40,80,30,20,10,250.0
+personal,Chặng 29,Dùng AI an toàn ở nơi làm việc,10,135.0,80,30,20,20,0,247.0
+personal,Chặng 30,Nhân sự và tuyển dụng,20,149.0,85,0,0,5,5,231.0
+personal,Chặng 31,Giáo viên và người làm đào tạo,20,154.0,100,0,0,5,0,244.5
+personal,Chặng 32,Quản lý dự án và điều phối,20,150.5,75,0,0,5,5,241.0
+personal,Chặng 33,Quản lý nhóm và người dẫn dắt,20,138.0,100,0,0,0,0,242.0
+personal,Chặng 34,"Nhà hàng, quán cà phê và F&B",20,151.0,95,0,0,10,5,232.0
+personal,Chặng 35,"Du lịch, khách sạn và dịch vụ",20,139.0,100,0,0,5,0,226.0
+personal,Chặng 36,Bất động sản và môi giới,20,140.5,100,0,0,5,0,234.0
+personal,Chặng 37,"Logistics, kho vận và mua hàng",20,145.5,100,0,0,15,0,213.0
+personal,Chặng 38,Sản xuất và vận hành nhà máy,20,151.0,100,0,0,5,5,213.0
+personal,Chặng 39,Phòng khám và hành chính y tế,20,134.0,100,0,0,10,0,211.0
+personal,Chặng 40,"Viết, biên tập và truyền thông nội bộ",20,154.5,80,0,0,0,10,240.0
+personal,Chặng 41,"Freelancer, thiết kế và sáng tạo",20,136.0,65,0,0,5,0,219.5
+personal,Chặng 42,Chọn và so sánh công cụ AI,20,145.0,95,0,0,5,5,246.5
+personal,Chặng 43,"AI trong Word, Excel, PowerPoint và Google Workspace",20,138.0,100,0,0,10,5,219.5
+personal,Chặng 44,Trợ lý đọc tài liệu như NotebookLM,20,150.0,100,0,0,15,5,219.5
+personal,Chặng 45,AI tìm kiếm và nghiên cứu,20,132.0,100,0,0,15,5,213.5
+personal,Chặng 46,"AI cho hình ảnh, thiết kế và video",20,137.0,80,0,0,0,0,235.0
+personal,Chặng 47,"AI cho âm thanh, họp và giọng nói",20,137.5,100,0,0,5,10,221.0
+personal,Chặng 48,Trợ lý AI tuỳ chỉnh cho phòng bạn,20,135.0,100,0,0,10,5,240.0
+personal,Chặng 49,AI trên điện thoại và làm việc di động,20,136.0,100,0,0,5,10,212.0
+personal,Chặng 50,Theo kịp công cụ AI mới mà không mệt,20,145.5,100,0,0,5,0,231.5
+personal,Chặng 51,Tự động hoá không cần code: kích hoạt và hành động,20,127.5,90,25,25,0,10,225.0
+personal,Chặng 52,"Google Sheets, Apps Script và biểu mẫu",20,158.0,85,35,35,10,10,235.5
+personal,Chặng 53,Power Automate và tự động hoá Office,20,146.5,95,0,0,0,0,248.0
+personal,Chặng 54,"Tự động hoá email, lịch và tin nhắn",20,144.0,60,0,0,10,5,207.5
+personal,Chặng 55,Quy trình có AI và người duyệt,20,145.5,80,0,0,15,0,212.0
+personal,Chặng 56,Làm trang web đầu tiên cùng AI,20,128.0,75,25,25,0,0,199.5
+personal,Chặng 57,Làm công cụ nhỏ cho công việc,20,132.0,100,20,20,0,5,209.5
+personal,Chặng 58,Đọc và sửa lỗi cùng AI,20,127.0,95,45,45,10,0,222.5
+personal,Chặng 59,Đưa sản phẩm lên mạng an toàn,20,143.0,95,15,15,5,0,238.0
+personal,Chặng 60,Chatbot và bot hỏi-đáp cho doanh nghiệp nhỏ,20,153.5,70,0,0,5,0,230.0
+personal,Chặng 61,Bảng tính nâng cao với AI,20,149.0,90,0,0,20,10,236.5
+personal,Chặng 62,Biểu đồ và dashboard cho người không làm dữ liệu,20,151.0,100,0,0,0,0,229.0
+personal,Chặng 63,Đọc số liệu có kiểm chứng,20,135.5,65,0,0,5,5,215.5
+personal,Chặng 64,Dùng AI có trách nhiệm trong tổ chức,20,157.0,80,0,0,5,0,233.5
+personal,Chặng 65,Quyền riêng tư và dữ liệu cá nhân trong công việc,20,163.0,75,0,0,0,0,209.0
+personal,Chặng 66,Nền tảng công nghệ cho người đi làm,20,140.5,100,0,0,15,0,228.5
+personal,Chặng 67,Làm sản phẩm cùng AI mà vẫn kiểm soát được,10,141.0,100,100,100,0,10,251.0
+professional,Chặng 1,Nền tảng dữ liệu,22,147.0,91,73,73,27,5,185.5
+professional,Chặng 2,Mạng và giao tiếp giữa các hệ thống,24,148.5,100,54,54,0,0,177.5
+professional,Chặng 3,Từ mã nguồn tới người dùng,20,148.0,100,50,50,0,0,169.0
+professional,Chặng 4,Đo lường sản phẩm và chọn việc,21,150.0,100,52,52,0,0,161.0
+professional,Chặng 5,Quy mô và nhiều đội,28,152.5,82,61,61,14,0,163.5
+professional,Chặng 6,Bảo mật ứng dụng,21,143.0,100,62,62,5,0,164.0
+professional,Chặng 7,Hiệu năng: đo và tối ưu,20,193.0,30,60,60,10,0,179.0
+professional,Chặng 8,Độ tin cậy và quản trị sự cố,20,174.5,25,50,50,10,0,188.5
+professional,Chặng 9,"Hàng đợi, sự kiện và xử lý bất đồng bộ",20,181.0,20,55,55,5,0,197.0
+professional,Chặng 10,Nâng cao: Ứng dụng nghề Kỹ sư nền tảng & hệ thống lớn,12,185.5,33,50,50,0,0,185.5
+professional,Chặng 11,Vận hành sản phẩm công nghệ hiện đại,12,186.5,58,58,58,0,0,201.0
+professional,Chặng 12,Tâm lý người dùng và thiết kế hành vi nâng cao,6,184.5,50,50,50,0,0,248.5
+professional,Chặng 13,"AI trong sản phẩm: Dùng ChatGPT/Claude để đọc mã, rà lỗi và viết tài liệu",20,183.5,15,40,40,5,5,192.0
+professional,Chặng 14,"Xác thực, phân quyền và tuân thủ",11,124.0,82,36,36,9,0,202.0
+professional,Chặng 15,Tối ưu hiệu năng và quản trị rủi ro vận hành,7,181.0,14,86,86,0,0,185.0
+professional,Chặng 16,Nền tảng: quy trình nghiên cứu và thiết kế chuyên sâu,9,118.0,78,67,67,22,0,198.0
+professional,Chặng 17,Quản trị dữ liệu và sao lưu,8,179.5,75,62,62,0,0,205.5
+professional,Chặng 18,Phương pháp đo lường (Measurement & Benchmarking),7,183.0,86,86,86,29,0,248.0
+professional,Chặng 19,SQL và dữ liệu cho phân tích hệ thống,6,169.5,83,50,50,0,0,195.0
+professional,Chặng 21,Hệ sinh thái công nghệ Việt Nam,7,176.0,100,71,71,0,0,259.0
+professional,Chặng 22,Nội bộ runtime: cấu trúc và hiệu năng máy ảo,4,141.0,50,75,75,0,0,190.0
+professional,Chặng 23,Kỹ năng nghề kỹ sư phần mềm,4,112.5,75,25,25,0,0,208.5
+professional,Chặng 24,Công cụ phân tích dữ liệu,6,125.0,100,50,50,50,0,189.0
+professional,Chặng 25,Tư duy phân tích dữ liệu,6,120.0,100,50,50,0,0,169.0
+professional,Chặng 26,Lập kế hoạch dung lượng và vận hành,6,129.5,100,50,50,17,0,188.5
+professional,Chặng 27,Cơ chế phát hành và di trú hệ thống,8,174.0,50,62,62,12,0,194.5
+professional,Chặng 28,Kiểm thử: cách một bản phát hành được xác nhận,6,176.5,33,67,67,17,0,202.5
+professional,Chặng 29,Quan hệ nhà phát triển (DevRel),5,163.0,80,20,20,0,0,170.0
+professional,Chặng 30,Nhật ký hệ thống và sổ sự kiện,6,155.0,50,83,83,0,0,186.5
+professional,Chặng 31,Dự án hạ tầng và trung tâm dữ liệu,5,177.0,100,60,60,0,0,245.0
+professional,Chặng 32,Định mức tài nguyên và chi phí đám mây,5,175.0,80,60,60,0,0,242.0
+professional,Chặng 33,"Gọi LLM qua API: token, chi phí và độ tin cậy",6,155.0,83,100,83,0,0,284.5
+professional,Chặng 34,RAG: cho mô hình đọc tài liệu của bạn,6,135.5,83,100,100,0,0,276.5
+professional,Chặng 35,"Tool use, agent và MCP trong hệ thống thật",6,133.5,100,100,67,0,0,259.0
+professional,Chặng 36,Đánh giá hệ thống LLM (evals),6,139.0,100,100,67,0,0,283.5
+professional,Chặng 37,Bảo mật và quản trị hệ thống LLM,6,261.0,17,100,83,0,17,274.0
+professional,Chặng 38,Pipeline dữ liệu và vận hành LLM,6,88.5,100,100,100,17,0,275.5
+professional,Chặng 39,Docker và container,6,87.5,100,100,83,0,0,242.0
+professional,Chặng 40,CI/CD: kiểm tra và phát hành tự động,6,59.5,100,100,100,0,0,248.5
+professional,Chặng 41,Gỡ lỗi có phương pháp,6,44.0,100,100,100,0,33,252.0

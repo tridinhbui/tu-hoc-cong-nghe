@@ -2352,7 +2352,7 @@ const BASE_LESSONS: Lesson[] = [
     "id": 11,
     "slug": "ham-dong-goi-mot-viec",
     "title": "Bài 11: Hàm - đóng gói một việc",
-    "subtitle": "Cách duy nhất để một chương trình lớn lên mà không sụp dưới sức nặng của chính nó.",
+    "subtitle": "Cách đầu tiên để một chương trình lớn lên mà không sụp dưới sức nặng của chính nó.",
     "duration": "7 phút",
     "difficulty": "Trung bình",
     "emoji": "📦",
@@ -2364,10 +2364,10 @@ const BASE_LESSONS: Lesson[] = [
       "Đổi cách tính là phải sửa đủ bốn chỗ, và sót một chỗ thì không ai biết",
       "Bốn bản sao khiến tệp mã nguồn dài hơn nên trình dịch sẽ chạy chậm đi rõ rệt",
       "Bốn đoạn giống nhau chiếm gấp bốn lần bộ nhớ khi chương trình đang chạy",
-      "Trình soạn thảo sẽ báo lỗi trùng lặp và từ chối lưu tệp mã nguồn lại"
+      "Không sao cả, miễn là lúc này cả bốn đoạn vẫn cho cùng một kết quả"
     ],
     "correctOption": 0,
-    "explanation": "Chi phí thật của việc chép mã không nằm ở dung lượng - vài dòng thừa chẳng đáng gì. Nó nằm ở chỗ bốn bản sao phải được giữ đồng bộ bằng trí nhớ con người. Khi quy định thuế đổi, bạn sửa ba chỗ và quên chỗ thứ tư, rồi chương trình cho hai kết quả khác nhau tuỳ đường người dùng đi vào. Loại lỗi này rất khó tìm vì mã ở cả bốn chỗ đều trông đúng khi đọc riêng lẻ.",
+    "explanation": "Chi phí thật của việc chép mã không nằm ở dung lượng hay tốc độ - vài dòng thừa chẳng đáng gì với máy. Nó nằm ở tương lai: bốn bản đang khớp nhau hôm nay phải được giữ khớp bằng trí nhớ con người qua mọi lần sửa sau này, và chỉ cần một lần quên là chương trình bắt đầu cho hai đáp án. Trình soạn thảo hay Python đều không báo gì, vì mỗi bản đọc riêng vẫn đúng.",
     "diagram": [
       {
         "label": "Đặt tên cho một việc",
@@ -2394,23 +2394,23 @@ const BASE_LESSONS: Lesson[] = [
         "question": "Lợi ích lớn nhất của việc tách một đoạn mã thành hàm là gì?",
         "options": [
           "Cách tính chỉ tồn tại ở một chỗ, nên sửa một lần là mọi nơi gọi tới đều đúng",
-          "Chương trình chạy nhanh hơn vì trình dịch tối ưu tốt hơn cho mã nằm trong hàm",
-          "Bộ nhớ được giải phóng ngay sau khi hàm chạy xong nên máy đỡ tốn tài nguyên",
+          "Mã đặt trong hàm được nén lại khi lưu, nên tệp chương trình nhẹ đi rất đáng kể",
+          "Hàm tự kiểm tra kiểu của tham số, nên gọi sai kiểu dữ liệu là bị chặn ngay",
           "Mã trong hàm được kiểm tra cú pháp kỹ hơn so với mã viết thẳng ở ngoài"
         ],
         "correct": 0,
-        "explanation": "Đây gọi là một nguồn sự thật duy nhất. Chép mã thì bạn phải giữ các bản sao đồng bộ bằng trí nhớ, và trí nhớ luôn thua. Gọi hàm thực ra tốn thêm một chút chi phí chứ không nhanh hơn - nhưng khoản đó nhỏ tới mức không đáng bàn so với lợi ích về khả năng bảo trì."
+        "explanation": "Đây gọi là một nguồn sự thật duy nhất. Chép mã thì bạn phải giữ các bản sao đồng bộ bằng trí nhớ, và trí nhớ luôn thua. Python không nén mã trong hàm và cũng không tự kiểm kiểu tham số - gọi sai kiểu chỉ lộ ra khi dòng dùng nó chạy. Tốc độ cũng không phải lý do để tách hàm. Trong CPython, mã đặt trong hàm còn chạy nhanh hơn ở cấp mô-đun vì biến cục bộ được tra nhanh hơn biến toàn cục, nhưng đó là tác dụng phụ, không phải lý do thiết kế."
       },
       {
         "question": "Một hàm tốt nên làm bao nhiêu việc?",
         "options": [
           "Một việc, và tên hàm nói được đúng việc đó",
-          "Càng nhiều càng tốt, để giảm số lượng hàm phải nhớ trong dự án",
-          "Ba tới năm việc, đủ để hàm không quá ngắn mà cũng không quá dài",
-          "Tuỳ số dòng, miễn hàm không vượt quá một trăm dòng mã nguồn"
+          "Gói trọn một tính năng, như toàn bộ bước thanh toán",
+          "Ba tới năm việc, để hàm không quá ngắn cũng không quá dài",
+          "Tuỳ số dòng, miễn hàm không quá một trăm dòng"
         ],
         "correct": 0,
-        "explanation": "Phép thử đơn giản: nếu bạn phải dùng chữ và trong tên hàm thì nó đang làm hai việc. Một hàm một việc thì dễ đặt tên, dễ kiểm thử, và dễ dùng lại ở chỗ khác. Số dòng chỉ là hệ quả chứ không phải tiêu chí - có hàm ba dòng làm hai việc, và có hàm ba mươi dòng làm đúng một việc."
+        "explanation": "Phép thử đơn giản: nếu bạn phải dùng chữ và trong tên hàm thì nó đang làm hai việc. Một hàm một việc thì dễ đặt tên, dễ kiểm thử, và dễ dùng lại ở chỗ khác. Một tính năng như thanh toán gồm nhiều việc - tính tiền, ghi đơn, gửi thư - nên nó là vài hàm gọi nhau chứ không phải một hàm. Số dòng chỉ là hệ quả chứ không phải tiêu chí."
       },
       {
         "question": "Tác dụng phụ của một hàm nghĩa là gì?",
@@ -2435,15 +2435,15 @@ const BASE_LESSONS: Lesson[] = [
         "explanation": "Một hàm đọc biến toàn cục hay đọc thẳng từ cơ sở dữ liệu thì muốn kiểm thử phải dựng cả môi trường xung quanh trước. Hàm chỉ nhận tham số thì bạn gọi thẳng với vài bộ giá trị và so kết quả. Đây là lý do người ta cố đẩy phần đọc ghi ra rìa chương trình và giữ phần tính toán ở giữa cho thuần khiết."
       },
       {
-        "question": "Tên hàm nên đặt theo lối nào?",
+        "question": "Đoạn mã này in ra gì?\n```\ndef phi(kg):\n    if kg <= 2:\n        return 20\n    return 20 + (kg - 2) * 5\n\nprint(phi(1) + phi(5))\n```",
         "options": [
-          "Động từ nói việc nó làm, ví dụ tinhThueThuNhap thay vì thueThuNhap",
-          "Danh từ nói kết quả nó trả về, để người đọc biết nhận được cái gì",
-          "Viết tắt càng ngắn càng tốt để dòng gọi hàm không bị dài quá mức",
-          "Kèm theo cả kiểu dữ liệu của tham số để phân biệt các hàm cùng tên"
+          "55 (= 20 từ nhánh if của phi(1), cộng 35 của phi(5))",
+          "50 (= 15 + 35, tưởng return 20 chưa dừng hàm phi(1))",
+          "65 (= 20 + 45, quên trừ 2 kg đầu khi tính phi(5) = 20 + 5 × 5)",
+          "Không in gì, vì lệnh return đầu tiên kết thúc cả chương trình"
         ],
         "correct": 0,
-        "explanation": "Hàm là một hành động nên tên nó là một động từ, còn biến là một vật nên tên nó là danh từ. Quy ước đơn giản này khiến dòng gọi hàm đọc gần như một câu. Viết tắt thì tiết kiệm được vài ký tự lúc gõ và tốn thời gian của mọi người đọc về sau."
+        "explanation": "phi(1) vào nhánh if và return 20 kết thúc hàm ngay, nên dòng công thức không chạy; phi(5) bỏ qua nhánh if và trả 20 + 3 × 5 = 35. Tổng là 55. Nghĩ rằng return chưa dừng hàm sẽ cho phi(1) = 20 + (1 - 2) × 5 = 15 và tổng 50. Còn return chỉ kết thúc hàm đang chạy, không kết thúc chương trình: giá trị được giao về chỗ gọi, rồi phép cộng và print chạy tiếp như thường."
       }
     ],
     "keyTakeaways": [
@@ -2462,7 +2462,7 @@ const BASE_LESSONS: Lesson[] = [
         "Hàm sẽ không trả về được kết quả tính toán khi đã có thao tác ghi bên trong"
       ],
       "correct": 0,
-      "explanation": "Người đọc thấy tên hàm là tính tổng thì gọi nó thoải mái, kể cả trong một vòng lặp để thử vài phương án. Kết quả là vài chục đơn hàng rác được ghi xuống mà không ai định. Tách thành hai hàm rồi gọi lần lượt thì ý định hiện rõ ngay tại chỗ gọi."
+      "explanation": "Hàm vẫn ghi xong rồi return kết quả bình thường, và một lần ghi cũng không làm phép cộng chậm đi đáng kể - lỗi nằm ở lời hứa của cái tên. Người gọi dựa vào tên để quyết định gọi ở đâu và bao nhiêu lần. Tách thành tinhTongDonHang và luuDonHang rồi gọi lần lượt thì ý định hiện rõ ngay tại chỗ gọi."
     },
     "summary": {
       "keyIdea": "Hàm cho một việc một cái tên, nhờ đó bạn dùng lại nó mà không cần đọc bên trong.",
@@ -2478,7 +2478,7 @@ const BASE_LESSONS: Lesson[] = [
     "sections": [
       {
         "type": "lead",
-        "text": "Chương trình ở bài trước dài khoảng ba mươi dòng và bạn vẫn đọc hết trong một lần. Ở ba trăm dòng thì không, và ở ba nghìn dòng thì không ai đọc nổi. Hàm là công cụ đầu tiên giải quyết chuyện đó, và nó cũng là công cụ quan trọng nhất."
+        "text": "Chương trình ở bài trước dài khoảng ba mươi dòng và bạn vẫn đọc hết trong một lần. Ở ba trăm dòng thì không, và ở ba nghìn dòng thì không ai đọc nổi. Hàm là công cụ đầu tiên giải quyết chuyện đó: nó cho một đoạn mã một cái tên, để bạn dùng đoạn ấy mà không phải đọc lại nó."
       },
       {
         "type": "heading",
@@ -2504,8 +2504,8 @@ const BASE_LESSONS: Lesson[] = [
       {
         "type": "code",
         "language": "python",
-        "code": "def phi_giao_hang(can_nang_kg):\n    if can_nang_kg <= 1:\n        return 20\n    return 20 + (can_nang_kg - 1) * 5\n\nprint(phi_giao_hang(0.5))\nprint(phi_giao_hang(3))",
-        "caption": "Quy tắc tính phí nằm ở đúng một chỗ. Đổi giá hôm nay là sửa một dòng, không phải đi tìm mọi nơi đã chép công thức.",
+        "code": "def phi_giao_hang(can_nang_kg):\n    if can_nang_kg <= 1:\n        return 20          # return dừng hàm ngay tại đây\n    return 20 + (can_nang_kg - 1) * 5\n\nprint(phi_giao_hang(0.5))  # → 20\nprint(phi_giao_hang(3))    # → 30  (= 20 + 2 × 5)",
+        "caption": "Quy tắc tính phí nằm ở đúng một chỗ. Đổi giá hôm nay là sửa một dòng, không phải đi tìm mọi nơi đã chép công thức. Khi gọi phi_giao_hang(3), Python gán 3 vào tham số can_nang_kg, chạy thân hàm từ trên xuống, và lệnh return đầu tiên gặp được sẽ kết thúc hàm, giao giá trị 30 về đúng chỗ gọi - print nhận 30 như thể bạn đã viết print(30). Với 0.5 thì return 20 chạy trước, nên dòng công thức bên dưới không bao giờ được đụng tới.",
         "runnable": true
       },
       {
@@ -2558,26 +2558,27 @@ const BASE_LESSONS: Lesson[] = [
         "items": [
           "Tên hàm là động từ, tên biến là danh từ - dòng gọi hàm sẽ đọc như một câu.",
           "Đẩy phần đọc ghi ra rìa chương trình, giữ phần tính toán ở giữa cho thuần khiết.",
-          "Ít tham số thì dễ dùng; quá năm tham số là dấu hiệu nên gom chúng thành một cấu trúc."
+          "Đừng gộp hai đoạn chỉ tình cờ giống nhau: nếu chúng sẽ đổi theo hai hướng (phí nội thành, phí quốc tế), một hàm chung sẽ phải nhồi thêm if cho từng bên. Hỏi trước: đây có phải cùng một quy tắc không?"
         ]
       },
       {
         "type": "exercise",
         "language": "python",
         "title": "Gom mã chép thành một hàm",
-        "task": "Ba đoạn mã gần giống nhau, và một đoạn đã chép sai mà không ai để ý. Viết hàm chao(ten) trả về câu chào, rồi dùng nó cho cả ba tên.",
-        "starter": "ten = \"  an  \"\nprint(\"Xin chào, \" + ten.strip().title() + \"!\")\n\nten = \"BÌNH\"\nprint(\"Xin chào, \" + ten.strip().title() + \"!\")\n\nten = \" chi \"\nprint(\"Xin chao, \" + ten.strip().title() + \"!\")",
-        "solution": "def chao(ten):\n    return \"Xin chào, \" + ten.strip().title() + \"!\"\n\nprint(chao(\"  an  \"))\nprint(chao(\"BÌNH\"))\nprint(chao(\" chi \"))",
-        "expectedOutput": "Xin chào, An!\nXin chào, Bình!\nXin chào, Chi!",
+        "task": "Danh sách có năm khách. Ba khách đầu được chào bằng ba đoạn chép tay, mỗi bản chép sai một kiểu khác nhau, còn hai khách cuối chưa ai chào. Viết hàm chao(ten) trả về câu chào đúng - bỏ khoảng trắng thừa ở hai đầu, viết hoa chữ đầu mỗi từ - rồi gọi nó trong một vòng for qua cả danh sách.",
+        "starter": "khach = [\"  an  \", \"BÌNH\", \" chi \", \"lê văn nam\", \"ĐỨC  \"]\n\n# Ba đoạn chép tay cho ba khách đầu - mỗi bản sai một kiểu\nten = khach[0]\nprint(\"Xin chào, \" + ten.title() + \"!\")\n\nten = khach[1]\nprint(\"Xin chào, \" + ten.strip() + \"!\")\n\nten = khach[2]\nprint(\"Xin chao, \" + ten.strip().title() + \"!\")\n\n# Hai khách cuối chưa ai chào",
+        "solution": "def chao(ten):\n    return \"Xin chào, \" + ten.strip().title() + \"!\"\n\nkhach = [\"  an  \", \"BÌNH\", \" chi \", \"lê văn nam\", \"ĐỨC  \"]\nfor ten in khach:\n    print(chao(ten))",
+        "expectedOutput": "Xin chào, An!\nXin chào, Bình!\nXin chào, Chi!\nXin chào, Lê Văn Nam!\nXin chào, Đức!",
         "hints": [
-          "So kỹ dòng cuối với hai dòng trên - lỗi nằm ngay trong chữ.",
-          "def chao(ten): rồi return câu chào; mỗi lần in chỉ còn print(chao(...))."
-        ]
+          "Chạy thử trước: dòng một thừa khoảng trắng, dòng hai còn viết hoa toàn bộ, dòng ba sai chữ. Ba lỗi khác nhau ở ba bản sao của cùng một ý.",
+          "Bản chép thứ ba đã gần đúng: lấy biểu thức của nó, sửa chữ cho đủ dấu, đặt vào return của hàm chao. Rồi thay cả ba đoạn chép bằng một vòng for gọi hàm đó cho từng khách."
+        ],
+        "explanation": "Ba đoạn chép tay sai ba kiểu - bản một quên strip(), bản hai quên title(), bản ba gõ thiếu dấu - vì mỗi bản được sửa riêng và không bản nào biết bản kia đổi gì. Đó đúng là cái giá của việc chép mã mà bài này nói. Khi quy tắc chào chỉ nằm trong chao(ten), ba lỗi ấy không thể cùng tồn tại: sửa một dòng return là cả năm khách đều đúng, và thêm khách thứ sáu chỉ là thêm một phần tử vào danh sách, không phải chép thêm một đoạn."
       },
       {
         "type": "closing",
         "lines": [
-          "Hàm cho một việc một cái tên, và cái tên đó là thứ cho phép người khác dùng lại mà không cần đọc bên trong.",
+          "Lần tới khi sắp chép một đoạn mã, hỏi xem việc nó làm đã có tên chưa. Đặt được một tên động từ rõ ràng thì đó là một hàm đang chờ được viết.",
           "Bài sau đi sâu vào phần dễ nhầm nhất của hàm: tham số được truyền vào thế nào, và biến bên trong sống ở đâu."
         ]
       }
@@ -12565,8 +12566,8 @@ const BASE_LESSONS: Lesson[] = [
       }
     ],
     "realWorldExample": {
-      "company": "Bài kiểm thử đỏ vặt",
-      "description": "Một bài kiểm thử thỉnh thoảng đỏ rồi chạy lại thì xanh. Đội học cách chạy lại thay vì đọc. Vài tháng sau, một lỗi thật xuất hiện đúng ở bài đó và cũng bị chạy lại cho qua - phản xạ đã được huấn luyện từ trước."
+      "company": "Google, 2016",
+      "description": "Blog kiểm thử của Google báo rằng khoảng 1,5% số lần chạy kiểm thử của họ cho kết quả đỏ vặt, và gần 16% số bài kiểm thử có lúc đỏ vặt. Ở quy mô hàng triệu lần chạy, gần như mọi thay đổi lớn đều chạm ít nhất một bài như vậy - nên họ không để từng người tự bấm chạy lại, mà theo dõi độ đỏ vặt của từng bài và cách ly những bài vượt ngưỡng khỏi đường chặn gộp mã cho tới khi được sửa."
     },
     "keyTakeaways": [
       "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
@@ -12575,7 +12576,7 @@ const BASE_LESSONS: Lesson[] = [
       "Kiểm thử nên khẳng định hành vi quan sát được, không khẳng định cách cài đặt bên trong."
     ],
     "summary": {
-      "keyIdea": "Bộ kiểm thử chỉ có giá trị khi nó nhanh và đáng tin tới mức người ta thật sự chạy.",
+      "keyIdea": "Mỗi tầng bắt một loại lỗi riêng; tầng dưới đông nhất vì nó rẻ, nhanh và chỉ đúng chỗ hỏng.",
       "formula": "Nhiều bài nhanh ở dưới, ít bài chậm ở trên.",
       "commonMistake": "Kiểm thử bám vào cách cài đặt, nên mọi lần dọn mã đều làm đỏ hàng loạt bài."
     },
@@ -12592,41 +12593,41 @@ const BASE_LESSONS: Lesson[] = [
         "Ba mươi bài đó cần được gộp lại thành một bài duy nhất"
       ],
       "correct": 0,
-      "explanation": "Hành vi không đổi mà kiểm thử đỏ nghĩa là chúng bám vào chi tiết bên trong: gọi hàm nào, theo thứ tự nào. Loại kiểm thử ấy biến mọi lần dọn dẹp thành một khoản chi phí, nên dần dần không ai dám dọn nữa."
+      "explanation": "Hành vi không đổi mà kiểm thử đỏ nghĩa là chúng bám vào chi tiết bên trong: gọi hàm nào, theo thứ tự nào. Đó không phải dấu hiệu phủ kỹ - một bộ phủ kỹ hành vi thì dọn mã xong vẫn xanh - và gộp ba mươi bài thành một chỉ giấu vấn đề đi. Cách sửa là viết lại chúng để chỉ so đầu vào với kết quả."
     },
     "quiz": [
       {
-        "question": "Ưu điểm chính của bài kiểm thử đơn vị là gì?",
+        "question": "Ai đó sửa ngưỡng thành > thay cho >=. Chạy đoạn này thì chuyện gì xảy ra?\n```\ndef phi_van_chuyen(tong_tien, noi_thanh):\n    if tong_tien > 500_000:\n        return 0\n    return 20_000 if noi_thanh else 35_000\n\nassert phi_van_chuyen(499_999, True) == 20_000\nassert phi_van_chuyen(500_000, True) == 0\nprint(\"qua\")\n```",
         "options": [
-          "Chạy rất nhanh và chỉ thẳng vào chỗ hỏng khi đỏ",
-          "Phát hiện được nhiều loại lỗi hơn các tầng kiểm thử khác",
-          "Không cần bảo trì khi mã nguồn bên dưới thay đổi",
-          "Kiểm được cả phần giao diện mà người dùng nhìn thấy"
+          "Dừng ở assert thứ hai, vì phi_van_chuyen(500_000, True) trả 20_000",
+          "In qua, vì 500_000 vẫn lớn hơn 499_999 nên đơn ấy rơi vào nhánh miễn phí",
+          "Dừng ở assert thứ nhất, vì đơn 499_999 dưới ngưỡng nên hàm trả về 0",
+          "In qua, vì lỗi ngưỡng chỉ lộ ra ở tầng tích hợp khi chạy với dữ liệu thật"
         ],
         "correct": 0,
-        "explanation": "Tốc độ và độ chính xác của tín hiệu là hai thứ nó cho. Về phạm vi lỗi thì nó yếu hơn hẳn: những lỗi ở ranh giới giữa các phần chỉ lộ ra ở tầng tích hợp trở lên."
+        "explanation": "500_000 > 500_000 là sai, nên đơn đúng ngưỡng không vào nhánh miễn phí và hàm trả 20_000; assert thứ hai đỏ với AssertionError và print không bao giờ chạy. Assert thứ nhất vẫn qua vì 499_999 dưới ngưỡng thì > hay >= đều cho 20_000. Lỗi này nằm trọn trong một hàm, nên bài đơn vị bắt được nó trong vài mili giây - không cần chờ tới tầng tích hợp. Đó cũng là lý do bài kiểm thử tốt đặt đầu vào ngay sát và ngay tại ngưỡng."
       },
       {
         "question": "Vì sao bài kiểm thử đỏ vặt lại nguy hiểm?",
         "options": [
           "Vì nó dạy đội phản xạ chạy lại thay vì đọc kết quả",
-          "Vì nó làm bộ kiểm thử chạy lâu hơn mức cần thiết",
+          "Vì mỗi lần đỏ vặt là một lỗi thật đang chờ lộ ra",
           "Vì nó chiếm chỗ của những bài kiểm thử có ích hơn",
           "Vì nó chỉ đỏ trên máy chủ chứ không đỏ trên máy cá nhân"
         ],
         "correct": 0,
-        "explanation": "Cái hỏng không phải một bài kiểm thử mà là lòng tin vào cả bộ. Khi đỏ đã trở thành tiếng ồn thì lần đỏ thật cũng bị xử lý y như tiếng ồn."
+        "explanation": "Cái hỏng không phải một bài kiểm thử mà là lòng tin vào cả bộ. Khi đỏ đã trở thành tiếng ồn thì lần đỏ thật cũng bị xử lý y như tiếng ồn. Đỏ vặt thường không phải lỗi của sản phẩm mà của chính bài kiểm thử: chờ một khoảng cố định, phụ thuộc thứ tự chạy, dùng chung dữ liệu."
       },
       {
-        "question": "Bài kiểm thử nên khẳng định điều gì?",
+        "question": "Bản cũ của phi_van_chuyen gọi một hàm phụ tinh_nguong(). Bạn viết lại thân hàm bằng bảng tra, bỏ hàm phụ đi, kết quả trả về y nguyên. Bài nào đỏ?\n```\n# Bài A\nassert phi_van_chuyen(500_000, True) == 0\n\n# Bài B\nwith mock.patch(\"shop.tinh_nguong\") as m:\n    phi_van_chuyen(500_000, True)\n    m.assert_called_once()\n```",
         "options": [
-          "Hành vi quan sát được từ bên ngoài của đoạn mã",
-          "Thứ tự các hàm bên trong được gọi khi chạy",
-          "Cấu trúc dữ liệu mà đoạn mã dùng để lưu trạng thái",
-          "Số dòng mã mà đoạn xử lý đã thực thi khi chạy"
+          "Chỉ B, vì nó kiểm cách làm chứ không kiểm kết quả",
+          "Chỉ A, vì thân hàm đổi thì kết quả phải được kiểm lại",
+          "Cả hai, vì viết lại thân hàm là đã đổi hành vi của hàm",
+          "Không bài nào, vì kết quả trả về vẫn y nguyên"
         ],
         "correct": 0,
-        "explanation": "Khẳng định hành vi thì bạn dọn dẹp bên trong thoải mái mà kiểm thử vẫn xanh. Khẳng định cách cài đặt thì mọi lần cải thiện mã đều kéo theo một đợt sửa kiểm thử, và cái giá đó làm người ta ngừng cải thiện."
+        "explanation": "A chỉ so đầu vào với kết quả, nên xanh với mọi cách viết cho ra đúng phí. B khẳng định rằng tinh_nguong() được gọi đúng một lần - bỏ hàm phụ đi là B đỏ (hoặc mock.patch báo lỗi vì tên ấy không còn), dù phí vẫn đúng. Khẳng định hành vi thì bạn dọn dẹp bên trong thoải mái mà kiểm thử vẫn xanh; khẳng định cách cài đặt thì mọi lần cải thiện mã kéo theo một đợt sửa kiểm thử."
       },
       {
         "question": "Vì sao vẫn cần bài kiểm thử đầu cuối dù chúng chậm?",
@@ -12643,12 +12644,12 @@ const BASE_LESSONS: Lesson[] = [
         "question": "Bộ kiểm thử chạy quá lâu dẫn tới hậu quả gì?",
         "options": [
           "Người ta bỏ qua nó và chỉ chạy khi bị bắt buộc",
-          "Máy chủ kiểm thử tiêu tốn quá nhiều tài nguyên",
+          "Chỉ mất thời gian chờ, số lỗi bắt được vẫn vậy",
           "Kết quả kiểm thử trở nên kém chính xác theo thời gian",
           "Các bài kiểm thử mới không thêm được vào bộ nữa"
         ],
         "correct": 0,
-        "explanation": "Vòng phản hồi dài thì người ta ngừng dùng nó như một công cụ trong lúc viết mã. Chi phí máy chủ có thật nhưng rẻ hơn nhiều so với việc mất thói quen chạy kiểm thử."
+        "explanation": "Vòng phản hồi dài thì người ta ngừng dùng nó như một công cụ trong lúc viết mã. Cái mất không chỉ là thời gian chờ: bài không được chạy thì không bắt được gì, nên lỗi đi tới bước gộp mã hoặc tới người dùng rồi mới lộ."
       }
     ],
     "sections": [
@@ -12658,7 +12659,7 @@ const BASE_LESSONS: Lesson[] = [
       },
       {
         "type": "heading",
-        "text": "Ba tầng, ba mục đích"
+        "text": "Mỗi tầng bắt một loại lỗi mà tầng dưới không thấy"
       },
       {
         "type": "conceptTable",
@@ -12667,46 +12668,45 @@ const BASE_LESSONS: Lesson[] = [
         "concepts": [
           {
             "vi": "Kiểm thử đơn vị",
-            "en": "unit",
-            "def": "Một hàm hoặc một lớp có làm đúng việc của nó không. Mili giây, và khi đỏ thì chỉ thẳng chỗ hỏng."
+            "en": "unit test",
+            "def": "Một hàm hoặc một lớp có làm đúng việc của nó không. Mili giây, và khi đỏ thì chỉ thẳng chỗ hỏng. Không thấy lỗi ở chỗ nối, như sai tên cột hay sai định dạng gửi giữa hai dịch vụ."
           },
           {
             "vi": "Kiểm thử tích hợp",
-            "en": "integration",
-            "def": "Hai phần có nói chuyện đúng với nhau không. Chậm hơn, thường cần cơ sở dữ liệu thật."
+            "en": "integration test",
+            "def": "Hai phần có nói chuyện đúng với nhau không: mã với cơ sở dữ liệu thật, hai dịch vụ qua API. Chậm hơn vì phải dựng hạ tầng; vẫn không thấy lỗi giao diện."
           },
           {
             "vi": "Kiểm thử đầu cuối",
-            "en": "end-to-end",
-            "def": "Người dùng làm được việc của họ không. Chậm nhất, mong manh nhất, nhưng gần thực tế nhất."
+            "en": "end-to-end (E2E) test",
+            "def": "Người dùng làm được việc của họ không, đi qua trình duyệt, máy chủ và cơ sở dữ liệu như người thật. Chậm nhất, mong manh nhất, nhưng gần thực tế nhất; khi đỏ thì khó chỉ ra chỗ hỏng."
           }
         ]
       },
       {
         "type": "heading",
-        "text": "Kiểm thử bám vào hành vi, không bám vào cách làm"
+        "text": "Tầng dưới đông vì rẻ, nhanh và chỉ đúng chỗ hỏng"
       },
       {
         "type": "paragraph",
-        "text": "Một bài kiểm thử tốt vẫn xanh sau khi bạn viết lại toàn bộ phần bên trong, miễn là kết quả không đổi. Một bài kiểm thử bám vào cách cài đặt thì đỏ ngay khi bạn đổi tên một hàm nội bộ. Bộ kiểm thử loại hai biến mọi lần dọn dẹp thành một khoản chi phí, và kết quả là không ai dọn nữa."
+        "text": "Hình kim tự tháp kiểm thử (test pyramid) không phải quy ước thẩm mỹ. Nó đi ra từ ba chi phí cùng tăng khi lên tầng trên.\n**Tốc độ.** Bài đơn vị gọi một hàm ngay trong tiến trình đang chạy - vài mili giây. Bài đầu cuối khởi động trình duyệt, đi qua mạng, chờ máy chủ và cơ sở dữ liệu thật - vài giây tới vài chục giây mỗi bài, chậm hơn hàng nghìn lần.\n**Độ mong manh.** Mỗi ranh giới giữa hai tiến trình là một chỗ có thể chậm bất thường: mạng nghẽn, trang chưa tải xong, dữ liệu bài trước để lại. Bài càng đi qua nhiều ranh giới thì càng hay đỏ trong khi mã không sai.\n**Độ rõ của tín hiệu.** Bài đơn vị đỏ thì chỉ vào một hàm; bài đầu cuối đỏ chỉ nói được là hỏng ở đâu đó trong cả chuỗi.\nĐổi lại, mỗi tầng bắt được thứ tầng dưới không thấy: bài đơn vị không biết tên cột trong cơ sở dữ liệu vừa bị đổi, và nút Thanh toán bị che mất thường chỉ lộ ra ở tầng trên cùng - bài đầu cuối, hoặc bài so ảnh chụp giao diện (visual regression test). Nên hình dạng hợp lý là nhiều bài nhanh ở dưới, ít bài chậm ở trên, và vài bài đầu cuối chỉ cho những đường đi quan trọng nhất - không bỏ tầng nào.\n**Giới hạn của hình kim tự tháp.** Hình ngược lại - rất nhiều bài đầu cuối, rất ít bài đơn vị - có tên là cây kem ốc quế (ice-cream cone), và đó là cách một bộ kiểm thử trở thành 25 phút. Nhưng kim tự tháp cũng không phải luật cho mọi dự án: với ứng dụng nặng giao diện, nơi phần lớn lỗi nằm ở chỗ các thành phần ghép với nhau, nhiều đội chọn hình chiếc cúp (testing trophy, do Kent C. Dodds đề xuất), dồn phần lớn công sức vào bài tích hợp. Câu hỏi đúng không phải hình nào đẹp hơn, mà là lỗi của dự án mình hay nằm ở đâu, và tầng rẻ nhất bắt được chúng là tầng nào. Đoạn mã cuối phần này là một bài đơn vị như vậy - và để ý rằng nó khẳng định hành vi, không khẳng định cách làm."
       },
       {
         "type": "callout",
         "label": "Đỏ vặt là nợ phải trả ngay",
-        "text": "Một bài thỉnh thoảng đỏ rồi chạy lại thì xanh sẽ huấn luyện cả đội một phản xạ: thấy đỏ thì chạy lại. Phản xạ ấy không phân biệt được lỗi thật với tiếng ồn, nên hãy sửa hoặc xoá bài đó chứ đừng sống chung."
+        "text": "Một bài thỉnh thoảng đỏ rồi chạy lại thì xanh - thường vì chờ một khoảng cố định thay vì chờ điều kiện, vì phụ thuộc thứ tự chạy, hay vì dùng chung dữ liệu với bài khác - sẽ huấn luyện cả đội một phản xạ: thấy đỏ thì chạy lại. Phản xạ ấy không phân biệt được lỗi thật với tiếng ồn, nên hãy sửa hoặc xoá bài đó chứ đừng sống chung."
       },
       {
-        "type": "list",
-        "items": [
-          "Đo thời gian chạy và coi nó như một chỉ số sản phẩm, không phải chuyện vặt.",
-          "Với mỗi bài kiểm thử mới, hỏi xem nó sẽ đỏ khi hành vi sai hay khi cách làm đổi.",
-          "Vài bài đầu cuối cho những đường đi quan trọng nhất là đủ - đừng phủ mọi thứ ở tầng ấy."
-        ]
+        "type": "code",
+        "language": "python",
+        "runnable": true,
+        "code": "def phi_van_chuyen(tong_tien, noi_thanh):\n    # Đơn từ 500.000đ được miễn phí; dưới đó nội thành 20.000đ, ngoại thành 35.000đ\n    if tong_tien >= 500_000:\n        return 0\n    return 20_000 if noi_thanh else 35_000\n\n# Kiểm thử đơn vị: gọi hàm, so kết quả. Không mạng, không cơ sở dữ liệu.\ndef test_phi_van_chuyen():\n    assert phi_van_chuyen(499_999, True) == 20_000   # sát dưới ngưỡng\n    assert phi_van_chuyen(500_000, True) == 0        # đúng ngưỡng\n    assert phi_van_chuyen(100_000, False) == 35_000  # ngoại thành\n    print(\"test_phi_van_chuyen: qua\")\n\ntest_phi_van_chuyen()  # → test_phi_van_chuyen: qua\n\n# Cùng tính năng ở hai tầng trên (không chạy ở đây):\n# - Tích hợp: lưu một đơn vào cơ sở dữ liệu thật rồi đọc lại, kiểm cột phi_van_chuyen\n#   được ghi đúng. Bắt được sai tên cột, sai kiểu số; cần dựng cơ sở dữ liệu.\n# - Đầu cuối: mở trình duyệt, thêm hàng vào giỏ, bấm Thanh toán, kiểm dòng\n#   \"Phí vận chuyển: 0đ\" hiện ra. Bắt được lỗi giao diện và cấu hình; mất vài giây mỗi lần.\n\n# Phản ví dụ - bài bám vào cách làm (đừng viết thế này), giả sử hàm từng gọi tinh_nguong():\n#   with mock.patch(\"shop.tinh_nguong\") as m:\n#       phi_van_chuyen(500_000, True)\n#       m.assert_called_once()   # đỏ ngay khi bỏ hàm phụ, dù phí vẫn đúng",
+        "caption": "Bài kiểm thử này chỉ hỏi một điều: với đầu vào này, hàm trả về gì? Viết lại thân hàm bằng bảng tra hay tách thêm hàm phụ, nó vẫn xanh - đó là kiểm thử bám vào hành vi. Phản ví dụ ở cuối đoạn mã kiểm rằng hàm đã gọi hàm phụ tinh_nguong() đúng một lần, nên nó đỏ ngay khi bạn đổi cách viết dù kết quả y nguyên; loại bài ấy biến mọi lần dọn mã thành một khoản chi phí, và dần dần không ai dọn nữa. Phép thử cho mỗi bài mới: nó sẽ đỏ khi hành vi sai, hay khi cách làm đổi? Còn 499_999 và 500_000 đứng sát nhau vì lỗi viết > thay cho >= sống đúng ở ngưỡng."
       },
       {
         "type": "closing",
         "lines": [
-          "Bộ kiểm thử tốt là bộ được chạy. Mọi tính chất khác đều phụ thuộc vào tính chất đó.",
+          "Một phép thử cho cả bộ: nếu đội bạn chạy nó trước mỗi lần đẩy mã mà không ai than chờ, và không ai bấm chạy lại cho qua, hình dạng của nó đang đúng.",
           "Bài sau nói về chỗ bộ kiểm thử ấy thật sự phát huy tác dụng: chạy tự động ở mỗi thay đổi."
         ]
       }
@@ -30611,75 +30611,75 @@ const BASE_LESSONS: Lesson[] = [
       "Ngược lại - phát hành thường xuyên thường đi cùng tỷ lệ hỏng thấp hơn",
       "Có, vì càng nhiều lần phát hành thì càng nhiều cơ hội đưa lỗi ra môi trường thật",
       "Không khác biệt, vì tổng lượng thay đổi trong một quý là như nhau ở cả hai cách",
-      "Tuỳ vào quy mô hệ thống, vì hệ thống càng phức tạp thì rủi ro mỗi lần càng cao"
+      "Tuỳ quy mô, vì hệ thống càng phức tạp thì mỗi lần càng rủi ro"
     ],
     "correctOption": 0,
-    "explanation": "Đây là kết quả ngược trực giác nhất và nó lặp lại điều bài về phát hành ở chặng triển khai đã nói: rủi ro nằm ở kích thước thay đổi, không ở tần suất. Phát hành nhiều lần nghĩa là mỗi lần nhỏ, nên khi hỏng thì tìm nguyên nhân nhanh và quay lại rẻ - và chính điều đó làm tỷ lệ hỏng thấp hơn.",
+    "explanation": "Đây là kết quả ngược trực giác nhất và nó lặp lại điều bài về phát hành ở chặng triển khai đã nói: rủi ro nằm ở kích thước thay đổi, không ở tần suất. Phát hành nhiều lần nghĩa là mỗi lần nhỏ, và một thay đổi ít dòng thì ít chỗ để sai - đó là lý do tỷ lệ thay đổi gây hỏng (change failure rate) thấp hơn. Tìm nguyên nhân nhanh và quay lại rẻ là một lợi ích khác: nó rút ngắn thời gian khôi phục (time to restore service), chứ không làm số lần hỏng ít đi, vì một lần triển khai phải quay lại vẫn được tính là một lần hỏng.",
     "diagram": [
       {
-        "label": "Tốc độ: tần suất phát hành, thời gian từ mã tới sản phẩm",
+        "label": "Cắt mỗi thay đổi nhỏ hơn",
         "arrow": true
       },
       {
-        "label": "Ổn định: tỷ lệ thay đổi gây hỏng, thời gian khôi phục",
+        "label": "Phát hành thường xuyên hơn, thời gian từ mã tới sản phẩm ngắn lại",
         "arrow": true
       },
       {
-        "label": "Hai nhóm KHÔNG đánh đổi nhau",
+        "label": "Ít chỗ để sai: tỷ lệ thay đổi gây hỏng giảm",
         "arrow": true
       },
       {
-        "label": "Đo cả bốn, vì đo một nhóm sẽ đẩy nhóm kia xuống"
+        "label": "Khi hỏng chỉ có một nghi phạm: thời gian khôi phục ngắn lại"
       }
     ],
     "realWorldExample": {
-      "company": "Đo một nhóm thì nhóm kia tụt",
-      "description": "Đội chỉ đo tần suất phát hành sẽ đẩy mọi thứ ra nhanh và tỷ lệ hỏng tăng. Đội chỉ đo tỷ lệ hỏng sẽ gom thay đổi lại cho chắc và tần suất tụt. Bốn con số phải đi cùng nhau vì mỗi cặp là đối trọng của cặp kia."
+      "company": "Báo cáo Accelerate State of DevOps 2019",
+      "description": "So nhóm đội làm tốt nhất (elite) với nhóm kém nhất (low), báo cáo năm 2019 của DORA đo được: triển khai thường xuyên hơn 208 lần, thời gian từ commit tới chạy thật nhanh hơn 106 lần, khôi phục sau sự cố nhanh hơn 2.604 lần, và tỷ lệ thay đổi gây hỏng thấp hơn 7 lần. Nhóm nhanh nhất cũng là nhóm ổn định nhất - đó là dữ liệu đứng sau câu \"không đánh đổi\". Nó là tương quan trên hàng nghìn đội, không phải lời hứa cho riêng đội bạn."
     },
     "quiz": [
       {
         "question": "Vì sao phát hành thường xuyên đi cùng tỷ lệ hỏng thấp hơn?",
         "options": [
-          "Vì mỗi lần phát hành nhỏ hơn nên tìm nguyên nhân nhanh và quay lại rẻ",
-          "Vì đội phát hành thường xuyên có quy trình kiểm thử tự động hoàn thiện hơn",
-          "Vì việc lặp lại nhiều lần giúp đội thành thạo quy trình phát hành hơn",
-          "Vì các thay đổi nhỏ ít khả năng chứa lỗi hơn so với thay đổi lớn"
+          "Vì mỗi thay đổi nhỏ hơn nên ít chỗ để sai, ít lần triển khai gây sự cố",
+          "Vì đội phát hành nhiều không đếm các lần vá nóng là hỏng, nên tỷ lệ trông thấp",
+          "Vì phát hành thường xuyên buộc đội giao ít tính năng hơn, nên ít mã mới để hỏng",
+          "Vì mỗi lần nhỏ nên quay lại rẻ, và lần nào đã quay lại thì không tính là hỏng"
         ],
         "correct": 0,
-        "explanation": "Đây là cùng lập luận với chặng triển khai. Lựa chọn “Vì đội phát hành…” cũng đúng về mặt tương quan nhưng nó đảo nhân quả: quy trình tự động tốt là điều kiện để phát hành thường xuyên, không phải hệ quả của nó."
+        "explanation": "Đây là cùng lập luận với chặng triển khai: rủi ro nằm ở kích thước thay đổi. Phương án “quay lại rẻ” trộn hai chỉ số DORA làm một - quay lại nhanh rút ngắn thời gian khôi phục (time to restore service), còn tỷ lệ thay đổi gây hỏng (change failure rate) vẫn đếm lần triển khai đã phải quay lại là một lần hỏng. Vá nóng (hotfix) được đếm là hỏng ngay trong định nghĩa change failure rate, nên tỷ lệ thấp không đến từ việc bỏ sót. Và đội phát hành thường xuyên không giao ít tính năng hơn: tổng thay đổi trong quý vẫn vậy, chỉ được cắt thành nhiều lần nhỏ."
       },
       {
         "question": "Vì sao phải đo cả bốn con số thay vì chọn ra vài cái?",
         "options": [
           "Vì mỗi cặp là đối trọng của cặp kia, nên đo một nhóm sẽ đẩy nhóm kia xuống",
-          "Vì bốn con số này được thiết kế để dùng cùng nhau trong một khung đánh giá",
-          "Vì mỗi con số phản ánh một khía cạnh khác nhau nên bỏ cái nào cũng thiếu",
+          "Vì bốn con số cộng lại thành một điểm tổng, thiếu một cái thì cả điểm bị sai lệch",
+          "Vì tốc độ và ổn định đánh đổi nhau, nên phải đo cả hai để chọn điểm cân bằng",
           "Vì so sánh với các đội khác đòi hỏi phải có đủ cả bốn con số để đối chiếu"
         ],
         "correct": 0,
-        "explanation": "Đội chỉ đo tần suất sẽ đẩy mọi thứ ra nhanh và tỷ lệ hỏng tăng; đội chỉ đo tỷ lệ hỏng sẽ gom thay đổi lại và tần suất tụt. Đây là ví dụ rất rõ cho việc một chỉ số thành mục tiêu thì nó bị tối ưu."
+        "explanation": "Con số nào bị ép riêng thì con số đối trọng của nó trả giá - đó là định luật Goodhart: một chỉ số thành mục tiêu thì nó bị tối ưu. Lý do không phải hai nhóm đánh đổi nhau - cải tiến thật đẩy cả bốn cùng lên - và cũng không có điểm tổng nào cộng bốn con số lại; mỗi con số được đọc riêng, nhưng đọc cạnh đối trọng của nó."
       },
       {
-        "question": "Thời gian từ mã tới sản phẩm đo cái gì?",
+        "question": "Thời gian từ mã tới sản phẩm (lead time for changes) đo cái gì?",
         "options": [
-          "Từ lúc mã được gộp vào nhánh chính tới lúc nó chạy trên môi trường thật",
+          "Từ lúc thay đổi được commit tới lúc nó chạy thành công trên môi trường thật",
           "Từ lúc yêu cầu được đưa ra tới lúc tính năng đến tay người dùng cuối",
           "Từ lúc lập trình viên bắt đầu viết mã tới lúc gửi bản thay đổi đi rà soát",
           "Tổng thời gian của tất cả các bước trong quy trình phát triển một tính năng"
         ],
         "correct": 0,
-        "explanation": "Nó đo phần quy trình kỹ thuật, không đo phần lập kế hoạch sản phẩm. Lựa chọn “Từ lúc yêu cầu…” là một con số khác cũng đáng đo nhưng nó trộn lẫn hai thứ mà đội có mức kiểm soát rất khác nhau."
+        "explanation": "Nó đo phần quy trình kỹ thuật, không đo phần lập kế hoạch sản phẩm. Lựa chọn “Từ lúc yêu cầu…” là một con số khác cũng đáng đo nhưng nó trộn lẫn hai thứ mà đội có mức kiểm soát rất khác nhau. Nhiều đội đo từ lúc gộp vào nhánh chính thay vì từ commit - chấp nhận được, miễn định nghĩa giữ nguyên qua các quý để xu hướng còn so được."
       },
       {
         "question": "Vì sao không nên dùng bốn con số này để so sánh giữa các đội?",
         "options": [
           "Vì bối cảnh khác nhau, và so sánh biến chúng thành mục tiêu bị tối ưu riêng",
-          "Vì mỗi đội định nghĩa các mốc thời gian theo cách khác nhau nên số không đồng nhất",
-          "Vì các đội làm việc trên hệ thống có độ phức tạp khác nhau nên không công bằng",
-          "Vì việc so sánh tạo ra cạnh tranh nội bộ làm giảm sự hợp tác giữa các đội"
+          "Vì đội nhỏ luôn phát hành nhiều hơn đội lớn, nên số chỉ phản ánh quy mô",
+          "Vì tốc độ và ổn định đánh đổi nhau, nên đội nào cũng chỉ mạnh được ở một nhóm",
+          "Vì bốn con số chỉ đúng khi đo đủ một năm, nên đội nào cũng chưa đủ dữ liệu để so"
         ],
         "correct": 0,
-        "explanation": "Ba lý do kia đều thật nhưng chúng có thể giảm bớt bằng cách chuẩn hoá định nghĩa. Vấn đề biến chúng thành mục tiêu thì không - và bốn con số bị tối ưu riêng lẻ sẽ mất hết giá trị chẩn đoán."
+        "explanation": "Hai đội khác nhau về hệ thống, về rủi ro của mỗi lần hỏng và về cách đếm, nên cùng một con số mang nghĩa khác nhau; và khi con số dùng để xếp hạng, đội sẽ tối ưu con số thay vì cách làm. Quy mô đội không quyết định tần suất - kích thước mỗi thay đổi và pipeline mới quyết định. Tốc độ và ổn định không đánh đổi nhau, đó là kết luận chính của bài. Còn một tháng dữ liệu đã đủ để tính, như phép tính thử trong bài - cái khó không nằm ở lượng dữ liệu."
       },
       {
         "question": "Cách dùng bốn con số này đúng đắn nhất là gì?",
@@ -30696,79 +30696,79 @@ const BASE_LESSONS: Lesson[] = [
     "keyTakeaways": [
       "Hai nhóm - tốc độ và ổn định - KHÔNG đánh đổi nhau như trực giác nói.",
       "Phát hành thường xuyên đi cùng tỷ lệ hỏng thấp vì mỗi lần nhỏ hơn.",
-      "Đo cả bốn: mỗi cặp là đối trọng của cặp kia, đo một nhóm thì nhóm kia tụt.",
+      "Ép một con số mà không đổi cách làm thì con số đối trọng của nó trượt - nên đo cả bốn.",
       "Thời gian từ mã tới sản phẩm đo phần kỹ thuật, không đo phần lập kế hoạch.",
-      "Dùng để theo dõi xu hướng của chính đội mình, không dùng để so giữa các đội."
+      "Theo dõi xu hướng của chính đội mình; giữa các đội bối cảnh khác nhau, và xếp hạng biến con số thành mục tiêu."
     ],
     "practicePrompt": {
       "question": "Cấp trên muốn đặt mục tiêu tăng tần suất phát hành lên gấp đôi. Nên góp ý gì?",
       "options": [
         "Đề nghị theo dõi cả bốn con số, để thấy tỷ lệ hỏng có tăng theo không",
         "Đồng ý vì phát hành thường xuyên đã được chứng minh là đi cùng chất lượng cao hơn",
-        "Phản đối vì đặt mục tiêu cho một chỉ số sẽ dẫn tới việc tối ưu riêng chỉ số đó",
+        "Phản đối, và đề nghị chỉ theo dõi tỷ lệ hỏng vì ổn định quan trọng hơn tốc độ",
         "Đề nghị đặt mục tiêu cho cả bốn con số cùng lúc để tránh mất cân bằng"
       ],
       "correct": 0,
-      "explanation": "Phản đối thẳng thì bỏ mất một mục tiêu hợp lý; đặt mục tiêu cho cả bốn thì vẫn là biến chẩn đoán thành mục tiêu, chỉ là bốn lần thay vì một. Theo dõi cả bốn giữ được ý định ban đầu mà vẫn thấy được cái giá."
+      "explanation": "Chỉ theo dõi tỷ lệ hỏng là lỗi theo chiều ngược lại: đội sẽ gom thay đổi cho chắc và tần suất tụt. Đồng ý ngay là đọc một tương quan như thể nó là công tắc - đẩy số lần lên mà không cắt nhỏ thay đổi thì tỷ lệ hỏng tăng. Đặt mục tiêu cho cả bốn thì vẫn là biến chẩn đoán thành mục tiêu, chỉ là bốn lần thay vì một. Theo dõi cả bốn giữ được ý định hợp lý phía sau đề xuất (muốn giao nhanh hơn) mà vẫn thấy được cái giá."
     },
     "summary": {
-      "keyIdea": "Đi nhanh hay đi chắc là câu hỏi sai - đội tốt đạt cao ở cả hai nhóm.",
+      "keyIdea": "Thay đổi nhỏ làm tốc độ và ổn định cùng tốt lên; chỉ ép một con số mới làm con kia trượt.",
       "formula": "Hai con số tốc độ + hai con số ổn định, luôn nhìn cùng nhau.",
       "commonMistake": "Đặt mục tiêu cho một con số, và nhận lại chính con số đó bị tối ưu.",
       "action": "Đo bốn con số này cho đội mình trong quý vừa rồi."
     },
     "application": {
       "title": "Làm ngay hôm nay",
-      "message": "Đo bốn con số cho đội bạn trong quý vừa rồi: tần suất phát hành, thời gian từ mã tới sản phẩm, tỷ lệ thay đổi gây hỏng, thời gian khôi phục.",
+      "message": "Đo bốn con số cho đội bạn trong quý vừa rồi: tần suất phát hành (deployment frequency), thời gian từ mã tới sản phẩm (lead time for changes), tỷ lệ thay đổi gây hỏng (change failure rate), thời gian khôi phục (time to restore service).",
       "secondary": "Rồi nhìn chúng cùng nhau. Nếu một con số rất tốt trong khi cái đối trọng của nó rất tệ, đó là dấu hiệu đội đang tối ưu sai chỗ mà không ai chủ ý làm vậy."
     },
     "sections": [
       {
         "type": "lead",
-        "text": "Cuộc tranh luận đi nhanh hay đi chắc kéo dài trong mọi đội. Bốn con số trong bài này cho thấy nó là một câu hỏi sai - và đó là điều đáng ngạc nhiên nhất về chúng."
+        "text": "Muốn biết một đội phần mềm làm việc tốt tới đâu mà không đếm dòng mã hay giờ làm, cách phổ biến nhất là bốn con số: hai đo tốc độ, hai đo độ ổn định.\nChúng đến từ nghiên cứu DORA (DevOps Research and Assessment): nhiều năm khảo sát hàng chục nghìn người làm phần mềm, tổng kết trong cuốn Accelerate và các báo cáo State of DevOps hằng năm. Vì vậy người trong nghề gọi chúng là bốn chỉ số DORA, và đó cũng là từ khoá để bạn tìm đọc thêm. Các báo cáo về sau còn thêm độ tin cậy vận hành (reliability, 2021) và tỷ lệ lần triển khai ngoài kế hoạch để sửa lỗi (rework rate, 2024); bài này dùng bốn con số gốc vì đội nào cũng tự đo được chúng."
       },
       {
         "type": "heading",
-        "text": "Hai nhóm"
+        "text": "Hai con số đo tốc độ, hai con số đo độ ổn định"
       },
       {
         "type": "conceptTable",
-        "title": "Bốn con số",
+        "title": "Bốn chỉ số DORA",
         "concepts": [
           {
             "vi": "Tần suất phát hành",
-            "en": "velocity",
-            "def": "Bao lâu một lần mã mới ra tới người dùng."
+            "en": "Deployment frequency",
+            "def": "Bao lâu một lần mã mới được triển khai ra môi trường thật - đếm số lần triển khai mỗi ngày hay mỗi tuần. Nhóm tốc độ (throughput)."
           },
           {
             "vi": "Thời gian từ mã tới sản phẩm",
-            "en": "velocity",
-            "def": "Từ lúc mã được gộp vào nhánh chính tới lúc nó chạy thật. Đo phần kỹ thuật, không đo phần lập kế hoạch."
+            "en": "Lead time for changes",
+            "def": "Từ lúc một thay đổi được commit tới lúc nó chạy thành công trên môi trường thật, thường lấy trung vị. Đo phần kỹ thuật, không đo phần lập kế hoạch. Nhóm tốc độ."
           },
           {
             "vi": "Tỷ lệ thay đổi gây hỏng",
-            "en": "stability",
-            "def": "Bao nhiêu phần trăm lần phát hành dẫn tới sự cố."
+            "en": "Change failure rate",
+            "def": "Phần trăm lần triển khai gây sự cố phải xử lý: quay lại (rollback), vá nóng (hotfix) hay tắt tính năng. Lần đã quay lại vẫn tính là hỏng. Nhóm ổn định (stability)."
           },
           {
             "vi": "Thời gian khôi phục",
-            "en": "stability",
-            "def": "Bao lâu để đưa mọi thứ về bình thường sau một lần hỏng."
+            "en": "Time to restore service",
+            "def": "Từ lúc sự cố bắt đầu ảnh hưởng người dùng tới lúc dịch vụ trở lại bình thường. Các báo cáo DORA gần đây gọi là failed deployment recovery time. Nhóm ổn định."
           }
         ]
       },
       {
         "type": "heading",
-        "text": "Điều ngược trực giác"
+        "text": "Đi nhanh không làm hỏng nhiều hơn"
       },
       {
         "type": "callout",
         "label": "Hai nhóm không đánh đổi nhau",
-        "text": "Đội phát hành nhiều lần mỗi ngày thường có tỷ lệ hỏng THẤP HƠN đội phát hành mỗi quý. Lý do lặp lại điều chặng triển khai đã nói: rủi ro nằm ở kích thước thay đổi, không ở tần suất. Mỗi lần nhỏ thì tìm nguyên nhân nhanh và quay lại rẻ."
+        "text": "Đội phát hành nhiều lần mỗi ngày thường có tỷ lệ thay đổi gây hỏng THẤP HƠN đội phát hành mỗi quý. Lý do lặp lại điều chặng triển khai đã nói: rủi ro nằm ở kích thước thay đổi, không ở tần suất. Một lần triển khai mang năm dòng thay đổi có ít chỗ để sai hơn một lần mang ba tháng công việc, và chỗ sai đó dễ thấy hơn khi rà soát.\nKích thước nhỏ còn kéo theo một lợi ích thứ hai, nhưng nó rơi vào chỉ số khác. Khi một thay đổi nhỏ gây sự cố, nghi phạm chỉ có một, nên tìm nguyên nhân nhanh và quay lại rẻ - đó là thời gian khôi phục (time to restore service) ngắn đi. Đừng gộp hai lợi ích này làm một: quay lại nhanh không xoá lần hỏng khỏi change failure rate, nó chỉ làm lần hỏng ấy ngắn hơn."
       },
       {
         "type": "heading",
-        "text": "Vì sao phải đo cả bốn"
+        "text": "Bốn con số chỉ có nghĩa khi đọc cùng nhau, trên chính đội mình"
       },
       {
         "type": "comparison",
@@ -30783,7 +30783,7 @@ const BASE_LESSONS: Lesson[] = [
       },
       {
         "type": "paragraph",
-        "text": "Mỗi cặp là đối trọng của cặp kia, nên bốn con số chỉ có nghĩa khi nhìn cùng lúc. Đây là ví dụ rất rõ cho điều bài về chất lượng mã đã nói: một chỉ số thành mục tiêu thì nó bị tối ưu, chứ không phải thứ nó đại diện."
+        "text": "Nghe như mâu thuẫn với phần trên, nhưng không phải. Cải tiến thật - cắt thay đổi nhỏ hơn - đẩy cả bốn con số cùng tốt lên. Con số kia chỉ trượt khi đội ép một con số mà không đổi cách làm: đẩy ra nhiều lần hơn mà mỗi lần vẫn to như cũ. Đó là định luật Goodhart (Goodhart's law), điều bài về chất lượng mã đã nói: một chỉ số thành mục tiêu thì nó bị tối ưu, chứ không phải thứ nó đại diện. Đọc mỗi con số cạnh đối trọng của nó là cách nhận ra việc đó.\n**Tính thử cho một tháng.** Đội triển khai 40 lần trong 20 ngày làm việc: tần suất khoảng 2 lần mỗi ngày. Trung vị từ commit tới chạy thật là 1 ngày. Ba trong 40 lần phải quay lại hoặc vá nóng: tỷ lệ thay đổi gây hỏng là 3 / 40 = 7,5%. Ba sự cố đó kéo dài 20, 45 và 100 phút: trung vị thời gian khôi phục là 45 phút. Số liệu minh hoạ, nhưng phép tính là thật, và nó chỉ cần hai nguồn đội nào cũng có sẵn: lịch sử triển khai của pipeline và nhật ký sự cố.\n**Giới hạn của chúng.** Kết luận \"không đánh đổi\" của DORA là tương quan trên dữ liệu khảo sát nhiều đội, không phải lời hứa cho riêng đội bạn. Bốn con số đo quy trình giao hàng, không đo việc thứ được giao có giá trị với người dùng hay không. Và chúng chỉ so được với chính chúng khi định nghĩa đứng yên - đổi cách đếm \"hỏng\" giữa chừng là đổi luôn con số.\n**Vì sao không so giữa các đội.** Một đội làm dịch vụ mới viết năm ngoái và một đội giữ hệ thống thanh toán mười lăm năm tuổi khác nhau về độ phức tạp, về cái giá của mỗi lần hỏng và thường cả về cách đếm, nên cùng 7,5% nói hai điều khác nhau. Tệ hơn, khi bốn con số dùng để xếp hạng, chúng thành mục tiêu - và Goodhart lại xảy ra, lần này giữa các đội."
       },
       {
         "type": "closing",
@@ -47167,7 +47167,7 @@ const BASE_LESSONS: Lesson[] = [
       "Vì nó xử lý được dữ liệu lớn hơn bộ nhớ trong khi sắp xếp trộn thì không"
     ],
     "correctOption": 0,
-    "explanation": "Sắp xếp nhanh làm việc ngay trên mảng gốc và đi tuần tự qua bộ nhớ, nên nó tận dụng bộ đệm rất tốt. Sắp xếp trộn cần một mảng phụ cỡ n và ghi qua ghi lại giữa hai mảng. Cả hai cùng bậc, nhưng hằng số chênh nhau đủ để quyết định. Đáng chú ý là ba lựa chọn còn lại đều mô tả đúng ƯU ĐIỂM CỦA SẮP XẾP TRỘN chứ không phải của sắp xếp nhanh - trộn mới là cái ổn định, có trường hợp xấu nhất tốt và xử lý được dữ liệu ngoài bộ nhớ.",
+    "explanation": "Sắp xếp nhanh làm việc ngay trên mảng gốc và đi tuần tự qua bộ nhớ, nên nó tận dụng bộ nhớ đệm (cache) của CPU rất tốt. Sắp xếp trộn cần một mảng phụ cỡ n và ghi qua ghi lại giữa hai mảng. Cả hai cùng bậc, nhưng hằng số chênh nhau đủ để quyết định. Đáng chú ý là ba lựa chọn còn lại đều mô tả đúng ƯU ĐIỂM CỦA SẮP XẾP TRỘN chứ không phải của sắp xếp nhanh - trộn mới là cái ổn định, có trường hợp xấu nhất tốt và xử lý được dữ liệu ngoài bộ nhớ.",
     "diagram": [
       {
         "label": "Chia bài toán thành các bài toán con nhỏ hơn",
@@ -47186,42 +47186,42 @@ const BASE_LESSONS: Lesson[] = [
       }
     ],
     "realWorldExample": {
-      "company": "Thư viện chuẩn là thuật toán lai",
-      "description": "Thuật toán sắp xếp trong thư viện chuẩn hiện đại thường là bản lai: dùng sắp xếp nhanh cho phần lớn công việc, chuyển sang sắp xếp chèn khi mảng con đủ nhỏ, và chuyển sang một thuật toán có bảo đảm khi phát hiện đệ quy quá sâu. Không thuật toán đơn lẻ nào thắng ở mọi tình huống."
+      "company": "V8 (Chrome, Node.js), 2018",
+      "description": "Trước năm 2018, Array.prototype.sort của V8 dùng sắp xếp nhanh cho mảng dài và sắp xếp chèn cho mảng ngắn, nên nó không ổn định: hai đơn hàng cùng giá có thể đổi chỗ cho nhau sau khi sắp. Từ V8 7.0 nó chuyển sang Timsort - bản lai của sắp xếp trộn và sắp xếp chèn - và chuẩn ECMAScript 2019 sau đó bắt buộc mọi trình duyệt sắp ổn định. Cùng bậc n log n, nhưng tính ổn định đã quyết định lựa chọn."
     },
     "quiz": [
       {
-        "question": "Sắp xếp trộn hoạt động thế nào?",
+        "question": "Đoạn mã này in ra gì?\n```\nlet soSanh = 0;\nfunction sapXepNhanh(a) {\n  if (a.length <= 1) return a;\n  const moc = a[0];\n  const nho = [], bang = [], lon = [];\n  for (const x of a) {\n    soSanh++;\n    if (x < moc) nho.push(x); else if (x > moc) lon.push(x); else bang.push(x);\n  }\n  return [...sapXepNhanh(nho), ...bang, ...sapXepNhanh(lon)];\n}\nsapXepNhanh([1, 2, 3, 4, 5]);\nconsole.log(soSanh);\n```",
         "options": [
-          "Chia đôi mảng, sắp xếp đệ quy từng nửa, rồi trộn hai nửa đã xếp lại",
-          "Chọn một phần tử làm mốc rồi chia mảng thành phần nhỏ hơn và lớn hơn mốc",
-          "Lấy từng phần tử và chèn nó vào đúng vị trí trong phần đã được sắp xếp",
-          "Xây một đống từ toàn bộ mảng rồi lấy ra lần lượt từng phần tử nhỏ nhất"
+          "14 (= 5 + 4 + 3 + 2, mỗi lần chia chỉ bớt đi mốc)",
+          "15 (= 5 + 4 + 3 + 2 + 1, đếm cả lần gọi trên mảng [5])",
+          "25 (= 5 × 5, tưởng lần gọi nào cũng duyệt lại cả mảng gốc)",
+          "12 (≈ 5 × log₂ 5, tưởng mốc đầu vẫn chia đều như trung bình)"
         ],
         "correct": 0,
-        "explanation": "Bước trộn là phần cốt lõi và nó rất đơn giản: hai mảng đã sắp xếp thì trộn lại chỉ cần so hai phần tử đầu và lấy cái nhỏ hơn. Chính vì bước trộn chỉ đọc tuần tự mà sắp xếp trộn dùng được cho dữ liệu lớn hơn bộ nhớ."
+        "explanation": "Mảng đã xếp và mốc là a[0]: lần gọi đầu duyệt 5 phần tử, nho rỗng, lon = [2, 3, 4, 5]; rồi lần lượt 4, 3, 2 phần tử. Lần gọi trên [5] và trên mảng rỗng trả về ngay ở dòng if nên không cộng gì, vậy tổng là 5 + 4 + 3 + 2 = 14. Con số 12 là thứ bạn kỳ vọng khi mỗi lần chia đều đôi - nhưng với mốc đầu trên dữ liệu đã xếp thì không có lần nào chia đều, và tổng mọc theo n²/2 chứ không theo n log n."
       },
       {
         "question": "Trường hợp xấu nhất của sắp xếp nhanh xảy ra khi nào?",
         "options": [
           "Khi mốc chọn luôn rơi vào phần tử nhỏ nhất hoặc lớn nhất, làm phân hoạch lệch hoàn toàn",
-          "Khi mảng có quá nhiều phần tử trùng giá trị, khiến bước phân hoạch không tách được mảng ra làm hai",
+          "Khi mảng rất dài, vì khi đó số tầng đệ quy luôn tăng nhanh hơn số phần tử phải phân hoạch",
           "Khi mảng được phân bố hoàn toàn ngẫu nhiên nên mốc không đoán được",
           "Khi số phần tử của mảng là một số nguyên tố nên không chia đôi đều được"
         ],
         "correct": 0,
-        "explanation": "Lúc đó mỗi lần phân hoạch chỉ tách được một phần tử, và độ phức tạp thành bậc hai. Chọn mốc là phần tử đầu tiên với dữ liệu đã sắp xếp gây ra đúng tình huống này - lại là chuyện dữ liệu đã sắp xếp làm hỏng thuật toán, giống cây tìm kiếm ở bài 246."
+        "explanation": "Lúc đó mỗi lần phân hoạch chỉ tách được một phần tử, và độ phức tạp thành bậc hai. Chọn mốc là phần tử đầu tiên với dữ liệu đã sắp xếp gây ra đúng tình huống này - lại là chuyện dữ liệu đã sắp xếp làm hỏng thuật toán, giống cây tìm kiếm ở bài 246. Mảng dài không tự gây trường hợp xấu: chia đều thì số tầng chỉ là log₂ n, tăng chậm hơn n rất nhiều. Số nguyên tố hay phân bố ngẫu nhiên cũng không gây trường hợp xấu: phân hoạch chia theo giá trị so với mốc, không theo vị trí giữa mảng, và dữ liệu ngẫu nhiên chính là lúc mốc ít khi rơi vào cực trị."
       },
       {
         "question": "Vì sao sắp xếp trộn dùng được cho dữ liệu lớn hơn bộ nhớ?",
         "options": [
           "Vì bước trộn chỉ đọc tuần tự, nên các phần có thể nằm trên đĩa và đọc theo dòng",
           "Vì nó nén dữ liệu lại trong lúc sắp xếp nên tổng dung lượng giảm đi đáng kể",
-          "Vì nó chỉ cần giữ đúng hai phần tử trong bộ nhớ tại mỗi thời điểm, phần còn lại nằm trên đĩa",
+          "Vì mỗi phần được sắp xong là ghi thẳng ra kết quả, không bước nào phải đọc lại cả tệp",
           "Vì nó chia dữ liệu thành các phần có kích thước cố định bằng nhau"
         ],
         "correct": 0,
-        "explanation": "Đây là ưu điểm quyết định trong xử lý dữ liệu lớn: chia tệp khổng lồ thành các khối vừa bộ nhớ, sắp xếp từng khối, ghi ra đĩa, rồi trộn các khối bằng cách đọc tuần tự. Sắp xếp nhanh không làm được vì nó cần nhảy qua nhảy lại trong mảng."
+        "explanation": "Đây là ưu điểm quyết định trong xử lý dữ liệu lớn: chia tệp khổng lồ thành các khối vừa bộ nhớ, sắp xếp từng khối, ghi ra đĩa, rồi trộn các khối bằng cách đọc tuần tự. Bước trộn vẫn đọc lại toàn bộ dữ liệu, chỉ là đọc tuần tự, nên giữ trong bộ nhớ một đoạn đệm nhỏ của mỗi khối là đủ. Sắp xếp nhanh không làm được vì nó cần nhảy qua nhảy lại trong mảng."
       },
       {
         "question": "Vì sao thư viện chuẩn dùng thuật toán lai?",
@@ -47232,7 +47232,7 @@ const BASE_LESSONS: Lesson[] = [
           "Vì thuật toán lai tốn ít bộ nhớ hơn so với dùng một thuật toán đơn lẻ"
         ],
         "correct": 0,
-        "explanation": "Sắp xếp chèn thắng ở mảng nhỏ, sắp xếp nhanh thắng ở trường hợp trung bình, và một thuật toán có bảo đảm được dùng khi phát hiện phân hoạch lệch. Không cách nào phá được cận dưới n nhân logarit n bằng so sánh - việc lai chỉ tối ưu hằng số và chặn trường hợp xấu."
+        "explanation": "Trong họ introsort, sắp xếp chèn thắng ở mảng nhỏ, sắp xếp nhanh thắng ở trường hợp trung bình, và sắp xếp bằng đống được dùng khi phát hiện phân hoạch lệch. Họ Timsort làm điều tương tự với sắp xếp trộn: chèn cho đoạn ngắn, trộn cho phần còn lại, và tận dụng các đoạn đã có thứ tự sẵn. Không cách nào phá được cận dưới n nhân logarit n bằng so sánh - việc lai chỉ tối ưu hằng số và chặn trường hợp xấu."
       },
       {
         "question": "Vì sao chọn mốc ngẫu nhiên lại quan trọng với sắp xếp nhanh?",
@@ -47248,10 +47248,10 @@ const BASE_LESSONS: Lesson[] = [
     ],
     "keyTakeaways": [
       "Chia để trị: chia nhỏ, giải từng phần, ghép lại - khuôn hình dùng lại được cho nhiều bài.",
-      "Sắp xếp nhanh sắp tại chỗ và thân thiện bộ đệm, nên hằng số nhỏ - hợp với mảng trong bộ nhớ.",
+      "Sắp xếp nhanh sắp tại chỗ và thân thiện với cache, nên hằng số nhỏ - hợp với mảng trong bộ nhớ.",
       "Sắp xếp trộn ổn định, có bảo đảm trường hợp xấu, và dùng được cho dữ liệu ngoài bộ nhớ.",
       "Trường hợp xấu của sắp xếp nhanh là mốc luôn rơi vào cực trị - chọn mốc ngẫu nhiên để tránh.",
-      "Thư viện chuẩn dùng bản lai vì không thuật toán đơn lẻ nào thắng ở mọi tình huống."
+      "Thư viện chuẩn dùng bản lai: họ introsort dựa trên sắp xếp nhanh (không ổn định), họ Timsort dựa trên sắp xếp trộn (ổn định)."
     ],
     "practicePrompt": {
       "question": "Bạn cần sắp xếp một tệp năm trăm gigabyte trên máy có mười sáu gigabyte bộ nhớ. Dùng gì?",
@@ -47278,11 +47278,11 @@ const BASE_LESSONS: Lesson[] = [
     "sections": [
       {
         "type": "lead",
-        "text": "Ba thuật toán ở bài trước đều bậc hai vì chúng vứt bỏ thông tin đã biết. Hai thuật toán trong bài này giữ lại thông tin đó, và cùng dựa trên một khuôn hình sẽ xuất hiện lại ở rất nhiều bài toán khác: chia để trị."
+        "text": "Ba thuật toán ở bài trước đều bậc hai vì chúng vứt bỏ thông tin đã biết. Hai thuật toán trong bài này giữ lại thông tin đó, và cùng dựa trên một khuôn hình: chia để trị (divide and conquer)."
       },
       {
         "type": "heading",
-        "text": "Khuôn hình chung"
+        "text": "Chia nhỏ, giải từng phần, rồi ghép lại"
       },
       {
         "type": "paragraph",
@@ -47290,7 +47290,7 @@ const BASE_LESSONS: Lesson[] = [
       },
       {
         "type": "heading",
-        "text": "Hai cách chia"
+        "text": "Trộn dồn công vào bước ghép, nhanh dồn công vào bước chia"
       },
       {
         "type": "comparison",
@@ -47300,17 +47300,17 @@ const BASE_LESSONS: Lesson[] = [
         },
         "right": {
           "label": "Sắp xếp nhanh",
-          "text": "Chọn một mốc rồi chia thành nhóm nhỏ hơn và lớn hơn mốc. Công việc nặng nằm ở bước CHIA; ghép lại thì không cần làm gì vì hai phần đã đúng vị trí."
+          "text": "Chọn một phần tử làm mốc (pivot) rồi chia thành nhóm nhỏ hơn và lớn hơn mốc. Công việc nặng nằm ở bước CHIA; ghép lại thì không cần làm gì vì hai phần đã đúng vị trí."
         }
       },
       {
         "type": "callout",
         "label": "Cùng bậc, khác lựa chọn",
-        "text": "Cả hai đều n nhân logarit n ở trường hợp trung bình. Nhưng sắp xếp nhanh sắp tại chỗ và đi tuần tự qua bộ nhớ nên hằng số nhỏ hơn nhiều, còn sắp xếp trộn cần mảng phụ cỡ n. Đây là bằng chứng rõ nhất rằng bậc độ phức tạp chưa quyết định xong lựa chọn."
+        "text": "Cả hai đều n nhân logarit n ở trường hợp trung bình, vì cả hai chia mảng thành khoảng log₂ n tầng và mỗi tầng tốn tổng cộng cỡ n bước. Khác nhau nằm ở phần còn lại.\n**Sắp xếp trộn:** O(n log n) ở cả trường hợp tốt, trung bình lẫn xấu nhất - nó chia đôi mà không nhìn dữ liệu, nên số tầng luôn là log₂ n. Đổi lại, bước trộn cần một mảng phụ cỡ n: bộ nhớ thêm O(n).\n**Sắp xếp nhanh:** O(n log n) ở trường hợp tốt và trung bình, O(n²) ở trường hợp xấu nhất. Bản dùng thật phân hoạch TẠI CHỖ (cách Lomuto hoặc Hoare): đổi chỗ các phần tử ngay trong mảng gốc, không cấp mảng mới. Bộ nhớ thêm chỉ là ngăn xếp đệ quy - O(log n) trung bình, O(n) khi phân hoạch lệch hoàn toàn, trừ khi cài đặt chỉ đệ quy vào phần nhỏ hơn và xử lý phần lớn hơn bằng vòng lặp.\nVì làm việc trên một mảng liền khối thay vì ghi qua ghi lại giữa hai mảng, sắp xếp nhanh tận dụng tốt bộ nhớ đệm (cache) của CPU và có hằng số nhỏ hơn nhiều. Bậc giống nhau chỉ nói hai đường cong cùng hình dạng; hằng số và bộ nhớ phụ mới quyết định đường nào thấp hơn."
       },
       {
         "type": "heading",
-        "text": "Điểm mạnh riêng của mỗi bên"
+        "text": "Mỗi bên thắng ở một ràng buộc khác nhau"
       },
       {
         "type": "list",
@@ -47318,41 +47318,42 @@ const BASE_LESSONS: Lesson[] = [
           "Sắp xếp trộn ổn định: giữ nguyên thứ tự các phần tử có khoá bằng nhau.",
           "Sắp xếp trộn có bảo đảm: n nhân logarit n ở cả trường hợp xấu nhất.",
           "Sắp xếp trộn dùng được ngoài bộ nhớ: bước trộn chỉ đọc tuần tự nên các phần nằm trên đĩa vẫn xử lý được.",
-          "Sắp xếp nhanh có hằng số nhỏ hơn và không tốn bộ nhớ phụ - thắng ở mảng trong bộ nhớ."
+          "Sắp xếp nhanh có hằng số nhỏ hơn và, khi phân hoạch tại chỗ, không cần mảng phụ - chỉ tốn ngăn xếp đệ quy. Nó thắng ở mảng trong bộ nhớ."
         ]
       },
       {
         "type": "paragraph",
-        "text": "Điểm yếu của sắp xếp nhanh là trường hợp xấu nhất: nếu mốc luôn rơi vào phần tử cực trị thì mỗi lần phân hoạch chỉ tách được một phần tử, và độ phức tạp thành bậc hai. Chọn mốc là phần tử đầu với dữ liệu đã sắp xếp gây ra đúng chuyện đó - lại là dữ liệu đã sắp xếp phá thuật toán, giống hệt cây tìm kiếm ở bài 246."
+        "text": "Điểm yếu của sắp xếp nhanh là trường hợp xấu nhất: nếu mốc luôn rơi vào phần tử cực trị thì mỗi lần phân hoạch chỉ tách được một phần tử. Mảng n phần tử khi đó cần n tầng thay vì log₂ n, tổng số phép so sánh là n + (n − 1) + … + 2 ≈ n²/2, và ngăn xếp đệ quy cũng sâu tới n tầng. Chọn mốc là phần tử đầu với dữ liệu đã sắp xếp gây ra đúng chuyện đó - lại là dữ liệu đã sắp xếp phá thuật toán, giống hệt cây tìm kiếm ở bài 246."
       },
       {
         "type": "paragraph",
-        "text": "Cách chặn là chọn mốc ngẫu nhiên. Ngoài việc làm trường hợp xấu khó xảy ra, nó còn ngăn kẻ tấn công dựng sẵn bộ dữ liệu gây bậc hai - cùng ý tưởng với việc trộn giá trị ngẫu nhiên vào hàm băm ở bài 245."
+        "text": "Cách chặn là chọn mốc ngẫu nhiên. Ngoài việc làm trường hợp xấu khó xảy ra, nó còn ngăn kẻ tấn công dựng sẵn bộ dữ liệu gây bậc hai - cùng ý tưởng với việc trộn giá trị ngẫu nhiên vào hàm băm ở bài 245.\nThư viện chuẩn đi xa hơn: chúng lai nhiều thuật toán, theo hai họ. Họ introsort - std::sort của C++, và pdqsort, bản cải tiến của nó, trong sort của Go - dùng sắp xếp nhanh cho phần lớn việc, sắp xếp chèn cho mảng con nhỏ, và chuyển sang sắp xếp bằng đống (heapsort) khi đệ quy quá sâu, nên giữ được n log n ở trường hợp xấu nhất; đổi lại nó không ổn định. Họ Timsort - list.sort của Python, Arrays.sort cho đối tượng của Java, Array.prototype.sort của V8 - dựa trên sắp xếp trộn: tìm các đoạn đã có thứ tự sẵn, nới đoạn ngắn bằng sắp xếp chèn rồi trộn chúng lại; nó ổn định, nên được chọn khi ngôn ngữ hứa giữ thứ tự các khoá bằng nhau."
       },
       {
         "type": "code",
         "language": "javascript",
         "runnable": true,
-        "caption": "Sắp xếp trộn: chia đôi, xếp từng nửa, trộn lại",
-        "code": "function tron(a, b) {\n  const r = [];\n  let i = 0, j = 0;\n  while (i < a.length && j < b.length) r.push(a[i] <= b[j] ? a[i++] : b[j++]);\n  return r.concat(a.slice(i), b.slice(j));\n}\nfunction sapXepTron(ds) {\n  if (ds.length <= 1) return ds;\n  const g = ds.length >> 1;\n  return tron(sapXepTron(ds.slice(0, g)), sapXepTron(ds.slice(g)));\n}\nconsole.log(sapXepTron([38, 27, 43, 3, 9, 82, 10]).join(\" \"));"
+        "caption": "Mỗi tầng đệ quy trộn tổng cộng n phần tử và có log₂ n tầng, nên thời gian là n log n với mọi dữ liệu đầu vào. Cái giá nhìn thấy ngay trong mã: tron() tạo mảng r mới ở mỗi lần trộn - đó là bộ nhớ phụ O(n) mà sắp xếp nhanh tại chỗ không cần. (slice() cũng sao chép; bản cài đặt nghiêm túc dùng một mảng phụ duy nhất cùng chỉ số đầu/cuối, nhưng vẫn là O(n).)",
+        "code": "function tron(a, b) {\n  const r = [];\n  let i = 0, j = 0;\n  // <= : khi bằng nhau lấy phần tử bên trái trước, nên thứ tự cũ được giữ (ổn định)\n  while (i < a.length && j < b.length) r.push(a[i] <= b[j] ? a[i++] : b[j++]);\n  return r.concat(a.slice(i), b.slice(j)); // nửa nào còn dư thì nối nốt\n}\nfunction sapXepTron(ds) {\n  if (ds.length <= 1) return ds;            // một phần tử thì đã xếp xong\n  const g = ds.length >> 1;                 // chia đôi ở giữa, không nhìn dữ liệu\n  return tron(sapXepTron(ds.slice(0, g)), sapXepTron(ds.slice(g)));\n}\nconsole.log(sapXepTron([38, 27, 43, 3, 9, 82, 10]).join(\" \")); // → 3 9 10 27 38 43 82"
       },
       {
         "type": "exercise",
         "language": "javascript",
-        "title": "Sắp xếp nhanh và cái giá của chốt tồi",
-        "task": "sapXepNhanh đếm số phép so sánh. Với mảng ĐÃ SẮP XẾP, chọn phần tử đầu làm chốt khiến mỗi lần chia chỉ bớt đi một phần tử (O(n²)). Đổi sang chốt là phần tử ở GIỮA đoạn và in lại số phép so sánh; kết quả sắp xếp phải giữ nguyên.",
-        "starter": "let soSanh = 0;\nfunction sapXepNhanh(a) {\n  if (a.length <= 1) return a;\n  const chot = a[0];\n  const nho = [], bang = [], lon = [];\n  for (const x of a) {\n    soSanh++;\n    if (x < chot) nho.push(x); else if (x > chot) lon.push(x); else bang.push(x);\n  }\n  return [...sapXepNhanh(nho), ...bang, ...sapXepNhanh(lon)];\n}\n\nconst daXep = Array.from({ length: 500 }, (_, i) => i);\nconst kq = sapXepNhanh(daXep);\nconsole.log(\"Đúng thứ tự: \" + kq.every((x, i) => x === i));\nconsole.log(\"So sánh: \" + soSanh);\nsoSanh = 0;\nconsole.log(sapXepNhanh([5, 3, 8, 1, 9, 3, 2]).join(\" \"));",
-        "solution": "let soSanh = 0;\nfunction sapXepNhanh(a) {\n  if (a.length <= 1) return a;\n  const chot = a[a.length >> 1];\n  const nho = [], bang = [], lon = [];\n  for (const x of a) {\n    soSanh++;\n    if (x < chot) nho.push(x); else if (x > chot) lon.push(x); else bang.push(x);\n  }\n  return [...sapXepNhanh(nho), ...bang, ...sapXepNhanh(lon)];\n}\n\nconst daXep = Array.from({ length: 500 }, (_, i) => i);\nconst kq = sapXepNhanh(daXep);\nconsole.log(\"Đúng thứ tự: \" + kq.every((x, i) => x === i));\nconsole.log(\"So sánh: \" + soSanh);\nsoSanh = 0;\nconsole.log(sapXepNhanh([5, 3, 8, 1, 9, 3, 2]).join(\" \"));",
+        "title": "Sắp xếp nhanh và cái giá của mốc tồi",
+        "task": "sapXepNhanh đếm số phép so sánh. Với mảng ĐÃ SẮP XẾP, chọn phần tử đầu làm mốc khiến mỗi lần chia chỉ bớt đi một phần tử (O(n²)). Đổi sang mốc là phần tử ở GIỮA đoạn và in lại số phép so sánh; kết quả sắp xếp phải giữ nguyên. Lưu ý: để dễ đọc, bản này gom phần tử vào ba mảng mới (nho, bang, lon) ở mỗi lần chia, nên nó KHÔNG sắp tại chỗ như bản dùng thật.",
+        "starter": "let soSanh = 0;\nfunction sapXepNhanh(a) {\n  if (a.length <= 1) return a;\n  const moc = a[0];\n  const nho = [], bang = [], lon = [];\n  for (const x of a) {\n    soSanh++;\n    if (x < moc) nho.push(x); else if (x > moc) lon.push(x); else bang.push(x);\n  }\n  return [...sapXepNhanh(nho), ...bang, ...sapXepNhanh(lon)];\n}\n\nconst daXep = Array.from({ length: 500 }, (_, i) => i);\nconst kq = sapXepNhanh(daXep);\nconsole.log(\"Đúng thứ tự: \" + kq.every((x, i) => x === i));\nconsole.log(\"So sánh: \" + soSanh);\nsoSanh = 0;\nconsole.log(sapXepNhanh([5, 3, 8, 1, 9, 3, 2]).join(\" \"));",
+        "solution": "let soSanh = 0;\nfunction sapXepNhanh(a) {\n  if (a.length <= 1) return a;\n  const moc = a[a.length >> 1];\n  const nho = [], bang = [], lon = [];\n  for (const x of a) {\n    soSanh++;\n    if (x < moc) nho.push(x); else if (x > moc) lon.push(x); else bang.push(x);\n  }\n  return [...sapXepNhanh(nho), ...bang, ...sapXepNhanh(lon)];\n}\n\nconst daXep = Array.from({ length: 500 }, (_, i) => i);\nconst kq = sapXepNhanh(daXep);\nconsole.log(\"Đúng thứ tự: \" + kq.every((x, i) => x === i));\nconsole.log(\"So sánh: \" + soSanh);\nsoSanh = 0;\nconsole.log(sapXepNhanh([5, 3, 8, 1, 9, 3, 2]).join(\" \"));",
         "hints": [
-          "Mảng đã xếp + chốt đầu: nhánh \"nhỏ\" luôn rỗng, nhánh \"lớn\" chỉ bớt một phần tử.",
-          "Chốt ở giữa (a[a.length >> 1]) chia mảng đã xếp thành hai nửa đều."
+          "Mảng đã xếp + mốc đầu: nhánh \"nhỏ\" luôn rỗng, nhánh \"lớn\" chỉ bớt một phần tử.",
+          "Mốc ở giữa (a[a.length >> 1]) chia mảng đã xếp thành hai nửa đều."
         ],
-        "expectedOutput": "Đúng thứ tự: true\nSo sánh: 3753\n1 2 3 3 5 8 9"
+        "expectedOutput": "Đúng thứ tự: true\nSo sánh: 3753\n1 2 3 3 5 8 9",
+        "explanation": "Với mảng đã xếp và mốc a[0], nhánh nho luôn rỗng và nhánh lon chỉ ít hơn một phần tử, nên mã khởi đầu đi qua 500 + 499 + … + 2 = 125.249 phép so sánh - đúng hình dạng n²/2 của trường hợp xấu nhất. Mốc ở giữa chia mảng đã xếp thành hai nửa đều, chỉ còn khoảng log₂ 500 ≈ 9 tầng, và con số rơi xuống 3.753. Kết quả sắp xếp không đổi vì mốc chỉ quyết định cách chia, không quyết định đáp án.\nMột điều bản này cố ý không làm: mỗi lần gọi nó cấp ba mảng mới, tổng cộng O(n) bộ nhớ phụ mỗi tầng. Bản dùng thật phân hoạch tại chỗ theo cách Lomuto hoặc Hoare - hai chỉ số chạy trong chính mảng gốc và đổi chỗ những phần tử nằm sai phía mốc - nên nó không cần mảng phụ nào, chỉ cần ngăn xếp đệ quy. Chính điều đó, cộng với việc đi trên một mảng liền khối, là lý do sắp xếp nhanh thắng sắp xếp trộn ở mảng trong bộ nhớ."
       },
       {
         "type": "closing",
         "lines": [
-          "Thư viện chuẩn hiện đại là bản lai của cả ba: sắp xếp nhanh cho phần lớn việc, sắp xếp chèn cho mảng con nhỏ, và một thuật toán có bảo đảm khi phát hiện phân hoạch lệch.",
+          "Lần tới khi gọi hàm sort có sẵn, hãy tra xem nó thuộc họ nào: câu trả lời cho bạn biết hai bản ghi cùng khoá có giữ nguyên thứ tự hay không.",
           "Bài sau đưa chia để trị sang một cấu trúc khác: duyệt đồ thị."
         ]
       }

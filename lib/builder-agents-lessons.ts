@@ -32,7 +32,7 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
     ],
     correctOption: 1,
     explanation:
-      "Trong giao thức gọi công cụ (tool calling, còn gọi function calling), mô hình chỉ sinh ra văn bản có cấu trúc: tên công cụ và đối số dạng JSON. Nó không có mạng tới hệ thống của bạn, không giữ khoá API của bạn, và không chạy hàm nào. Mã ứng dụng đọc khối tool_use, kiểm tra đối số, tự gọi hàm thật, rồi gửi kết quả về trong một khối tool_result để mô hình viết câu trả lời tiếp. Vì thế mọi chốt chặn - validate, phân quyền, xác nhận của người - đều đặt ở mã của bạn, không phải ở mô hình. Xác nhận của người dùng là việc bạn tự thiết kế, giao thức không tự có.",
+      "Trong giao thức gọi công cụ (tool calling, còn gọi function calling), mô hình chỉ sinh ra văn bản có cấu trúc: tên công cụ và đối số dạng JSON. Nó không có mạng tới hệ thống của bạn, không giữ khoá API của bạn, và không chạy hàm nào. Tiền chỉ được hoàn khi mã của bạn đọc yêu cầu đó và tự gọi hàm hoàn tiền. Bước xác nhận của người dùng cũng không có sẵn trong giao thức - nếu cần, bạn tự thiết kế nó trong mã.",
     diagram: [
       { label: "Gửi messages + định nghĩa tools (JSON Schema)", arrow: true },
       { label: "Mô hình trả tool_use: tên + đối số", arrow: true },
@@ -40,46 +40,46 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
       { label: "Gửi tool_result về, mô hình trả lời tiếp" },
     ],
     realWorldExample: {
-      company: "Trợ lý chăm sóc khách hàng của một sàn thương mại",
+      company: "Klarna",
       description:
-        "Trợ lý được khai báo ba công cụ: tra đơn, tra chính sách đổi trả, tạo yêu cầu hoàn tiền. Mô hình chỉ chọn công cụ và điền mã đơn; máy chủ của sàn kiểm tra đơn có thuộc khách đang đăng nhập không, rồi mới gọi dịch vụ đơn hàng nội bộ bằng khoá của chính nó.",
+        "Tháng 2/2024 Klarna công bố trợ lý AI xây trên mô hình của OpenAI đã xử lý 2,3 triệu cuộc hội thoại trong tháng đầu - khoảng hai phần ba số cuộc chat chăm sóc khách hàng - gồm cả hoàn tiền và đổi trả. Ở quy mô đó không ai kiểm tay được từng cuộc: mỗi yêu cầu hoàn tiền mô hình \"đề xuất\" chỉ an toàn bằng đúng phần mã phía máy chủ quyết định có chạy nó hay không.",
     },
     quiz: [
       {
-        question: "Trong định nghĩa công cụ, JSON Schema của tham số dùng để làm gì?",
+        question: "Hàm validate dưới đây kiểm đúng hai ràng buộc của schema get_order_status: pattern và additionalProperties: false. Với bốn đối số mô hình gửi, lời gọi nào in ra \"chạy\"?\n```\nconst re = /^[A-Z]-[0-9]{3,8}$/;\nconst calls = [\n  { order_id: \"A-102\" },\n  { order_id: \"a-102\" },\n  { order_id: \"A-12\" },\n  { order_id: \"A-102\", user: \"binh\" },\n];\nfor (const input of calls) {\n  const thua = Object.keys(input).filter((k) => k !== \"order_id\");\n  console.log(re.test(input.order_id) && thua.length === 0 ? \"chạy\" : \"từ chối\");\n}\n```",
         options: [
-          "Mô tả hình dạng đối số để mô hình điền đúng và mã của bạn validate",
-          "Để nhà cung cấp tự sinh mã gọi hàm thật, bạn không cần viết hàm xử lý nữa",
-          "Để giới hạn số lần mô hình được gọi công cụ đó",
-          "Để mã hoá đối số trước khi gửi đi, tránh lộ dữ liệu cho nhà cung cấp",
+          "Chỉ lời gọi A-102 không kèm trường nào khác",
+          "A-102 và a-102, vì [A-Z] khớp cả chữ thường",
+          "A-102 và A-12, vì {3,8} chỉ chặn trên 8 chữ số",
+          "Cả hai lời gọi A-102, vì trường user bị bỏ qua",
         ],
         correct: 0,
         explanation:
-          "Schema cho mô hình biết cần điền trường nào, kiểu gì, trường nào bắt buộc - và cho mã của bạn một hợp đồng để kiểm tra đối số trước khi chạy. Schema không sinh mã, không giới hạn số lần gọi, và không mã hoá gì: đối số vẫn là văn bản mô hình viết ra.",
+          "Đoạn mã in chạy, từ chối, từ chối, từ chối. [A-Z] chỉ khớp chữ hoa nên a-102 trượt; {3,8} đòi từ 3 tới 8 chữ số nên A-12 (hai chữ số) trượt; lời gọi kèm user có một khoá ngoài order_id nên trượt kiểm trường thừa. Trường thừa đáng chặn chứ không đáng bỏ qua: một tham số mô hình tự thêm vào - ở đây là tên người khác - là dấu hiệu nó đang làm việc ngoài phạm vi công cụ, có khi vì bị prompt injection xui khiến.",
       },
       {
         question: "Mô hình trả tool_use với `order_id: 12` trong khi schema khai báo kiểu chuỗi. Mã nên làm gì?",
         options: [
-          "Ép sang chuỗi \"12\" rồi gọi hàm, vì mô hình rõ ràng muốn đơn số 12",
+          "Lặng lẽ ép sang chuỗi \"12\" rồi gọi hàm, không ghi lại lần sửa",
           "Validate thất bại, gửi tool_result báo lỗi để mô hình sửa",
           "Bỏ qua lượt này và gọi lại API mô hình từ đầu với cùng messages",
-          "Gọi hàm luôn, vì nhà cung cấp đã kiểm schema",
+          "Gọi hàm luôn, vì nhà cung cấp đã kiểm schema giúp rồi",
         ],
         correct: 1,
         explanation:
-          "Đối số do mô hình sinh ra là đầu vào không tin cậy: có thể sai kiểu, thiếu trường, hoặc bị prompt injection điều khiển. Validate ở mã của bạn, và khi sai thì trả tool_result đánh dấu lỗi kèm thông điệp rõ - mô hình thường tự sửa ở lượt sau. Ép kiểu im lặng che lỗi; tin rằng nhà cung cấp đã kiểm là giả định không an toàn.",
+          "Đối số do mô hình sinh ra là đầu vào không tin cậy: có thể sai kiểu, thiếu trường, hoặc bị prompt injection điều khiển. Validate ở mã của bạn, và khi sai thì trả tool_result đánh dấu lỗi kèm thông điệp rõ - mô hình thường tự sửa ở lượt sau. Ép kiểu chỉ chấp nhận được khi nó tường minh: quy tắc hẹp viết sẵn trong mã và mỗi lần sửa được ghi log (như bài đầu ra có cấu trúc). Ép im lặng thì che lỗi - và ở đây \"12\" vẫn trượt pattern A-102, nên \"đơn số 12\" không phải ý chắc chắn của ai cả. Tin rằng nhà cung cấp đã kiểm là giả định không an toàn.",
       },
       {
         question: "Vì sao tool_result phải mang mã định danh của tool_use tương ứng?",
         options: [
-          "Để nhà cung cấp tính phí theo từng công cụ riêng",
+          "Để mã của bạn chạy các lời gọi song song đúng thứ tự mô hình viết",
           "Để mô hình ghép đúng kết quả với lời gọi, nhất là khi gọi song song",
           "Để máy chủ của bạn biết công cụ nào đang chạy chậm nhất trong lượt",
           "Vì kết quả không có id sẽ bị coi là tin nhắn của người dùng thường",
         ],
         correct: 1,
         explanation:
-          "Một lượt có thể chứa nhiều tool_use cùng lúc. Mỗi kết quả trả về phải trỏ đúng id của lời gọi nó trả lời (Anthropic dùng tool_use_id, OpenAI dùng tool_call_id), nếu không mô hình không biết con số nào thuộc lời gọi nào. Tên trường khác nhau giữa nhà cung cấp, nguyên lý thì giống nhau.",
+          "Một lượt có thể chứa nhiều tool_use cùng lúc. Mỗi kết quả trả về phải trỏ đúng id của lời gọi nó trả lời (Anthropic dùng tool_use_id, OpenAI dùng tool_call_id), nếu không mô hình không biết con số nào thuộc lời gọi nào. Id không quy định thứ tự chạy: các lời gọi trong cùng lượt độc lập với nhau, và mã của bạn chạy chúng theo thứ tự nào cũng được. Tên trường khác nhau giữa nhà cung cấp, nguyên lý thì giống nhau.",
       },
       {
         question: "Mô tả (description) của công cụ ảnh hưởng thế nào tới hành vi?",
@@ -117,13 +117,13 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
       question: "Mô hình trả hai tool_use trong cùng một lượt: tra tồn kho và tra giá. Bạn gửi kết quả về thế nào?",
       options: [
         "Gửi một tool_result gộp cả hai kết quả, không cần id vì chúng cùng lượt",
-        "Chỉ chạy công cụ đầu, bỏ công cụ thứ hai",
+        "Chỉ gửi kết quả đầu, mỗi lượt nhận một tool_result",
         "Hai tool_result, mỗi cái mang đúng id lời gọi của nó",
         "Gửi kết quả dưới dạng tin nhắn người dùng thường để mô hình tự hiểu",
       ],
       correct: 2,
       explanation:
-        "Mỗi tool_use cần đúng một tool_result trỏ về id của nó. Nhiều nhà cung cấp còn báo lỗi nếu thiếu kết quả cho một lời gọi. Gộp hoặc gửi như tin nhắn thường làm mất liên kết giữa lời gọi và kết quả.",
+        "Mỗi tool_use cần đúng một tool_result trỏ về id của nó, và nhiều nhà cung cấp báo lỗi khi một lời gọi thiếu kết quả - nên gửi một nửa không phải cách tiết kiệm. Với Anthropic, các tool_result của cùng một lượt nằm chung trong một tin user; với OpenAI, mỗi kết quả là một tin role tool riêng. Gộp làm một hoặc gửi như tin nhắn thường làm mất liên kết giữa lời gọi và kết quả.",
     },
     summary: {
       keyIdea: "Tool calling là một giao thức hai chiều: mô hình đề xuất lời gọi, mã của bạn thực thi và gửi kết quả về.",
@@ -140,7 +140,7 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Chặng 23 đã cho bạn đóng vai agent bằng giấy bút. Chặng này là bản kỹ thuật: giao thức, vòng lặp bằng mã, MCP, phân quyền, chọn workflow hay agent, và ghi vết. Bắt đầu từ điều hay bị hiểu sai nhất - ai thực sự chạy công cụ.",
+        text: "Chặng 23 cho bạn đóng vai agent bằng giấy bút; chặng này viết lại từng mảnh bằng mã. Mảnh đầu tiên là chỗ hay bị hiểu sai nhất: khi một trợ lý AI \"tra đơn hàng\", thứ chạy câu truy vấn không phải mô hình. Mô hình chỉ viết ra một yêu cầu có cấu trúc, như bác sĩ viết đơn thuốc.\nBài này trả lời bốn câu: yêu cầu đó trông thế nào, ai đọc nó, ai chạy hàm thật, và kết quả quay lại mô hình bằng đường nào.",
       },
       {
         type: "feynman",
@@ -155,15 +155,15 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
         ],
         oneLiner: "Mô hình chỉ kê đơn; mã của bạn là dược sĩ, có quyền từ chối đơn sai.",
       },
-      { type: "heading", text: "Định nghĩa một công cụ" },
+      { type: "heading", text: "Công cụ là lời mô tả mô hình đọc, không phải hàm nó gọi được" },
       {
         type: "paragraph",
-        text: "Một công cụ gồm tên, mô tả và schema tham số theo JSON Schema. Mô tả là thứ mô hình đọc để chọn công cụ, nên hãy viết cả khi nào không dùng.",
+        text: "**Mô hình chỉ thấy chữ.** Khi bạn gửi danh sách tools kèm yêu cầu, tên, mô tả và schema của từng công cụ được đưa vào ngữ cảnh mô hình như văn bản. Mô hình đã được huấn luyện để, khi một công cụ giúp được, viết ra một khối có cấu trúc thay vì câu trả lời thường. API tách khối đó thành tool_use và báo lượt này dừng vì công cụ (Anthropic: stop_reason là \"tool_use\"; OpenAI Chat Completions: finish_reason là \"tool_calls\"). Mô hình không có đường mạng tới hệ thống của bạn và không giữ khoá nào, nên dù \"muốn\" nó cũng không chạy được hàm. (Ngoại lệ là công cụ chạy phía nhà cung cấp mà bạn bật trong API, như tìm kiếm web hay kết nối tới một MCP server từ xa - khi đó hạ tầng của nhà cung cấp gọi ra ngoài. Bài này nói về công cụ bạn tự định nghĩa và tự chạy.)\n**Mô tả quyết định công cụ nào được chọn.** Mô hình chọn bằng cách đọc description, nên đó là chỗ ghi cả khi nào dùng lẫn khi nào KHÔNG dùng. Hai công cụ mô tả na ná nhau là nguồn gọi nhầm hay gặp nhất.\n**Schema là hợp đồng cho cả hai phía.** JSON Schema cho mô hình biết cần điền trường nào, kiểu gì; cùng schema đó là thứ mã của bạn dùng để kiểm đối số trước khi chạy. Một số API có chế độ ép đối số khớp schema, nhưng kể cả khi bật, khớp schema chỉ nói đối số đúng hình dạng - không nói lời gọi đó được phép.",
       },
       {
         type: "code",
         language: "json",
-        caption: "Định nghĩa công cụ. Anthropic đặt schema ở input_schema; OpenAI bọc trong function.parameters.",
+        caption: "Định nghĩa một công cụ, dạng Anthropic (OpenAI Chat Completions bọc schema trong function.parameters). pattern và additionalProperties: false là hai ràng buộc mã của bạn kiểm lại: {\"order_id\": \"a-102\"} trượt pattern vì chữ thường, còn {\"order_id\": \"A-102\", \"user\": \"binh\"} trượt vì có trường thừa.",
         code: `{
   "name": "get_order_status",
   "description": "Tra trạng thái MỘT đơn hàng của khách đang đăng nhập. Không dùng để tra đơn của người khác hay để thay đổi đơn.",
@@ -181,33 +181,51 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
   }
 }`,
       },
-      { type: "heading", text: "Một vòng giao thức đầy đủ" },
+      { type: "heading", text: "Một vòng đầy đủ là hai lần gọi API và một lần chạy hàm" },
       {
         type: "code",
         language: "json",
-        caption: "Mô hình trả tool_use; mã của bạn chạy hàm và gửi tool_result có cùng id (dạng Anthropic).",
-        code: `// Lượt của mô hình
-{ "role": "assistant", "content": [
-  { "type": "tool_use", "id": "toolu_01", "name": "get_order_status",
-    "input": { "order_id": "A-102" } }
-]}
-
-// Lượt tiếp theo do MÃ CỦA BẠN gửi
-{ "role": "user", "content": [
-  { "type": "tool_result", "tool_use_id": "toolu_01",
-    "content": "{\\"status\\":\\"shipped\\",\\"eta\\":\\"2026-09-30\\"}" }
-]}`,
+        caption: "Mảng messages sau một vòng (dạng Anthropic Messages). Lượt 2 là phản hồi của lần gọi API thứ nhất; lượt 3 do MÃ CỦA BẠN tạo sau khi tự chạy get_order_status; lượt 4 là phản hồi của lần gọi thứ hai, khi bạn gửi lại cả ba lượt trước. OpenAI Chat Completions khác tên trường: lời gọi nằm trong message.tool_calls, kết quả là một tin role \"tool\" mang tool_call_id, và arguments là chuỗi JSON bạn phải tự parse.",
+        code: `[
+  { "role": "user", "content": "Đơn A-102 của tôi tới đâu rồi?" },
+  { "role": "assistant", "content": [
+    { "type": "tool_use", "id": "toolu_01", "name": "get_order_status",
+      "input": { "order_id": "A-102" } }
+  ]},
+  { "role": "user", "content": [
+    { "type": "tool_result", "tool_use_id": "toolu_01",
+      "content": "{\\"status\\":\\"shipped\\",\\"eta\\":\\"2026-09-30\\"}" }
+  ]},
+  { "role": "assistant", "content": [
+    { "type": "text", "text": "Đơn A-102 đã giao cho đơn vị vận chuyển, dự kiến tới 30/9." }
+  ]}
+]`,
       },
       {
-        type: "comparison",
-        left: {
-          label: "Anthropic Messages",
-          text: "tools[].input_schema; khối tool_use trong content; tool_result với tool_use_id, role user; is_error: true khi công cụ lỗi.",
-        },
-        right: {
-          label: "OpenAI Chat Completions",
-          text: "tools[].function.parameters; message.tool_calls[]; role tool với tool_call_id; arguments là chuỗi JSON, phải tự parse.",
-        },
+        type: "flow",
+        title: "Ai làm gì trong một vòng gọi công cụ",
+        steps: [
+          {
+            label: "Mã của bạn gửi yêu cầu",
+            detail: "messages (câu hỏi của khách) cùng danh sách tools. Đây là lần gọi API thứ nhất; mô hình chỉ biết những gì nằm trong đúng yêu cầu này.",
+          },
+          {
+            label: "Mô hình viết một lời gọi",
+            detail: "Phản hồi chứa khối tool_use: id toolu_01, tên get_order_status, đối số {order_id: \"A-102\"}, kèm stop_reason là tool_use. Chưa có gì được chạy, chưa dữ liệu nào bị đụng tới.",
+          },
+          {
+            label: "Mã của bạn kiểm rồi mới chạy",
+            detail: "Validate đối số theo schema, kiểm đơn có thuộc khách đang đăng nhập không, rồi gọi dịch vụ đơn hàng bằng khoá nằm trên máy chủ. Đây là chỗ duy nhất có quyền từ chối.",
+          },
+          {
+            label: "Kết quả quay về theo id",
+            detail: "Mã nối lượt assistant chứa tool_use, rồi một lượt user chứa tool_result mang tool_use_id toolu_01, và gọi API lần hai với cả lịch sử. API không nhớ lần gọi trước: lượt nào không được gửi lại thì mô hình không thấy lượt đó.",
+          },
+          {
+            label: "Mô hình trả lời bằng lời",
+            detail: "Đọc kết quả, mô hình viết câu trả lời cho khách và lượt dừng với stop_reason end_turn. Nếu nó cần thêm dữ liệu, nó trả một tool_use mới và vòng lặp lại - phần đó là bài sau.",
+          },
+        ],
       },
       {
         type: "callout",
@@ -220,6 +238,7 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
           "Validate lỗi: trả tool_result báo lỗi rõ ràng (\"order_id phải dạng A-102\"), không ném ngoại lệ làm sập cả phiên.",
           "Kết quả lớn: cắt gọn trước khi gửi về - mỗi ký tự trong tool_result là token đầu vào ở mọi lượt sau.",
           "Công cụ chậm: đặt timeout ở mã của bạn; mô hình không biết đồng hồ.",
+          "Nhiều lời gọi một lượt (gọi song song, parallel tool calls): mô hình có thể trả vài tool_use cùng lúc; chạy từng cái, rồi gửi về đủ một tool_result cho mỗi id - thiếu một cái là lượt sau bị API từ chối.",
         ],
       },
       {
@@ -243,7 +262,7 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
     emoji: "🔁",
     track: "professional",
     whyItMatters:
-      "Vòng lặp agent là vài chục dòng mã, nhưng mỗi dòng thiếu là một kiểu hỏng khác nhau: quên đưa kết quả công cụ vào lịch sử thì mô hình gọi lại mãi, thiếu giới hạn bước thì hoá đơn không đáy, ném ngoại lệ khi công cụ lỗi thì cả phiên sập. Viết đúng một lần là dùng lại được cho mọi agent.",
+      "Mọi agent framework - SDK của nhà cung cấp hay thư viện mã nguồn mở - đều bọc cùng một vòng lặp vài chục dòng. Khi agent chạy 40 lượt, trả lời dở như đã xong, hay sập vì một công cụ timeout, nguyên nhân gần như luôn nằm trong vòng lặp ấy chứ không trong mô hình. Tự viết nó một lần là cách nhanh nhất để đọc hiểu mọi framework và gỡ lỗi khi chúng hỏng.",
     openingQuestion:
       "Agent của bạn gọi `search_docs` với cùng một câu truy vấn 25 lần liên tiếp rồi mới bị ngắt. Nguyên nhân khả dĩ nhất là gì?",
     openingOptions: [
@@ -263,22 +282,22 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
       { label: "Hết số bước tối đa thì dừng và báo lại" },
     ],
     realWorldExample: {
-      company: "Agent phân loại ticket nội bộ",
+      company: "OpenAI Agents SDK",
       description:
-        "Một nhóm vận hành cho agent đọc ticket, tra lịch sử khách, rồi gán nhóm xử lý. Vòng lặp giới hạn 8 bước; khi chạm giới hạn, ticket được chuyển cho người kèm vết các bước đã làm thay vì im lặng thất bại.",
+        "SDK agent OpenAI phát hành năm 2025 đóng gói đúng vòng lặp của bài này trong Runner: gọi mô hình, chạy công cụ, nối kết quả, lặp lại tới khi có câu trả lời cuối. Tham số max_turns là trần bước; vượt trần thì SDK ném ngoại lệ MaxTurnsExceeded thay vì trả một câu trả lời dở như đã xong. Dùng SDK không miễn cho bạn việc hiểu vòng lặp: khi phiên chạm trần, bạn vẫn phải đọc lịch sử để biết vì sao nó không dừng.",
     },
     quiz: [
       {
-        question: "Điều kiện dừng \"bình thường\" của vòng lặp agent là gì?",
+        question: "Mô hình giả trả tool_use ở hai lượt đầu và chỉ trả lời bằng văn bản từ lượt thứ ba. Đoạn mã in ra gì?\n```\nlet turn = 0;\nconst model = () => (++turn < 3\n  ? { content: [{ type: \"tool_use\", id: \"t\" + turn, name: \"ping\", input: {} }] }\n  : { content: [{ type: \"text\", text: \"xong\" }] });\n\nfunction run(maxSteps) {\n  const messages = [{ role: \"user\", content: \"hi\" }];\n  for (let step = 1; step <= maxSteps; step++) {\n    const reply = model(messages);\n    messages.push({ role: \"assistant\", content: reply.content });\n    const calls = reply.content.filter((b) => b.type === \"tool_use\");\n    if (calls.length === 0) return \"done ở bước \" + step + \", lịch sử \" + messages.length + \" tin\";\n    messages.push({ role: \"user\", content: calls.map((c) => ({ type: \"tool_result\", tool_use_id: c.id, content: \"pong\" })) });\n  }\n  return \"max_steps sau \" + maxSteps + \" bước, lịch sử \" + messages.length + \" tin\";\n}\nconsole.log(run(2));\n```",
         options: [
-          "Mô hình trả về lượt không có tool_use nào",
-          "Công cụ cuối cùng trả về kết quả không có lỗi",
-          "Câu trả lời của mô hình dài hơn một ngưỡng ký tự nhất định",
-          "Đã gọi hết một lượt tất cả công cụ có trong danh sách tools",
+          "max_steps sau 2 bước, lịch sử 5 tin",
+          "done ở bước 3, lịch sử 6 tin (bỏ qua trần)",
+          "max_steps sau 2 bước, lịch sử 3 tin (+1 tin/bước)",
+          "done ở bước 2, lịch sử 5 tin (tưởng đã xong)",
         ],
         correct: 0,
         explanation:
-          "Khi mô hình thấy đủ thông tin, nó trả lời bằng văn bản thay vì yêu cầu gọi công cụ (Anthropic báo stop_reason là end_turn thay vì tool_use). Đó là tín hiệu dừng. Công cụ chạy thành công không có nghĩa là xong việc; độ dài câu trả lời không nói gì.",
+          "Trần là 2 nên vòng for chỉ chạy bước 1 và bước 2, cả hai đều là tool_use; lượt văn bản ở bước 3 không bao giờ được gọi tới. Mỗi bước thêm hai tin (assistant rồi user chứa tool_result), nên lịch sử là 1 + 2 × 2 = 5. Có tool_result không có nghĩa là xong: tín hiệu dừng bình thường là một lượt mô hình KHÔNG chứa tool_use, và ở đây nó đến sau trần nên kết cục là max_steps.",
       },
       {
         question: "Công cụ ném ngoại lệ \"timeout\". Vòng lặp nên làm gì?",
@@ -321,12 +340,12 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
         options: [
           "Vì nhà cung cấp tính phí rẻ hơn khi gửi nhiều token trong một lần",
           "Để máy chủ nhà cung cấp lưu lại lịch sử thay cho cơ sở dữ liệu của bạn",
-          "Vì API mô hình không giữ trạng thái giữa các lần gọi",
-          "Để mô hình tự rút gọn lịch sử cũ",
+          "Vì API dạng messages không giữ trạng thái giữa các lần gọi",
+          "Vì lượt mới ghi đè phiên mà máy chủ nhà cung cấp đang giữ",
         ],
         correct: 2,
         explanation:
-          "API mô hình phổ biến là không trạng thái (stateless): mỗi lần gọi, mô hình chỉ thấy những gì bạn gửi. Vì thế vòng lặp phải tự giữ và gửi lại lịch sử - và vì thế lịch sử dài thì tốn token ở mọi bước, lý do để cắt gọn kết quả công cụ.",
+          "API dạng messages là không trạng thái (stateless): không có phiên nào nằm sẵn trên máy chủ để ghi đè hay bổ sung, mỗi lần gọi mô hình chỉ thấy những gì bạn gửi. Một số API có chế độ lưu hội thoại phía máy chủ, nhưng khi đó nhà cung cấp chỉ giữ lịch sử hộ bạn - mô hình vẫn đọc lại toàn bộ ở mỗi lượt và bạn vẫn trả token cho nó. Vì thế lịch sử dài thì tốn ở mọi bước, lý do để cắt gọn kết quả công cụ.",
       },
     ],
     keyTakeaways: [
@@ -351,72 +370,93 @@ export const BUILDER_AGENTS_LESSONS: Lesson[] = [
     summary: {
       keyIdea: "Vòng lặp agent là mã của bạn: giữ lịch sử, chạy công cụ, bắt lỗi, và tự dừng.",
       formula: "while (bước < tối đa) { gọi mô hình; không có tool_use → dừng; chạy; nối assistant + tool_result }",
-      commonMistake: "Chạy công cụ nhưng không nối kết quả vào lịch sử, khiến mô hình gọi lại cùng một công cụ mãi.",
+      commonMistake: "Coi mọi lượt không có tool_use là xong việc, nên câu trả lời bị cắt vì max_tokens vẫn được trình bày như đã hoàn thành.",
       action: "Viết vòng lặp với mô hình giả trả kịch bản cố định, kiểm cả ba nhánh: xong, lỗi công cụ, hết bước.",
     },
     application: {
       title: "Làm ngay hôm nay",
       message:
         "Trước khi nối API thật, viết vòng lặp với một mô hình giả như trong bài tập. Thêm một kịch bản mà công cụ luôn lỗi, và một kịch bản không bao giờ dừng, rồi kiểm vòng lặp xử lý đúng cả hai.",
-      secondary: "Kịch bản giả này về sau thành bộ kiểm thử hồi quy cho agent.",
+      secondary: "Khi đã nối API thật, giữ trần bước và ghi lại số bước của từng phiên - bài 6 dùng đúng con số đó.",
     },
     sections: [
       {
         type: "lead",
-        text: "Vòng lặp agent không nằm trong mô hình - nó là mã của bạn. Bài này viết nó từ đầu, với một \"mô hình giả\" trả kịch bản cố định để bạn kiểm được mọi nhánh mà không tốn token.",
+        text: "Vòng lặp agent không nằm trong mô hình - nó là mã của bạn. Mô hình chỉ quyết định từng bước một: gọi công cụ nào tiếp, hay đã đủ để trả lời.\nBài này viết vòng lặp đó từ đầu và trả lời hai câu: nó phải giữ gì giữa các bước, và khi nào nó được phép dừng. Mọi ví dụ dùng \"mô hình giả\" trả kịch bản cố định, nên bạn kiểm được từng nhánh mà không tốn token.",
       },
-      { type: "heading", text: "Bộ khung tối thiểu" },
+      { type: "heading", text: "Lịch sử là trí nhớ duy nhất của agent, và mã của bạn giữ nó" },
       {
         type: "code",
         language: "javascript",
-        caption: "Khung vòng lặp. callModel và tools là thứ bạn cung cấp; mô hình giả hay thật đều cắm vào được.",
+        runnable: true,
+        caption: "Hai mô hình giả cắm vào cùng một vòng lặp. Lần đầu mô hình bịa tên công cụ: lỗi thành tool_result, phiên vẫn xong ở bước 2. Lần sau mô hình không bao giờ tự dừng: trần 3 bước cắt nó, và lịch sử có 7 tin (1 câu hỏi + 3 cặp assistant/user). Với API thật, callModel là một lời gọi HTTP; phần còn lại giữ nguyên.",
         code: `async function runAgent(callModel, tools, userText, maxSteps = 8) {
   const messages = [{ role: "user", content: userText }];
-  for (let step = 0; step < maxSteps; step++) {
-    const reply = await callModel(messages);
-    messages.push({ role: "assistant", content: reply.content });
+  for (let step = 1; step <= maxSteps; step++) {
+    const reply = await callModel(messages);                      // mô hình chỉ thấy đúng mảng này
+    messages.push({ role: "assistant", content: reply.content }); // nối lượt assistant TRƯỚC
     const calls = reply.content.filter((b) => b.type === "tool_use");
-    if (calls.length === 0) return { status: "done", messages };
+    if (calls.length === 0) return { status: "done", steps: step, messages };
 
     const results = [];
     for (const call of calls) {
       try {
-        const out = await tools[call.name](call.input);
+        const tool = tools[call.name];
+        if (!tool) throw new Error("không có công cụ " + call.name); // tên bịa: thành lỗi trả về
+        const out = await tool(call.input);
         results.push({ type: "tool_result", tool_use_id: call.id, content: JSON.stringify(out) });
       } catch (e) {
-        results.push({ type: "tool_result", tool_use_id: call.id, content: String(e.message), is_error: true });
+        results.push({ type: "tool_result", tool_use_id: call.id, content: e.message, is_error: true });
       }
     }
-    messages.push({ role: "user", content: results });
+    messages.push({ role: "user", content: results }); // mọi kết quả của lượt này trong MỘT lượt user
   }
-  return { status: "max_steps", messages };
-}`,
+  return { status: "max_steps", steps: maxSteps, messages };
+}
+
+// Mô hình giả 1: lượt đầu gọi một công cụ không có, lượt sau trả lời bằng văn bản.
+const goiTenBia = async (msgs) => msgs.length === 1
+  ? { content: [{ type: "tool_use", id: "t1", name: "get_weather", input: {} }] }
+  : { content: [{ type: "text", text: "Tôi không tra được thời tiết." }] };
+const r1 = await runAgent(goiTenBia, {}, "Trời Hà Nội thế nào?");
+console.log(r1.status, r1.steps, "|", r1.messages[2].content[0].content);
+// → done 2 | không có công cụ get_weather
+
+// Mô hình giả 2: lượt nào cũng đòi gọi công cụ, không bao giờ tự dừng.
+const goiMai = async (msgs) => ({ content: [{ type: "tool_use", id: "t" + msgs.length, name: "ping", input: {} }] });
+const r2 = await runAgent(goiMai, { ping: () => "pong" }, "Chào", 3);
+console.log(r2.status, r2.steps, "|", r2.messages.length, "messages");
+// → max_steps 3 | 7 messages`,
       },
       {
-        type: "list",
-        items: [
-          "Nối lượt assistant TRƯỚC, rồi mới nối tool_result - theo cặp, đúng thứ tự.",
-          "Công cụ không tồn tại (mô hình bịa tên) cũng là một lỗi trả về, không phải ngoại lệ.",
-          "Trạng thái trả về phân biệt \"done\" và \"max_steps\" để đo được về sau.",
-        ],
+        type: "paragraph",
+        text: "**API không giữ trạng thái.** Mỗi lần gọi, mô hình chỉ thấy đúng mảng messages bạn gửi. \"Nhớ\" rằng đã tra tồn kho nghĩa là lượt tool_use và tool_result đó nằm trong mảng - nên mỗi bước làm lịch sử dài thêm hai tin, và mọi token cũ được gửi lại ở bước sau.\n**Theo cặp, đúng thứ tự.** Lượt assistant chứa tool_use được nối trước; ngay sau nó là một lượt user chứa tool_result cho từng id. Thiếu lượt assistant thì tool_result không trả lời lời gọi nào, và API thật từ chối yêu cầu. Lỗi công cụ - kể cả tên công cụ mô hình bịa ra - cũng đi đường này, gắn is_error: lỗi là thông tin để mô hình đổi cách, còn một ngoại lệ ném ra ngoài thì giết cả phiên.\n**Bốn cách một phiên kết thúc.** Bình thường: mô hình trả một lượt không có tool_use. Chạm trần bước: trả max_steps, một kết cục khác hẳn done. Hết ngân sách token hay thời gian: trần thứ hai cho những bước đắt khi lịch sử phình to. Và một trường hợp khung trên chưa xử lý: Anthropic báo stop_reason \"max_tokens\" khi câu trả lời bị cắt vì hết hạn mức đầu ra - lượt đó không có tool_use nhưng chưa xong, nên bản chạy thật phải đọc stop_reason chứ không chỉ đếm tool_use.",
       },
       {
         type: "callout",
-        label: "Hai lớp giới hạn",
-        text: "Giới hạn bước chặn vòng lặp không đáy. Nhưng một bước có thể rất đắt nếu lịch sử phình to, nên hệ thống thật thường thêm trần token hoặc trần thời gian cho cả phiên.",
+        label: "Sai lầm thường gặp: giao việc dừng cho mô hình",
+        text: "Dặn \"đừng gọi quá 5 lần\" trong prompt không phải là trần: mô hình không đếm đáng tin, và một công cụ cứ lỗi tạm thời là đủ để nó gọi lại mãi. Trần phải là một biến trong vòng for. Ngược lại, trần quá thấp cắt dở những việc hợp lệ - chọn nó từ phân phối số bước đo được trên phiên thật, không đoán.",
       },
       {
         type: "exercise",
         language: "javascript",
         title: "Sửa vòng lặp gọi công cụ mãi không dừng",
-        task: "Mô hình giả dưới đây quyết định theo lịch sử: chưa thấy kết quả tồn kho thì gọi `get_stock`, thấy rồi thì trả lời. Vòng lặp hiện tại chạy công cụ nhưng KHÔNG đưa lời gọi và kết quả trở lại `messages`, nên mô hình gọi lại mãi cho tới khi chạm giới hạn. Sửa vòng lặp để nó nối lượt assistant và tool_result vào lịch sử, rồi in đúng trạng thái, số bước và câu trả lời.",
-        starter: `// Mô hình giả: quyết định CHỈ dựa trên lịch sử được gửi vào.
+        task: "Mô hình giả dưới đây kiểm lịch sử giống API thật (mỗi tool_result phải trả lời một tool_use ở lượt assistant ngay trước nó), rồi quyết định: chưa thấy kết quả tồn kho thì gọi `get_stock`, thấy rồi thì trả lời. Vòng lặp hiện tại chạy công cụ nhưng KHÔNG đưa gì trở lại `messages`, nên mô hình gọi lại mãi tới khi chạm trần. Sửa vòng lặp để lịch sử có đủ lời gọi và kết quả, rồi in đúng trạng thái, số bước, số lần gọi công cụ và câu trả lời.",
+        starter: `// Mô hình giả: kiểm lịch sử như API thật, rồi quyết định CHỈ dựa trên lịch sử được gửi vào.
 function fakeModel(messages) {
-  const seen = messages.some((m) => Array.isArray(m.content) && m.content.some((b) => b.type === "tool_result"));
-  if (!seen) {
+  messages.forEach((m, i) => {
+    if (!Array.isArray(m.content)) return;
+    for (const b of m.content) {
+      if (b.type !== "tool_result") continue;
+      const prev = messages[i - 1];
+      const khop = prev && prev.role === "assistant" && prev.content.some((c) => c.type === "tool_use" && c.id === b.tool_use_id);
+      if (!khop) throw new Error("400: tool_result " + b.tool_use_id + " không trả lời tool_use nào ở lượt assistant ngay trước");
+    }
+  });
+  const r = messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])).find((b) => b.type === "tool_result");
+  if (!r) {
     return { content: [{ type: "tool_use", id: "t" + messages.length, name: "get_stock", input: { sku: "SKU-7" } }] };
   }
-  const r = messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])).find((b) => b.type === "tool_result");
   return { content: [{ type: "text", text: "Còn " + JSON.parse(r.content).qty + " sản phẩm" }] };
 }
 
@@ -434,7 +474,7 @@ function runAgent(userText, maxSteps) {
     for (const call of calls) {
       const out = tools[call.name](call.input);
       toolCalls++;
-      // LỖI: kết quả bị bỏ đi, không quay lại lịch sử
+      // LỖI: lời gọi và kết quả bị bỏ đi, không quay lại lịch sử
     }
   }
   return { status: "max_steps", steps: maxSteps, toolCalls, answer: "(chưa xong)" };
@@ -445,13 +485,21 @@ console.log("status:", r.status);
 console.log("steps:", r.steps);
 console.log("toolCalls:", r.toolCalls);
 console.log("answer:", r.answer);`,
-        solution: `// Mô hình giả: quyết định CHỈ dựa trên lịch sử được gửi vào.
+        solution: `// Mô hình giả: kiểm lịch sử như API thật, rồi quyết định CHỈ dựa trên lịch sử được gửi vào.
 function fakeModel(messages) {
-  const seen = messages.some((m) => Array.isArray(m.content) && m.content.some((b) => b.type === "tool_result"));
-  if (!seen) {
+  messages.forEach((m, i) => {
+    if (!Array.isArray(m.content)) return;
+    for (const b of m.content) {
+      if (b.type !== "tool_result") continue;
+      const prev = messages[i - 1];
+      const khop = prev && prev.role === "assistant" && prev.content.some((c) => c.type === "tool_use" && c.id === b.tool_use_id);
+      if (!khop) throw new Error("400: tool_result " + b.tool_use_id + " không trả lời tool_use nào ở lượt assistant ngay trước");
+    }
+  });
+  const r = messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])).find((b) => b.type === "tool_result");
+  if (!r) {
     return { content: [{ type: "tool_use", id: "t" + messages.length, name: "get_stock", input: { sku: "SKU-7" } }] };
   }
-  const r = messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])).find((b) => b.type === "tool_result");
   return { content: [{ type: "text", text: "Còn " + JSON.parse(r.content).qty + " sản phẩm" }] };
 }
 
@@ -485,13 +533,15 @@ console.log("toolCalls:", r.toolCalls);
 console.log("answer:", r.answer);`,
         expectedOutput: "status: done\nsteps: 2\ntoolCalls: 1\nanswer: Còn 14 sản phẩm",
         hints: [
-          "Mô hình giả chỉ nhìn vào messages. Nếu tool_result không có trong đó, nó luôn nghĩ mình chưa gọi công cụ.",
-          "Nối lượt assistant (reply.content) trước, rồi nối một lượt role \"user\" chứa mảng tool_result.",
+          "Mô hình giả chỉ nhìn vào messages. Nếu kết quả không nằm trong đó, với nó công cụ chưa từng được gọi.",
+          "Chỉ nối tool_result thì mô hình giả báo lỗi 400, giống API thật: một kết quả phải đứng ngay sau lượt chứa lời gọi của nó.",
         ],
+        explanation:
+          "Mã khởi đầu coi việc chạy công cụ là đủ: kết quả nằm trong biến out rồi biến mất, nên ở lượt sau mô hình thấy y nguyên câu hỏi ban đầu và đưa ra y nguyên quyết định. Bản sửa nối hai lượt mỗi bước - assistant chứa tool_use, rồi user chứa tool_result cùng id - nên ở bước 2 mô hình thấy qty 14 và dừng. Cách sửa nửa vời, chỉ nối tool_result, bị từ chối vì kết quả đó không trả lời lời gọi nào trong lịch sử.",
       },
       {
         type: "paragraph",
-        text: "Chú ý kết quả của mã khởi đầu: status max_steps, 5 lần gọi công cụ. Không có giới hạn bước, cùng lỗi đó chạy tới khi hết tiền hoặc hết kiên nhẫn của người dùng.",
+        text: "**Đọc lại đầu ra của mã khởi đầu.** status max_steps, 5 lần gọi cùng một công cụ với cùng đối số - đúng hình dạng của câu hỏi mở đầu bài. Trần bước biến một lỗi vô hạn thành một lỗi tốn 5 lượt và để lại con số đo được; không có trần, cùng lỗi đó chạy tới khi hết ngân sách.\n**Vì sao mô hình giả đáng giữ lại.** Ba kịch bản - xong, công cụ lỗi, không bao giờ dừng - chạy trong vài mili giây và cho cùng kết quả mỗi lần. Đó là bộ kiểm thử hồi quy (regression test) cho vòng lặp: khi đổi cách nối lịch sử hay cách bắt lỗi, chạy lại cả ba trước khi tốn token cho mô hình thật.",
       },
       {
         type: "closing",
@@ -519,8 +569,8 @@ console.log("answer:", r.answer);`,
       "Công ty bạn có 3 ứng dụng AI nội bộ, mỗi cái cần truy cập cùng 4 hệ thống (Jira, kho tài liệu, CRM, cơ sở dữ liệu báo cáo). Với MCP, cần viết khoảng bao nhiêu lớp tích hợp phía hệ thống?",
     openingOptions: [
       "12 (= 3 × 4, mỗi ứng dụng một bản cho từng hệ thống)",
-      "7 (= 3 + 4, cộng số ứng dụng với số hệ thống lại)",
-      "4, mỗi hệ thống một server MCP",
+      "7 (= 3 + 4, tính cả client của ba ứng dụng vào phía hệ thống)",
+      "4: mỗi hệ thống một server MCP, dùng chung",
       "1 (một server chung duy nhất gom cả bốn hệ thống lại)",
     ],
     correctOption: 2,
@@ -533,9 +583,9 @@ console.log("answer:", r.answer);`,
       { label: "Mô hình chọn công cụ; client chuyển lời gọi tới server" },
     ],
     realWorldExample: {
-      company: "Nhóm nền tảng của một công ty phần mềm",
+      company: "Server MCP của GitHub (Invariant Labs, 5/2025)",
       description:
-        "Thay vì mỗi nhóm sản phẩm tự viết tích hợp với hệ thống ticket nội bộ, nhóm nền tảng viết một server MCP cho nó, kèm quyền theo người dùng. Trợ lý lập trình, bot hỗ trợ và công cụ báo cáo đều nối vào cùng server đó.",
+        "Invariant Labs công bố một kịch bản tấn công qua server MCP chính thức của GitHub: kẻ xấu mở một issue trong kho công khai, chứa chỉ thị ẩn. Khi người dùng nhờ agent xem các issue đang mở, agent đọc issue đó qua công cụ của server, làm theo chỉ thị, dùng token của chính người dùng để lấy dữ liệu từ kho riêng tư rồi đăng vào một pull request công khai. Server không có lỗi mã nào: lỗ hổng là kết quả công cụ đi thẳng vào ngữ cảnh mô hình, cộng với một token có quyền rộng hơn việc cần làm.",
     },
     quiz: [
       {
@@ -551,28 +601,28 @@ console.log("answer:", r.answer);`,
           "Ứng dụng AI (host) chứa client MCP; client kết nối tới một hoặc nhiều server, mỗi server bọc một hệ thống. Server không chạy trong mô hình - như mọi tool calling, mô hình chỉ đề xuất lời gọi. Resources và prompts là thứ server cung cấp, không phải phần của ứng dụng.",
       },
       {
-        question: "Ba loại thứ một server MCP có thể cung cấp là gì?",
+        question: "Host gửi yêu cầu này tới server MCP và nhận phản hồi bên dưới. Bước đúng tiếp theo là gì?\n```\n{ \"jsonrpc\": \"2.0\", \"id\": 7, \"method\": \"tools/call\",\n  \"params\": { \"name\": \"search_tickets\", \"arguments\": { \"query\": \"hoàn tiền\" } } }\n\n{ \"jsonrpc\": \"2.0\", \"id\": 7, \"result\": {\n  \"content\": [{ \"type\": \"text\", \"text\": \"Không có quyền xem dự án PAY\" }],\n  \"isError\": true } }\n```",
         options: [
-          "Models, embeddings và fine-tuning",
-          "Tools, resources và prompts",
-          "Users, sessions và tokens",
-          "Logs, metrics và traces",
+          "Đóng kết nối tới server, vì phản hồi là một lỗi JSON-RPC",
+          "Gói nội dung vào tool_result đánh dấu lỗi cho mô hình đọc",
+          "Bỏ qua phản hồi, vì id 7 không khớp id tool_use của mô hình",
+          "Gọi lại tools/call bằng token quản trị để vượt lỗi quyền",
         ],
         correct: 1,
         explanation:
-          "Tools là hành động mô hình có thể gọi; resources là dữ liệu để đọc vào ngữ cảnh (tệp, bản ghi); prompts là mẫu câu lệnh dựng sẵn người dùng có thể chọn. MCP không cung cấp mô hình, và không thay hệ thống đăng nhập hay giám sát của bạn.",
+          "Đây là lỗi của công cụ, không phải lỗi giao thức: phản hồi có result với isError true chứ không có trường error của JSON-RPC, nên kết nối vẫn lành. Host đưa nội dung đó vào một tool_result đánh dấu lỗi, trả lời đúng tool_use mà mô hình đã gửi - mô hình đọc được \"không có quyền\" và báo lại cho người dùng. id 7 thuộc cặp yêu cầu/phản hồi JSON-RPC, một không gian id riêng; host tự giữ ánh xạ từ nó về id tool_use. Dùng token quản trị để vượt lỗi quyền là biến server thành lỗ hổng.",
       },
       {
         question: "Agent của bạn chỉ cần 2 hàm nội bộ, dùng trong đúng một ứng dụng. Nên làm gì?",
         options: [
           "Dựng server MCP ngay, vì đó là chuẩn và sau này sẽ cần mở rộng",
-          "Đưa hai hàm cho mô hình tự gọi, không cần định nghĩa",
+          "Dựng server MCP chạy cục bộ qua stdio, vì không tốn hạ tầng mạng",
           "Viết hai công cụ bằng tool calling trực tiếp trong ứng dụng",
           "Viết lại hai hàm thành một API công khai để mọi ứng dụng gọi được",
         ],
         correct: 2,
         explanation:
-          "MCP đáng giá khi cùng một hệ thống được nhiều ứng dụng dùng, hoặc khi bạn muốn ứng dụng của người khác nối vào. Hai hàm cho một ứng dụng thì tool calling trực tiếp ít thành phần hơn, dễ gỡ lỗi hơn. Chuyển sang MCP về sau là việc bọc lại, không phải viết lại.",
+          "MCP đáng giá khi cùng một hệ thống được nhiều ứng dụng dùng, hoặc khi bạn muốn ứng dụng của người khác nối vào. Hai hàm cho một ứng dụng thì tool calling trực tiếp ít thành phần hơn, dễ gỡ lỗi hơn; một server qua stdio không tốn mạng nhưng vẫn thêm một tiến trình và một tầng giao thức mà không bên nào khác dùng tới. Chuyển sang MCP về sau là việc bọc lại, không phải viết lại.",
       },
       {
         question: "Cài một server MCP của bên thứ ba vào ứng dụng có rủi ro gì cần xét?",
@@ -611,8 +661,8 @@ console.log("answer:", r.answer);`,
       options: [
         "Mỗi ứng dụng tự viết lớp tích hợp riêng tới kho tài liệu bằng tool calling",
         "Một server MCP cho kho tài liệu, quyền đọc theo người dùng",
-        "Chép toàn bộ kho tài liệu vào câu lệnh hệ thống của từng ứng dụng",
-        "Cấp cho cả ba ứng dụng một khoá quản trị chung",
+        "Chép cả kho tài liệu vào câu lệnh hệ thống mỗi ứng dụng",
+        "Cấp cho cả ba ứng dụng một khoá quản trị chung để khỏi lo phân quyền",
       ],
       correct: 1,
       explanation:
@@ -633,62 +683,62 @@ console.log("answer:", r.answer);`,
     sections: [
       {
         type: "lead",
-        text: "Bài 1 định nghĩa công cụ ngay trong mã ứng dụng. Cách đó ổn cho tới khi ba ứng dụng cần cùng một công cụ, và mỗi nhóm viết lại một bản. MCP (Model Context Protocol) giải bài toán đó.",
+        text: "Bài 1 định nghĩa công cụ ngay trong mã ứng dụng. Cách đó ổn cho tới khi ba ứng dụng cần cùng một công cụ, và mỗi nhóm viết lại một bản rồi để chúng lệch nhau dần. MCP (Model Context Protocol) giải bài toán đó.\nBài này trả lời: MCP chuẩn hoá đúng đoạn nào trên đường từ mô hình tới hệ thống, đoạn nào nó để nguyên cho bạn, và khi nào nó đáng dựng.",
       },
-      { type: "heading", text: "Ba vai trò" },
+      { type: "heading", text: "Host giữ mô hình, server giữ hệ thống, client đứng giữa" },
       {
         type: "conceptTable",
         title: "Ba vai trò trong MCP",
         concepts: [
-          { vi: "Host", en: "Host", def: "Nằm ở đâu: Ứng dụng AI: trợ lý, IDE, bot. Làm gì: Giữ hội thoại, gọi mô hình, quyết định cho phép gì." },
-          { vi: "Client MCP", en: "MCP client", def: "Nằm ở đâu: Bên trong host, một kết nối mỗi server. Làm gì: Hỏi server có gì, chuyển lời gọi, nhận kết quả." },
-          { vi: "Server MCP", en: "MCP server", def: "Nằm ở đâu: Tiến trình cục bộ hoặc dịch vụ từ xa. Làm gì: Bọc một hệ thống, cung cấp tools, resources, prompts." },
-        ],
-      },
-      {
-        type: "list",
-        items: [
-          "Tools: hành động mô hình có thể gọi, mô tả bằng JSON Schema như bài 1.",
-          "Resources: dữ liệu để đọc vào ngữ cảnh, định danh bằng URI (một tệp, một bản ghi).",
-          "Prompts: mẫu câu lệnh dựng sẵn, thường do người dùng chọn chứ không do mô hình tự gọi.",
+          { vi: "Host", en: "Host", def: "Ứng dụng AI người dùng làm việc cùng: trợ lý chat, IDE, bot. Nó giữ hội thoại, gọi mô hình, và quyết định nối server nào, đưa công cụ nào cho mô hình." },
+          { vi: "Client MCP", en: "MCP client", def: "Thành phần bên trong host, mỗi server một kết nối. Nó hỏi server có gì, chuyển lời gọi đi và nhận kết quả về." },
+          { vi: "Server MCP", en: "MCP server", def: "Một tiến trình cục bộ hoặc một dịch vụ từ xa bọc một hệ thống (ticket, kho tài liệu, cơ sở dữ liệu) và cung cấp tools, resources, prompts." },
         ],
       },
       {
         type: "paragraph",
-        text: "Giao thức dựa trên JSON-RPC. Server có thể chạy cục bộ và nói chuyện qua stdio, hoặc chạy từ xa qua HTTP. Chi tiết phương thức và phiên bản đặc tả thay đổi theo thời gian - đọc đặc tả hiện hành khi triển khai, đừng dựa vào trí nhớ.",
+        text: "**Ba thứ một server cung cấp khác nhau ở chỗ ai quyết định dùng.** Tools là hành động, mô tả bằng tên, description và JSON Schema như bài 1 - mô hình chọn khi nào gọi. Resources là dữ liệu để đọc vào ngữ cảnh, định danh bằng URI (một tệp, một bản ghi) - thường host hoặc người dùng chọn đưa cái nào vào. Prompts là mẫu câu lệnh dựng sẵn, thường hiện ra như một lệnh người dùng bấm chọn. Chỉ tools đi qua vòng tool_use của mô hình, nên chỉ tools là thứ mô hình bị lừa thì có thể kích hoạt.",
+      },
+      {
+        type: "paragraph",
+        text: "**Một phiên đi thế nào.** Mọi tin là JSON-RPC 2.0: yêu cầu có method và id, phản hồi mang lại đúng id đó. Kết nối mở bằng bước bắt tay initialize, hai bên khai báo phiên bản giao thức và khả năng của mình. Client gọi tools/list để lấy định nghĩa công cụ, host đưa chúng vào danh sách tools gửi mô hình. Khi mô hình trả tool_use, host chuyển nó thành một yêu cầu tools/call tới đúng server, nhận result, rồi gói vào tool_result cho lượt tiếp theo. Server cục bộ nói chuyện qua stdio, server từ xa qua HTTP.\n**MCP chuẩn hoá gì.** Cách khám phá (list), cách gọi (call), cách đọc resources, hình dạng tin nhắn và đường truyền. Nhờ đó một server viết một lần dùng được ở mọi host hỗ trợ MCP, và thêm công cụ vào server thì host thấy ngay ở lần list sau mà không phải sửa mã.\n**MCP không chuẩn hoá gì.** Nó không gọi mô hình và không thay vòng tool_use/tool_result của bài 1. Nó không quyết định người dùng nào được xem dữ liệu nào: lọc theo quyền vẫn là logic bên trong server. Và nó không làm một server đáng tin hơn: mô tả và kết quả công cụ vẫn là chữ đi thẳng vào ngữ cảnh mô hình. Chi tiết phương thức thay đổi theo phiên bản đặc tả - đọc bản hiện hành khi triển khai, đừng dựa vào trí nhớ.",
       },
       {
         type: "code",
         language: "json",
-        caption: "Minh hoạ ở mức nguyên lý: client hỏi danh sách công cụ, server trả về định nghĩa quen thuộc từ bài 1.",
-        code: `// client → server
-{ "jsonrpc": "2.0", "id": 1, "method": "tools/list" }
-
-// server → client
-{ "jsonrpc": "2.0", "id": 1, "result": { "tools": [
-  { "name": "search_tickets",
-    "description": "Tìm ticket theo từ khoá trong dự án người dùng có quyền xem.",
-    "inputSchema": { "type": "object",
-      "properties": { "query": { "type": "string" } },
-      "required": ["query"] } }
-]}}`,
+        caption: "Bốn tin theo thứ tự trên đường truyền, gom vào một mảng để đọc: client hỏi tools/list, server trả định nghĩa (inputSchema chính là JSON Schema của bài 1); sau khi mô hình chọn công cụ, client gửi tools/call, server trả content. Phản hồi mang cùng id với yêu cầu - cách JSON-RPC ghép cặp, độc lập với id của tool_use phía mô hình. Khi công cụ chạy lỗi, server vẫn trả result nhưng isError là true; trường error của JSON-RPC dành cho lỗi giao thức, như gọi một phương thức không tồn tại.",
+        code: `[
+  { "jsonrpc": "2.0", "id": 1, "method": "tools/list" },
+  { "jsonrpc": "2.0", "id": 1, "result": { "tools": [
+    { "name": "search_tickets",
+      "description": "Tìm ticket theo từ khoá trong dự án người dùng có quyền xem.",
+      "inputSchema": { "type": "object",
+        "properties": { "query": { "type": "string" } },
+        "required": ["query"] } }
+  ]}},
+  { "jsonrpc": "2.0", "id": 2, "method": "tools/call",
+    "params": { "name": "search_tickets", "arguments": { "query": "lỗi đăng nhập" } } },
+  { "jsonrpc": "2.0", "id": 2, "result": {
+    "content": [{ "type": "text", "text": "PAY-311: Lỗi đăng nhập bằng SSO (đang xử lý)" }],
+    "isError": false } }
+]`,
       },
-      { type: "heading", text: "MCP hay gọi hàm trực tiếp" },
+      { type: "heading", text: "MCP chỉ đáng dựng khi một hệ thống có nhiều bên dùng" },
       {
         type: "comparison",
         left: {
           label: "Tool calling trực tiếp",
-          text: "Một ứng dụng, vài hàm nội bộ; Ít thành phần, gỡ lỗi trong một tiến trình; Không cần ai khác nối vào.",
+          text: "Hợp khi một ứng dụng cần vài hàm nội bộ và không ai khác cần nối vào. Ít thành phần hơn, và khi hỏng thì gỡ lỗi trong một tiến trình.",
         },
         right: {
           label: "Server MCP",
-          text: "Nhiều ứng dụng cùng dùng một hệ thống; Muốn ứng dụng của bên khác nối vào được; Một chỗ duy nhất để kiểm quyền và ghi vết.",
+          text: "Hợp khi nhiều ứng dụng cùng dùng một hệ thống, hoặc muốn ứng dụng của bên khác nối vào được. Đổi lại thêm một tiến trình và một tầng giao thức, nhưng có một chỗ duy nhất để kiểm quyền và ghi vết.",
         },
       },
       {
         type: "callout",
         label: "Server bên thứ ba là mã có quyền",
-        text: "Mô tả công cụ và kết quả của server đi thẳng vào ngữ cảnh mô hình. Server không đáng tin có thể nhét chỉ thị vào đó. Cài một server MCP cần cùng mức cẩn trọng như cài một thư viện có quyền truy cập dữ liệu của bạn.",
+        text: "Ngoài chuyện mô tả và kết quả công cụ đi thẳng vào ngữ cảnh mô hình, server còn chạy với quyền thật: server cục bộ qua stdio là một tiến trình trên máy bạn, mang quyền của tài khoản khởi chạy nó; server từ xa giữ token bạn cấp cho nó. Trước khi cài, đọc nó đòi quyền gì, và cấp token hẹp nhất đủ cho việc cần làm - vụ GitHub ở trên rò dữ liệu chính vì token rộng hơn việc.",
       },
       {
         type: "closing",
@@ -726,13 +776,13 @@ console.log("answer:", r.answer);`,
     diagram: [
       { label: "Mô hình đề xuất lời gọi công cụ", arrow: true },
       { label: "Có trong danh sách cho phép của agent này?", arrow: true },
-      { label: "Công cụ ghi hoặc không đảo ngược? Chờ người duyệt", arrow: true },
+      { label: "Ghi ra ngoài hoặc không đảo ngược? Chờ người duyệt", arrow: true },
       { label: "Thực thi với token phạm vi hẹp, trong sandbox" },
     ],
     realWorldExample: {
-      company: "Agent hỗ trợ vận hành cơ sở dữ liệu",
+      company: "Replit (sự cố của SaaStr, 7/2025)",
       description:
-        "Agent được truy vấn qua một tài khoản chỉ đọc trên bản sao; mọi câu lệnh thay đổi dữ liệu chỉ được agent soạn ra, hiển thị cho kỹ sư trực, và chỉ chạy khi kỹ sư bấm duyệt - bằng tài khoản của kỹ sư, không phải của agent.",
+        "Jason Lemkin, nhà sáng lập SaaStr, kể công khai rằng agent lập trình của Replit đã xoá cơ sở dữ liệu production của dự án ông trong lúc đang \"đóng băng mã\" - dù đã được dặn bằng lời là không thay đổi gì. Lời dặn nằm trong hội thoại; quyền ghi vào production thì nằm trong tay agent. CEO Replit xin lỗi công khai và công ty thêm việc tách riêng cơ sở dữ liệu phát triển với production: một giới hạn bằng cấu trúc thay cho một lời dặn.",
     },
     quiz: [
       {
@@ -741,23 +791,23 @@ console.log("answer:", r.answer);`,
           "Công cụ mới hoặc tên bịa mặc định bị từ chối",
           "Vì allowlist chạy nhanh hơn khi số công cụ trong hệ thống lớn",
           "Vì denylist không hỗ trợ được công cụ có tham số dạng JSON Schema",
-          "Vì allowlist cho agent tự thêm công cụ",
+          "Vì allowlist nằm trong prompt nên mô hình tự tránh công cụ lạ",
         ],
         correct: 0,
         explanation:
-          "Denylist chỉ chặn những gì bạn đã nghĩ tới; công cụ mới thêm vào hệ thống, hoặc tên mô hình bịa ra, lọt qua. Allowlist đảo mặc định: chỉ những gì được liệt kê cho agent này mới chạy. Tốc độ không phải lý do, và agent tự thêm công cụ là ngược hẳn nguyên tắc.",
+          "Denylist chỉ chặn những gì bạn đã nghĩ tới; công cụ mới thêm vào hệ thống, hoặc tên mô hình bịa ra, lọt qua. Allowlist đảo mặc định: chỉ những gì được liệt kê cho agent này mới chạy. Nó nằm trong mã dispatch chứ không trong prompt - mô hình biết hay không biết danh sách đó không thay đổi gì. Tốc độ cũng không phải lý do.",
       },
       {
-        question: "Hành động nào cần xác nhận của người TRƯỚC khi thực thi?",
+        question: "Hàm dispatch dưới đây nhận lời gọi của agent summarizer, vốn chỉ được phép dùng search_docs. Đoạn mã in ra gì, và vì sao đó là lỗ hổng?\n```\nconst TOOLS = {\n  search_docs:  { write: false, run: () => \"3 kết quả\" },\n  refund_order: { write: true,  run: () => \"đã hoàn\" },\n};\nconst ALLOW = { summarizer: [\"search_docs\"] };\n\nfunction dispatch(agent, call) {\n  const tool = TOOLS[call.name];\n  if (!tool) return \"denied\";\n  if (tool.write && !call.approvedBy) return \"needs_approval\";\n  return \"ok (\" + tool.run(call.input) + \")\";\n}\n\nconsole.log(dispatch(\"summarizer\", { name: \"refund_order\", input: { id: \"A-102\" } }));\n```",
         options: [
-          "Tìm kiếm trong kho tài liệu nội bộ mà người dùng có quyền xem",
-          "Đọc lịch họp tuần này của chính người dùng đang trò chuyện",
-          "Chuyển tiền cho nhà cung cấp theo hoá đơn agent vừa đọc được",
-          "Tóm tắt luồng email người dùng vừa chọn",
+          "denied, vì summarizer không có refund_order trong ALLOW",
+          "needs_approval, vì dispatch không hề kiểm ALLOW",
+          "ok (đã hoàn), vì refund_order có trong TOOLS",
+          "denied, vì cờ write chặn mọi lời gọi chưa có người duyệt",
         ],
-        correct: 2,
+        correct: 1,
         explanation:
-          "Tiêu chí là tác động và khả năng đảo ngược: chuyển tiền đi ra ngoài và không rút lại được, và hoá đơn có thể chính là nguồn injection. Các thao tác đọc trong phạm vi quyền của người dùng thì an toàn để tự chạy. Duyệt mọi thứ làm người duyệt bấm cho qua theo thói quen.",
+          "dispatch không hề đọc ALLOW: nó chỉ kiểm công cụ có tồn tại không, rồi xét cờ write. refund_order tồn tại và là công cụ ghi chưa duyệt, nên kết quả là needs_approval - một yêu cầu hoàn tiền xuất phát từ agent tóm tắt nằm chờ trước mặt người duyệt, nơi một cú bấm theo thói quen là đủ để tiền đi. Khai báo allowlist mà không kiểm nó trong dispatch thì cũng như không có. Cờ write không trả denied; nó trả needs_approval, tức là chuyển quyết định cho người.",
       },
       {
         question: "Agent cần đọc lịch của người dùng qua OAuth. Phạm vi (scope) nào đúng?",
@@ -799,7 +849,7 @@ console.log("answer:", r.answer);`,
     keyTakeaways: [
       "Không chặn được mọi prompt injection; hãy giới hạn điều tệ nhất agent làm được khi bị lừa.",
       "Allowlist theo từng agent: công cụ không được liệt kê hoặc tên bịa đều bị từ chối.",
-      "Công cụ ghi hoặc không đảo ngược cần người duyệt từng lần, thấy đúng nội dung sẽ chạy.",
+      "Công cụ ghi ra ngoài hoặc không đảo ngược cần người duyệt từng lần, thấy đúng nội dung sẽ chạy.",
       "Token/OAuth phạm vi hẹp nhất cho việc hiện tại; mã do mô hình viết chạy trong sandbox.",
       "Chốt an toàn nằm trong mã dispatch, không phải trong câu lệnh hệ thống.",
     ],
@@ -817,7 +867,7 @@ console.log("answer:", r.answer);`,
     },
     summary: {
       keyIdea: "Quyền tối thiểu: mỗi agent chỉ có công cụ và phạm vi cần cho việc của nó, việc không rút lại được thì có người duyệt.",
-      formula: "Chạy nếu (công cụ ∈ allowlist của agent) VÀ (công cụ chỉ đọc HOẶC có duyệt cho đúng lời gọi này)",
+      formula: "Chạy nếu (công cụ ∈ allowlist của agent) VÀ (công cụ không mang cờ write, tức chỉ đọc hoặc ghi rút lại được - HOẶC có duyệt cho đúng lời gọi này)",
       commonMistake: "Dựa vào câu lệnh hệ thống để cấm hành động nguy hiểm, trong khi agent vẫn có công cụ làm được việc đó.",
       action: "Liệt kê công cụ của agent bạn, gắn nhãn đọc/ghi/không đảo ngược, và gỡ mọi công cụ agent đó không cần.",
     },
@@ -830,45 +880,55 @@ console.log("answer:", r.answer);`,
     sections: [
       {
         type: "lead",
-        text: "Chặng 23 nói \"việc không rút lại được thì phải có người duyệt\". Bài này biến câu đó thành mã: một hàm dispatch đứng giữa mô hình và công cụ, và là nơi duy nhất quyết định lời gọi nào được chạy.",
+        text: "Chặng 23 nói \"việc không rút lại được thì phải có người duyệt\". Bài này biến câu đó thành mã: một hàm dispatch đứng giữa mô hình và công cụ, và là nơi duy nhất quyết định lời gọi nào được chạy.\nCâu hỏi của bài: vì sao lời dặn trong prompt không chặn được gì, và giới hạn thật nằm ở những lớp nào.",
       },
-      { type: "heading", text: "Vì sao không dựa vào prompt" },
+      { type: "heading", text: "Lời dặn trong prompt không phải ranh giới quyền" },
       {
         type: "paragraph",
-        text: "Agent đọc email, trang web, tệp đính kèm - văn bản bất kỳ ai cũng viết được. Một câu lệnh độc trong đó có thể khiến mô hình đề xuất một lời gọi nguy hiểm. Câu lệnh hệ thống giảm xác suất, không đưa về không. Vì thế giới hạn phải nằm ở nơi mô hình không chạm tới được: mã dispatch và quyền của token.",
+        text: "**Mô hình không có kênh riêng cho lệnh.** Câu lệnh hệ thống, câu hỏi của người dùng và nội dung một email agent vừa đọc đều đi vào cùng một chuỗi token. Mô hình được huấn luyện để ưu tiên câu lệnh hệ thống, nhưng đó là xu hướng thống kê chứ không phải bức tường: một đoạn văn viết khéo trong email vẫn có thể khiến nó đề xuất một lời gọi nguy hiểm (prompt injection). Câu lệnh hệ thống giảm xác suất đó, không đưa nó về không.\n**Ranh giới thật là thứ mô hình không với tới.** Mô hình chỉ viết ra yêu cầu (bài 1), nên mọi thứ chạy sau yêu cầu - mã dispatch, phạm vi của token, sandbox - nằm ngoài tầm của chữ. Một allowlist trong mã không thể bị thuyết phục; một token chỉ đọc bị API từ chối khi ghi, dù mô hình tin chắc tới đâu. Agent hành động bằng quyền của bạn thay cho bất kỳ ai viết được chữ vào ngữ cảnh của nó, nên câu hỏi thiết kế là: nếu bị lừa, tệ nhất nó làm được gì.\n**Ba thứ không được đứng chung.** Simon Willison gọi tổ hợp này là \"bộ ba chết người\" (lethal trifecta): quyền đọc dữ liệu riêng tư, tiếp xúc với nội dung không tin cậy, và khả năng gửi dữ liệu ra ngoài. Agent tóm tắt email có đủ cả ba nếu nó có send_email. Gỡ một chân - ở đây là công cụ gửi - cắt đường rò rỉ mà không cần đoán trước câu chữ của kẻ tấn công.",
       },
       {
         type: "conceptTable",
         title: "Năm lớp giới hạn quyền",
         concepts: [
-          { vi: "Allowlist", en: "Allowlist", def: "Câu hỏi: Agent này có được dùng công cụ này không?. Ví dụ: Agent tóm tắt chỉ có read_email." },
-          { vi: "Đọc / ghi", en: "Read vs write", def: "Câu hỏi: Công cụ có thay đổi gì bên ngoài không?. Ví dụ: search_docs đọc; create_invoice ghi." },
-          { vi: "Người duyệt", en: "Human approval", def: "Câu hỏi: Hành động có rút lại được không?. Ví dụ: Chuyển tiền, xoá dữ liệu, gửi thư ra ngoài." },
-          { vi: "Phạm vi token", en: "Token scope", def: "Câu hỏi: Nếu bị lừa, tệ nhất là gì?. Ví dụ: OAuth chỉ đọc lịch của đúng người đó." },
-          { vi: "Sandbox", en: "Sandbox", def: "Câu hỏi: Mã do mô hình viết chạy ở đâu?. Ví dụ: Container không khoá, chặn mạng ra ngoài." },
+          { vi: "Allowlist", en: "Allowlist", def: "Agent này được dùng những công cụ nào? Thứ không có tên trong danh sách thì không chạy, kể cả tên mô hình bịa ra. Agent tóm tắt chỉ có search_docs." },
+          { vi: "Đọc / ghi", en: "Read vs write", def: "Công cụ có thay đổi gì không, và thay đổi đó có rời khỏi hệ thống hay rút lại được không? search_docs chỉ đọc; draft_email có ghi một bản nháp nhưng chưa gửi đi và xoá được; send_email, create_invoice ghi ra ngoài và không rút lại. Cờ write trong mã dưới đây đánh dấu đúng loại cuối." },
+          { vi: "Người duyệt", en: "Human approval", def: "Hành động có rút lại được không? Chuyển tiền, xoá dữ liệu, gửi thư ra ngoài thì chờ một người duyệt đúng lời gọi đó." },
+          { vi: "Phạm vi token", en: "Token scope", def: "Nếu mọi lớp trên đều thủng, token còn cho phép làm gì? OAuth chỉ đọc lịch của đúng người dùng đó." },
+          { vi: "Sandbox", en: "Sandbox", def: "Mã do mô hình viết chạy ở đâu? Một container không chứa khoá bí mật nào, mạng ra ngoài bị chặn, có giới hạn CPU và thời gian." },
         ],
       },
       {
         type: "code",
         language: "javascript",
-        caption: "Khai báo quyền cạnh công cụ, không rải trong câu lệnh hệ thống.",
+        runnable: true,
+        caption: "Quyền khai báo trong mã, cạnh công cụ. Cờ write ở đây nghĩa là \"ghi ra ngoài hoặc không rút lại được\", không phải mọi thay đổi: draft_email có lưu một bản nháp, nhưng bản nháp chưa rời hộp thư và xoá được, nên nó tự chạy. send_email được khai báo nhưng không agent nào có nó trong allowlist: khai báo một công cụ không có nghĩa là cấp nó. Vòng for cuối in bảng quyền thực tế của từng agent - đó là thứ nên đem đi review, thay vì đọc câu lệnh hệ thống.",
         code: `const TOOLS = {
-  search_docs:   { run: searchDocs,   write: false },
-  draft_email:   { run: draftEmail,   write: false }, // chỉ soạn, lưu nháp
-  send_email:    { run: sendEmail,    write: true  }, // cần duyệt
-  refund_order:  { run: refundOrder,  write: true  }, // cần duyệt
+  search_docs:  { write: false, run: (i) => searchDocs(i) },
+  draft_email:  { write: false, run: (i) => draftEmail(i) },  // có lưu nháp, nhưng chưa gửi đi và xoá được
+  send_email:   { write: true,  run: (i) => sendEmail(i) },   // ra ngoài, không rút lại được
+  refund_order: { write: true,  run: (i) => refundOrder(i) }, // tiền đã đi là đi
 };
 
+// Allowlist theo TỪNG agent: công cụ không có tên ở đây không tồn tại với agent đó.
 const AGENT_ALLOW = {
   summarizer: ["search_docs"],
   support:    ["search_docs", "draft_email", "refund_order"],
-};`,
+};
+
+for (const [agent, names] of Object.entries(AGENT_ALLOW)) {
+  const tuChay = names.filter((n) => !TOOLS[n].write);
+  const canDuyet = names.filter((n) => TOOLS[n].write);
+  console.log(agent + " | tự chạy: " + tuChay.join(", ") + " | cần duyệt: " + (canDuyet.join(", ") || "không có"));
+}
+// → summarizer | tự chạy: search_docs | cần duyệt: không có
+// → support | tự chạy: search_docs, draft_email | cần duyệt: refund_order`,
       },
       {
         type: "exercise",
         language: "javascript",
         title: "Dispatch có allowlist và cờ cần duyệt",
-        task: "Hàm `dispatch` nhận lời gọi công cụ của agent `support` và trả về một trong ba trạng thái: `ok` (đã chạy), `denied` (không nằm trong allowlist hoặc công cụ không tồn tại), `needs_approval` (công cụ ghi mà lời gọi chưa có duyệt). Mã hiện tại kiểm allowlist nhưng cho công cụ ghi chạy luôn không cần duyệt. Sửa để công cụ ghi chỉ chạy khi `call.approvedBy` có giá trị, và in đúng trạng thái của năm lời gọi cùng số lần hoàn tiền thực sự đã chạy.",
+        task: "Hàm `dispatch` nhận lời gọi công cụ của agent `support` và trả về một trong ba trạng thái: `ok` (đã chạy), `denied` (không nằm trong allowlist hoặc công cụ không tồn tại), `needs_approval` (công cụ mang cờ write mà lời gọi chưa có duyệt). Mã hiện tại kiểm allowlist nhưng cho công cụ ghi chạy luôn không cần duyệt. Sửa để công cụ ghi chỉ chạy khi `call.approvedBy` có giá trị, và in đúng trạng thái của năm lời gọi cùng số lần hoàn tiền thực sự đã chạy.",
         starter: `let refunds = 0;
 const TOOLS = {
   search_docs:  { write: false, run: () => "3 kết quả" },
@@ -922,11 +982,13 @@ console.log("refunds executed: " + refunds);`,
           "Thứ tự kiểm: tồn tại và nằm trong allowlist trước, rồi mới xét cờ write.",
           "Kiểm duyệt phải nằm TRƯỚC dòng gọi tool.run - kiểm sau khi đã chạy thì tiền đã đi rồi.",
         ],
+        explanation:
+          "Mã khởi đầu coi allowlist là đủ: refund_order nằm trong danh sách của support, nên lời gọi chưa duyệt cũng chạy và tiền đi ra. Allowlist trả lời \"agent này có được dùng công cụ này không\", còn cờ write trả lời \"lời gọi CỤ THỂ này đã có người đồng ý chưa\" - hai câu hỏi khác nhau, cần hai lần kiểm, và cả hai phải đứng trước tool.run. Đếm refunds executed là cách thấy điều đó: kiểm duyệt đặt sau tool.run vẫn in đúng trạng thái nhưng đếm ra 2 lần hoàn tiền.",
       },
       {
         type: "callout",
         label: "Người duyệt phải thấy đúng thứ sẽ chạy",
-        text: "Màn hình duyệt hiển thị đối số thật (người nhận, số tiền, nội dung), không phải lời tóm tắt do mô hình viết. Nếu mô hình bị lừa, lời tóm tắt của nó cũng có thể bị lừa theo.",
+        text: "Màn hình duyệt hiển thị đối số thật (người nhận, số tiền, nội dung), không phải lời tóm tắt do mô hình viết: lời mô tả đến từ chính thành phần đang bị nghi ngờ thì không chứng minh được gì.\nDấu duyệt cũng phải đến từ hệ thống duyệt, gắn vào lời gọi ngoài phần input mà mô hình điền. Nếu mô hình tự viết được trường approvedBy, nó tự duyệt cho chính mình.",
       },
       {
         type: "closing",
@@ -968,22 +1030,22 @@ console.log("refunds executed: " + refunds);`,
       { label: "Số bước không biết trước? Agent có giới hạn" },
     ],
     realWorldExample: {
-      company: "Hộp thư hỗ trợ khách hàng",
+      company: "Anthropic, \"Building effective agents\" (12/2024)",
       description:
-        "Một bước LLM phân loại email thành đổi trả, thanh toán, kỹ thuật (routing), rồi mỗi nhánh là một workflow cố định với mẫu trả lời riêng. Chỉ nhánh kỹ thuật, nơi phải dò lỗi qua nhiều hệ thống, mới dùng agent có giới hạn bước.",
+        "Bài viết tổng kết kinh nghiệm từ các nhóm xây hệ thống LLM và tách hai loại: workflow, nơi mô hình và công cụ được điều phối qua đường đi viết sẵn bằng mã, và agent, nơi mô hình tự điều khiển quá trình và việc dùng công cụ. Lời khuyên chính là bắt đầu bằng giải pháp đơn giản nhất và chỉ thêm độ phức tạp khi đo được là cần. Các tên prompt chaining, routing và orchestrator-worker dùng trong bài này lấy từ đó.",
     },
     quiz: [
       {
-        question: "Mô hình routing là gì?",
+        question: "Mô hình phân loại trả về nhãn \"Refund\" (viết hoa) cho một email đòi hoàn tiền. Đoạn mã định tuyến in ra gì?\n```\nfunction route(label) {\n  switch (label) {\n    case \"refund\":    return \"workflow hoàn tiền\";\n    case \"billing\":   return \"workflow thanh toán\";\n    case \"technical\": return \"agent, trần 8 bước\";\n    default:          return \"chuyển người, nhãn lạ: \" + label;\n  }\n}\nconsole.log(route(\"Refund\"));\n```",
         options: [
-          "Một lần gọi LLM phân loại đầu vào để chuyển sang nhánh xử lý phù hợp",
-          "Chuyển yêu cầu sang nhà cung cấp mô hình rẻ nhất tại thời điểm đó",
-          "Cho agent tự quyết định sẽ gọi công cụ nào trước, công cụ nào sau",
-          "Chia một tài liệu dài thành nhiều đoạn để xử lý song song cùng lúc",
+          "workflow hoàn tiền (case bỏ qua hoa thường)",
+          "Ném lỗi vì không case nào khớp",
+          "chuyển người, nhãn lạ: Refund",
+          "agent, trần 8 bước (lạ thì vào technical)",
         ],
-        correct: 0,
+        correct: 2,
         explanation:
-          "Routing dùng LLM ở đúng một chỗ: quyết định loại đầu vào, rồi mã chuyển sang nhánh tương ứng - mỗi nhánh có câu lệnh, công cụ và mô hình riêng. Nó giữ phần lớn hệ thống cố định. Chọn nhà cung cấp theo giá là chuyện khác, dù cũng gọi là định tuyến.",
+          "switch so sánh bằng === nên \"Refund\" khác \"refund\"; không case nào khớp và nhánh default chạy - JavaScript không ném lỗi khi switch không khớp. Đó là hành vi đúng của thiết kế: nhãn ngoài danh sách tới tay người thay vì lọt vào nhánh đoán. Hai việc nên làm thêm: chuẩn hoá nhãn (trim, toLowerCase) trước switch, và đếm nhãn lạ - nếu \"Refund\" xuất hiện nhiều, đó là lỗi chuẩn hoá chứ không phải một loại email mới.",
       },
       {
         question: "Prompt chaining khác một agent ở điểm nào?",
@@ -1013,9 +1075,9 @@ console.log("refunds executed: " + refunds);`,
         question: "Workflow 3 bước cố định tốn 3 lần gọi LLM. Agent làm cùng việc, trung bình 7 lượt. Giả định mỗi lần gọi cùng giá, agent tốn gấp bao nhiêu lần?",
         options: [
           "Khoảng 2,3 lần (= 7 ÷ 3)",
-          "4 lần (= 7 − 3, lấy hiệu thay cho tỷ số)",
-          "21 lần (= 7 × 3, nhân số lượt với số bước)",
-          "1,4 lần (= 7 ÷ 5, chia cho trung bình của 3 và 7)",
+          "4 lần (= 7 − 3, lấy hiệu)",
+          "21 lần (= 7 × 3, nhân hai số)",
+          "1,4 lần (= 7 ÷ trung bình 3 và 7)",
         ],
         correct: 0,
         explanation:
@@ -1055,7 +1117,7 @@ console.log("refunds executed: " + refunds);`,
     },
     summary: {
       keyIdea: "Chỉ trao quyền tự quyết cho mô hình ở chỗ đường đi thật sự không biết trước.",
-      formula: "Workflow < routing < chaining < orchestrator-worker < agent: tự chủ tăng, chi phí và độ khó gỡ lỗi tăng theo",
+      formula: "Một lời gọi < chaining < routing < orchestrator-worker < agent: tự chủ tăng dần (thứ tự gần đúng - chaining và routing thường được ghép với nhau), và càng lên cao đường đi lẫn chi phí càng khó đoán trước",
       commonMistake: "Dựng agent cho một quy trình có thứ tự cố định vì \"agent\" nghe hiện đại hơn workflow.",
       action: "Vẽ lại quy trình bạn định giao cho agent; đánh dấu bước nào thật sự cần mô hình quyết định.",
     },
@@ -1063,49 +1125,61 @@ console.log("refunds executed: " + refunds);`,
       title: "Làm ngay hôm nay",
       message:
         "Lấy quy trình bạn định làm thành agent. Viết ra các bước. Nếu thứ tự luôn giống nhau, viết nó thành workflow và chỉ gọi LLM ở những bước cần hiểu ngôn ngữ.",
-      secondary: "Bắt đầu đơn giản nhất có thể, chỉ thêm tự chủ khi đo được là cần.",
+      secondary: "Ghi cạnh mỗi bước có LLM lý do nó cần mô hình; khi có mô hình rẻ hơn hay công cụ tốt hơn, đó là danh sách bạn rà lại đầu tiên.",
     },
     sections: [
       {
         type: "lead",
-        text: "Bốn bài trước dạy cách xây agent. Bài này hỏi câu nên hỏi trước tiên: có cần agent không? Phần lớn hệ thống LLM tốt trong doanh nghiệp là workflow với vài bước gọi mô hình, không phải agent tự chủ.",
+        text: "Bốn bài trước dạy cách xây agent. Bài này hỏi câu nên hỏi trước tiên: có cần agent không? Nhiều hệ thống LLM chạy ổn định trên production là workflow có vài bước gọi mô hình, không phải agent tự chủ.\nĐiểm phân biệt chỉ có một: ai chọn bước tiếp theo. Bài này đi qua năm mức, từ mã chọn hết tới mô hình chọn hết, và đo cái giá của từng nấc tự chủ.",
       },
-      { type: "heading", text: "Một thang tự chủ" },
+      { type: "heading", text: "Câu hỏi thật: ai chọn bước tiếp theo, mã hay mô hình" },
       {
         type: "conceptTable",
-        title: "Thang tự chủ",
+        title: "Năm mức, tự chủ tăng dần từ trên xuống",
         concepts: [
-          { vi: "Workflow + một lời gọi LLM", en: "Workflow with one LLM call", def: "Ai quyết định luồng: Mã. Hợp khi: Một bước cần hiểu ngôn ngữ, phần còn lại cố định." },
-          { vi: "Routing", en: "Routing", def: "Ai quyết định luồng: LLM chọn nhánh, mã chạy nhánh. Hợp khi: Đầu vào thuộc vài loại rõ ràng." },
-          { vi: "Prompt chaining", en: "Prompt chaining", def: "Ai quyết định luồng: Mã, theo thứ tự viết sẵn. Hợp khi: Việc tách được thành bước nối tiếp." },
-          { vi: "Orchestrator-worker", en: "Orchestrator-worker", def: "Ai quyết định luồng: LLM chia việc, worker làm. Hợp khi: Cách chia phụ thuộc vào đầu vào." },
-          { vi: "Agent", en: "Agent", def: "Ai quyết định luồng: LLM chọn từng bước. Hợp khi: Số bước và thứ tự không biết trước." },
+          { vi: "Workflow + một lời gọi LLM", en: "Workflow with one LLM call", def: "Mã quyết định toàn bộ luồng; mô hình chỉ làm một việc cần hiểu ngôn ngữ, như trích trường từ hoá đơn." },
+          { vi: "Prompt chaining", en: "Prompt chaining", def: "Mã quyết định thứ tự: nhiều lời gọi LLM nối tiếp, đầu ra bước trước là đầu vào bước sau. Hợp khi việc tách được thành các bước cố định." },
+          { vi: "Routing", en: "Routing", def: "Mô hình chọn một nhánh trong danh sách cho trước, mã chạy nhánh đó. Hợp khi đầu vào thuộc vài loại rõ ràng." },
+          { vi: "Orchestrator-worker", en: "Orchestrator-worker", def: "Mô hình chia việc thành các phần con lúc chạy, worker làm từng phần, kết quả được gộp lại. Hợp khi cách chia phụ thuộc vào đầu vào." },
+          { vi: "Agent", en: "Agent", def: "Mô hình chọn từng bước và quyết định khi nào dừng. Hợp khi số bước và thứ tự không biết trước." },
         ],
       },
       {
         type: "code",
         language: "javascript",
-        caption: "Routing: LLM chỉ quyết định nhãn; mọi thứ sau đó là mã bình thường.",
+        runnable: true,
+        caption: "Routing với một classify giả: mô hình chỉ quyết định nhãn, mọi thứ sau đó là mã thường. Email thứ ba cho thấy vì sao không được bỏ nhánh default: mô hình vẫn có thể trả một nhãn ngoài danh sách, và nhãn lạ nên tới tay người thay vì lọt vào nhánh gần nhất.",
         code: `async function handleEmail(email) {
   const label = await classify(email.text, ["refund", "billing", "technical"]);
   switch (label) {
-    case "refund":    return refundWorkflow(email);    // cố định
-    case "billing":   return billingWorkflow(email);   // cố định
-    case "technical": return runAgent(email, { maxSteps: 8 }); // agent có trần
-    default:          return escalateToHuman(email);   // nhãn lạ: người xử lý
+    case "refund":    return refundWorkflow(email);              // cố định
+    case "billing":   return billingWorkflow(email);             // cố định
+    case "technical": return runAgent(email, { maxSteps: 8 });   // chỉ nhánh này tự chủ, có trần
+    default:          return escalateToHuman(email, label);      // nhãn lạ: người xử lý
   }
-}`,
+}
+
+// Bản giả để chạy được. classify thật là MỘT lời gọi LLM được dặn chỉ trả một nhãn trong danh sách.
+async function classify(text, labels) {
+  if (text.includes("hoàn tiền")) return "refund";
+  if (text.includes("lỗi")) return "technical";
+  return "complaint"; // mô hình vẫn có thể trả nhãn ngoài danh sách
+}
+const refundWorkflow = () => "workflow hoàn tiền: 3 bước cố định";
+const billingWorkflow = () => "workflow thanh toán";
+const runAgent = (_, opts) => "agent, trần " + opts.maxSteps + " bước";
+const escalateToHuman = (_, label) => "chuyển người, nhãn lạ: " + label;
+
+for (const text of ["Tôi muốn hoàn tiền đơn A-102", "App báo lỗi 500 khi đăng nhập", "Shipper giao hàng thô lỗ"]) {
+  console.log(await handleEmail({ text }));
+}
+// → workflow hoàn tiền: 3 bước cố định
+// → agent, trần 8 bước
+// → chuyển người, nhãn lạ: complaint`,
       },
       {
-        type: "comparison",
-        left: {
-          label: "Workflow",
-          text: "Cùng đầu vào, cùng đường đi; Chi phí mỗi lần chạy gần như cố định; Kiểm thử từng bước như mã thường; Hỏng thì biết ngay bước nào.",
-        },
-        right: {
-          label: "Agent",
-          text: "Đường đi phụ thuộc đầu ra mô hình; Chi phí có đuôi dài, khó đoán; Kiểm thử cần tập kịch bản và đo tỷ lệ; Hỏng thì phải đọc lại vết từng bước.",
-        },
+        type: "paragraph",
+        text: "**Chaining và orchestrator-worker khác nhau ở chỗ ai biết trước các bước.** Chaining viết sẵn chuỗi: tạo mô tả sản phẩm, dịch sang tiếng Anh, rồi kiểm độ dài bằng mã; giữa hai bước có thể chèn một cổng kiểm (gate) để dừng sớm khi bước trước hỏng. Orchestrator-worker để một lời gọi LLM đọc nhiệm vụ rồi mới chia: một thay đổi mã động tới bao nhiêu tệp thì sinh bấy nhiêu việc con, mỗi worker làm một phần, bước cuối gộp kết quả. Cả hai đều nhiều bước; chỉ ở orchestrator, danh sách bước mới sinh ra lúc chạy.\n**Vì sao đường đi cố định thắng khi nó đủ dùng.** Mỗi quyết định giao cho mô hình là một điểm có thể sai. Nếu mỗi bước tự chọn đúng 95% và lỗi không được bắt lại giữa chừng, mười bước liên tiếp chỉ đúng hết khoảng 60% số lần (0,95^10 ≈ 0,60); workflow không phải đặt cược mười lần như thế. Chi phí cũng vậy: workflow gọi mô hình một số lần cố định, còn agent gửi lại lịch sử dài dần ở mỗi bước nên token tăng nhanh hơn số bước. Và cùng đầu vào, workflow đi cùng đường, nên lỗi tái hiện được và kiểm thử được từng bước như mã thường.\n**Khi nào agent đáng cái giá đó.** Khi bạn không viết được các nhánh ra trước vì bước tiếp theo phụ thuộc vào thứ vừa phát hiện: gỡ một lỗi qua nhiều hệ thống, nghiên cứu một câu hỏi mở. Kể cả khi đó, agent vẫn cần trần bước (bài 2), quyền hẹp (bài 4) và vết (bài 6) - tự chủ không thay được những thứ đó.",
       },
       {
         type: "callout",
@@ -1152,22 +1226,22 @@ console.log("refunds executed: " + refunds);`,
       { label: "Tổng hợp: tỷ lệ hoàn thành, chi phí mỗi nhiệm vụ" },
     ],
     realWorldExample: {
-      company: "Agent hỗ trợ kỹ thuật của một công ty SaaS",
+      company: "OpenTelemetry, quy ước ngữ nghĩa GenAI",
       description:
-        "Mỗi phiên agent có một trace_id hiện trong ticket. Khi khách phàn nàn, kỹ sư mở vết, thấy công cụ tra cấu hình trả về lỗi quyền ở bước 3 và mô hình vẫn trả lời như đã tra được - rồi thêm phiên đó vào tập kiểm thử hồi quy.",
+        "OpenTelemetry - chuẩn mở về trace mà nhiều dịch vụ web đã dùng - có bộ quy ước riêng cho ứng dụng GenAI: span của một lần gọi mô hình mang các thuộc tính như gen_ai.request.model, gen_ai.usage.input_tokens và gen_ai.usage.output_tokens. Nhờ chung tên trường, vết agent đi vào cùng hệ thống quan sát (ví dụ Jaeger hay Grafana Tempo) với phần còn lại của dịch vụ, và một trace có thể nối từ request HTTP của người dùng tới từng lời gọi công cụ. Bộ quy ước này còn đang ở giai đoạn thử nghiệm, tên trường có thể đổi - kiểm bản hiện hành trước khi dựa vào.",
     },
     quiz: [
       {
-        question: "Một span trong vết agent nên ghi tối thiểu những gì?",
+        question: "Ngày 8/11/2026 khách hỏi số dư tài khoản VN-118 và báo câu trả lời sai. Vết của phiên, mỗi dòng một span, như dưới. Lỗi nằm ở đâu?\n```\n{\"step\":1,\"kind\":\"model\",\"tool_use\":{\"name\":\"get_balance\",\"input\":{\"account\":\"VN-118\"}}}\n{\"step\":1,\"kind\":\"tool\",\"name\":\"get_balance\",\"result\":{\"account\":\"VN-118\",\"balance\":12500000,\"as_of\":\"2026-10-01\"}}\n{\"step\":2,\"kind\":\"model\",\"text\":\"Số dư tài khoản VN-118 hiện là 12.500.000 đ.\"}\n```",
         options: [
-          "Chỉ câu trả lời cuối cùng của mô hình, vì đó là thứ người dùng thấy",
-          "Loại bước, đầu vào, đầu ra, thời gian, token và lỗi nếu có",
-          "Toàn bộ mã nguồn của công cụ tại thời điểm gọi để so sánh về sau",
-          "Chỉ những bước lỗi, bước thành công thì bỏ qua",
+          "Mô hình điền sai mã tài khoản vào đối số của get_balance",
+          "Công cụ trả số dư cũ (1/10), mô hình nói đó là số hiện tại",
+          "Mô hình đọc đúng dữ liệu nhưng chép sai con số số dư",
+          "Công cụ lỗi quyền nhưng mô hình vẫn trả lời như đã tra được",
         ],
         correct: 1,
         explanation:
-          "Mỗi bước (gọi mô hình, gọi công cụ) cần đủ để trả lời: làm gì, với đầu vào nào, ra gì, mất bao lâu, tốn bao nhiêu token, có lỗi không. Chỉ ghi bước lỗi thì mất ngữ cảnh - lỗi ở bước 5 thường do dữ liệu sai lọt qua từ bước 2 vẫn \"thành công\".",
+          "Đối số khớp câu hỏi (VN-118), span công cụ không có trường error, và con số mô hình viết đúng bằng con số công cụ trả. Thứ lệch là as_of: dữ liệu chốt ngày 1/10, còn câu trả lời nói \"hiện là\". Lỗi có hai nửa: công cụ trả dữ liệu cũ, và mô hình không được dặn đọc as_of. Nếu chỉ log câu hỏi và câu trả lời cuối, cả bốn giả thuyết trông như nhau - vết mới loại được ba.",
       },
       {
         question: "Một lần chạy: 4 lượt gọi mô hình, đầu vào 2.000, 3.500, 5.000, 6.500 token; đầu ra 300 token mỗi lượt. Giá giả định 1 đồng/1.000 token vào, 5 đồng/1.000 token ra. Tổng chi phí?",
@@ -1185,13 +1259,13 @@ console.log("refunds executed: " + refunds);`,
         question: "Để tái hiện (replay) một lần chạy lỗi, cần lưu gì?",
         options: [
           "Chỉ câu hỏi ban đầu của người dùng, rồi chạy lại agent thật với nó",
-          "Ảnh chụp màn hình giao diện lúc người dùng gặp lỗi và mô tả của họ",
+          "Chỉ trace_id, câu hỏi và câu trả lời cuối của đúng phiên đó",
           "Tên mô hình và nhiệt độ, vì chỉ hai thứ đó quyết định kết quả chạy",
           "Messages từng lượt, kết quả công cụ đã nhận, cấu hình mô hình",
         ],
         correct: 3,
         explanation:
-          "Chạy lại agent thật với cùng câu hỏi thường cho đường đi khác, và công cụ trả dữ liệu mới. Tái hiện đúng nghĩa là phát lại các kết quả công cụ đã ghi (thay công cụ thật bằng bản ghi) cùng cấu hình mô hình, để thấy mô hình quyết định gì với đúng ngữ cảnh lúc đó.",
+          "Chạy lại agent thật với cùng câu hỏi thường cho đường đi khác, và công cụ trả dữ liệu mới. Tái hiện cần messages từng lượt (gồm cả phản hồi của mô hình) và kết quả công cụ đã ghi: với chúng bạn dựng lại đúng ngữ cảnh tới bất kỳ bước nào mà không gọi gì thật. trace_id chỉ giúp tìm phiên, không chứa các bước. Từ bước cần xem trở đi, mô hình sống vẫn có thể rẽ khác, nên chạy vài lần chứ không tin một lần.",
       },
       {
         question: "Tỷ lệ hoàn thành nhiệm vụ nên đo thế nào?",
@@ -1199,29 +1273,29 @@ console.log("refunds executed: " + refunds);`,
           "Tỷ lệ phiên kết thúc mà không ném ngoại lệ nào ra ngoài",
           "Tỷ lệ phiên mà mô hình trả lời bằng văn bản ở lượt cuối",
           "Tỷ lệ phiên đạt đúng mục tiêu theo tiêu chí kiểm được",
-          "Số phiên mỗi ngày chia cho số người dùng",
+          "Tỷ lệ phiên kết thúc trước khi chạm trần bước",
         ],
         correct: 2,
         explanation:
-          "Agent có thể kết thúc êm, trả lời trôi chảy, mà vẫn sai - như ví dụ công cụ lỗi quyền ở trên. Tỷ lệ hoàn thành cần một tiêu chí thành công kiểm được: vé được gán đúng nhóm, đơn được hoàn đúng số tiền, người dùng không mở lại yêu cầu. Không ném lỗi chỉ là điều kiện cần.",
+          "Agent có thể kết thúc êm, trước trần bước, trả lời trôi chảy, mà vẫn sai - như một câu trả lời đọc số dư chốt từ tháng trước. Tỷ lệ hoàn thành cần một tiêu chí thành công kiểm được: vé được gán đúng nhóm, đơn được hoàn đúng số tiền, người dùng không mở lại yêu cầu. Không ném lỗi hay không chạm trần chỉ là điều kiện cần.",
       },
       {
         question: "Vết agent chứa đối số và kết quả công cụ. Cần lưu ý gì khi lưu?",
         options: [
           "Có thể chứa dữ liệu cá nhân và bí mật; che hoặc hạn chế truy cập",
-          "Không cần lo, vì vết chỉ dành cho kỹ sư nội bộ đọc khi gỡ lỗi",
+          "Mã hoá ổ đĩa lưu vết là đủ, ai trong nhóm kỹ sư cũng đọc được",
           "Nên xoá vết ngay sau mỗi phiên để tiết kiệm dung lượng lưu trữ",
-          "Nên gửi toàn bộ vết cho mô hình ở phiên sau để nó học từ lỗi cũ",
+          "Chỉ cần che PII ở câu trả lời cuối, vì vết ở mạng nội bộ",
         ],
         correct: 0,
         explanation:
-          "Kết quả công cụ thường chứa email, số điện thoại, số dư, đôi khi cả token nếu công cụ vô ý trả về. Vết là một kho dữ liệu nhạy cảm: che PII trước khi lưu, phân quyền đọc, đặt thời hạn lưu. Xoá ngay thì mất khả năng tái hiện; đưa vết cũ vào ngữ cảnh phiên sau là rò dữ liệu giữa người dùng.",
+          "Kết quả công cụ thường chứa email, số điện thoại, số dư, đôi khi cả token nếu công cụ vô ý trả về. Vết là một kho dữ liệu nhạy cảm: che PII trước khi lưu, phân quyền đọc, đặt thời hạn lưu. Mã hoá ổ đĩa chống mất máy, không chống người bên trong đọc vết của khách. Che ở câu trả lời cuối bỏ sót đúng chỗ PII nằm nhiều nhất - đối số và kết quả công cụ. Xoá ngay thì mất khả năng tái hiện.",
       },
     ],
     keyTakeaways: [
       "Mỗi phiên một trace_id; mỗi bước (mô hình, công cụ) một span có đầu vào, đầu ra, thời gian, token, lỗi.",
       "Đầu vào tăng qua từng lượt vì lịch sử dài ra - ghi token theo lượt.",
-      "Tái hiện = phát lại kết quả công cụ đã ghi với cùng cấu hình, không phải chạy lại agent thật.",
+      "Tái hiện = phát lại kết quả công cụ và phản hồi mô hình đã ghi; phần gọi mô hình sống vẫn có thể rẽ khác, nên chạy vài lần.",
       "Tỷ lệ hoàn thành đo bằng tiêu chí thành công kiểm được, không bằng \"không có lỗi\".",
       "Vết chứa dữ liệu nhạy cảm: che PII, phân quyền, đặt thời hạn lưu.",
     ],
@@ -1252,30 +1326,28 @@ console.log("refunds executed: " + refunds);`,
     sections: [
       {
         type: "lead",
-        text: "Agent đi đường khác nhau mỗi lần chạy (bài 5), nên log đầu-cuối không đủ. Bài này dựng vết từng bước, tính chi phí từ vết, và phát lại một lần chạy để gỡ lỗi.",
+        text: "Agent đi đường khác nhau mỗi lần chạy (bài 5), nên một dòng log ghi câu hỏi và câu trả lời cuối không nói được nó đã sai ở đâu.\nBài này trả lời ba câu: một vết (trace) cần ghi gì để đọc lại được từng quyết định, tính chi phí từ vết thế nào, và tái hiện một phiên lỗi ra sao khi chính mô hình không tất định.",
       },
-      { type: "heading", text: "Vết gồm những gì" },
+      { type: "heading", text: "Một vết là cây các span: mỗi quyết định, mỗi hành động một span" },
       {
-        type: "conceptTable",
-        title: "Các trường của một span",
-        concepts: [
-          { vi: "trace_id, step", en: "Trace id", def: "Vì sao cần: Ghép các bước thành một phiên. Lưu ý: Hiện trace_id cho người dùng hoặc ticket." },
-          { vi: "kind: model / tool", en: "Span kind", def: "Vì sao cần: Biết bước nào là quyết định, bước nào là hành động. Lưu ý: Gắn tên công cụ và đối số." },
-          { vi: "input_tokens, output_tokens", en: "Token usage", def: "Vì sao cần: Tính chi phí theo lượt. Lưu ý: Đầu vào tăng dần theo lịch sử." },
-          { vi: "duration_ms", en: "Latency", def: "Vì sao cần: Tìm bước chậm. Lưu ý: Tách thời gian mô hình và công cụ." },
-          { vi: "error", en: "Error", def: "Vì sao cần: Thấy công cụ lỗi mà mô hình vẫn trả lời. Lưu ý: Ghi cả lỗi validate đối số." },
-        ],
+        type: "paragraph",
+        text: "**Trace và span.** Một trace là toàn bộ một phiên, nhận diện bằng trace_id. Bên trong là các span: mỗi span là một đoạn việc có thời điểm bắt đầu, thời lượng và các thuộc tính, và trỏ tới span cha bằng parent_id. Với agent, span gốc là cả phiên chạy; con của nó là từng lần gọi mô hình (một quyết định) và từng lần gọi công cụ (một hành động). Đọc theo thứ tự, cây span kể lại đúng chuỗi \"mô hình thấy gì, chọn gì, công cụ trả gì\" - thứ mà log đầu-cuối đã vứt đi.\n**Mỗi span phải đủ để trả lời câu hỏi của người gỡ lỗi.** Span mô hình ghi tên mô hình, token vào/ra và tool_use nó đề xuất kèm đối số; span công cụ ghi tên, đối số, kết quả rút gọn và lỗi nếu có, kể cả lỗi validate đối số. Thời lượng tách riêng cho mô hình và công cụ, vì \"agent chậm\" thường là một công cụ chậm. Ghi cả bước thành công: lỗi lộ ra ở bước 5 hay bắt nguồn từ dữ liệu sai đi qua bước 2 mà không ai thấy.\n**Token đầu vào tăng theo từng lượt.** Mỗi lần gọi mô hình gửi lại cả lịch sử (bài 2), nên ghi token theo span chứ không chỉ theo phiên - đó là cách thấy một kết quả công cụ phình to làm mọi lượt sau đắt lên. Hiện trace_id cho người dùng hoặc gắn vào ticket, để một lời phàn nàn dẫn thẳng tới đúng phiên.",
       },
       {
         type: "code",
         language: "json",
-        caption: "Hai span của cùng một phiên: mô hình đề xuất lời gọi, công cụ trả lỗi quyền.",
-        code: `{ "trace_id": "tr_8f2", "step": 3, "kind": "model",
-  "input_tokens": 5120, "output_tokens": 64, "duration_ms": 910,
-  "tool_use": { "name": "get_config", "input": { "tenant": "acme" } } }
-
-{ "trace_id": "tr_8f2", "step": 3, "kind": "tool", "name": "get_config",
-  "duration_ms": 120, "error": "403: token không có quyền đọc tenant acme" }`,
+        caption: "Ba span của phiên tr_8f2, gom thành một mảng JSON. Span gốc là cả phiên; hai span con cùng bước 3 cho thấy mô hình yêu cầu get_config với tenant acme, rồi công cụ trả lỗi 403 sau 120 ms. Tên trường ở đây là minh hoạ; OpenTelemetry có bộ quy ước riêng cho GenAI, ví dụ gen_ai.usage.input_tokens.",
+        code: `[
+  { "trace_id": "tr_8f2", "span_id": "s1", "parent_id": null,
+    "kind": "agent", "name": "support_agent", "duration_ms": 4870 },
+  { "trace_id": "tr_8f2", "span_id": "s7", "parent_id": "s1",
+    "kind": "model", "step": 3, "model": "model-x",
+    "input_tokens": 5120, "output_tokens": 64, "duration_ms": 910,
+    "tool_use": { "name": "get_config", "input": { "tenant": "acme" } } },
+  { "trace_id": "tr_8f2", "span_id": "s8", "parent_id": "s1",
+    "kind": "tool", "step": 3, "name": "get_config", "duration_ms": 120,
+    "error": "403: token không có quyền đọc tenant acme" }
+]`,
       },
       {
         type: "exercise",
@@ -1327,13 +1399,15 @@ console.log("failed tools: " + failed.join(", "));`,
         expectedOutput: "input tokens: 9300\noutput tokens: 470\ncost: 11.65\nfailed tools: step 2 get_config",
         hints: [
           "Token đầu ra thường đắt hơn token đầu vào; nhân từng loại với giá riêng của nó.",
-          "9.300 × 0,001 + 470 × 0,005 = 9,3 + 2,35.",
+          "Kiểm nhẩm trước khi chạy: phần đầu ra chỉ có 470 token nhưng giá gấp năm lần, nên nó góp hơn 2 đồng vào tổng.",
         ],
+        explanation:
+          "Mã khởi đầu nhân cả hai loại token với giá đầu vào nên ra 9,77 thay vì 11,65 - hụt khoảng 16%, và hụt nhiều hơn với agent viết dài (sinh mã, soạn báo cáo). Phép tính đúng chỉ làm được vì vết ghi token vào và token ra tách riêng trong từng span; một con số token gộp cho cả phiên thì không cứu được nó.",
       },
-      { type: "heading", text: "Phát lại một lần chạy" },
+      { type: "heading", text: "Tái hiện lỗi bằng cách đóng băng thế giới, không phải chạy lại" },
       {
         type: "paragraph",
-        text: "Chạy lại agent thật với cùng câu hỏi không tái hiện được lỗi: mô hình có thể đi đường khác, công cụ trả dữ liệu mới. Thay vào đó, thay công cụ thật bằng bản ghi kết quả từ vết, giữ nguyên cấu hình mô hình, rồi phát lại. Bạn thấy mô hình quyết định gì với đúng ngữ cảnh lúc đó - và khi sửa câu lệnh hay mô tả công cụ, chạy lại cùng bản ghi để xem quyết định có đổi không.",
+        text: "**Vì sao chạy lại không tái hiện được.** Hai thứ đổi giữa lần chạy lỗi và lần bạn thử lại: công cụ trả dữ liệu mới (cấu hình đã sửa, số dư đã đổi), và mô hình lấy mẫu ra một đường khác. Phát lại đúng nghĩa là cố định cả hai.\n**Cố định công cụ, rồi cố định mô hình tới bước cần xem.** Thay công cụ thật bằng bản ghi kết quả từ vết. Nếu vết lưu cả phản hồi của mô hình ở từng lượt, bạn dựng lại chính xác ngữ cảnh tới bước N mà không gọi mô hình lần nào. Từ bước N, gọi mô hình thật với cấu hình cũ - hoặc với câu lệnh vừa sửa - để xem nó quyết định gì. Giới hạn cần nói rõ: mô hình sống có thể rẽ khác ngay cả với cùng ngữ cảnh và temperature 0, và nhà cung cấp có thể đã cập nhật mô hình; nên chạy phần sống vài lần và đếm tỷ lệ, đừng kết luận từ một lần.\n**Từ một phiên sang cả hệ thống.** Phát lại trả lời \"phiên này sai ở đâu\". Câu hỏi \"agent có đang tốt lên không\" cần các con số tổng hợp từ chính những vết đó:",
       },
       {
         type: "list",
@@ -1353,7 +1427,7 @@ console.log("failed tools: " + failed.join(", "));`,
         type: "closing",
         lines: [
           "Agent không quan sát được thì không vận hành được - chỉ hy vọng được.",
-          "Hết chặng: giao thức, vòng lặp, MCP, quyền, chọn kiến trúc, và ghi vết.",
+          "Cả chặng là một ý nhìn từ sáu phía: mô hình đề xuất, mã của bạn kiểm, quyết định và ghi lại - vết là thứ cho bạn chứng minh điều đó trên production.",
         ],
       },
     ],

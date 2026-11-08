@@ -318,12 +318,12 @@ export const R18_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         do: {
           text: "Bạn viết lại một hàm và đo: gọi 20 lần, trung bình mỗi lần chỉ 3 ms, nhanh hơn bản cũ rất nhiều. Nhưng khi triển khai thật, người dùng báo lần đầu mở tính năng này vẫn chậm. Bạn nghi điều gì?",
           choices: [
-            { label: "Phép đo thiếu giai đoạn làm nóng", next: "nong" },
-            { label: "Mạng của người dùng chậm hơn máy bạn", next: "mang" },
+            { label: "Phép đo trộn lần gọi đầu (còn thông dịch) với các lần đã biên dịch", next: "nong" },
+            { label: "Mạng của người dùng chậm hơn hẳn mạng nơi bạn chạy phép đo", next: "mang" },
           ],
         },
         mang: {
-          text: "Mạng có thể góp phần, nhưng bạn tiêu một ngày đổi cách tải mà thời gian của hàm vẫn không giải thích được. Chênh lệch giữa mã thông dịch và mã đã biên dịch thường là hàng chục lần, nên con số bạn có nói về một chương trình khác với chương trình chạy thật.",
+          text: "Mạng có thể góp phần, nhưng bạn tiêu một ngày đổi cách tải mà thời gian của hàm vẫn không giải thích được. Lần đầu chậm nằm ngay trong máy ảo: những lượt gọi đầu còn chạy thông dịch, và phép đo 20 lần của bạn đã trộn chúng với các lượt chạy mã đã biên dịch.",
           ending: "bad",
         },
         nong: {

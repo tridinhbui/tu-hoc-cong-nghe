@@ -517,7 +517,7 @@ export const R12_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         sua_het: {
-          text: "Bạn lập lịch tập, nghỉ giải lao, ngủ sớm và ghi nhật ký cùng lúc. Đến thứ Tư thì thất bại cái nào cũng bỏ dở.",
+          text: "Bạn đặt cùng lúc bốn việc: đứng dậy đổi tư thế mỗi 45 phút, tự nghĩ trước khi hỏi công cụ, gom họp vào buổi chiều, và xin quyền quyết một phần việc. Đến thứ Tư thì việc nào cũng dở dang.",
           choices: [
             { label: "Chỉ giữ lại cái ảnh hưởng nhiều nhất", next: "chon_mot" },
             { label: "Tự nhủ tuần sau làm lại cả bốn", next: "ket_xau_a" },
@@ -528,7 +528,7 @@ export const R12_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         bo_qua: {
-          text: "Chấn thương do lặp lại không đau lúc đang hình thành. Ba tháng sau cổ tay đau tới mức không gõ được lâu, và bạn phải nghỉ để điều trị.",
+          text: "Tê nhẹ ở cổ tay dễ bị coi là chuyện nhỏ vì nó đỡ đi sau một đêm ngủ. Ba tháng sau cổ tay đau tới mức không gõ được lâu, và bạn phải nghỉ để điều trị.",
           ending: "bad",
         },
         chon_mot: {

@@ -466,7 +466,7 @@ Trung bình phát hiện: 12.0 phút`,
           text: "Quản lý đề xuất mục tiêu quý: tăng gấp đôi tần suất phát hành. Bạn là trưởng nhóm, nhóm hiện phát hành mỗi tháng một lần. Bạn trả lời thế nào?",
           choices: [
             { label: "Nhận mục tiêu và đẩy mọi thứ ra càng sớm càng tốt", next: "day-nhanh" },
-            { label: "Đề nghị đặt cả bốn chỉ số làm đối trọng của nhau", next: "bon-chi-so" },
+            { label: "Đề nghị theo dõi cả bốn chỉ số cùng lúc, làm đối trọng của nhau", next: "bon-chi-so" },
             { label: "Đề nghị gom thành mỗi quý một lần để chắc hơn", next: "gom-lo" },
           ],
         },
@@ -487,7 +487,7 @@ Trung bình phát hiện: 12.0 phút`,
           ],
         },
         "nho-hon": {
-          text: "Thay đổi nhỏ nên khi hỏng việc tìm nguyên nhân nhanh và quay lại rẻ. Tần suất tăng, tỷ lệ hỏng giảm thay vì tăng, thời gian khôi phục ngắn lại. Cả bốn con số cùng tiến theo hướng đúng.",
+          text: "Thay đổi nhỏ có ít chỗ để sai hơn, nên tỷ lệ thay đổi gây hỏng giảm thay vì tăng. Khi có lần hỏng thì nghi phạm chỉ có một, tìm nguyên nhân nhanh và quay lại rẻ, nên thời gian khôi phục ngắn lại. Tần suất tăng, và cả bốn con số cùng tiến theo hướng đúng.",
           ending: "good",
         },
         "duyet-them": {
@@ -502,19 +502,19 @@ Trung bình phát hiện: 12.0 phút`,
     },
     {
       type: "feynman",
-      title: "Bốn chỉ số, nhìn như lái xe tới một điểm hẹn",
+      title: "Bốn chỉ số, nhìn như một đội xe giao hàng",
       intro:
-        "Một tài xế chỉ nhìn đồng hồ tốc độ sẽ đi rất nhanh và đâm xe. Một tài xế chỉ nhìn phanh sẽ đi mười cây số một giờ và trễ hẹn. Lái giỏi là nhìn cả bốn đồng hồ cùng lúc.",
+        "Chỉ thưởng tài xế theo số chuyến mỗi ngày thì họ phóng nhanh và va chạm nhiều. Chỉ phạt theo số va chạm thì họ dồn cả ngày hàng vào một chuyến và khách chờ lâu. Đội xe giỏi được đo cả hai: giao nhiều, giao nhanh, và ít va chạm.",
       columns: ["Chỉ số", "Giống như khi lái xe", "Nếu chỉ nhìn một mình nó"],
       rows: [
         [
           "Tần suất phát hành",
-          "Số chuyến đi mỗi ngày",
-          "Đội đẩy mọi thứ ra nhanh, tỷ lệ hỏng tăng, mà con số được đo vẫn đẹp",
+          "Số chuyến giao mỗi ngày",
+          "Số lần phát hành tăng vọt nhưng mỗi lần vẫn to như cũ, nên tỷ lệ hỏng tăng theo",
         ],
         [
           "Thời gian từ mã tới sản phẩm",
-          "Thời gian từ khi nổ máy tới khi tới nơi",
+          "Thời gian từ lúc hàng lên xe tới lúc tới tay khách",
           "Đội cắt bớt bước kiểm cho nhanh và lại gây hỏng nhiều hơn",
         ],
         [
@@ -524,12 +524,12 @@ Trung bình phát hiện: 12.0 phút`,
         ],
         [
           "Thời gian khôi phục",
-          "Thời gian từ lúc va chạm tới lúc đi tiếp",
+          "Thời gian từ lúc va chạm tới lúc xe chạy lại",
           "Đội né mọi thay đổi và không đủ thực hành quay lại, nên một lần hỏng kéo rất dài",
         ],
       ],
       oneLiner:
-        "Mỗi cặp là đối trọng của cặp kia: đi nhanh hơn mà không hỏng hơn mới là đội làm việc tốt, nên bốn con số chỉ có nghĩa khi nhìn cùng lúc.",
+        "Giao nhiều hơn mà không va chạm nhiều hơn mới là đội xe tốt - và cách làm được cả hai là chở mỗi chuyến ít hàng hơn, đúng như cắt nhỏ mỗi thay đổi.",
     },
   ],
 

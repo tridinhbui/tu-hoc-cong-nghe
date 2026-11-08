@@ -1,0 +1,176 @@
+[
+ {
+  "slug": "viet-pipeline-dau-tien",
+  "id": 1931,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 2,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 81.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[exercise].expectedOutput / task",
+    "quote": "Đường tới hạn: lint -> test -> deploy",
+    "why_wrong": "The job graph has two critical paths of 8 minutes (lint->test->deploy and lint->build->scan->deploy). The task only asks for 'đường tới hạn (chuỗi job dài nhất)' with no tie rule, so a correct solution using >= instead of > prints 'lint -> build -> scan -> deploy' (verified by running it) and gets marked wrong. The tie is only mentioned in the explanation, which shows after passing.",
+    "fix": "State the tie rule in the task ('khi hai job chờ xong cùng lúc, lấy job đứng trước trong danh sách can'), or change one duration so the critical path is unique (e.g. scan 1 minute)."
+   },
+   {
+    "where": "sections[code].caption",
+    "quote": "test và build phải checkout, cài thư viện lại từ đầu vì mỗi job một máy",
+    "why_wrong": "In the YAML shown, build does not install libraries: it runs only checkout and docker build. The caption describes something the code does not do.",
+    "fix": "'test phải checkout và npm ci lại từ đầu, build phải checkout lại'."
+   },
+   {
+    "where": "explanation (opening)",
+    "quote": "Trong phần lớn hệ CI, các job mặc định chạy song song trên các máy riêng",
+    "why_wrong": "Over-generalised: GitLab runs stages one after another by default and Jenkins runs stages in sequence. The claim holds for GitHub Actions, which is what the lesson actually teaches.",
+    "fix": "'Trong GitHub Actions (và nhiều hệ CI khác)...'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "sections: lead, code, callout, exercise, flow, scenario, closing — no heading block",
+    "note": "The lesson has no headings at all, so there is no heading chain to read as an outline (§2 rule 2). All the conceptual teaching sits in one five-paragraph lead."
+   },
+   {
+    "criterion": "T4/T6",
+    "evidence": "flow 'Một lần đẩy mã đi qua pipeline' after the exercise",
+    "note": "The flow repeats, step by step, what the lead and the code comments already said (lint first, test/build in parallel, deploy needs both, if main). It comes after the exercise and adds no new mechanism."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "scenario 'if' ending: 'Đường tới hạn giờ là lint rồi tới job dài hơn trong test và build'",
+    "note": "Leaves out deploy, which is part of the critical path."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "lead text with **Sự kiện (trigger)** / **Job** / **Bước (step)** / **needs** paragraphs",
+    "note": "The lead does the job of a whole body section. It renders as a long wall in lead styling, with bold terms standing in for headings."
+   },
+   {
+    "criterion": "Voice",
+    "evidence": "keyIdea 'Pipeline là một đồ thị job; thời gian của nó là đường dài nhất trong đồ thị.' vs closing 'Đọc pipeline như một đồ thị: cái gì song song, cái gì phải chờ, và đường nào dài nhất.'",
+    "note": "The closing restates keyIdea instead of adding a new angle. 'Job song song, bước tuần tự' is repeated in explanation, diagram, lead, Q1, takeaways and flow."
+   }
+  ],
+  "strengths": "A real, annotated GitHub Actions workflow, a quiz question that predicts what needs does (deploy runs although test failed), and an exercise that computes the critical path together make the 'pipeline is a graph' idea concrete and checkable.",
+  "voice": "Sentences are clear and colleague-like and English terms (job, step, needs, runner, exit code, critical path) are kept, but the body is one oversized lead with no headings, and the flow block repeats it."
+ },
+ {
+  "slug": "dan-qua-dai-tro-ly-lan-lon-yeu-cau",
+  "id": 2363,
+  "scores": {
+   "T1": 4,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 78.75,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q1 'Công cụ tự cắt bản dặn ở dòng thứ mười cho nhẹ hơn'; Q1 'Trợ lý chỉ đọc dòng đầu tiên và bỏ qua mọi dòng còn lại'; Q3 'Những dòng bạn viết đầu tiên, vì chúng đã nằm đó lâu nhất'; Q5 'Gộp tất cả vào một đoạn văn dài liền không xuống dòng'; practicePrompt 'Bỏ quy tắc đó đi vì nó nằm quá xa để trợ lý thấy'; opening 'Thêm vào bản dặn mười quy tắc mới'",
+    "note": "Many distractors are strawmen no learner would choose, not real misconceptions (AGENTS.md rule 3). Most questions can be answered by elimination. Q2 and Q4 are the only real diagnostic questions."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "chart series 'Bản dặn đã rút gọn' plotted against xLabel 'Số dòng dặn dò' from 10 to 60",
+    "note": "A 'shortened' instructions file plotted at 60 lines contradicts itself: the x-axis is length, yet the second series is defined by being shorter. The line actually models 'less messy at the same length'. It is labelled illustrative, but the visual muddles the mechanism it is meant to show."
+   },
+   {
+    "criterion": "T6/Voice",
+    "evidence": "'bản dặn' used throughout; the words 'prompt' / 'system prompt' / 'instructions' never appear",
+    "note": "The common English term the learner will see in ChatGPT, Gemini, Copilot or Custom GPT settings is never given next to 'bản dặn' (§6: keep common English terms)."
+   },
+   {
+    "criterion": "Voice",
+    "evidence": "'dòng cuối bản dặn cũng là ở giữa, vì sau nó còn thư của khách' appears in explanation, Q1 explanation, keyTakeaways[0] and the 'Vị trí' paragraph; 'bạn không biết nó sẽ chọn dòng nào, có khi mỗi thư một kiểu' appears verbatim in both Q2 explanation and the body",
+    "note": "The same sentence is reused across fields (§2 rule 3). whyItMatters, lead and summary.commonMistake all retell the same 'thêm dòng nhắc → dài thêm → sót cái khác' loop."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "realWorldExample: 'Trong mười thư thử, số thư có mã đơn tăng từ 6 lên 10.'",
+    "note": "The example is illustrative and judges the result on a single run of 10 letters, while the body says to run each letter several times because the output varies. The example breaks the lesson's own testing advice."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "only one heading: 'Trợ lý đọc hết bản dặn, nhưng không làm theo đều mọi dòng'",
+    "note": "The arc is coherent, but one heading gives no outline. The closing link to the next lesson is a bare 'Bài sau: ...' line."
+   }
+  ],
+  "strengths": "Grounded in a believable support-inbox case, with the 'lost in the middle' finding qualified as a trend rather than a law, and practical advice: test by removing groups of lines and re-running the old letters, check variance, and put must-not-miss rules into human review.",
+  "voice": "Short, natural Vietnamese suited to non-programmers, but the key sentence about the last line being 'in the middle' is repeated in four fields, and the English term 'prompt' is never given."
+ },
+ {
+  "slug": "bon-chi-so-cach-doi-lam-viec",
+  "id": 172,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 66.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[0].explanation",
+    "quote": "Lựa chọn “Vì đội phát hành…” cũng đúng về mặt tương quan nhưng nó đảo nhân quả: quy trình tự động tốt là điều kiện để phát hành thường xuyên, không phải hệ quả của nó.",
+    "why_wrong": "The option claims that better test automation causes lower failure rates. It does not claim that frequent release causes automation, so nothing is 'reversed'. The explanation's own premise (automation enables frequent release) makes automation a common cause of both, which supports the option as an explanation of the correlation. DORA research itself names technical capabilities such as test automation and CI as drivers of both throughput and stability. The distractor is a defensible answer and the reason given for rejecting it is wrong.",
+    "fix": "Replace distractor B with a real misconception (e.g. 'Vì đội phát hành nhiều không đếm các lần vá nóng là hỏng'), or rewrite the explanation to say automation is a shared cause and the question asks for the mechanism of small batches."
+   },
+   {
+    "where": "quiz[3].explanation",
+    "quote": "Ba lý do kia đều thật nhưng chúng có thể giảm bớt bằng cách chuẩn hoá định nghĩa.",
+    "why_wrong": "Only option B (different time-boundary definitions) can be reduced by standardising definitions. Option A (internal competition hurting collaboration) and option C (systems of different complexity) have nothing to do with definitions. The explanation also concedes that all three distractors are true, so the question has no wrong distractors.",
+    "fix": "Rewrite A and C as real misconceptions, e.g. 'Vì DORA cấm công bố số giữa các đội', or 'Vì đội nhỏ luôn có tần suất cao hơn đội lớn'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q4 explanation 'Ba lý do kia đều thật'; Q1 explanation concedes option B 'cũng đúng'; Q2 option 'Vì mỗi con số phản ánh một khía cạnh khác nhau nên bỏ cái nào cũng thiếu' is also true",
+    "note": "Three of five questions use distractors that are true statements, which breaks AGENTS.md rule 3. The worked calculation (3/40 = 7.5%, median 45 minutes) is never tested."
+   },
+   {
+    "criterion": "T4/T2",
+    "evidence": "Q4 'Vì sao không nên dùng bốn con số này để so sánh giữa các đội?' — body only says in closing 'Đừng so giữa các đội'",
+    "note": "The quiz tests a reason the body never teaches."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "callout 'Hai nhóm không đánh đổi nhau' vs comparison 'Chỉ đo tốc độ: ... tỷ lệ hỏng tăng'",
+    "note": "The lesson says the two groups do not trade off, then says pushing one pulls the other down. The difference between real improvement and gaming a metric is only implied ('một chỉ số thành mục tiêu thì nó bị tối ưu'). It is never reconciled explicitly, and Goodhart's law is not named."
+   },
+   {
+    "criterion": "Voice",
+    "evidence": "whyItMatters 'Cuộc tranh luận đi nhanh hay đi chắc kéo dài trong mọi đội, và bốn con số này cho thấy nó là một câu hỏi sai' vs lead 'Cuộc tranh luận đi nhanh hay đi chắc kéo dài trong mọi đội. Bốn con số trong bài này cho thấy nó là một câu hỏi sai'",
+    "note": "Near-verbatim duplicate across two fields. 'Đội chỉ đo tần suất sẽ đẩy mọi thứ ra nhanh và tỷ lệ hỏng tăng' and 'mỗi cặp là đối trọng của cặp kia' each recur in realWorldExample, comparison, Q2, keyTakeaways, paragraph, feynman and scenario."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "realWorldExample.company: 'Đo một nhóm thì nhóm kia tụt'",
+    "note": "The 'real-world example' is a restatement of the comparison block, with no company, team or real data. The DORA research is mentioned but no actual finding or figure is cited."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "feynman intro 'Một tài xế chỉ nhìn phanh ... Lái giỏi là nhìn cả bốn đồng hồ cùng lúc' with rows 'Số chuyến đi mỗi ngày'",
+    "note": "The only visual-type block sits in the collapsed section, and its analogy is muddled: brakes are not a gauge, and 'trips per day' is not a dashboard dial. The main body has no flow or chart showing small batch → lower CFR and shorter restore time."
+   }
+  ],
+  "strengths": "The four DORA definitions are accurate and current (including 'failed deployment recovery time' and that a rollback still counts as a failure), and the worked month calculation plus the 'Giới hạn' paragraph (correlation, not value, stable definitions) give real substance.",
+  "voice": "Headings form a real argument and the English terms are kept, but whyItMatters and lead are near-identical, and the 'each pair counterweights the other' idea is repeated in about seven places."
+ }
+]

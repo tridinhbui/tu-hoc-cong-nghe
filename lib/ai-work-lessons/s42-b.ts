@@ -719,11 +719,11 @@ export const S42_B_LESSONS: Lesson[] = [
       "Nghề, việc hằng ngày, giọng văn bạn thích và độ dài câu trả lời mong muốn",
       "Họ tên đầy đủ, số căn cước và địa chỉ nhà để công cụ nhận ra bạn",
       "Mọi việc bạn từng làm ở các công ty cũ, càng chi tiết càng tốt",
-      "Mật khẩu email công việc để công cụ tự gửi thư thay bạn",
+      "Một câu dặn chung: hãy luôn trả lời thật hay và thật chuyên nghiệp cho tôi",
     ],
     correctOption: 0,
     explanation:
-      "Thông tin đủ để công cụ trả lời đúng giọng là nghề, việc hằng ngày, giọng văn và độ dài mong muốn: ngắn, hữu ích và không nhạy cảm. Họ tên đầy đủ kèm số căn cước và địa chỉ nhà là thông tin định danh không cần thiết. Kể mọi thứ ở công ty cũ làm đoạn giới thiệu quá dài và có thể lộ thông tin nội bộ. Mật khẩu thì tuyệt đối không đưa vào bất kỳ công cụ nào.",
+      "Thông tin đủ để công cụ trả lời đúng giọng là nghề, việc hằng ngày, giọng văn và độ dài mong muốn: ngắn, hữu ích và không nhạy cảm. Họ tên đầy đủ kèm số căn cước và địa chỉ nhà là thông tin định danh không cần thiết. Kể mọi thứ ở công ty cũ làm đoạn giới thiệu quá dài và có thể lộ thông tin nội bộ. Câu dặn \"thật hay, thật chuyên nghiệp\" nghe như có nói gì đó, nhưng không cho công cụ biết phải viết khác đi thế nào.",
     diagram: [
       { label: "Chọn 5 điều đủ để trả lời đúng giọng", arrow: true },
       { label: "Bỏ mọi thông tin nhạy cảm", arrow: true },
@@ -740,37 +740,37 @@ export const S42_B_LESSONS: Lesson[] = [
         question: "Mục đích chính của vài dòng giới thiệu về bạn khi dùng AI là gì?",
         options: [
           "Cho câu trả lời đúng nghề, đúng giọng, khỏi nói lại",
-          "Để công cụ nhớ tên bạn và tự động đăng nhập giúp mỗi lần mở",
+          "Để thay cho việc đọc lại bản nháp, vì công cụ đã biết bạn muốn gì",
           "Để công cụ trả lời nhanh hơn nhờ phải đọc ít chữ hơn nhiều",
-          "Để chứng minh với công cụ rằng bạn là người thật, không phải máy",
+          "Để công cụ hiểu cả đời tư của bạn, nhờ đó đoán ý chuẩn hơn",
         ],
         correct: 0,
         explanation:
-          "Mục đích là tiết kiệm phần giải thích lặp lại và cho câu trả lời sát ý. Nó không giúp đăng nhập, không làm công cụ chạy nhanh hơn một cách đáng kể, và không dùng để chứng minh bạn là người thật.",
+          "Mục đích là tiết kiệm phần giải thích lặp lại và cho câu trả lời sát ý. Bản nháp sát ý hơn vẫn phải được bạn đọc lại, vì công cụ vẫn có thể sai hoặc tự thêm điều chưa có. Nó không làm công cụ chạy nhanh hơn một cách đáng kể. Và kể đời tư không giúp công cụ đoán ý tốt hơn, chỉ thêm thông tin nhạy cảm phải lo.",
       },
       {
         question: "Đoạn nào phù hợp nhất để đưa vào phần giới thiệu?",
         options: [
           "Tôi làm kế toán, cần câu trả lời ngắn, dùng văn phong lịch sự",
           "Tôi làm ở công ty X, lương 30 triệu, số căn cước là 0123",
-          "Tôi ghét sếp cũ và muốn công cụ hiểu chuyện đó",
-          "Tôi là người rất quan trọng nên hãy trả lời thật hay",
+          "Tôi làm kế toán, hay trả lời khách Minh Phát về nợ 2 tỷ",
+          "Tôi làm văn phòng, hãy viết thật hay và thật chuyên nghiệp",
         ],
         correct: 0,
         explanation:
-          "Nghề, độ dài và giọng văn là đủ và không nhạy cảm. Lương và số căn cước là thông tin nhạy cảm. Than phiền về sếp cũ không giúp công việc và có thể để lại điều bạn không muốn lưu. Lời tự khen không cho công cụ thông tin gì để trả lời tốt hơn.",
+          "Nghề, độ dài và giọng văn là đủ và không nhạy cảm. Lương và số căn cước là thông tin nhạy cảm. Tên khách hàng thật kèm số nợ là dữ liệu của khách, không phải của bạn: nghề đã đủ để công cụ dùng đúng từ, còn tên khách và con số chỉ thêm thứ có thể bị lưu lại khi chưa được phép. Nghề quá chung cộng lời dặn \"thật hay\" thì công cụ không biết bạn viết cho ai và dài bao nhiêu, nên trả về thư chung chung.",
       },
       {
         question: "Vì sao nên giữ phần giới thiệu ngắn, khoảng 5 dòng?",
         options: [
           "Ngắn thì dễ đọc lại, dễ cập nhật và ít lộ thông tin thừa",
-          "Vì công cụ chỉ đọc được đúng 5 dòng đầu, phần sau bị bỏ qua hoàn toàn",
-          "Vì nhiều dòng hơn sẽ bị tính thêm phí",
-          "Vì càng ngắn công cụ càng nghe lời",
+          "Vì công cụ chỉ đọc 5 dòng đầu, phần sau bỏ qua",
+          "Vì mỗi dòng thêm vào bị tính phí riêng, dù bạn dùng gói nào",
+          "Vì bản ngắn thì công cụ tự đoán phần còn thiếu đúng hơn",
         ],
         correct: 0,
         explanation:
-          "Ngắn giúp bạn đọc lại và sửa nhanh, đồng thời hạn chế lộ thông tin không cần. Công cụ không bị giới hạn đúng 5 dòng. Chuyện phí phụ thuộc gói và không liên quan độ dài này. Ngắn không làm công cụ nghe lời hơn.",
+          "Ngắn giúp bạn đọc lại và sửa nhanh, đồng thời hạn chế lộ thông tin không cần. Công cụ đọc cả bản giới thiệu, không dừng ở dòng thứ 5. Phí, nếu có, tuỳ gói và tính theo lượng chữ chứ không theo từng dòng, mà năm hay sáu dòng thì chênh không đáng kể. Và bản ngắn không làm công cụ đoán giỏi hơn: chỗ nào bạn không nói, nó vẫn lấp bằng kiểu trả lời hay gặp nhất. Năm cũng không phải con số thần kỳ: sáu dòng rõ ràng vẫn tốt hơn năm dòng mơ hồ.",
       },
       {
         question: "Phần giới thiệu của bạn đã lỗi thời (bạn chuyển việc). Nên làm gì?",
@@ -778,39 +778,39 @@ export const S42_B_LESSONS: Lesson[] = [
           "Sửa lại cho đúng, và xoá bản cũ nếu có chỗ lưu",
           "Để nguyên, vì công cụ sẽ tự đoán bạn đã đổi việc",
           "Thêm một đoạn mới ở dưới, giữ cả bản cũ",
-          "Không dùng phần giới thiệu nữa, vĩnh viễn",
+          "Mở cuộc trò chuyện mới là đủ, bản cũ tự mất",
         ],
         correct: 0,
         explanation:
-          "Bản giới thiệu cần khớp với công việc hiện tại; sửa và xoá bản cũ tránh mâu thuẫn. Công cụ không tự đoán bạn đã đổi việc. Giữ cả bản cũ khiến hai thông tin trái nhau cùng tồn tại. Bỏ hẳn là mất lợi ích chỉ vì một lần lỗi thời.",
+          "Bản giới thiệu cần khớp với công việc hiện tại; sửa và xoá bản cũ tránh mâu thuẫn. Công cụ không tự đoán bạn đã đổi việc. Giữ cả bản cũ khiến hai thông tin trái nhau cùng tồn tại. Mở cuộc mới không đụng tới bản đã lưu trong cài đặt hay trong ghi chú bạn vẫn dán, nên lần sau bản cũ lại quay về.",
       },
       {
         question: "Bạn nên kiểm xem phần giới thiệu có hiệu quả bằng cách nào?",
         options: [
-          "Bản tóm tắt gọn giữ điều đã chốt, tránh lẫn ý cũ của cuộc dài",
-          "Vì công cụ tự động xoá cuộc trò chuyện sau đúng một ngày, nên phải tóm tắt",
-          "Vì cuộc trò chuyện dài luôn bị công cụ từ chối",
-          "Vì tóm tắt giúp công cụ trả lời nhanh gấp đôi",
+          "Dán vào đầu một cuộc trò chuyện mới, nhờ viết một email thật, xem giọng và độ dài",
+          "Hỏi chính công cụ xem nó thích bản giới thiệu nào hơn, rồi giữ lại đúng bản mà nó chọn",
+          "Tự đọc lại năm dòng, thấy câu nào cũng rõ ràng thì coi như đã hiệu quả",
+          "Dùng vài tuần rồi chờ công cụ tự sửa giọng cho khớp với bản giới thiệu",
         ],
         correct: 0,
         explanation:
-          "Thử với việc thật là phép kiểm rõ ràng nhất. Hỏi công cụ thích bản nào là hỏi một thứ nó không có sở thích thật. Con số 100 chữ là ngưỡng bịa, vì tốt hay không tuỳ nội dung. Chờ công cụ tự sửa là không thể.",
+          "Thử với việc thật là phép kiểm rõ ràng nhất. Hỏi công cụ thích bản nào là hỏi một thứ nó không có sở thích thật. Năm dòng rõ với bạn chưa chắc đổi được bức thư: chỉ một việc thật cho thấy dòng nào có tác dụng. Chờ công cụ tự sửa thì không chắc và không kiểm được.",
       },
       {
         question: "Bạn muốn công cụ luôn trả lời ngắn. Cách nào vừa hiệu quả vừa an toàn?",
         options: [
           "Ghi một dòng về độ dài mong muốn vào phần giới thiệu",
           "Kể thêm thật nhiều chuyện riêng để nó hiểu tính cách của bạn",
-          "Viết in hoa NHỚ MÃI MÃI ở đầu mỗi tin nhắn gửi cho công cụ",
+          "Dặn \"hãy trả lời thật súc tích\" mà không nói bao nhiêu chữ",
           "Chờ vài tuần cho công cụ tự đoán ra thói quen",
         ],
         correct: 0,
         explanation:
-          "Một dòng nêu độ dài mong muốn là chỉ dẫn rõ ràng và không nhạy cảm. Kể chuyện riêng thêm rủi ro mà không nói được điều bạn cần. Chữ in hoa không làm công cụ nhớ tốt hơn. Chờ công cụ tự đoán thì không chắc, và bạn vẫn phải sửa mỗi bản nháp.",
+          "Một dòng nêu độ dài mong muốn là chỉ dẫn rõ ràng và không nhạy cảm. Kể chuyện riêng thêm rủi ro mà không nói được điều bạn cần. \"Thật súc tích\" không nói bao nhiêu chữ nên mỗi lần công cụ hiểu một kiểu, còn \"dưới 120 chữ\" thì kiểm được. Chờ công cụ tự đoán thì không chắc, và bạn vẫn phải sửa mỗi bản nháp.",
       },
     ],
     keyTakeaways: [
-      "Năm dòng giới thiệu: nghề, việc hằng ngày, giọng văn, độ dài, điều cần tránh.",
+      "Năm dòng giới thiệu: nghề và việc hằng ngày, người bạn viết cho, giọng văn, độ dài, điều cần tránh.",
       "Không đưa thông tin nhạy cảm: định danh, mật khẩu, lương, chuyện riêng của người khác.",
       "Thử với một việc thật rồi chỉnh.",
       "Cập nhật khi công việc đổi, xoá bản cũ.",
@@ -820,58 +820,58 @@ export const S42_B_LESSONS: Lesson[] = [
         "Anh Nam là trưởng nhóm bán hàng, muốn công cụ luôn trả lời ngắn và lịch sự. Bản giới thiệu nào phù hợp nhất?",
       options: [
         "Tôi làm trưởng nhóm bán hàng, viết email cho khách doanh nghiệp, cần giọng lịch sự và ngắn",
-        "Tôi là Nam, số điện thoại 09xx, lương tháng 40 triệu, hãy nhớ kỹ tôi",
-        "Hãy trả lời như một chuyên gia hàng đầu thế giới",
-        "Tôi làm nhiều việc, hãy luôn trả lời thật dài và chi tiết",
+        "Tôi là Nam, trưởng nhóm bán hàng, số điện thoại 09xx, lương tháng 40 triệu, hãy nhớ thật kỹ tôi",
+        "Hãy luôn trả lời như một chuyên gia bán hàng hàng đầu thế giới, thật thuyết phục và đẳng cấp",
+        "Tôi làm trưởng nhóm, việc rất nhiều, hãy luôn trả lời thật đầy đủ, thật dài và chi tiết",
       ],
       correct: 0,
       explanation:
-        "Bản đúng nêu nghề, đối tượng và giọng văn, không có thông tin nhạy cảm. Số điện thoại và lương là dữ liệu cá nhân không cần đưa. Câu chuyên gia hàng đầu không cho thông tin gì. Yêu cầu luôn dài lại trái với mong muốn trả lời ngắn.",
+        "Bản đúng nêu nghề, đối tượng và giọng văn, không có thông tin nhạy cảm. Số điện thoại và lương là dữ liệu cá nhân không cần đưa. Câu chuyên gia hàng đầu không nói ai đọc thư hay thư dài bao nhiêu. Yêu cầu luôn dài lại trái với mong muốn trả lời ngắn.",
     },
     summary: {
       keyIdea: "Năm dòng giới thiệu đúng chỗ đỡ cho bạn nói đi nói lại, và không phải kể thứ gì nhạy cảm.",
-      formula: "Nghề + việc hằng ngày + giọng văn + độ dài + điều cần tránh, và không có gì nhạy cảm.",
+      formula: "Nghề và việc + người đọc + giọng văn + độ dài + điều cần tránh, và không có gì nhạy cảm.",
       commonMistake: "Nhồi vào phần giới thiệu cả thông tin cá nhân với hy vọng công cụ hiểu mình hơn.",
       action: "Soạn 5 dòng giới thiệu, thử với một việc thật hôm nay.",
     },
     application: {
       title: "Làm ngay trong 20 phút",
       message:
-        "Viết 5 dòng giới thiệu về công việc của bạn: nghề, việc hằng ngày, đối tượng bạn viết cho, giọng văn, độ dài câu trả lời mong muốn. Đọc lại và gạch mọi thứ nhạy cảm. Dán vào đầu một cuộc trò chuyện mới và nhờ viết một email thật; ghi lại 2 chỗ cần chỉnh.",
+        "Viết 5 dòng giới thiệu về công việc của bạn: nghề và việc hằng ngày, người bạn viết cho, giọng văn, độ dài câu trả lời mong muốn, và một điều công cụ không được làm. Đọc lại và gạch mọi thứ nhạy cảm. Dán vào đầu một cuộc trò chuyện mới và nhờ viết một email thật; ghi lại 2 chỗ cần chỉnh.",
       secondary: "Lưu 5 dòng đó vào ghi chú của bạn để lần sau dán lại.",
     },
     sections: [
       {
         type: "lead",
-        text: "Sáng nào bạn cũng mở công cụ và gõ lại: tôi làm kế toán, hãy trả lời ngắn thôi. Bài này dạy bạn soạn năm dòng để khỏi lặp lại điều đó, và giữ được an toàn.",
+        text: "Sáng nào bạn cũng mở công cụ và gõ lại: tôi làm kế toán, hãy trả lời ngắn thôi. Bài này dạy bạn soạn năm dòng giới thiệu - phần mà cài đặt của nhiều công cụ gọi là custom instructions (chỉ dẫn tuỳ chỉnh) - để khỏi lặp lại điều đó, và giữ được an toàn.\nKhông gõ lại thì sao? Bản nháp ra dài, khách sáo, xưng hô chung chung, và bạn mất thời gian sửa đúng những chỗ mà một câu dặn đã tránh được. Đó không phải vì công cụ kém: nó chỉ không biết bạn là ai, nên phải đoán.",
       },
       {
         type: "feynman",
         title: "Vài dòng giới thiệu đơn giản hơn bạn nghĩ",
-        intro: "Hình dung bạn gọi một người thợ đến sửa nhà lần đầu. Nếu bạn đưa một tờ giấy ghi ba điều cần biết, họ làm đúng ngay; nếu không, họ hỏi từng câu một.",
+        intro: "Hình dung bạn gọi một người thợ đến sửa nhà lần đầu. Nếu bạn đưa một tờ giấy ghi vài điều cần biết, họ làm đúng ngay; nếu không, họ hỏi từng câu một.",
         columns: ["Thành phần", "Tờ giấy đưa thợ", "Vài dòng giới thiệu cho AI"],
         rows: [
-          ["Nội dung", "Việc cần làm, chỗ cần sửa, điều cần tránh", "Nghề, việc, giọng văn, độ dài, điều cần tránh"],
+          ["Nội dung", "Việc cần làm, chỗ cần sửa, điều cần tránh", "Nghề và việc, người đọc, giọng văn, độ dài, điều cần tránh"],
           ["Độ dài", "Đủ một tờ nhỏ", "Khoảng năm dòng"],
           ["Không ghi", "Mật khẩu két sắt", "Số căn cước, mật khẩu, chuyện riêng của người khác"],
           ["Sau đó", "Thợ làm, bạn kiểm", "Công cụ trả lời, bạn kiểm và chỉnh"],
         ],
-        oneLiner: "Vài dòng giới thiệu là tờ giấy ba điều đưa thợ: ngắn, đủ để làm đúng, và không có gì bạn không muốn thợ biết.",
+        oneLiner: "Vài dòng giới thiệu là tờ giấy dặn đưa thợ: ngắn, đủ để làm đúng, và không có gì bạn không muốn thợ biết.",
       },
-      { type: "heading", text: "Năm dòng gồm những gì" },
+      { type: "heading", text: "Mỗi dòng chốt một điều công cụ sẽ phải đoán" },
       {
         type: "list",
         items: [
-          "Dòng 1 - Nghề và việc hằng ngày, ví dụ kế toán, làm báo cáo và trả lời email.",
-          "Dòng 2 - Bạn viết cho ai, ví dụ khách hàng doanh nghiệp hoặc đồng nghiệp.",
-          "Dòng 3 - Giọng văn bạn thích: lịch sự, thân thiện, trang trọng.",
-          "Dòng 4 - Độ dài mong muốn: ngắn, dưới 120 chữ, có gạch đầu dòng.",
-          "Dòng 5 - Điều cần tránh, ví dụ không hứa điều công ty chưa cho phép.",
+          "Dòng 1 - Nghề và việc hằng ngày, ví dụ kế toán, làm báo cáo và trả lời email. Dòng này quyết định từ ngữ: \"đối soát\", \"công nợ\" thay vì lời giải thích phổ thông.",
+          "Dòng 2 - Bạn viết cho ai, ví dụ khách hàng doanh nghiệp hoặc đồng nghiệp. Cùng một ý, thư cho khách và tin nhắn cho đồng nghiệp khác nhau từ câu chào tới cách xưng hô.",
+          "Dòng 3 - Giọng văn bạn thích: lịch sự, thân thiện, trang trọng. Thiếu dòng này, công cụ thường chọn giọng trung tính, hơi khách sáo.",
+          "Dòng 4 - Độ dài mong muốn: ngắn, dưới 120 chữ, có gạch đầu dòng. Ghi bằng con số, vì \"ngắn\" của bạn và \"ngắn\" của công cụ hay khác nhau.",
+          "Dòng 5 - Điều cần tránh, ví dụ không hứa điều công ty chưa cho phép. Đây là dòng hay bị bỏ nhất và đắt nhất khi thiếu, như phần thực hành bên dưới cho thấy.",
         ],
       },
       {
         type: "paragraph",
-        text: "Đừng đưa thông tin nhạy cảm vào: số căn cước, mật khẩu, lương, tên khách hàng thật khi chưa được phép. Công cụ có thể lưu điều bạn kể (bài 8), và bạn nên coi bản giới thiệu như một tờ giấy ai cũng có thể đọc.",
+        text: "Vì sao năm dòng đổi được câu trả lời? Mỗi cuộc trò chuyện mới, công cụ chỉ biết về bạn những gì đang nằm trong cuộc đó (cộng với phần nó ghi nhớ giữa các cuộc, nếu công cụ có tính năng này - bài 8). Nói gọn, chỗ nào bạn không nói, nó lấp bằng kiểu trả lời hay gặp nhất cho yêu cầu tương tự: giọng trung tính, khá dài, xưng hô chung chung. Với thư trả lời khiếu nại, kiểu hay gặp nhất còn gồm cả những câu như \"chúng tôi sẽ hoàn tiền trong 3 ngày\", vì thư mẫu ngoài kia hay có câu đó.\nMỗi dòng trong năm dòng chốt lại một chỗ công cụ sẽ phải đoán. Thêm dòng thứ mười về sở thích hay công ty cũ hiếm khi đổi được bức thư, nhưng thêm một thứ phải giữ kín và phải nhớ cập nhật. Vì thế dừng ở khoảng năm dòng: đó không phải con số thần kỳ, mà là chỗ thêm chữ thường không còn đổi được kết quả.\nCũng vì công cụ có thể lưu điều bạn kể (bài 8), đừng đưa thông tin nhạy cảm vào: số căn cước, mật khẩu, lương, tên khách hàng thật khi chưa được phép. Coi bản giới thiệu như một tờ giấy ai cũng có thể đọc.",
       },
       {
         type: "aiLab",
@@ -929,20 +929,13 @@ export const S42_B_LESSONS: Lesson[] = [
         ],
       },
       {
-        type: "comparison",
-        left: {
-          label: "Giới thiệu vừa đủ",
-          text: "Nghề, đối tượng, giọng, độ dài, điều cần tránh. Ít khi phải sửa giọng, và không có gì nhạy cảm để lo.",
-        },
-        right: {
-          label: "Giới thiệu quá tay",
-          text: "Đầy đủ họ tên, lương, chuyện riêng, hay dặn những điều mâu thuẫn. Công cụ vẫn có thể làm sai, và bạn thêm rủi ro dữ liệu.",
-        },
+        type: "paragraph",
+        text: "Bản giới thiệu chỉnh được giọng và khuôn, nhưng không cung cấp được sự thật. Công cụ vẫn không biết chính sách hoàn tiền của công ty bạn, nên dòng \"không hứa hoàn tiền\" làm giảm khả năng nó tự bịa cam kết chứ không loại hẳn: bản nháp vẫn phải được đọc trước khi gửi. Trong một cuộc trò chuyện rất dài, năm dòng dán ở đầu cũng có thể bị lấn bởi những gì nói về sau (bài 7), nên khi giọng bắt đầu trôi, mở cuộc mới và dán lại.\nĐừng hỏi công cụ xem bản giới thiệu đã ổn chưa: nó sẽ trả lời rất tự tin, nhưng đó là ý kiến chứ không phải phép đo. Phép kiểm đáng tin là một việc thật: dán năm dòng vào đầu cuộc trò chuyện mới, nhờ viết một email bạn thật sự cần gửi, rồi xem giọng và độ dài. Dòng nào làm thư lệch thì sửa đúng dòng đó, thay vì viết lại cả bản.",
       },
       {
         type: "callout",
         label: "Cần kiểm tra",
-        text: "Nhiều công cụ có phần cài đặt để lưu sẵn thông tin giới thiệu, nhưng tên gọi và cách dùng thay đổi theo từng công cụ và từng thời điểm. Bài này chưa đối chiếu tài liệu chính thức nên không hướng dẫn nút bấm: hãy đọc trợ giúp của công cụ bạn dùng, hoặc đơn giản là dán năm dòng vào đầu cuộc trò chuyện.",
+        text: "Nhiều công cụ có phần cài đặt để lưu sẵn thông tin giới thiệu, thường mang tên như custom instructions, personalization hoặc preferences (tuỳ chọn cá nhân). Nó gần giống system prompt - bản dặn mà người làm công cụ đặt sẵn phía sau mọi cuộc trò chuyện - nhưng do bạn viết. Tên gọi và vị trí thay đổi theo từng công cụ và từng thời điểm. Bài này chưa đối chiếu tài liệu chính thức nên không hướng dẫn nút bấm: hãy đọc trợ giúp của công cụ bạn dùng, hoặc đơn giản là dán năm dòng vào đầu cuộc trò chuyện.",
       },
       {
         type: "scenario",
@@ -980,7 +973,7 @@ export const S42_B_LESSONS: Lesson[] = [
       {
         type: "closing",
         lines: [
-          "Năm dòng đủ ý, không nhạy cảm, và thử bằng việc thật.",
+          "Công cụ đoán thay bạn mọi điều bạn không nói; năm dòng giới thiệu là cách chọn trước những điều nó không phải đoán nữa.",
           "Bài sau: giữ mạch một dự án nhỏ chạy suốt cả tuần.",
         ],
       },

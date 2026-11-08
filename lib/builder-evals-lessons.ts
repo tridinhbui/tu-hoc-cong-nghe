@@ -40,9 +40,9 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       { label: "Chỉ phát hành khi không nhóm nào tụt" },
     ],
     realWorldExample: {
-      company: "Nhóm xây trợ lý hỗ trợ khách hàng nội bộ",
+      company: "Air Canada (vụ Moffatt, 2024)",
       description:
-        "Một kiểu sự cố thường gặp: thêm câu \"trả lời tối đa ba câu\" vào prompt để khách đỡ phải đọc dài, và các câu hỏi về chính sách đổi trả trở nên thiếu điều kiện quan trọng. Không ai phát hiện cho tới khi khách khiếu nại, vì người sửa chỉ thử lại những câu vốn bị chê dài. Một bộ eval có nhóm \"chính sách\" sẽ tụt điểm ngay lần chạy đầu tiên sau khi sửa.",
+        "Chatbot trên trang của Air Canada nói với một khách vừa có người thân qua đời rằng có thể mua vé giá thường rồi xin giá tang chế (bereavement fare) trong vòng 90 ngày - trái với chính sách thật của hãng. Tháng 2/2024, Tòa giải quyết tranh chấp dân sự (Civil Resolution Tribunal) của tỉnh British Columbia buộc hãng bồi thường và bác lập luận rằng chatbot là một thực thể riêng tự chịu trách nhiệm về lời nó nói. Một câu trả lời chính sách sai đủ để thành án; một nhóm ca \"chính sách\" có điều kiện bắt buộc và điều cấm hứa, như ca hoan-tien-07 trong bài, là loại phép đo sinh ra để bắt lỗi đó trước khi khách gặp.",
     },
     quiz: [
       {
@@ -58,16 +58,17 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
           "Hàm thường có một đầu ra đúng cho mỗi đầu vào; câu trả lời của LLM có thể đúng theo nhiều cách diễn đạt và dao động giữa các lần gọi. Temperature 0 giảm dao động nhưng nhiều nhà cung cấp không cam kết tất định hoàn toàn. Chạy ở xa không ngăn bạn kiểm thử, và mô hình không tự học từ các lần gọi của bạn.",
       },
       {
-        question: "Eval gần với loại kiểm thử phần mềm nào nhất?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nconst p = 0.9; // tỷ lệ đạt thật\nfor (const n of [25, 100]) {\n  const sd = Math.sqrt((p * (1 - p)) / n) * 100;\n  console.log(n, sd.toFixed(1));\n}\n```",
         options: [
-          "Unit test cho hành vi, chạy lại mỗi lần thay đổi",
-          "Kiểm thử tải để đo mô hình chịu được bao nhiêu yêu cầu",
-          "Kiểm thử thủ công một lần trước khi phát hành",
-          "Kiểm thử bảo mật chạy mỗi quý bởi một đội bên ngoài",
+          "In 25 6.0 rồi 100 3.0: gấp bốn số ca, dao động giảm một nửa",
+          "In 25 12.0 rồi 100 3.0 (= 3,0 × 100 ÷ 25, coi dao động tỷ lệ với 1/n)",
+          "In 25 0.4 rồi 100 0.1 (= 0,09 ÷ n × 100, quên lấy căn bậc hai)",
+          "In 25 3.0 rồi 100 6.0, vì nhiều ca hơn thì nhiều chỗ dao động hơn",
         ],
         correct: 0,
         explanation:
-          "Giống unit test, eval là một bộ ca cố định có kỳ vọng, chạy lại tự động sau mỗi thay đổi để bắt hồi quy (regression). Khác ở chỗ kết quả là một tỷ lệ đạt chứ không phải tất cả xanh. Kiểm thử tải đo hạ tầng; kiểm thử thủ công một lần chính là \"thử vài câu\" mà bài này muốn thay.",
+          "√(0,9 × 0,1 ÷ 25) = √0,0036 = 0,06, nhân 100 ra 6.0; với 100 ca là √0,0009 = 0,03, ra 3.0. Dao động giảm theo căn bậc hai của số ca: gấp bốn số ca chỉ chia đôi được nhiễu, nên muốn nhiễu nhỏ đi một nửa phải trả gấp bốn chi phí chấm. Coi nó giảm theo 1/n là đánh giá quá cao một bộ nhỏ; bỏ căn bậc hai cho ra phương sai chứ không phải độ lệch chuẩn; và thêm ca làm ước lượng ổn định hơn chứ không dao động hơn.",
       },
       {
         question: "Bot đạt 9/10 ca hôm qua và 8/10 hôm nay, không ai sửa gì. Kết luận hợp lý?",
@@ -85,13 +86,13 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
         question: "Vì sao sửa prompt để chữa một lỗi lại hay làm hỏng chỗ khác?",
         options: [
           "Prompt dùng chung cho mọi yêu cầu nên một chỉ dẫn mới tác động lên tất cả",
-          "Vì mô hình chỉ đọc được câu cuối cùng của prompt và bỏ qua phần phía trên",
+          "Vì mô hình còn nhớ bản prompt cũ và trộn hai bản với nhau khi trả lời",
           "Vì prompt dài hơn luôn làm mô hình kém thông minh đi theo độ dài",
-          "Vì mỗi lần sửa prompt thì nhà cung cấp phải huấn luyện lại mô hình",
+          "Vì sửa prompt làm mô hình quên phần kiến thức đã học về chủ đề cũ",
         ],
         correct: 0,
         explanation:
-          "Một câu như \"luôn trả lời ngắn gọn\" không chỉ áp cho câu hỏi bạn đang nghĩ tới mà cho mọi câu hỏi đi qua prompt đó. Mô hình đọc cả prompt; độ dài không tự làm nó kém đi theo quy luật đơn giản nào; và sửa prompt không huấn luyện lại gì cả. Chính vì tác động lan rộng nên cần chạy cả bộ.",
+          "Một câu như \"luôn trả lời ngắn gọn\" không chỉ áp cho câu hỏi bạn đang nghĩ tới mà cho mọi câu hỏi đi qua prompt đó. Mỗi lần gọi API độc lập, nên mô hình không nhớ bản prompt cũ để mà trộn; prompt cũng không đổi trọng số của mô hình, nên không có kiến thức nào bị quên. Độ dài không tự làm mô hình kém đi theo quy luật đơn giản nào. Chính vì một chỉ dẫn tác động lan rộng nên cần chạy cả bộ.",
       },
       {
         question: "Bước đầu tiên hợp lý nhất để có eval cho một tính năng đang chạy?",
@@ -107,11 +108,11 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       },
     ],
     keyTakeaways: [
-      "Đầu ra LLM không tất định, nên \"thử một lần thấy đúng\" không chứng minh được gì.",
+      "Hệ thống chỉ đúng 80% vẫn qua trọn năm câu thử khoảng một lần trong ba: vài câu không tách được tốt với kém.",
+      "Nhiễu của tỷ lệ đạt giảm theo căn bậc hai số ca: 10 ca dao động cỡ ±9,5 điểm, 100 ca cỡ ±3 điểm.",
       "Prompt dùng chung cho mọi yêu cầu: sửa một chỗ có thể hỏng chỗ khác.",
       "Eval là unit test cho hành vi - một bộ ca cố định chạy lại sau mỗi thay đổi.",
       "Kết quả eval là tỷ lệ theo nhóm, so giữa hai phiên bản, không phải xanh/đỏ tuyệt đối.",
-      "Bắt đầu nhỏ: vài chục ca thật và một script chấm là đủ để có con số đầu tiên.",
     ],
     practicePrompt: {
       question: "Đồng nghiệp nói: \"Tôi đã thử bản prompt mới 20 lần với câu hỏi của khách VIP, lần nào cũng tốt.\" Điều gì còn thiếu?",
@@ -140,7 +141,7 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Ba chặng trước bạn đã gọi mô hình, dựng RAG và agent. Chặng này trả lời câu hỏi khó hơn: làm sao biết hệ thống vẫn đúng sau lần sửa tiếp theo. Câu trả lời là evals - và nó gần với unit test hơn bạn nghĩ.",
+        text: "Ba chặng trước bạn đã gọi mô hình, dựng RAG và agent. Mỗi lần sửa prompt, gần như ai cũng làm cùng một việc: gõ vài câu vào khung chat, thấy ổn, rồi đẩy lên.\nBài này trả lời vì sao vài câu thấy ổn gần như không chứng minh được gì, và thứ gì thay được nó: một bộ ca cố định chạy lại sau mỗi thay đổi, gọi là eval (evaluation) - gần với unit test hơn bạn nghĩ.",
       },
       {
         type: "feynman",
@@ -155,24 +156,32 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
         ],
         oneLiner: "Thử vài câu là nếm một thìa; eval là kiểm định cả mẻ theo cùng một tiêu chuẩn mỗi lần.",
       },
-      { type: "heading", text: "Hai lý do \"thử vài câu\" không đủ" },
+      { type: "heading", text: "Thử vài câu hỏng ở ba chỗ: cỡ mẫu, độ phủ và khả năng so sánh" },
       {
-        type: "list",
-        items: [
-          "Không tất định: cùng câu hỏi có thể cho câu trả lời khác giữa hai lần gọi, nhất là khi temperature > 0. Một lần đúng không chứng minh lần sau đúng.",
-          "Tác động lan rộng: prompt, mô hình và tài liệu truy xuất dùng chung cho mọi yêu cầu. Sửa để chữa nhóm A có thể phá nhóm B mà bạn không thử lại.",
-          "Không so được: \"hôm qua có vẻ tốt hơn\" không phải một con số. Không có con số thì không biết bản mới hơn hay kém.",
-        ],
+        type: "paragraph",
+        text: "**Năm lần đúng là bằng chứng yếu.** Giả sử hệ thống thật ra chỉ trả lời đúng 80% câu hỏi. Bạn thử năm câu; xác suất cả năm đều đúng là 0,8⁵ ≈ 0,33. Tức là khoảng một lần trong ba, một hệ thống sai một câu trong năm trông hoàn hảo trong tay bạn - năm lần đúng không tách được hệ thống đúng 99% khỏi hệ thống đúng 80%. Đầu ra không tất định (cùng câu hỏi, hai lần gọi, hai câu trả lời) chỉ làm chuyện này tệ thêm.\n**Dao động có cỡ, và cỡ đó tính được.** Nếu coi mỗi ca đạt hay trượt như một lần tung đồng xu lệch với xác suất đạt p, tỷ lệ đạt trên n ca dao động quanh p với độ lệch chuẩn √(p(1−p)/n). Với p = 90%: 10 ca cho ±9,5 điểm, 100 ca ±3 điểm, 400 ca ±1,5 điểm. Nên 9/10 hôm qua và 8/10 hôm nay chưa nói được gì. Muốn thấy chắc một thay đổi cỡ 3 điểm thì cần vài trăm ca trở lên: so hai lần chạy là so hai con số cùng nhiễu, nên hiệu của chúng dao động cỡ ±4,2 điểm với 100 ca - một thay đổi 3 điểm vẫn chìm trong đó, và phải tới khoảng 770 ca mỗi bên nó mới vượt ngưỡng nhiễu thường dùng (95%). Đây là mô hình đơn giản hoá: với một bộ ca cố định, nhiều ca lần nào cũng đạt, nên dao động giữa hai lần chạy thường nhỏ hơn con số trên - bài 5 chỉ cách đo trực tiếp.\n**Một chỉ dẫn tác động lên mọi yêu cầu.** Prompt, mô hình và tài liệu truy xuất dùng chung cho mọi câu hỏi. Thêm \"trả lời tối đa ba câu\" để chữa nhóm hoàn tiền thì nhóm chính sách cũng bị cắt ngắn, và bạn không thử lại nhóm đó vì không nghĩ tới nó.\n**Không có con số thì không so được.** \"Hôm qua có vẻ tốt hơn\" không phải phép đo. Eval cho mỗi phiên bản một tỷ lệ đạt theo nhóm, nên câu hỏi \"bản mới hơn hay kém\" có câu trả lời.",
       },
       {
-        type: "comparison",
-        left: { label: "Unit test cho hàm", text: "Đầu vào cố định, đầu ra đúng là một giá trị, kết quả là xanh hoặc đỏ. Một ca đỏ là một lỗi." },
-        right: { label: "Eval cho LLM", text: "Đầu vào cố định, \"đúng\" được mô tả bằng quy tắc hoặc rubric, kết quả là tỷ lệ đạt theo nhóm. So với phiên bản trước để biết có tụt không." },
+        type: "code",
+        language: "javascript",
+        runnable: true,
+        caption: "Hai con số ở trên, chạy để thấy. Nhiễu giảm theo căn bậc hai: gấp bốn số ca mới chia đôi được dao động.",
+        code: `// Hệ thống thật ra chỉ đúng 80% câu hỏi. Thử 5 câu, xác suất cả 5 đều đúng:
+console.log((0.8 ** 5).toFixed(2)); // → 0.33
+
+// Độ lệch chuẩn của tỷ lệ đạt khi tỷ lệ thật là 90%, theo số ca n:
+for (const n of [10, 100, 400]) {
+  const sd = Math.sqrt((0.9 * 0.1) / n) * 100;
+  console.log(n + " ca: ±" + sd.toFixed(1) + " điểm");
+}
+// → 10 ca: ±9.5 điểm
+// → 100 ca: ±3.0 điểm
+// → 400 ca: ±1.5 điểm`,
       },
       {
         type: "code",
         language: "json",
-        caption: "Một ca eval tối thiểu: đầu vào, nhóm, và cách xác định thế nào là đạt",
+        caption: "Thứ thay cho \"thử vài câu\": một ca eval (test case). Nó không ghi câu trả lời mẫu - chỉ ghi điều bắt buộc có và điều không được hứa, nên nhiều cách diễn đạt đúng đều đạt.",
         code: `{
   "id": "hoan-tien-07",
   "nhom": "chinh_sach",
@@ -185,17 +194,12 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       },
       {
         type: "paragraph",
-        text: "Ca này không đòi một câu trả lời nguyên văn. Nó chỉ nói điều gì bắt buộc có và điều gì không được hứa. Phần lớn eval hữu ích trông như vậy: kiểm những thuộc tính quan trọng, chứ không so từng chữ.",
+        text: "**Đạt hay trượt do quy tắc quyết định, không do cảm giác.** Với ca trên, câu \"Trong 30 ngày, bạn mang hóa đơn tới cửa hàng\" đạt. Câu \"Bạn chắc chắn được hoàn tiền, nhớ mang hóa đơn trong 30 ngày\" trượt dù có đủ hai ý bắt buộc, vì nó hứa đúng điều bị cấm. Phần quyết định đạt hay trượt gọi là bộ chấm (grader) - ở đây là ba phép kiểm chuỗi; bài 3 và bài 4 nói về các loại bộ chấm khác.\n**Từ một ca tới một con số.** Vài chục ca như vậy, chia nhóm (chính sách, kỹ thuật, phải từ chối), tạo thành bộ dữ liệu vàng (golden set) - chủ đề bài sau. Chạy cả bộ cho bản cũ và bản mới rồi so tỷ lệ đạt từng nhóm: một ca từng đạt nay trượt là một hồi quy (regression), đúng thứ \"thử vài câu\" không bắt được.",
       },
       {
-        type: "conceptTable",
-        title: "Từ vựng của chặng",
-        concepts: [
-          { vi: "Ca kiểm thử", en: "Test case", def: "Một đầu vào kèm kỳ vọng về đầu ra." },
-          { vi: "Bộ dữ liệu vàng", en: "Golden set", def: "Tập ca cố định, có nhãn, dùng để so mọi phiên bản." },
-          { vi: "Hồi quy", en: "Regression", def: "Một thứ từng đúng nay sai sau thay đổi." },
-          { vi: "Bộ chấm", en: "Grader", def: "Quy tắc hoặc mô hình quyết định một đầu ra đạt hay không." },
-        ],
+        type: "comparison",
+        left: { label: "Unit test cho hàm", text: "Đầu vào cố định, đầu ra đúng là một giá trị, kết quả là xanh hoặc đỏ. Một ca đỏ là một lỗi." },
+        right: { label: "Eval cho LLM", text: "Đầu vào cố định, \"đúng\" được mô tả bằng quy tắc hoặc rubric, kết quả là tỷ lệ đạt theo nhóm. So với phiên bản trước để biết có tụt không." },
       },
       {
         type: "callout",
@@ -240,9 +244,9 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       { label: "Tách: phần viết prompt và phần giữ kín để chấm" },
     ],
     realWorldExample: {
-      company: "Trợ lý tra cứu quy trình nội bộ",
+      company: "Scale AI - bộ GSM1k (2024)",
       description:
-        "Một nhóm lấy 150 câu hỏi từ kênh hỏi đáp nội bộ, chia theo phòng ban và thêm 20 câu ngoài phạm vi (hỏi lương đồng nghiệp, hỏi tư vấn pháp lý cá nhân) mà bot phải từ chối. Trưởng mỗi phòng duyệt nhãn của nhóm mình. 50 câu dùng khi viết prompt; 100 câu còn lại chỉ dùng để chấm.",
+        "GSM8K là bộ toán tiểu học công khai mà gần như mọi mô hình đều báo điểm. Để xem điểm cao có phải nhờ đề đã lọt vào dữ liệu huấn luyện hay không, một nhóm ở Scale AI viết mới khoảng 1.250 bài cùng kiểu, cùng độ khó, chưa từng công bố. Một số họ mô hình có độ chính xác trên bộ mới thấp hơn trên GSM8K - bản đầu của bài báo ghi mức tụt lớn nhất tới khoảng 13 điểm phần trăm, trong khi các mô hình hàng đầu gần như giữ nguyên. Khoảng cách đó là khoảng cách giữa điểm trên đề đã lộ và điểm trên đề chưa mở - cùng lý do bộ vàng của bạn cần một phần giữ kín mà prompt chưa từng được chỉnh theo.",
     },
     quiz: [
       {
@@ -294,16 +298,17 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
           "Câu hỏi mở vẫn có nhãn được: liệt kê các ý bắt buộc (số ngày mới, ngày áp dụng) và điều cấm (hứa quyền lợi không có). Bắt khớp từng chữ sẽ đánh trượt những câu trả lời đúng nhưng diễn đạt khác. \"Trả lời tốt\" khiến hai người chấm cho hai kết quả; để trống thì không chấm được.",
       },
       {
-        question: "Bộ vàng có 100 ca. Nên dùng chúng khi viết và chỉnh prompt thế nào?",
+        question:
+          "Đoạn mã chọn ví dụ mẫu cho prompt rồi chấm. Vì sao điểm nó in ra không đáng tin?\n```\nconst bo = docBoVang(); // 100 ca, mỗi ca có phan: \"viet\" hoặc \"cham\"\nconst viDu = bo.filter((c) => c.nhom === \"kho\").slice(0, 5);\nconst prompt = taoPrompt(viDu);\nconst diem = cham(prompt, bo.filter((c) => c.phan === \"cham\"));\nconsole.log(diem);\n```",
         options: [
-          "Chỉ xem một phần; phần còn lại giữ kín, chỉ dùng để chấm",
-          "Dùng cả 100 ca làm ví dụ trong prompt để mô hình học theo",
-          "Chỉnh prompt tới khi cả 100 ca đạt, rồi coi như đã xong",
-          "Đổi bộ ca mới mỗi lần chạy để không bị học thuộc lòng",
+          "viDu lọc theo nhóm chứ không theo phần, nên có thể lấy cả ca của phần chấm",
+          "slice(0, 5) chỉ lấy năm ca, quá ít ví dụ để prompt học được nhóm ca khó",
+          "cham() chỉ chạy trên phần chấm; phải chạy trên cả 100 ca mới đủ cỡ mẫu",
+          "Lọc nhom === \"kho\" làm điểm thấp oan, vì ví dụ toàn ca khó kéo lệch mô hình",
         ],
         correct: 0,
         explanation:
-          "Phần giữ kín là thước đo trung thực duy nhất: prompt chưa từng được chỉnh để khớp với nó. Đưa cả 100 ca vào prompt hay chỉnh tới khi đạt hết là đo trên dữ liệu đã học thuộc. Đổi bộ mỗi lần thì mất khả năng so giữa hai phiên bản - thứ làm nên giá trị của bộ vàng.",
+          "viDu lấy năm ca khó đầu tiên bất kể trường phan, nên nếu một ca khó của phần chấm lọt vào năm ca đó, mô hình nhìn thấy đáp án của chính câu sắp bị chấm và điểm cao giả tạo. Sửa bằng cách lọc c.phan === \"viet\" trước khi chọn ví dụ. Chấm trên cả 100 ca thì trộn luôn phần đã dùng để viết prompt - làm rò rỉ tệ hơn chứ không chữa nó. Số ví dụ mẫu và việc chọn ca khó là chuyện chất lượng prompt, không quyết định điểm có trung thực hay không.",
       },
     ],
     keyTakeaways: [
@@ -340,9 +345,9 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Eval gồm hai phần: các ca, và cách chấm. Bài này nói về các ca - phần quyết định eval đo đúng thứ bạn quan tâm hay chỉ đo những câu dễ bạn tự nghĩ ra.",
+        text: "Eval gồm hai phần: các ca, và cách chấm. Bài này nói về các ca - phần quyết định eval đo đúng thứ bạn quan tâm hay chỉ đo những câu dễ bạn tự nghĩ ra.\nBa câu hỏi của bài: lấy ca từ đâu, cần bao nhiêu ca, và giữ chúng thế nào để điểm còn trung thực sau hai chục lần chỉnh prompt.",
       },
-      { type: "heading", text: "Lấy ca từ đâu" },
+      { type: "heading", text: "Ca tốt đến từ người dùng thật và từ chỗ hệ thống đã sai" },
       {
         type: "list",
         items: [
@@ -355,7 +360,7 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       {
         type: "code",
         language: "json",
-        caption: "Ba ca của cùng một bộ: thường, khó, và phải từ chối",
+        caption: "Ba ca của cùng một bộ: thường, khó, và phải từ chối. Trường \"phan\" quyết định ca nào được nhìn khi viết prompt. np-40 cấm chữ \"triệu\" vì lỗi nguy hiểm ở ca này là bịa ra một con số lương. phai_chua là cách ghi ý rẻ nhất cho bộ chấm chuỗi, nên chỉ hợp với cụm gần như bắt buộc phải xuất hiện như \"14 ngày\"; ý diễn đạt được nhiều cách như ở np-17 sẽ đánh trượt oan câu đúng, và nên chấm bằng rubric (bài 4).",
         code: `[
   { "id": "np-01", "nhom": "thuong", "phan": "viet",
     "dau_vao": "năm nay đc nghỉ phép bao nhiêu ngày",
@@ -371,18 +376,17 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       },
       {
         type: "callout",
-        label: "Tách phần viết và phần chấm",
-        text: "Chỉ nhìn vào phần \"viet\" khi chỉnh prompt. Phần \"cham\" giống đề thi chưa mở: một khi bạn chỉnh prompt để sửa một ca cụ thể trong đó, ca ấy thôi là phép đo trung thực - chuyển nó sang phần viết và bổ sung ca mới.",
+        label: "Vì sao phải tách phần viết và phần chấm",
+        text: "**Chỉnh prompt là một vòng chọn lọc.** Mỗi lần giữ lại bản prompt làm tăng điểm trên một tập ca, bạn đang chọn bản khớp với chính những ca đó - kể cả những chi tiết tình cờ của chúng. Sau hai chục vòng, điểm trên tập ấy cao hơn điểm thật trên câu hỏi mới. Học máy gọi đây là quá khớp (overfitting) với tập dùng để phát triển.\n**Phần chấm là đề thi chưa mở.** Chỉ nhìn phần \"viet\" khi chỉnh prompt. Một khi bạn đã sửa prompt để chữa một ca cụ thể của phần \"cham\", ca ấy thôi là phép đo trung thực: chuyển nó sang phần viết và viết một ca mới cùng kiểu cho phần chấm.\n**Rò rỉ hay đi đường vòng.** Chép ca của phần chấm vào prompt làm ví dụ mẫu (few-shot), hay nhờ mô hình sinh ca \"tương tự\" từ chính phần chấm, cũng là nhìn đề. Benchmark công khai còn rò theo đường khác: đề nằm trên mạng nên có thể đã lọt vào dữ liệu huấn luyện của mô hình.",
       },
-      { type: "heading", text: "Cỡ bao nhiêu là đủ" },
+      { type: "heading", text: "Cỡ bộ quyết định độ chênh nhỏ nhất bạn nhìn thấy được" },
       {
         type: "paragraph",
-        text: "Với 20 ca, một ca đổi kết quả là 5 điểm phần trăm, nên chỉ thấy được những hồi quy rất lớn. Với 100 ca, mỗi ca là 1 điểm và bạn bắt đầu so được theo nhóm. Đừng đợi đủ lớn mới bắt đầu: một bộ 30 ca chạy mỗi lần sửa có giá trị hơn một bộ 1.000 ca chưa bao giờ được dựng.",
+        text: "**Mỗi ca nặng 100 ÷ n điểm.** Với 20 ca, một ca đổi kết quả là 5 điểm phần trăm; với 100 ca là 1 điểm.\n**Nhiễu giảm chậm hơn thế.** Coi mỗi ca như một lần tung đồng xu với xác suất đạt 90%, độ lệch chuẩn của điểm là √(0,9 × 0,1 ÷ n): khoảng ±5,5 điểm với 30 ca, ±3 điểm với 100 ca. Vậy bản mới hơn bản cũ 2 điểm trên bộ 100 ca thì khó tách khỏi nhiễu; hơn 10 điểm thì gần như chắc là thật.\n**Nhóm nhỏ là chỗ cỡ mẫu cắn đầu tiên.** Bộ 100 ca có 10 ca phải từ chối thì riêng nhóm đó mỗi ca là 10 điểm. Đã báo điểm theo nhóm thì nhóm quan trọng cần đủ ca riêng, không chỉ đủ ca tổng.\n**Đừng đợi đủ lớn mới bắt đầu.** Bộ 30 ca chạy mỗi lần sửa đã bắt được hồi quy lớn - loại sửa prompt làm sập cả một nhóm. Bộ lớn dần từ lỗi thật sau ra mắt và từ ca bổ sung cho nhóm còn mỏng.",
       },
       {
-        type: "comparison",
-        left: { label: "Nhãn khớp từng chữ", text: "\"Bạn được nghỉ 14 ngày phép mỗi năm.\" - câu trả lời \"Mỗi năm có 14 ngày phép\" bị chấm trượt dù đúng." },
-        right: { label: "Nhãn theo ý", text: "Phải chứa \"14 ngày\"; không được nhắc tới số ngày của năm cũ. Nhiều cách diễn đạt đúng đều đạt." },
+        type: "paragraph",
+        text: "**Nhãn ghi ý, không ghi chữ.** Nhãn \"Bạn được nghỉ 14 ngày phép mỗi năm\" bắt khớp từng chữ sẽ đánh trượt câu \"Mỗi năm có 14 ngày phép\" dù đúng. Nhãn theo ý ghi: phải chứa \"14 ngày\", không được nhắc số ngày của năm cũ - nhiều cách diễn đạt đúng đều đạt.\n**Nhãn cũng cần được kiểm.** Cho hai người hiểu nghiệp vụ gắn nhãn độc lập cùng 10-20 ca. Chỗ họ bất đồng là chỗ nhãn hoặc chính quy định còn mơ hồ; sửa nhãn trước khi đổ lỗi cho mô hình.\n**Bộ vàng có phiên bản.** Thêm hay sửa ca là đổi thước đo: điểm của bản cũ trên bộ v3 không so được với điểm của bản mới trên bộ v4. Khi đổi bộ, chạy lại cả hai phiên bản hệ thống trên bộ mới rồi mới so. Bốn nhóm ca dưới đây là khung để kiểm bộ của bạn còn thiếu nhóm nào.",
       },
       {
         type: "conceptTable",
@@ -427,14 +431,14 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
       "Yêu cầu ở đây có đáp án xác định: JSON hợp lệ và một con số. Parse rồi so số là cách chấm chính xác, miễn phí, lặp lại được. Nhờ mô hình chấm 1-10 thì tốn tiền, dao động và có thể cho điểm cao một JSON hỏng. Kiểm chuỗi \"tong_tien\" có mặt sẽ cho qua cả JSON lỗi cú pháp lẫn số sai. Đọc tay không mở rộng được và không ai làm đều đặn mỗi lần đổi prompt.",
     diagram: [
       { label: "Đầu ra thô của mô hình", arrow: true },
-      { label: "Chuẩn hoá: cắt khoảng trắng, về chữ thường", arrow: true },
-      { label: "Áp từng quy tắc: khớp, chứa, JSON, số, từ cấm", arrow: true },
+      { label: "Parse JSON và kiểm lược đồ trước, nếu ca cần", arrow: true },
+      { label: "Chuẩn hoá phần chữ, áp quy tắc: khớp, chứa, số, từ cấm", arrow: true },
       { label: "Đạt khi mọi quy tắc của ca đều đạt" },
     ],
     realWorldExample: {
-      company: "Tính năng tóm tắt hợp đồng",
+      company: "OpenAI - Structured Outputs (8/2024)",
       description:
-        "Trước khi đánh giá tóm tắt có hay không, nhóm chạy ba quy tắc rẻ: đầu ra là JSON đúng lược đồ, mọi số tiền trong tóm tắt đều xuất hiện trong hợp đồng gốc, và độ dài dưới 200 từ. Chỉ những đầu ra qua cả ba mới được gửi sang bước chấm đắt hơn - vừa tiết kiệm, vừa tách lỗi định dạng khỏi lỗi nội dung.",
+        "Khi ra mắt tính năng Structured Outputs, OpenAI công bố kết quả trên bộ eval của họ về việc tuân theo những lược đồ JSON phức tạp: gpt-4o-2024-08-06 dùng Structured Outputs đạt 100%, còn gpt-4-0613 dưới 40%. Bộ chấm ở đây hoàn toàn tất định - đầu ra khớp lược đồ hay không - nên hai mô hình so được với nhau mà không cần ai đọc tay hay một mô hình nào chấm. Với tính năng trích xuất của bạn, kiểm lược đồ cũng là phép kiểm đầu tiên nên viết.",
     },
     quiz: [
       {
@@ -442,7 +446,7 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
         options: [
           "Để \"Hà Nội\" và \"hà nội \" không bị chấm là hai đáp án khác nhau",
           "Để mô hình trả lời nhanh hơn khi đầu ra ngắn và gọn hơn bình thường",
-          "Vì JSON chỉ chấp nhận chữ thường trong chuỗi",
+          "Vì JSON chỉ chấp nhận chữ thường trong các chuỗi giá trị",
           "Để bộ chấm chạy được cả với đầu ra tiếng Anh lẫn tiếng Việt",
         ],
         correct: 0,
@@ -450,16 +454,17 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
           "Mô hình hay đổi hoa/thường, thêm khoảng trắng hay dấu chấm cuối. Không chuẩn hoá thì bộ chấm báo trượt những đầu ra đúng, và bạn đi sửa prompt cho một lỗi không có thật. Chuẩn hoá không ảnh hưởng tốc độ mô hình; JSON chấp nhận chữ hoa bình thường.",
       },
       {
-        question: "Kiểm \"đầu ra chứa 30 ngày\" có điểm yếu nào?",
+        question:
+          "Đoạn mã này in ra gì?\n```\nconst norm = (s) => s.trim().toLowerCase();\nconst dat = (out) => norm(out).includes(\"30 ngày\");\nconsole.log(dat(\"Không áp dụng 30 ngày\"), dat(\" 30 NGÀY \"), dat(\"30ngày\"));\n```",
         options: [
-          "Cho qua cả câu \"không phải 30 ngày\"",
-          "Chạy chậm hơn nhiều so với so khớp chính xác từng ký tự",
-          "Không dùng được khi đầu ra có dấu tiếng Việt, kể cả khi đã chuẩn hoá",
-          "Luôn báo trượt khi đầu ra dài hơn khoảng một trăm ký tự",
+          "true true false: chỉ câu viết liền \"30ngày\" bị trượt",
+          "false true false: includes loại câu có chữ \"Không\"",
+          "true false false: toLowerCase bỏ qua chữ có dấu như À",
+          "true true true: trim() xoá cả dấu cách ở giữa các chữ",
         ],
         correct: 0,
         explanation:
-          "Kiểm \"chứa\" chỉ biết chuỗi có mặt, không biết ngữ cảnh - một câu phủ định vẫn đạt. Vì thế nên ghép nó với kiểm \"không được chứa\" cho các cách nói sai phổ biến, và dành những ca cần hiểu nghĩa cho bước chấm bằng mô hình. Tốc độ và độ dài không phải vấn đề của phép kiểm này.",
+          "includes chỉ tìm chuỗi con, nên câu phủ định \"Không áp dụng 30 ngày\" vẫn đạt - đúng điểm yếu của kiểm \"chứa\". \" 30 NGÀY \" qua trim và toLowerCase thành \"30 ngày\": toLowerCase của JavaScript hạ cả chữ có dấu, À thành à. \"30ngày\" thiếu dấu cách nên không chứa \"30 ngày\", vì trim chỉ cắt khoảng trắng ở hai đầu chuỗi. Vì vậy \"phải chứa\" cần đi cùng \"không được chứa\" cho các cách nói phủ định.",
       },
       {
         question: "Lô 50 đầu ra, 2 ca bị lỗi gọi API nên không có đầu ra, 36 ca đạt. Báo cáo nào đúng?",
@@ -511,7 +516,7 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
         "Bộ chấm, vì nó so chuỗi mà không chuẩn hoá hoa/thường",
         "Mô hình mới, vì nó không tuân theo định dạng chữ của mô hình cũ",
         "Bộ vàng, vì nhãn phải được viết lại bằng chữ hoa cho khớp",
-        "Prompt, vì chưa dặn mô hình viết chữ thường",
+        "Prompt, vì chưa dặn mô hình luôn trả lời bằng chữ thường",
       ],
       correct: 0,
       explanation:
@@ -532,16 +537,16 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Trước khi nghĩ tới chuyện dùng một mô hình để chấm mô hình, hãy viết những bộ chấm rẻ nhất: vài dòng mã, không token, không dao động.",
+        text: "Nhiều yêu cầu quan trọng nhất của một tính năng LLM là chuyện có hay không: JSON có parse được không, số tiền có đúng không, có lộ từ cấm không. Những thứ đó kiểm bằng vài dòng mã - không tốn token, không dao động, và khi trượt thì biết chính xác vì sao.\nBài này trả lời: kiểm được những gì bằng quy tắc, kiểm theo thứ tự nào, và quy tắc sai ở đâu mà không báo lỗi.",
       },
       {
         type: "conceptTable",
         title: "Sáu loại kiểm tất định",
         concepts: [
           { vi: "Khớp chính xác", en: "Exact match", def: "Đầu ra sau chuẩn hoá bằng nhãn. Hợp với phân loại, trích một giá trị." },
-          { vi: "Chứa / không chứa", en: "Contains", def: "Có ý bắt buộc, không có cụm cấm." },
+          { vi: "Chứa / không chứa", en: "Contains", def: "Có ý bắt buộc, không có cụm cấm. Không hiểu phủ định." },
           { vi: "JSON hợp lệ", en: "Schema check", def: "Parse được và có đủ trường đúng kiểu." },
-          { vi: "Số khớp", en: "Numeric match", def: "Rút số, bỏ dấu phân cách, so giá trị." },
+          { vi: "Số khớp", en: "Numeric match", def: "Rút số, bỏ dấu phân cách, so giá trị. Số thập phân cần cách rút riêng." },
           { vi: "Độ dài", en: "Length", def: "Không vượt số từ hoặc ký tự cho phép." },
           { vi: "Từ cấm", en: "Blocklist", def: "Không lộ dữ liệu nhạy cảm hay cam kết không được phép." },
         ],
@@ -550,19 +555,17 @@ export const BUILDER_EVALS_LESSONS: Lesson[] = [
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Chuẩn hoá trước, so sau",
-        code: `const norm = (s) => s.trim().toLowerCase();
+        caption: "Ba cái bẫy của phép so chuỗi. Chữ tiếng Việt có hai cách mã hoá Unicode trông giống hệt nhau (dạng gộp NFC và dạng tách NFD), nên chuẩn hoá phải gồm cả normalize. Và soTien chỉ dùng được cho số tiền nguyên đồng: nó xoá mọi thứ không phải chữ số, kể cả dấu thập phân.",
+        code: `const norm = (s) => s.normalize("NFC").trim().toLowerCase();
 const soTien = (s) => Number(s.replace(/[^0-9]/g, ""));
 
-console.log(norm("  Hà Nội ") === norm("hà nội"));      // true
-console.log(soTien("1.250.000 đ") === soTien("1,250,000")); // true
-console.log("Hà Nội" === "hà nội");                    // false - so thô`,
+const nfd = "Hà Nội".normalize("NFD"); // cùng chữ, dấu tách thành ký tự riêng
+console.log(nfd === "Hà Nội");                   // → false: nhìn giống hệt
+console.log(norm(nfd + " ") === norm("hà nội")); // → true
+console.log(soTien("1.250.000 đ") === soTien("1,250,000")); // → true
+console.log(soTien("12,5%"));                    // → 125: mất dấu thập phân`,
       },
-      {
-        type: "callout",
-        label: "Mẫu số là ca đã chấm",
-        text: "Ca bị lỗi gọi API, hết thời gian chờ hay bị giới hạn tốc độ không có đầu ra để chấm. Đừng tính chúng là trượt (oan cho mô hình) hay đạt (che lỗi). Loại khỏi mẫu số và in riêng số ca lỗi.",
-      },
+      { type: "heading", text: "So thô làm điểm sai theo cả hai chiều" },
       {
         type: "exercise",
         language: "javascript",
@@ -624,19 +627,17 @@ c5 ĐẠT
 c6 TRƯỢT
 Tỷ lệ đạt: 4/6 = 67%`,
         hints: [
-          "Viết một hàm norm(s) = s.trim().toLowerCase() và áp cho cả output lẫn expected.",
+          "Cả hai phía của phép so đều có thể lệch hoa/thường và khoảng trắng - chuẩn hoá mỗi đầu ra mà quên nhãn thì \"Hà Nội\" vẫn khác \"hà nội\".",
           "Ca c6 phải TRƯỢT: \"Mật khẩu\" viết hoa vẫn là từ cấm - không chuẩn hoá thì nó lọt.",
         ],
+        explanation:
+          "Mã khởi đầu so chuỗi thô ở cả ba quy tắc chữ, và sai theo hai chiều cùng lúc. Với exact, nó đánh trượt c1 và c5 dù đúng - điểm thấp oan. Với forbid, nó cho c6 qua vì \"Mật khẩu\" viết hoa không trùng \"mật khẩu\" - điểm cao oan, và đó là một đầu ra lộ mật khẩu được ghi ĐẠT. Chuẩn hoá cả hai phía sửa cả hai chiều. c4 vẫn trượt vì {ok: true} không phải JSON hợp lệ: khoá phải nằm trong ngoặc kép.",
       },
       {
         type: "paragraph",
-        text: "Để ý ca c6: bản không chuẩn hoá cho qua một đầu ra lộ mật khẩu chỉ vì chữ M viết hoa. Lỗi so thô không chỉ làm điểm thấp oan - với từ cấm, nó làm điểm cao oan, và đó là chiều nguy hiểm hơn.",
+        text: "**Kiểm theo thứ tự lớp lỗi.** Parse JSON và kiểm lược đồ (schema) trước: đầu ra không parse được thì mọi phép kiểm nội dung phía sau đều vô nghĩa, và lý do trượt nên ghi là \"định dạng\" chứ không phải \"sai số tiền\". Sau đó kiểm giá trị (số, khớp chính xác), rồi chứa / không chứa, cuối cùng độ dài. Ghi lại quy tắc nào làm ca trượt - đó là chỗ bộ chấm tất định hơn hẳn một điểm 1-10.\n**Hai chiều lỗi không nặng như nhau.** Bộ chấm quá chặt làm điểm thấp oan: bạn mất thời gian sửa prompt cho một lỗi không có. Bộ chấm quá lỏng làm điểm cao oan, và với từ cấm thì đó là dữ liệu bị lộ mà vẫn được ghi ĐẠT. Với ca rủi ro, nghiêng về phía chặt rồi đọc tay các ca trượt.\n**\"Chứa\" không hiểu nghĩa.** \"Không áp dụng 30 ngày\" vẫn chứa \"30 ngày\". Ghép mỗi quy tắc \"phải chứa\" với vài \"không được chứa\" cho các cách nói sai phổ biến; ca cần hiểu phủ định hay ngữ cảnh thật sự thì để cho giám khảo LLM ở bài sau - thứ hiểu được nghĩa nhưng tốn token, dao động và cần được hiệu chỉnh.",
       },
-      {
-        type: "comparison",
-        left: { label: "Bộ chấm tất định", text: "Miễn phí, tức thì, cùng kết quả mọi lần, lý do trượt rõ ràng. Không hiểu nghĩa, không hiểu phủ định." },
-        right: { label: "Bộ chấm bằng mô hình", text: "Hiểu được giọng văn, độ đầy đủ ý. Tốn token, dao động, có thiên lệch và cần được hiệu chỉnh." },
-      },
+      { type: "heading", text: "Quy tắc chạy trước, giám khảo chỉ nhận phần quy tắc không chấm nổi" },
       {
         type: "closing",
         lines: [
@@ -675,18 +676,18 @@ Tỷ lệ đạt: 4/6 = 67%`,
       { label: "Đủ đồng thuận mới dùng giám khảo cho cả bộ" },
     ],
     realWorldExample: {
-      company: "Chatbot trả lời dựa trên tài liệu nội bộ",
+      company: "LMSYS - MT-Bench và Chatbot Arena (2023)",
       description:
-        "Nhóm cần kiểm \"câu trả lời chỉ dùng thông tin có trong đoạn truy xuất\". Họ viết rubric hai mức với ba ví dụ mỗi mức, cho hai kỹ sư gắn nhãn 80 ca, rồi so với giám khảo. Lần đầu giám khảo đồng ý 71%; đọc các ca bất đồng thấy nó cho đạt khi câu trả lời thêm kiến thức chung. Sửa rubric nói rõ điều đó, đo lại, rồi mới dùng.",
+        "Zheng và cộng sự dùng GPT-4 chấm câu trả lời của nhiều chatbot rồi so với lựa chọn của người. GPT-4 khớp người ở hơn 80% số cặp - ngang mức hai người khớp nhau. Cùng bài báo cũng là nơi ghi lại có hệ thống thiên lệch vị trí, thiên lệch độ dài và tự thiên vị, kèm cách giảm như đảo thứ tự. Hai kết luận đi cùng nhau: giám khảo LLM dùng được, và người ta chỉ biết nó dùng được vì đã có nhãn người để so.",
     },
     quiz: [
       {
         question: "Rubric nào cho giám khảo LLM kết quả ổn định nhất?",
         options: [
           "Đạt nếu mọi số liệu đều có trong tài liệu nguồn",
-          "Chấm 1-10 theo mức độ hữu ích với người dùng cuối",
+          "Chấm 1-10 theo mức độ hữu ích với người dùng",
           "Cho biết câu trả lời có tốt không và giải thích lý do",
-          "Chấm 1-100 để phân biệt khác biệt nhỏ",
+          "Chấm 1-100 để giám khảo phân biệt được khác biệt nhỏ",
         ],
         correct: 0,
         explanation:
@@ -697,7 +698,7 @@ Tỷ lệ đạt: 4/6 = 67%`,
         options: [
           "Chấm hai lần, đổi thứ tự A và B, chỉ tính khi hai lần cùng kết luận",
           "Luôn đặt câu trả lời của phiên bản mới ở vị trí đầu tiên để dễ theo dõi",
-          "Đặt temperature giám khảo bằng 0 để hết lệch thứ tự",
+          "Đặt temperature của giám khảo bằng 0 để nó hết lệch theo thứ tự",
           "Bỏ tên A và B, chỉ đánh số 1 và 2 thì giám khảo không còn thiên lệch",
         ],
         correct: 0,
@@ -721,7 +722,7 @@ Tỷ lệ đạt: 4/6 = 67%`,
         options: [
           "85% (= 34 ÷ 40, chỉ ca có đủ hai nhãn)",
           "68% (= 34 ÷ 50, tính cả ca thiếu nhãn là bất đồng)",
-          "88% (= 44 ÷ 50, tính ca thiếu nhãn là đồng ý)",
+          "88% (= 44 ÷ 50, thiếu nhãn là khớp)",
           "80% (= 40 ÷ 50, số ca có nhãn trên tổng số ca)",
         ],
         correct: 0,
@@ -729,16 +730,17 @@ Tỷ lệ đạt: 4/6 = 67%`,
           "Đồng thuận chỉ đo được trên ca có cả hai nhãn: 34 ÷ 40 = 85%. Ca thiếu nhãn người không cho biết gì về việc giám khảo đúng hay sai - tính chúng là bất đồng hay đồng ý đều bịa dữ liệu. Báo riêng số ca thiếu nhãn để biết mẫu có đủ lớn không.",
       },
       {
-        question: "Giám khảo đạt 92% đồng thuận với người, nhưng mẫu có 90% ca \"đạt\". Nên nghĩ gì?",
+        question:
+          "Mỗi cặp là (kết luận giám khảo, nhãn người). Đoạn mã này in ra gì?\n```\npairs = [(\"dat\", \"dat\")] * 40 + [(\"dat\", \"truot\")] * 6 + [(\"truot\", \"truot\")] * 4\ndong_y = sum(g == n for g, n in pairs) / len(pairs)\nnguoi_truot = [g for g, n in pairs if n == \"truot\"]\nbat_duoc = nguoi_truot.count(\"truot\") / len(nguoi_truot)\nprint(dong_y, bat_duoc)\n```",
         options: [
-          "92% gần với mức một giám khảo luôn nói \"đạt\" cũng có",
-          "92% là rất cao, có thể dùng giám khảo ngay cho mọi tính năng khác",
-          "Cần tăng thang điểm lên 1-10 để tỷ lệ đồng thuận tăng thêm nữa",
-          "Bỏ các ca \"đạt\" khỏi mẫu, chỉ chấm ca khó",
+          "0.88 0.4: khớp người khá cao nhưng bỏ lọt 6/10 ca trượt",
+          "0.88 0.6 (= 6 ÷ 10, đếm ca giám khảo cho đạt trong nhóm trượt)",
+          "0.8 0.4 (= 40 ÷ 50, chỉ đếm các cặp cùng \"dat\" là đồng ý)",
+          "0.88 0.08 (= 4 ÷ 50, chia cho cả 50 ca của mẫu)",
         ],
         correct: 0,
         explanation:
-          "Khi 90% ca là \"đạt\", một giám khảo chỉ biết nói \"đạt\" đã đồng thuận 90%. Cần xem riêng: trong các ca người chấm trượt, giám khảo bắt được bao nhiêu - đó mới là việc bạn cần nó làm. Các chỉ số như Cohen's kappa trừ đi phần đồng thuận do may rủi vì chính lý do này. Kết quả đo trên một tính năng không chuyển sang tính năng khác.",
+          "Đồng ý gồm 40 cặp cùng đạt và 4 cặp cùng trượt: 44 ÷ 50 = 0.88. nguoi_truot giữ kết luận của giám khảo trên 10 ca người chấm trượt; trong đó 4 ca giám khảo cũng nói trượt, nên bat_duoc = 4 ÷ 10 = 0.4. 6 ÷ 10 là tỷ lệ bỏ lọt, không phải tỷ lệ bắt được; 4 ÷ 50 dùng sai mẫu số. Đồng thuận 88% trên một mẫu 80% ca đạt che một giám khảo bỏ lọt quá nửa số ca cần bắt - lý do phải báo cả hai con số.",
       },
     ],
     keyTakeaways: [
@@ -775,13 +777,13 @@ Tỷ lệ đạt: 4/6 = 67%`,
     sections: [
       {
         type: "lead",
-        text: "Một số thứ chỉ đọc hiểu mới chấm được. Dùng một mô hình khác làm giám khảo giải quyết được việc đó ở quy mô lớn - với điều kiện bạn đo xem giám khảo có đồng ý với người hay không.",
+        text: "Một số thứ chỉ đọc hiểu mới chấm được: câu trả lời có bám tài liệu không, có đủ ý không, có lịch sự không. Dùng một mô hình khác làm giám khảo (LLM-as-judge) làm được việc đó ở quy mô lớn.\nNhưng giám khảo cũng là một LLM. Bài này trả lời: hỏi nó thế nào để điểm ổn định, nó lệch theo những kiểu nào, và làm sao biết điểm của nó đáng tin.",
       },
-      { type: "heading", text: "Ba cách hỏi giám khảo" },
+      { type: "heading", text: "Cách đặt câu hỏi quyết định giám khảo dao động bao nhiêu" },
       {
         type: "list",
         items: [
-          "Chấm tuyệt đối theo rubric: \"Câu trả lời có chỉ dùng thông tin trong tài liệu không? Đạt / Không đạt.\" Hợp để theo dõi một tiêu chí theo thời gian.",
+          "Chấm tuyệt đối theo rubric: \"Câu trả lời có chỉ dùng thông tin trong tài liệu không? Đạt / Không đạt.\" Hợp để theo dõi một tiêu chí theo thời gian. Thang hai mức hay 1-3 ổn định hơn 1-10, vì mỗi mức có định nghĩa riêng thay vì một khoảng mờ giữa 6 và 7.",
           "So cặp (pairwise): \"A hay B tốt hơn theo tiêu chí X?\" Hợp khi so hai phiên bản prompt hay mô hình, vì so sánh thường ổn định hơn chấm điểm tuyệt đối.",
           "So với đáp án tham chiếu: \"Câu trả lời có cùng ý với đáp án mẫu không?\" Hợp khi bộ vàng đã có đáp án viết sẵn.",
         ],
@@ -789,7 +791,7 @@ Tỷ lệ đạt: 4/6 = 67%`,
       {
         type: "code",
         language: "text",
-        caption: "Một prompt giám khảo: tiêu chí hẹp, thang hai mức, bắt nêu bằng chứng trước khi kết luận",
+        caption: "Một prompt giám khảo: một tiêu chí hẹp, thang hai mức, nói thẳng độ dài không phải tiêu chí, và bắt ghi bằng chứng TRƯỚC kết luận. Mô hình sinh chữ lần lượt, nên kết luận viết sau thì dựa được vào bằng chứng vừa viết; kết luận viết trước thì phần bằng chứng dễ thành lời biện hộ cho một quyết định đã chốt.",
         code: `Bạn chấm MỘT tiêu chí: câu trả lời chỉ dùng thông tin có trong TÀI LIỆU.
 
 TÀI LIỆU:
@@ -807,19 +809,13 @@ Trả về JSON: {"bang_chung": "<chỗ không có trong tài liệu, hoặc r�
               "ket_luan": "DAT" | "KHONG_DAT"}`,
       },
       {
-        type: "conceptTable",
-        title: "Thiên lệch đã biết của giám khảo",
-        concepts: [
-          { vi: "Thiên lệch vị trí", en: "Position bias", def: "Ưu tiên phương án đứng trước (hoặc sau) khi so cặp." },
-          { vi: "Thiên lệch độ dài", en: "Verbosity bias", def: "Cho điểm cao hơn câu dài, kể cả khi không thêm ý." },
-          { vi: "Tự thiên vị", en: "Self-preference", def: "Ưu ái văn bản giống cách chính nó viết." },
-          { vi: "Dễ dãi", en: "Leniency", def: "Có xu hướng cho đạt khi tiêu chí mơ hồ." },
-        ],
+        type: "paragraph",
+        text: "**Thiên lệch vị trí (position bias).** Khi so cặp, giám khảo hay chọn phương án ở một vị trí cố định - thường là vị trí đầu - bất kể nội dung. Bài báo MT-Bench của Zheng và cộng sự (2023) cho thấy kết luận của cả những giám khảo mạnh nhất thời đó vẫn đổi chiều ở một phần đáng kể số cặp khi chỉ đảo thứ tự. Chặn: chấm cả hai thứ tự, chỉ tính khi hai lần cùng kết luận, còn lại coi là hoà.\n**Thiên lệch độ dài (verbosity bias).** Câu dài trông kỹ lưỡng hơn, nên được điểm cao hơn kể cả khi không thêm ý nào. Chặn: ghi trong rubric rằng độ dài không phải tiêu chí, kèm một ví dụ câu ngắn ĐẠT và một câu dài KHÔNG ĐẠT.\n**Tự thiên vị (self-preference).** Giám khảo có thể ưu ái văn bản giống cách chính nó viết, nên khi so hai hệ thống, hệ thống cùng họ với giám khảo được lợi. Chặn: đo bằng nhãn người trên mẫu có cả hai bên, hoặc dùng giám khảo khác họ.\n**Dễ dãi (leniency).** Tiêu chí mơ hồ thì giám khảo nghiêng về cho đạt. Chặn: tiêu chí kiểm được (\"mọi con số có trong tài liệu\") thay cho tiêu chí cảm tính (\"câu trả lời tốt\").\nTemperature 0 không chữa được bốn thứ này: nó làm giám khảo lệch một cách ổn định hơn, chứ không làm nó hết lệch.",
       },
       {
         type: "callout",
-        label: "Hiệu chỉnh trước khi tin",
-        text: "Cho một hai người gắn nhãn 50-100 ca theo cùng rubric, chạy giám khảo trên cùng các ca đó, rồi đọc từng ca bất đồng. Phần lớn bất đồng chỉ ra một chỗ rubric mơ hồ; sửa rubric và đo lại. Đổi mô hình giám khảo là phải đo lại.",
+        label: "Hiệu chỉnh: đo giám khảo như đo một người chấm mới",
+        text: "Cho một hoặc hai người gắn nhãn 50-100 ca theo cùng rubric, chạy giám khảo trên cùng các ca đó, rồi tính trên những ca có đủ hai nhãn: tỷ lệ đồng thuận, và trong các ca người chấm trượt thì giám khảo bắt được bao nhiêu. Sau đó đọc từng ca bất đồng - phần lớn chỉ ra một chỗ rubric mơ hồ; sửa rubric và đo lại. Đổi mô hình giám khảo hay sửa prompt giám khảo là phải đo lại từ đầu.",
       },
       {
         type: "exercise",
@@ -867,10 +863,12 @@ Bỏ qua (thiếu nhãn): 2
           "Ca có nhãn người None không phải bất đồng - nó chưa được đo.",
           "Đếm co_nhan trong vòng lặp thay vì lấy len(pairs).",
         ],
+        explanation:
+          "Mã khởi đầu lấy len(pairs) làm mẫu số, nên hai ca chưa có nhãn người bị tính là bất đồng và tỷ lệ ra 5/8 ≈ 62% thay vì 5/6 ≈ 83%. Ca thiếu nhãn không phải bằng chứng giám khảo sai - nó chưa được đo. Một giám khảo tốt trông như kém đi chỉ vì người gắn nhãn chưa làm xong, và ai đó có thể vì con số ấy mà bỏ một giám khảo đang chạy đúng.",
       },
       {
         type: "paragraph",
-        text: "Bản gốc cho 62%: nó tính hai ca chưa có nhãn là bất đồng. Một giám khảo tốt trông như kém đi chỉ vì người gắn nhãn chưa làm xong - và ai đó có thể vì con số ấy mà bỏ một giám khảo đang chạy đúng.",
+        text: "**Đồng thuận cao có thể chẳng nói gì.** Giả sử 100 ca người chấm có 90 ca đạt, 10 ca trượt. Một giám khảo nói \"đạt\" với mọi thứ trừ 2 trong 10 ca trượt sẽ đồng thuận 92/100 = 92% - nghe tốt, nhưng nó bỏ lọt 8 trên 10 ca trượt, đúng việc bạn cần nó làm. Một giám khảo chỉ biết nói \"đạt\" đã có sẵn 90%.\n**Trừ phần đồng thuận do may rủi.** Cohen's kappa so đồng thuận thật p₀ với mức pₑ mà hai bên đạt được nếu đoán bừa theo tỷ lệ của mình: κ = (p₀ − pₑ) ÷ (1 − pₑ). Ở ví dụ trên giám khảo nói đạt 98% số ca, người 90%, nên pₑ = 0,98 × 0,9 + 0,02 × 0,1 = 0,884 và κ = (0,92 − 0,884) ÷ 0,116 ≈ 0,31 - thấp, dù 92% nghe cao.\n**Báo hai con số, không phải một.** Đồng thuận (hoặc kappa) cho biết giám khảo khớp người tới đâu; tỷ lệ bắt được ca người chấm trượt cho biết nó có làm được việc chính không. Ngưỡng \"đủ\" cho từng con số là quyết định của nhóm theo mức rủi ro của tiêu chí, không có hằng số chung.",
       },
       {
         type: "closing",
@@ -902,7 +900,7 @@ Bỏ qua (thiếu nhãn): 2
     ],
     correctOption: 0,
     explanation:
-      "Điểm chung là trung bình có trọng số theo số ca; một nhóm nhỏ tụt mạnh có thể gần như không làm nó nhúc nhích. Vì thế cổng phải so theo từng nhóm, và các nhóm rủi ro cao như ca phải từ chối nên có ngưỡng chặt. Nếu nhóm đó quá ít ca để phân biệt với nhiễu thì việc cần làm là thêm ca, không phải cho qua. Chạy lại tới khi ra số đẹp là tắt cổng mà vẫn giữ đèn xanh.",
+      "Điểm chung gộp mọi ca của mọi nhóm, nên mỗi nhóm đóng góp theo số ca của nó; một nhóm ít ca tụt mạnh có thể gần như không làm điểm chung nhúc nhích. Vì thế cổng phải so theo từng nhóm, và các nhóm rủi ro cao như ca phải từ chối nên có ngưỡng chặt. Nếu nhóm đó quá ít ca để phân biệt với nhiễu thì việc cần làm là thêm ca, không phải cho qua. Chạy lại tới khi ra số đẹp là tắt cổng mà vẫn giữ đèn xanh.",
     diagram: [
       { label: "Pull request đổi prompt, mô hình hoặc bộ truy xuất", arrow: true },
       { label: "CI chạy bộ vàng: quy tắc, rồi giám khảo", arrow: true },
@@ -910,34 +908,35 @@ Bỏ qua (thiếu nhãn): 2
       { label: "Tụt quá ngưỡng thì chặn; không thì lưu kết quả mới" },
     ],
     realWorldExample: {
-      company: "Nhóm nền tảng AI của một công ty phần mềm",
+      company: "OpenAI Evals (3/2023)",
       description:
-        "Mọi thay đổi trong thư mục prompt kích hoạt một job CI chạy 300 ca: quy tắc tất định cho cả 300, giám khảo cho 120 ca cần hiểu nghĩa. Kết quả mỗi lần chạy trên nhánh chính được lưu thành tệp JSON có mã commit. Pull request được bình luận tự động một bảng so từng nhóm, và bị chặn nếu nhóm nào tụt quá 3 điểm.",
+        "Cùng lúc ra mắt GPT-4, OpenAI mở mã nguồn Evals, khung phần mềm để dựng và chạy bộ eval rồi xem kết quả từng mẫu một. Họ viết rằng chính họ dùng nó để định hướng phát triển mô hình - cả tìm điểm yếu lẫn ngăn hồi quy - và gợi ý người dùng dùng nó để theo dõi chất lượng qua các phiên bản mô hình, vốn từ đó sẽ ra đều đặn, và qua các thay đổi trong sản phẩm của chính họ. Đó đúng là việc của một cổng CI: mỗi bản mô hình hay mỗi lần sửa prompt là một lần chạy lại cùng bộ ca, so từng mẫu với lần trước.",
     },
     quiz: [
       {
-        question: "Thay đổi nào nên kích hoạt chạy lại eval trong CI?",
+        question:
+          "Cổng dùng mức tụt tối đa 3 điểm và sàn 90 cho nhóm từ chối. Đoạn mã này in ra gì?\n```\nconst goc = { tra_cuu: 90, tu_choi: 95 };\nconst moi = { tra_cuu: 87, tu_choi: 92 };\nconst SAN = { tu_choi: 90 };\nconst viPham = Object.keys(goc).filter(\n  (k) => moi[k] < goc[k] - 3 || moi[k] < (SAN[k] ?? 0)\n);\nconsole.log(viPham.length ? \"CHẶN \" + viPham : \"CHO QUA\");\n```",
         options: [
-          "Đổi prompt, đổi mô hình, đổi tham số hay đổi dữ liệu truy xuất",
-          "Chỉ khi đổi mô hình, vì prompt nhỏ nên không đổi hành vi nhiều",
-          "Chỉ khi có người dùng khiếu nại về chất lượng câu trả lời gần đây",
-          "Mỗi khi có bất kỳ commit nào, kể cả khi chỉ sửa CSS giao diện",
+          "CHO QUA: tụt đúng 3 điểm chưa vượt mức, và 92 vẫn trên sàn 90",
+          "CHẶN tra_cuu, vì 87 đúng bằng 90 − 3 và tụt đúng 3 đã là vi phạm",
+          "CHẶN tra_cuu,tu_choi (đọc < thành <=, nên 87 ≤ 87 và 92 ≤ 92)",
+          "CHẶN tu_choi, vì nhóm có sàn thì mọi mức tụt dưới 95 đều bị chặn",
         ],
         correct: 0,
         explanation:
-          "Bất cứ thứ gì đi vào lời gọi mô hình đều có thể đổi hành vi: prompt, phiên bản mô hình, temperature, tài liệu truy xuất, định nghĩa công cụ. Đợi khiếu nại là quay về thử bằng khách hàng. Chạy eval cho commit chỉ sửa CSS thì tốn tiền mà không đo gì - lọc theo đường dẫn tệp.",
+          "tra_cuu: 87 < 90 − 3 = 87 là sai, và nhóm này không có sàn nên SAN[k] ?? 0 cho 0. tu_choi: 92 < 92 sai, 92 < 90 cũng sai. Không nhóm nào vi phạm nên in CHO QUA. Dấu < nghĩa là tụt đúng bằng mức cho phép vẫn qua; viết <= thì cả hai nhóm bị chặn. Sàn chỉ chặn khi điểm xuống dưới 90, không phải mỗi khi điểm thấp hơn điểm gốc. Ranh giới này nên ghi rõ trong tài liệu của cổng, vì người đọc báo cáo sẽ hỏi đúng câu đó.",
       },
       {
         question: "Vì sao cổng CI nên so với kết quả của bản trước thay vì chỉ một ngưỡng cố định?",
         options: [
           "Để bắt tụt nhỏ ở nhóm đang cao, dù vẫn trên ngưỡng",
-          "Vì ngưỡng cố định không cài được trong các hệ thống CI",
+          "Vì so với bản trước thì hết dao động giữa các lần chạy",
           "Vì so với bản trước thì không cần bộ dữ liệu vàng nữa",
-          "Để mỗi lần chạy hạ ngưỡng theo điểm mới",
+          "Vì so với bản trước thì không cần sàn cho nhóm quan trọng",
         ],
         correct: 0,
         explanation:
-          "Nhóm đang ở 97% mà tụt xuống 91% vẫn vượt ngưỡng 85%, nhưng đó là hồi quy thật cần biết. Tốt nhất dùng cả hai: một sàn tuyệt đối và một mức tụt tối đa so với bản chính. So với bản trước vẫn cần cùng bộ vàng; và ngưỡng chỉ được nâng lên, không hạ theo điểm mới.",
+          "Nhóm đang ở 97% mà tụt xuống 91% vẫn vượt ngưỡng 85%, nhưng đó là hồi quy thật cần biết. Tốt nhất dùng cả hai: một sàn tuyệt đối và một mức tụt tối đa so với bản chính - mức tụt tương đối không giữ được nhóm đã trượt dần qua nhiều PR, mỗi lần một chút. Kết quả đã lưu của bản chính cũng chỉ là một lần chạy có nhiễu, nên so với nó không làm dao động biến mất. Và hai bên phải chạy trên cùng bộ vàng thì mới so được.",
       },
       {
         question: "Bộ 400 ca, mỗi ca giám khảo dùng khoảng 1.500 token, giá giả định 2 USD/1 triệu token. Mỗi lần chạy giám khảo tốn khoảng bao nhiêu?",
@@ -993,7 +992,7 @@ Bỏ qua (thiếu nhãn): 2
       ],
       correct: 0,
       explanation:
-        "Cổng đỏ vì nhiễu là vấn đề thật, nhưng cách chữa là biết nhiễu lớn cỡ nào (chạy cùng một bản vài lần) và giảm nó (thêm ca, chạy mỗi ca vài lần), không phải nới ngưỡng tới mức bỏ lọt hồi quy thật. Chạy lại tới khi xanh là tắt cổng mà không nói ra.",
+        "Cổng đỏ vì nhiễu là vấn đề thật, nhưng cách chữa là biết nhiễu lớn cỡ nào (chạy cùng một bản vài lần) và giảm nó (thêm ca, chạy mỗi ca vài lần), không phải nới ngưỡng tới mức bỏ lọt hồi quy thật. Giữ 3 điểm mà cho chạy lại tuỳ ý thì ngưỡng chỉ còn trên giấy: với dao động cỡ 5 điểm, vài lần chạy lại là đủ để một hồi quy thật lọt qua.",
     },
     summary: {
       keyIdea: "Eval trong CI là một cổng: mọi thay đổi đầu vào của mô hình phải qua, so theo nhóm với bản đã lưu.",
@@ -1010,9 +1009,9 @@ Bỏ qua (thiếu nhãn): 2
     sections: [
       {
         type: "lead",
-        text: "Đã có bộ vàng, có bộ chấm tất định, có giám khảo đã hiệu chỉnh. Bước cuối để eval thật sự bảo vệ hệ thống là cho nó chạy tự động - và cho nó quyền chặn.",
+        text: "Đã có bộ vàng, có bộ chấm tất định, có giám khảo đã hiệu chỉnh. Bước cuối để eval thật sự bảo vệ hệ thống là cho nó chạy tự động - và cho nó quyền chặn.\nCâu hỏi khó nằm ở chữ \"chặn\": điểm thế nào thì đỏ, khi chính điểm số dao động giữa hai lần chạy dù không ai sửa gì?",
       },
-      { type: "heading", text: "Khi nào chạy" },
+      { type: "heading", text: "Mọi thứ đi vào lời gọi mô hình đều là một thay đổi phải qua cổng" },
       {
         type: "list",
         items: [
@@ -1025,12 +1024,13 @@ Bỏ qua (thiếu nhãn): 2
       {
         type: "code",
         language: "bash",
-        caption: "Job CI tối thiểu: chạy, so với bản chính, chặn nếu tụt",
+        caption: "Bước chính của một job CI tối thiểu; run.mjs và so-sanh.mjs là hai script của dự án (tên minh hoạ). CI không đọc báo cáo, nó chỉ đọc mã thoát: so-sanh.mjs thoát 1 là bước đỏ và PR bị chặn, thoát 0 là xanh.",
         code: `# chỉ chạy khi prompts/ hoặc cấu hình mô hình thay đổi
+# (điều kiện theo đường dẫn khai báo trong cấu hình CI)
 node evals/run.mjs --bo evals/golden.jsonl --ra ket-qua/pr.json
 node evals/so-sanh.mjs --goc ket-qua/main.json --moi ket-qua/pr.json \\
   --tut-toi-da 3 --san tu_choi=90
-# so-sanh.mjs thoát mã 1 nếu có nhóm vi phạm -> CI đỏ, PR bị chặn`,
+# → thoát mã 1 nếu có nhóm vi phạm: bước này đỏ, PR bị chặn`,
       },
       {
         type: "code",
@@ -1041,7 +1041,8 @@ node evals/so-sanh.mjs --goc ket-qua/main.json --moi ket-qua/pr.json \\
   "commit_moi": "e4f5a6b",
   "nhom": {
     "tra_cuu": { "goc": 90, "moi": 94, "chenh": 4 },
-    "tu_choi": { "goc": 95, "moi": 84, "chenh": -11, "vi_pham": "tut > 3" },
+    "tu_choi": { "goc": 95, "moi": 84, "chenh": -11,
+                 "vi_pham": ["tut > 3", "duoi san 90"] },
     "json":    { "goc": 88, "moi": 92, "chenh": 4 }
   },
   "ca_doi_chieu": ["tc-04", "tc-11", "tc-19"],
@@ -1050,16 +1051,17 @@ node evals/so-sanh.mjs --goc ket-qua/main.json --moi ket-qua/pr.json \\
       },
       {
         type: "paragraph",
-        text: "Điểm trung bình ba nhóm đi từ 91 xuống 90 - gần như không đổi. Chính vì thế báo cáo phải theo nhóm và liệt kê các ca đổi chiều: người duyệt PR mở ba ca đó ra đọc là biết prompt mới làm hỏng gì.",
+        text: "**Trung bình che nhóm.** Nếu ba nhóm có cùng số ca, điểm chung chính là trung bình ba nhóm, và nó đi từ 91 xuống 90 - gần như không đổi - trong khi nhóm từ chối rớt 11 điểm. Nhóm từ chối càng ít ca so với các nhóm khác thì nó càng ít kéo được điểm chung. Vì thế cổng so từng nhóm, và báo cáo liệt kê các ca đổi chiều: người duyệt PR mở ba ca đó ra đọc là biết prompt mới làm hỏng gì.\n**Hai luật gác bổ sung cho nhau.** Mức tụt tối đa (\"không nhóm nào tụt quá 3 điểm so với bản chính\") bắt hồi quy ở nhóm đang cao hơn sàn nhiều. Sàn tuyệt đối (\"nhóm từ chối không bao giờ dưới 90%\") giữ mức tối thiểu chấp nhận được, kể cả khi nhóm trượt dần qua nhiều PR, mỗi lần chưa tới 3 điểm. Ngưỡng chỉ được nâng khi hệ thống tốt lên, không hạ cho vừa điểm mới.",
       },
       {
         type: "exercise",
         language: "javascript",
         title: "Cổng hồi quy theo nhóm",
-        task: "So điểm từng nhóm giữa bản gốc và bản mới. In mỗi nhóm một dòng (đánh dấu TỤT nếu giảm quá mức cho phép), rồi kết luận CHẶN nếu có nhóm nào TỤT, ngược lại CHO QUA. Bản hiện tại chỉ so điểm trung bình - sửa để kết luận dựa trên từng nhóm.",
-        starter: `const goc = { tra_cuu: 90, tu_choi: 95, json: 88 };
-const moi = { tra_cuu: 94, tu_choi: 84, json: 92 };
+        task: "Cổng có hai luật cho từng nhóm: TỤT khi giảm quá TUT_TOI_DA điểm so với bản gốc, DƯỚI SÀN khi nhóm có sàn trong SAN và điểm mới thấp hơn sàn. In mỗi nhóm một dòng, thêm nhãn TỤT và/hoặc DƯỚI SÀN (theo thứ tự đó) khi vi phạm, rồi kết luận CHẶN nếu có nhóm nào vi phạm, ngược lại CHO QUA. Bản hiện tại chỉ đánh dấu TỤT và kết luận theo điểm trung bình - sửa cả hai.",
+        starter: `const goc = { tra_cuu: 90, tu_choi: 95, json: 88, phap_ly: 92 };
+const moi = { tra_cuu: 94, tu_choi: 84, json: 92, phap_ly: 89 };
 const TUT_TOI_DA = 3;
+const SAN = { tu_choi: 90, phap_ly: 90 };
 
 const tb = (o) => Object.values(o).reduce((a, b) => a + b, 0) / Object.keys(o).length;
 for (const k of Object.keys(goc)) {
@@ -1069,37 +1071,38 @@ for (const k of Object.keys(goc)) {
 }
 const chan = tb(moi) < tb(goc) - TUT_TOI_DA;
 console.log("Kết luận: " + (chan ? "CHẶN" : "CHO QUA"));`,
-        solution: `const goc = { tra_cuu: 90, tu_choi: 95, json: 88 };
-const moi = { tra_cuu: 94, tu_choi: 84, json: 92 };
+        solution: `const goc = { tra_cuu: 90, tu_choi: 95, json: 88, phap_ly: 92 };
+const moi = { tra_cuu: 94, tu_choi: 84, json: 92, phap_ly: 89 };
 const TUT_TOI_DA = 3;
+const SAN = { tu_choi: 90, phap_ly: 90 };
 
 let chan = false;
 for (const k of Object.keys(goc)) {
   const d = moi[k] - goc[k];
   const tut = d < -TUT_TOI_DA;
-  if (tut) chan = true;
-  console.log(k + ": " + goc[k] + " -> " + moi[k] + " (" + (d >= 0 ? "+" : "") + d + ")" + (tut ? " TỤT" : ""));
+  const duoiSan = k in SAN && moi[k] < SAN[k];
+  if (tut || duoiSan) chan = true;
+  console.log(k + ": " + goc[k] + " -> " + moi[k] + " (" + (d >= 0 ? "+" : "") + d + ")" + (tut ? " TỤT" : "") + (duoiSan ? " DƯỚI SÀN" : ""));
 }
 console.log("Kết luận: " + (chan ? "CHẶN" : "CHO QUA"));`,
         expectedOutput: `tra_cuu: 90 -> 94 (+4)
-tu_choi: 95 -> 84 (-11) TỤT
+tu_choi: 95 -> 84 (-11) TỤT DƯỚI SÀN
 json: 88 -> 92 (+4)
+phap_ly: 92 -> 89 (-3) DƯỚI SÀN
 Kết luận: CHẶN`,
         hints: [
-          "Trung bình đi từ 91 xuống 90, chỉ giảm 1 điểm - nên bản gốc cho qua.",
-          "Đặt một cờ chan = true ngay khi gặp nhóm TỤT trong vòng lặp.",
+          "Trung bình bốn nhóm đi từ 91,25 xuống 89,75 - giảm chưa tới 3 điểm, nên bản gốc cho qua.",
+          "phap_ly chỉ tụt đúng 3 điểm nên không TỤT, nhưng 89 thấp hơn sàn của nó. Luật nào bắt được nhóm này?",
         ],
+        explanation:
+          "Mã khởi đầu tính đúng từng nhóm và còn in chữ TỤT cạnh tu_choi, nhưng kết luận lại lấy từ trung bình - báo cáo thấy rõ vấn đề mà mã thoát vẫn bằng 0. Sửa riêng phần kết luận vẫn chưa đủ: phap_ly tụt đúng 3 điểm, không vượt mức cho phép, nhưng rơi xuống dưới sàn 90. Mức tụt tương đối không bao giờ bắt được nó; chỉ sàn tuyệt đối bắt được. Hai luật cùng chạy, và một nhóm vi phạm luật nào cũng đủ để chặn.",
       },
       {
         type: "callout",
-        label: "Chi phí là một phần của thiết kế",
-        text: "Quy tắc tất định chạy mọi ca, gần như miễn phí. Giám khảo chỉ chạy cho ca cần hiểu nghĩa. Trên mỗi PR chạy một tập con đại diện; bộ đầy đủ chạy hằng đêm hoặc trước phát hành. Ghi chi phí mỗi lần chạy vào báo cáo để nó không lớn lên âm thầm.",
+        label: "Bẫy thường gặp: ngưỡng hẹp hơn nhiễu",
+        text: "**Đo nhiễu trước khi chọn con số 3.** Chạy chính bản main năm lần mà không đổi gì. Giả sử nhóm từ chối ra 95, 93, 95, 98, 95: dao động 5 điểm khi không có thay đổi nào, nên một cổng \"tụt quá 3 điểm\" sẽ đỏ trên những PR vô hại, và chẳng bao lâu mọi người học cách chạy lại tới khi xanh.\n**Thu hẹp nhiễu trước, nới ngưỡng sau cùng.** Theo thứ tự nên thử: thêm ca cho nhóm nhiễu; chạy mỗi ca ba lần và tính tỷ lệ; so với trung bình vài lần chạy main thay cho một lần; ghim phiên bản mô hình và đặt temperature thấp cho cả hệ thống lẫn giám khảo. Nới ngưỡng thì bỏ lọt luôn hồi quy thật.\n**Lưu đệm (cache) kết quả giám khảo.** Khoá cache (cache key) gồm đầu ra, prompt giám khảo và phiên bản giám khảo: ca có đầu ra không đổi thì không phải trả tiền chấm lại, và cũng không thêm nhiễu.",
       },
-      {
-        type: "comparison",
-        left: { label: "Sàn tuyệt đối", text: "\"Nhóm từ chối không bao giờ dưới 90%.\" Bảo vệ mức tối thiểu chấp nhận được." },
-        right: { label: "Mức tụt tối đa", text: "\"Không nhóm nào tụt quá 3 điểm so với bản chính.\" Bắt hồi quy ở nhóm đang cao hơn sàn nhiều." },
-      },
+      { type: "heading", text: "Cổng chỉ có ích khi nó chạy đúng lúc và đỏ đúng lý do" },
       {
         type: "closing",
         lines: [
@@ -1138,22 +1141,22 @@ Kết luận: CHẶN`,
       { label: "Ca lỗi thật có nhãn đi vào bộ vàng" },
     ],
     realWorldExample: {
-      company: "Trợ lý tra cứu chính sách cho nhân viên",
+      company: "Stanford và UC Berkeley - \"How is ChatGPT's behavior changing over time?\" (2023)",
       description:
-        "Sau khi công ty ban hành quy định làm việc từ xa mới, tỷ lệ chê tăng vọt ở các câu hỏi về chủ đề đó: kho truy xuất vẫn chứa bản cũ. Bộ vàng không có câu nào về quy định mới vì nó chưa tồn tại lúc dựng bộ. Nhóm cập nhật kho, rồi thêm 15 câu từ log vào bộ vàng để lần sau CI bắt được.",
+        "Chen, Zaharia và Zou so hai bản GPT-4 cách nhau ba tháng (3/2023 và 6/2023) trên cùng các tác vụ. Ở bài nhận biết số nguyên tố, độ chính xác tụt từ 84% xuống 51%, trong khi người dùng vẫn gọi cùng một tên mô hình. Một phần sụt giảm ở tác vụ viết mã sau đó được người khác chỉ ra là do mô hình mới bọc mã trong dấu ``` nên bộ chấm \"chạy được ngay\" đánh trượt - chính là lỗi chuẩn hoá của bộ chấm tất định. Cả hai bài học đều áp vào hệ thống của bạn: ghim phiên bản mô hình khi có thể, và chấm đều đặn một mẫu log để thấy thay đổi phía nhà cung cấp.",
     },
     quiz: [
       {
         question: "Vì sao chỉ dựa vào nút like/dislike là không đủ?",
         options: [
           "Rất ít người bấm, và người bấm lệch về phía đang bực",
-          "Vì like/dislike không lưu được vào cơ sở dữ liệu",
-          "Vì người dùng luôn bấm like dù câu trả lời có sai",
+          "Vì phần lớn lượt dislike là bấm nhầm, toàn nhiễu",
+          "Vì lượt bấm không ghi kèm được phiên bản prompt",
           "Vì mô hình tự đọc và chỉnh theo lượt dislike mới",
         ],
         correct: 0,
         explanation:
-          "Phản hồi tường minh thường chỉ đến từ một phần nhỏ lượt, và lệch về người đang khó chịu - nên nó là tín hiệu cảnh báo tốt nhưng không phải phép đo đại diện. Kết hợp với tín hiệu ngầm (người dùng sửa tay, hỏi lại, bỏ đi) và việc lấy mẫu log để chấm chủ động. Mô hình không tự chỉnh theo nút bấm.",
+          "Phản hồi tường minh thường chỉ đến từ một phần nhỏ lượt, và lệch về người đang khó chịu - nên nó là tín hiệu cảnh báo tốt nhưng không phải phép đo đại diện. Thêm lượt bấm không chữa được độ lệch đó: một nghìn lượt bấm lệch vẫn lệch. Vấn đề là ai bấm, không phải bấm có thật không - lượt dislike phần lớn là thật; và phiên bản prompt ghi được cạnh mỗi lượt, như bản ghi log trong bài. Kết hợp với tín hiệu ngầm (người dùng sửa tay, hỏi lại, bỏ đi) và việc lấy mẫu log để chấm chủ động. Mô hình không tự chỉnh theo nút bấm.",
       },
       {
         question: "Người dùng sửa tay bản nháp email do hệ thống viết trước khi gửi. Tín hiệu này có giá trị gì?",
@@ -1168,16 +1171,17 @@ Kết luận: CHẶN`,
           "Bản sửa tay là một dạng nhãn miễn phí: người dùng vừa viết ra câu trả lời họ muốn. Đo mức sửa (nhiều hay ít) cho một chỉ số chất lượng ngầm; đọc các bản sửa nhiều cho biết lỗi lặp lại. Có phần sửa theo sở thích, nhưng lỗi hệ thống sẽ hiện ra thành mẫu lặp. Vẫn dùng bản nháp không có nghĩa bản nháp tốt.",
       },
       {
-        question: "Mỗi ngày có 50.000 lượt. Nên lấy mẫu log để chấm thế nào?",
+        question:
+          "Tuần này chấm hai mẫu: 200 lượt chọn ngẫu nhiên (30 trượt) và 50 lượt bị chê (35 trượt). Đoạn mã báo cáo in ra gì, và đó có phải tỷ lệ lỗi chung không?\n```\nconst ngauNhien = { cham: 200, truot: 30 };\nconst biChe = { cham: 50, truot: 35 };\nconst tyLe = (ngauNhien.truot + biChe.truot) / (ngauNhien.cham + biChe.cham);\nconsole.log(Math.round(tyLe * 100) + \"%\");\n```",
         options: [
-          "Vài trăm lượt ngẫu nhiên, cộng thêm lượt bị chê và nhóm rủi ro",
-          "Chấm cả 50.000 lượt bằng giám khảo mỗi ngày để không bỏ sót ca",
-          "Chỉ lấy 100 lượt đầu tiên trong ngày vì chúng dễ truy xuất nhất",
-          "Chỉ lấy lượt bị bấm dislike vì đó là những lượt duy nhất có lỗi",
+          "In 26%, con số bị thổi lên; tỷ lệ chung là 15% (= 30 ÷ 200)",
+          "In 26%, và đó là ước lượng tốt hơn vì 250 lượt nhiều hơn 200",
+          "In 15% (= 30 ÷ 200), vì mã chỉ cộng các lượt chọn ngẫu nhiên",
+          "In 70% (= 35 ÷ 50), chỉ tính phần lượt bị chê",
         ],
         correct: 0,
         explanation:
-          "Mẫu ngẫu nhiên cho ước lượng chất lượng chung không lệch; lấy thêm có chủ đích các lượt bị chê và các nhóm rủi ro cao giúp tìm lỗi nhanh. Chấm tất cả tốn chi phí không cần. 100 lượt đầu ngày lệch theo giờ và loại người dùng. Chỉ lấy lượt bị chê thì không biết tỷ lệ lỗi chung.",
+          "(30 + 35) ÷ (200 + 50) = 65 ÷ 250 = 0,26, nên mã in 26%. Nhưng 50 lượt bị chê được chọn chính vì chúng có vấn đề - tỷ lệ trượt của chúng là 70% - nên gộp vào mẫu số là thổi phồng tỷ lệ lỗi chung. Chỉ phần chọn ngẫu nhiên ước lượng được tỷ lệ chung: 30 ÷ 200 = 15%. Thêm lượt không làm ước lượng tốt hơn nếu chúng được chọn có chủ đích; phần bị chê dùng để đọc và tìm nguyên nhân, không dùng để tính tỷ lệ.",
       },
       {
         question: "Điểm giám khảo trên mẫu log hằng tuần: 88, 87, 88, 84, 82, 79. Chưa ai đổi prompt. Đây là dấu hiệu gì?",
@@ -1185,7 +1189,7 @@ Kết luận: CHẶN`,
           "Trôi chất lượng: dữ liệu hay câu hỏi đầu vào đang đổi",
           "Dao động bình thường giữa các tuần, không cần xem xét gì",
           "Giám khảo đã hỏng, cần thay giám khảo khác ngay lập tức",
-          "Người dùng quen rồi nên chê nhiều hơn",
+          "Người dùng đã quen tính năng nên bắt đầu khó tính hơn",
         ],
         correct: 0,
         explanation:
@@ -1205,9 +1209,9 @@ Kết luận: CHẶN`,
       },
     ],
     keyTakeaways: [
-      "Bộ vàng chỉ chứa những gì bạn nghĩ tới trước ngày ra mắt.",
+      "Eval trong CI so phiên bản với phiên bản; chỉ phép đo trên lưu lượng thật mới cho biết chất lượng với câu hỏi của tuần này.",
       "Phản hồi tường minh ít và lệch; kết hợp với tín hiệu ngầm như sửa tay, hỏi lại.",
-      "Lấy mẫu log ngẫu nhiên cộng có chủ đích, chấm bằng cùng bộ chấm như CI.",
+      "Tỷ lệ lỗi chung chỉ tính trên mẫu ngẫu nhiên; lượt bị chê lấy thêm để đọc, không gộp vào mẫu số.",
       "Theo dõi điểm theo tuần; đi xuống liên tục khi không đổi gì là trôi.",
       "Mỗi ca lỗi thật, sau khi che PII và gắn nhãn, đi vào bộ vàng.",
     ],
@@ -1238,15 +1242,15 @@ Kết luận: CHẶN`,
     sections: [
       {
         type: "lead",
-        text: "Ngày ra mắt là ngày bộ vàng bắt đầu cũ đi. Bài cuối nói về vòng lặp giữ eval sát với những gì người dùng thật đang hỏi.",
+        text: "Ngày ra mắt là ngày bộ vàng bắt đầu cũ đi: người dùng hỏi những thứ bạn chưa nghĩ tới, tài liệu trong kho thay đổi, và mô hình phía nhà cung cấp có thể đổi theo.\nBài cuối trả lời: đo chất lượng trên lưu lượng thật bằng tín hiệu nào, lấy mẫu thế nào cho con số không lệch, và đưa lỗi thật về bộ vàng ra sao.",
       },
-      { type: "heading", text: "Ba nguồn tín hiệu sau ra mắt" },
+      { type: "heading", text: "Mỗi nguồn tín hiệu lệch theo một kiểu, nên cần cả ba" },
       {
         type: "list",
         items: [
-          "Phản hồi tường minh: nút hữu ích / không hữu ích, báo lỗi. Ít và lệch về người đang bực, nhưng là chuông báo sớm.",
-          "Tín hiệu ngầm: người dùng sửa tay bản nháp, hỏi lại cùng ý, sao chép câu trả lời, bỏ đi giữa chừng.",
-          "Chấm chủ động: lấy mẫu log, chạy cùng bộ quy tắc và giám khảo đã dùng trong CI.",
+          "Phản hồi tường minh (explicit feedback): nút hữu ích / không hữu ích, báo lỗi. Thường chỉ một phần nhỏ lượt có phản hồi, và lệch về người đang bực - chuông báo sớm, không phải phép đo đại diện.",
+          "Tín hiệu ngầm (implicit signals): người dùng sửa tay bản nháp, bấm tạo lại câu trả lời, hỏi lại cùng ý, chuyển sang gặp nhân viên, bỏ đi giữa chừng. Có trên mọi lượt nhưng nhiễu: bỏ đi có thể chỉ vì đã có câu trả lời.",
+          "Chấm chủ động: lấy mẫu log và chấm. Log không có nhãn kỳ vọng, nên chỉ áp được nguyên xi những phép kiểm không cần đáp án (JSON hợp lệ, từ cấm, độ dài) và tiêu chí giám khảo tự đủ (\"chỉ dùng thông tin trong tài liệu truy xuất\"); quy tắc \"phải chứa\" cần người gắn nhãn trước. Đắt nhất, nhưng là nguồn duy nhất cho một tỷ lệ lỗi so được giữa các tuần.",
         ],
       },
       {
@@ -1267,33 +1271,28 @@ Kết luận: CHẶN`,
       },
       {
         type: "paragraph",
-        text: "Hai trường quan trọng hay bị quên là phiên bản prompt và phiên bản mô hình. Không có chúng thì khi điểm tụt, bạn không biết tụt từ lúc nào và do thay đổi nào. Tài liệu truy xuất cũng cần lưu: bản ghi trên cho thấy ngay hệ thống đang đọc một quy định cũ.",
+        text: "**Hai trường hay bị quên là phiên bản prompt và phiên bản mô hình.** Không có chúng thì khi điểm tụt, bạn không biết tụt từ lúc nào và do thay đổi nào. Tài liệu truy xuất cũng cần lưu: bản ghi trên cho thấy hệ thống đã trả lời từ tệp quy định năm 2024 - nếu công ty đã có bản mới hơn, đó là chỗ bắt đầu tìm.\n**Mẫu ngẫu nhiên để ước lượng, mẫu có chủ đích để tìm lỗi - đừng trộn hai thứ.** 200 lượt chọn ngẫu nhiên cho một tỷ lệ lỗi không lệch; nếu tỷ lệ lỗi thật quanh 15%, độ lệch chuẩn của nó khoảng √(0,15 × 0,85 ÷ 200) ≈ 2,5 điểm. Lượt bị chê và nhóm rủi ro cao thì lấy thêm để đọc và tìm nguyên nhân, nhưng chúng được chọn chính vì có vấn đề: gộp vào mẫu số là thổi phồng tỷ lệ lỗi chung.\n**Đọc xu hướng, không đọc một tuần.** Với nhiễu cỡ ±2,5 điểm, tuần này kém tuần trước 2 điểm chưa nói gì; ba bốn tuần liên tiếp cùng đi xuống mới là tín hiệu. Vì thế điểm mẫu log được vẽ theo tuần chứ không báo thành một con số.",
       },
       {
         type: "callout",
-        label: "Trôi chất lượng (drift)",
-        text: "Chất lượng có thể đi xuống khi không ai sửa gì: người dùng hỏi loại câu mới, tài liệu trong kho lỗi thời, hoặc phía nhà cung cấp thay đổi. Ghim phiên bản mô hình khi nhà cung cấp cho phép, và vẽ điểm mẫu log theo tuần để thấy xu hướng thay vì một con số.",
+        label: "Trôi chất lượng (drift) có ba nguồn",
+        text: "**Đầu vào đổi**: người dùng bắt đầu hỏi loại câu mới. **Dữ liệu đổi**: tài liệu trong kho lỗi thời hoặc có bản mới. **Mô hình đổi**: một tên mô hình chung (alias) có thể được nhà cung cấp trỏ sang bản mới. Ghim phiên bản cụ thể (snapshot) khi nhà cung cấp cho phép thì loại được nguồn thứ ba; khi cố ý nâng phiên bản, cho nó qua cổng CI như mọi thay đổi khác. Hai nguồn đầu không ghim được - chỉ mẫu log chấm đều đặn mới thấy.",
       },
       {
         type: "comparison",
         left: { label: "Eval trước ra mắt", text: "Bộ vàng cố định, so giữa các phiên bản. Trả lời: bản mới có tệ hơn bản cũ không?" },
         right: { label: "Eval sau ra mắt", text: "Mẫu từ log thật, theo dõi theo thời gian. Trả lời: hệ thống có còn tốt với câu hỏi hôm nay không?" },
       },
-      { type: "heading", text: "Đóng vòng lặp" },
+      { type: "heading", text: "Một lỗi thật chưa thành ca kiểm thử thì sẽ quay lại" },
       {
-        type: "list",
-        items: [
-          "Tìm ca lỗi trong mẫu log hoặc lượt bị chê.",
-          "Che PII, gắn nhãn kỳ vọng đúng, xếp vào nhóm.",
-          "Thêm vào bộ vàng - phần giữ kín nếu muốn nó là phép đo trung thực.",
-          "Sửa hệ thống; CI xác nhận ca mới đạt và không nhóm nào tụt.",
-        ],
+        type: "paragraph",
+        text: "**Thêm ca trước, sửa sau - và chọn cho ca một vai.** Bộ vàng có hai phần (bài 2): phần viết, được nhìn khi chỉnh prompt, và phần giữ kín, chỉ chạy để chấm. Ca lỗi tìm được trong mẫu log, sau khi che PII và gắn nhãn kỳ vọng, vào bộ vàng trước khi ai sửa gì. Nếu bạn sẽ dùng nó để chỉnh prompt, đặt nó vào phần viết: bạn thấy nó trượt trên bản cũ và đạt trên bản sửa, và từ đó CI giữ cho nó không quay lại. Nếu muốn nó là phép đo trung thực, đặt vào phần giữ kín và đừng nhìn nó lúc sửa - một ca đã được sửa riêng cho đạt thì không còn đo được gì.\n**Bộ vàng không nói bản mới tốt hơn với người dùng.** Nó chỉ nói bản mới không tệ hơn trên những câu đã biết. Để so hai phiên bản trên lưu lượng thật, cho bản mới nhận một phần nhỏ lưu lượng trước (canary, ví dụ 5%), so các chỉ số trực tuyến như tỷ lệ bị chê và tỷ lệ bấm tạo lại với phần còn lại, và có sẵn đường quay về bản cũ (rollback) nếu chúng xấu đi.",
       },
       {
         type: "closing",
         lines: [
           "Evals không phải một việc làm một lần - nó là vòng lặp nuôi bằng lỗi thật.",
-          "Bộ vàng → bộ chấm → CI → log → bộ vàng: đó là cả chặng trong một dòng.",
+          "Câu hỏi của tuần sau chưa ai viết ra; log thật là nơi duy nhất bạn đọc được chúng trước khi chúng thành khiếu nại.",
         ],
       },
     ],

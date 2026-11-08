@@ -1017,12 +1017,12 @@ export const S61_C_LESSONS: Lesson[] = [
     "openingQuestion": "Chi nhánh A báo giá trị đơn trung bình 500 nghìn đồng, chi nhánh B báo 300 nghìn đồng. Bạn cộng rồi chia đôi được 400 nghìn đồng. Điều gì cần biết thêm để kiểm con số này?",
     "openingOptions": [
       "Số đơn của mỗi chi nhánh, vì chi nhánh nhiều đơn hơn phải nặng hơn trong trung bình chung",
-      "Chi nhánh nào mở trước, vì chi nhánh lâu năm thường đáng tin hơn",
+      "Chi nhánh nào mở trước, vì chi nhánh lâu năm thường có số liệu đáng tin hơn",
       "Tên người làm báo cáo của từng chi nhánh để hỏi lại nếu có sai số",
-      "Cả hai chi nhánh cùng bán một mặt hàng hay không, để dùng chung bảng giá"
+      "Hai chi nhánh có bán cùng một mặt hàng hay không, để biết có được phép dùng chung một bảng giá"
     ],
     "correctOption": 0,
-    "explanation": "Trung bình chung phải tính từ tổng tiền chia cho tổng số đơn. Nếu B có nhiều đơn hơn A rất nhiều thì trung bình chung sẽ gần 300 hơn là 500. Cộng chia đôi chỉ đúng khi hai chi nhánh có số đơn bằng nhau. Thâm niên chi nhánh, người làm báo cáo hay bảng giá chung không quyết định cách tính con số này; thứ cần là số đơn để tính lại.",
+    "explanation": "Trung bình chung phải tính từ tổng tiền chia cho tổng số đơn. Nếu B có nhiều đơn hơn A rất nhiều thì trung bình chung sẽ gần 300 hơn là 500. Cộng chia đôi chỉ đúng khi hai chi nhánh có số đơn bằng nhau (hoặc khi hai trung bình bằng hệt nhau, lúc đó gộp kiểu gì cũng ra cùng số). Thâm niên chi nhánh, người làm báo cáo hay bảng giá chung không quyết định cách tính con số này; thứ cần là số đơn để tính lại.",
     "diagram": [
       {
         "label": "Mỗi chi nhánh: trung bình và số đơn",
@@ -1046,26 +1046,26 @@ export const S61_C_LESSONS: Lesson[] = [
     },
     "quiz": [
       {
-        "question": "A: 100 đơn, trung bình 500 nghìn. B: 400 đơn, trung bình 300 nghìn (minh hoạ). Trung bình chung đúng là bao nhiêu?",
+        "question": "C: 150 đơn, trung bình 400 nghìn. D: 50 đơn, trung bình 800 nghìn (minh hoạ). Trung bình chung đúng là bao nhiêu?",
         "options": [
-          "340 nghìn, bằng 170.000 nghìn tổng tiền chia cho 500 đơn",
-          "400 nghìn, bằng (500 + 300) ÷ 2, cộng hai trung bình rồi chia đôi",
-          "380 nghìn, bằng (500 × 400 + 300 × 100) ÷ 500, tráo số đơn của hai bên",
-          "800 nghìn, bằng 500 + 300, cộng hai trung bình mà quên chia"
+          "500 nghìn, bằng 100.000 nghìn tổng tiền chia cho 200 đơn",
+          "600 nghìn, bằng (400 + 800) ÷ 2, cộng hai trung bình rồi chia đôi",
+          "700 nghìn, bằng (400 × 50 + 800 × 150) ÷ 200, tráo số đơn của hai bên",
+          "1.200 nghìn, bằng 400 + 800, cộng hai trung bình mà quên chia"
         ],
         "correct": 0,
-        "explanation": "A thu 100 × 500 = 50.000 nghìn, B thu 400 × 300 = 120.000 nghìn; tổng 170.000 nghìn chia 500 đơn được 340. 400 là cách chia đôi bỏ qua số đơn. 380 là đáp án khi lỡ gán nhầm số đơn cho hai bên. 800 là cộng mà chưa chia nên không còn là trung bình."
+        "explanation": "C thu 150 × 400 = 60.000 nghìn, D thu 50 × 800 = 40.000 nghìn; tổng 100.000 nghìn chia 200 đơn được 500. Lần này chi nhánh đông đơn là chi nhánh giá thấp, nên trung bình đúng nằm dưới con số chia đôi. 600 là cách chia đôi bỏ qua số đơn. 700 là kết quả khi lỡ tráo số đơn của hai bên: 400 × 50 + 800 × 150 = 140.000 nghìn, chia 200 đơn. 1.200 là cộng mà chưa chia nên không còn là trung bình."
       },
       {
         "question": "Khi nào cộng hai trung bình rồi chia đôi cho kết quả đúng?",
         "options": [
           "Khi hai nhóm có số đơn bằng nhau",
-          "Khi hai trung bình chênh nhau không quá 50% so với nhau",
-          "Khi cả hai nhóm có tổng tiền lớn hơn 100 triệu đồng",
-          "Khi trung bình của nhóm đông đơn hơn cao hơn nhóm còn lại"
+          "Khi hai trung bình chênh nhau dưới 50%",
+          "Khi hai nhóm có tổng tiền bằng nhau",
+          "Khi nhóm đông hơn có trung bình cao hơn"
         ],
         "correct": 0,
-        "explanation": "Chia đôi chính là trọng số 1/2 cho mỗi nhóm, chỉ đúng khi mỗi nhóm có một nửa số đơn. Độ chênh giữa hai trung bình không đổi trọng số. Tổng tiền lớn hay nhỏ cũng không. Nhóm đông hơn có trung bình cao hơn thì chia đôi vẫn sai, vì nó đang bỏ qua việc nhóm đó có nhiều đơn hơn."
+        "explanation": "Chia đôi chính là trọng số 1/2 cho mỗi nhóm, chỉ đúng khi mỗi nhóm có một nửa số đơn (hoặc khi hai trung bình bằng hệt nhau, lúc đó gộp kiểu gì cũng ra cùng số). Hai trung bình chênh ít thì chia đôi sai ít, nhưng vẫn sai, vì độ chênh không đổi trọng số. Tổng tiền bằng nhau cũng không đủ: A 100 đơn × 600 nghìn và B 300 đơn × 200 nghìn cùng thu 60.000 nghìn, nhưng trung bình đúng là 120.000 ÷ 400 = 300, không phải 400 - trọng số là số đơn, không phải số tiền. Nhóm đông hơn có trung bình cao hơn thì chia đôi vẫn sai, vì nó đang bỏ qua việc nhóm đó có nhiều đơn hơn."
       },
       {
         "question": "Bạn chỉ có trung bình và số đơn của mỗi chi nhánh, không có từng đơn. Vẫn tính trung bình chung đúng được không?",
@@ -1073,21 +1073,21 @@ export const S61_C_LESSONS: Lesson[] = [
           "Được, nhân từng trung bình với số đơn để ra tổng tiền, cộng lại rồi chia tổng đơn",
           "Không được, vì phải có từng đơn thì mới tính được trung bình chung",
           "Được, bằng cách lấy trung bình của hai trung bình rồi nhân với tổng đơn",
-          "Được, bằng cách lấy trung bình lớn nhất vì đó là chi nhánh bán tốt nhất"
+          "Được, lấy trung bình của chi nhánh nhiều đơn hơn vì nó đại diện cho đa số"
         ],
         "correct": 0,
-        "explanation": "Trung bình nhân số đơn cho lại tổng tiền của chi nhánh đó, nên không cần từng đơn. Lấy trung bình của hai trung bình rồi nhân tổng đơn vẫn mang lỗi chia đôi. Chọn trung bình lớn nhất là bỏ hẳn một chi nhánh khỏi phép tính."
+        "explanation": "Trung bình nhân số đơn cho lại tổng tiền của chi nhánh đó, nên không cần từng đơn. Lấy trung bình của hai trung bình rồi nhân tổng đơn vẫn mang lỗi chia đôi. Lấy trung bình của chi nhánh đông đơn hơn là nhầm \"nặng hơn\" thành \"là tất cả\": chi nhánh ít đơn vẫn có tiền và có đơn, bỏ nó đi là bỏ hẳn một phần công ty khỏi phép tính."
       },
       {
-        "question": "Chi nhánh B tăng từ 400 lên 900 đơn, các con số khác giữ nguyên (minh hoạ). Trung bình chung thay đổi thế nào?",
+        "question": "A: 100 đơn, trung bình 500 nghìn. B: trung bình 300 nghìn, số đơn tăng từ 400 lên 900, mọi thứ khác giữ nguyên (minh hoạ). Trung bình chung thay đổi thế nào?",
         "options": [
           "Giảm xuống gần 300 hơn, vì chi nhánh giá thấp có trọng số lớn hơn",
           "Tăng lên gần 500 hơn, vì nhiều đơn hơn luôn làm trung bình tăng",
           "Giữ nguyên 340, vì trung bình từng chi nhánh không đổi",
-          "Giảm xuống đúng 300, vì B đã lấn át hoàn toàn chi nhánh A"
+          "Giảm xuống đúng 300, vì 900 đơn của B đã lấn át hoàn toàn 100 đơn của A"
         ],
         "correct": 0,
-        "explanation": "Tổng tiền là 50.000 + 900 × 300 = 320.000 nghìn, chia 1.000 đơn được 320: giảm về phía 300. Nhiều đơn hơn không làm trung bình tăng, nó chỉ làm nhóm đó nặng hơn. Trung bình chung thay đổi dù từng trung bình nhỏ không đổi. Nó gần 300 nhưng không bằng đúng 300 vì A vẫn còn đơn."
+        "explanation": "Trước đó trung bình chung là (50.000 + 400 × 300) ÷ 500 = 340 nghìn. Sau: tổng tiền 50.000 + 900 × 300 = 320.000 nghìn, chia 1.000 đơn được 320: giảm về phía 300. Nhiều đơn hơn không làm trung bình tăng, nó chỉ làm nhóm đó nặng hơn. Trung bình chung thay đổi dù từng trung bình nhỏ không đổi. Nó gần 300 nhưng không bằng đúng 300 vì A vẫn còn đơn."
       },
       {
         "question": "Bạn báo cáo trung bình chung cho sếp. Cách ghi nào minh bạch nhất?",
@@ -1095,7 +1095,7 @@ export const S61_C_LESSONS: Lesson[] = [
           "Ghi trung bình chung kèm số đơn và tổng tiền mỗi chi nhánh để sếp tự kiểm",
           "Chỉ ghi một con số trung bình chung cho báo cáo gọn và dễ đọc",
           "Ghi hai trung bình của từng chi nhánh, không tính chung cho cả công ty",
-          "Ghi trung bình cộng hai chi nhánh và chú thích rằng đó là ước chừng"
+          "Ghi trung bình cộng hai chi nhánh và chú thích rằng đó là con số ước chừng"
         ],
         "correct": 0,
         "explanation": "Khi có số đơn và tổng tiền cạnh con số, sếp hoặc kiểm toán có thể tính lại trong vài giây. Chỉ một con số thì không ai kiểm được. Ghi hai con số riêng thì không trả lời được câu hỏi về toàn công ty. Ghi \"ước chừng\" cho một phép tính sai không biến nó thành đúng."
@@ -1103,7 +1103,7 @@ export const S61_C_LESSONS: Lesson[] = [
     ],
     "keyTakeaways": [
       "Trung bình chung = tổng tiền chia tổng số đơn, không phải trung bình của các trung bình.",
-      "Chia đôi chỉ đúng khi hai nhóm có số đơn bằng nhau.",
+      "Chia đôi chỉ đúng khi hai nhóm có số đơn bằng nhau, hoặc hai trung bình bằng nhau.",
       "Từ trung bình và số đơn, nhân lại để ra tổng tiền.",
       "Ghi số đơn cạnh con số để người khác tự kiểm."
     ],
@@ -1112,11 +1112,11 @@ export const S61_C_LESSONS: Lesson[] = [
       "options": [
         "280 nghìn, bằng (200 × 600 + 800 × 200) ÷ 1.000",
         "400 nghìn, bằng (600 + 200) ÷ 2, cộng chia đôi hai trung bình",
-        "320 nghìn, bằng (600 × 800 + 200 × 200) ÷ 1.000, gán nhầm số đơn",
-        "800 nghìn, bằng 600 + 200, cộng mà chưa chia cho số chi nhánh"
+        "520 nghìn, bằng (600 × 800 + 200 × 200) ÷ 1.000, gán nhầm số đơn",
+        "800 nghìn, bằng 600 + 200, cộng mà chưa chia"
       ],
       "correct": 0,
-      "explanation": "X thu 120.000 nghìn, Y thu 160.000 nghìn, tổng 280.000 nghìn chia 1.000 đơn = 280. 400 là cách chia đôi. 320 do gán nhầm số đơn. 800 là cộng chưa chia."
+      "explanation": "X thu 120.000 nghìn, Y thu 160.000 nghìn, tổng 280.000 nghìn chia 1.000 đơn = 280. 400 là cách chia đôi. 520 do gán nhầm số đơn: 600 × 800 + 200 × 200 = 520.000 nghìn, chia 1.000 đơn. 800 là cộng chưa chia."
     },
     "summary": {
       "keyIdea": "Trung bình của các trung bình chỉ đúng khi trọng số bằng nhau.",
@@ -1132,7 +1132,7 @@ export const S61_C_LESSONS: Lesson[] = [
     "sections": [
       {
         "type": "lead",
-        "text": "Hai chi nhánh gửi báo cáo, mỗi nơi một giá trị đơn trung bình. Bạn có một ô cần điền con số chung cho cả công ty. Cộng hai số chia đôi nghe hợp lý, nhưng thường không đúng."
+        "text": "Hai chi nhánh gửi báo cáo, mỗi nơi một giá trị đơn trung bình. Bạn có một ô cần điền con số chung cho cả công ty. Cộng hai số chia đôi nghe hợp lý, nhưng thường không đúng.\nLý do là một con số trung bình đã giấu mất mẫu số của nó. \"500 nghìn\" có thể là trung bình của 10 đơn hay của 10.000 đơn, nhìn con số thì không phân biệt được. Khi đọc riêng một chi nhánh, mẫu số không quan trọng. Khi gộp hai chi nhánh, chính mẫu số quyết định kết quả."
       },
       {
         "type": "feynman",
@@ -1173,7 +1173,7 @@ export const S61_C_LESSONS: Lesson[] = [
       },
       {
         "type": "paragraph",
-        "text": "Một con số trung bình là tổng chia cho số lượng. Muốn gộp hai trung bình, bạn phải đưa chúng về lại dạng tổng (nhân số lượng), cộng các tổng, rồi chia cho tổng số lượng. Nếu bỏ qua số lượng, bạn giả sử hai nhóm đông bằng nhau."
+        "text": "Một con số trung bình là tổng chia cho số lượng. Muốn gộp hai trung bình, bạn phải đưa chúng về lại dạng tổng (nhân số lượng), cộng các tổng, rồi chia cho tổng số lượng. Cách tính này gọi là **trung bình có trọng số** (weighted average): mỗi nhóm góp vào kết quả theo tỉ lệ số đơn của nó.\nViết theo tỉ lệ thì thấy rõ chia đôi sai ở đâu. A có 100 trên 500 đơn, tức 20%; B có 80%. Trung bình đúng = 20% × 500 + 80% × 300 = 100 + 240 = 340 nghìn. Chia đôi là đặt mỗi bên 50%: 50% × 500 + 50% × 300 = 400 nghìn. Hai phép tính dùng cùng hai con số, chỉ khác trọng số. Nói cách khác, chia đôi là lặng lẽ giả sử hai chi nhánh đông bằng nhau.\nĐộ lệch cũng tính được: (tỉ lệ đơn của A − 50%) × (trung bình A − trung bình B) = (20% − 50%) × 200 = −60, đúng bằng 340 − 400. Công thức này chỉ ra hai trường hợp chia đôi vô hại: số đơn hai bên bằng nhau (vế đầu bằng 0), hoặc hai trung bình bằng nhau (vế sau bằng 0). Ngoài hai trường hợp đó, hai chi nhánh càng lệch nhau về quy mô và về giá thì con số chia đôi càng sai."
       },
       {
         "type": "chart",
@@ -1219,13 +1219,8 @@ export const S61_C_LESSONS: Lesson[] = [
         ]
       },
       {
-        "type": "list",
-        "items": [
-          "Bước 1: với mỗi nhóm, nhân trung bình với số đơn để ra tổng tiền.",
-          "Bước 2: cộng các tổng tiền.",
-          "Bước 3: cộng các số đơn.",
-          "Bước 4: chia tổng tiền cho tổng số đơn."
-        ]
+        "type": "paragraph",
+        "text": "Chia đều không phải lúc nào cũng sai: nó trả lời một câu hỏi khác. \"Một chi nhánh điển hình có giá trị đơn bao nhiêu?\" là câu hỏi về chi nhánh, nên mỗi chi nhánh một phiếu là hợp lý, ví dụ khi xếp hạng hay đặt chỉ tiêu cho từng cửa hàng. \"Khách của công ty chi bao nhiêu mỗi đơn?\" là câu hỏi về đơn hàng, nên mỗi đơn phải một phiếu. Trước khi gộp, hỏi: mình đang lấy trung bình của cái gì, chi nhánh hay đơn hàng?\nLỗi này không riêng gì giá trị đơn. Nó xuất hiện ở mọi con số vốn đã là tỉ lệ hay trung bình của một nhóm: tỉ lệ chuyển đổi của hai chiến dịch, điểm hài lòng của hai ca trực, thời gian xử lý trung bình của hai đội. Bảng tính hay dẫn bạn tới nó: chạy hàm AVERAGE trên một cột mà mỗi ô đã là trung bình của một nhóm là cho mọi nhóm cùng trọng số, dù nhóm đó có 10 hay 10.000 dòng."
       },
       {
         "type": "scenario",
@@ -1299,14 +1294,14 @@ export const S61_C_LESSONS: Lesson[] = [
       },
       {
         "type": "callout",
-        "label": "Khi nào vẫn chia đôi được",
-        "text": "Nếu hai nhóm có cùng số đơn, chia đôi cho kết quả đúng. Nhưng bạn chỉ biết điều đó khi đã nhìn số đơn, nên lúc nào cũng nhìn số đơn trước."
+        "label": "Giới hạn: tính đúng vẫn có thể kể sai câu chuyện",
+        "text": "Trọng số không chỉ làm lệch một con số, nó có thể đảo chiều cả kết luận. Quý 1: A 100 đơn trung bình 500 nghìn, B 400 đơn trung bình 300 nghìn, trung bình chung 340 nghìn. Quý 2 (minh hoạ): A tăng lên 520 nghìn, B tăng lên 310 nghìn, nhưng B bán được 900 đơn. Trung bình chung = (100 × 520 + 900 × 310) ÷ 1.000 = (52.000 + 279.000) ÷ 1.000 = 331 nghìn, thấp hơn quý trước dù cả hai chi nhánh đều tăng.\nKhông phép tính nào sai: tỉ trọng đơn đã dịch về phía chi nhánh giá thấp. Đây là dạng đơn giản của nghịch lý Simpson (Simpson's paradox), còn gọi là hiệu ứng cơ cấu. Vì vậy khi trung bình chung đổi, xem cả trung bình từng nhóm lẫn tỉ trọng từng nhóm trước khi kết luận \"khách chi ít đi\". Còn chia đôi chỉ an toàn khi bạn đã nhìn số đơn và thấy chúng bằng nhau, nên lúc nào cũng nhìn số đơn trước."
       },
       {
         "type": "closing",
         "lines": [
-          "Trung bình gộp = tổng tiền chia tổng số đơn.",
-          "Bài sau: dự án nhỏ, báo cáo tuần từ ba nguồn số liệu."
+          "Một trung bình luôn mang theo mẫu số của nó; gộp mà bỏ mẫu số là đổi trọng số mà không ai nhìn thấy.",
+          "Bài sau ghép ba nguồn số liệu thành một bảng tuần; ô trung bình nào trong bảng đó cũng phải tính bằng tổng chia tổng như bài này."
         ]
       }
     ]

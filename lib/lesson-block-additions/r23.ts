@@ -71,7 +71,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         regex: {
-          text: "Bạn viết regex bắt số điện thoại 10 chữ số. Chạy thử, một mã đơn dài 12 chữ số bị che mất mười số đầu thành [SDT], còn tên khách trong câu thì vẫn nguyên. Sửa thế nào?",
+          text: "Bạn viết regex bắt số điện thoại 10 chữ số. Chạy thử, mã đơn 1203456789012 thành 12[SDT]2 - mười chữ số ở giữa, bắt đầu bằng 0, bị coi là số điện thoại - còn tên khách trong câu thì vẫn nguyên. Sửa thế nào?",
           choices: [
             { label: "Thêm ranh giới không có chữ số ở hai đầu, tên thì dùng NER", next: "ranh" },
             { label: "Che mọi dãy chữ số có từ 8 chữ số trở lên", next: "quatay" },
@@ -87,7 +87,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         ranh: {
-          text: "Ranh giới hai đầu chặn lỗi che nhầm mã dài, còn mô hình nhận diện thực thể xử lý tên người. Số điện thoại và mã đơn dùng được cả hai sau khi được tách đúng. Bạn cũng ghi lại thời hạn giữ log và ai được đọc.",
+          text: "Ranh giới hai đầu chặn lỗi che nhầm mã dài, còn mô hình nhận diện thực thể xử lý tên người. Số điện thoại bị che, còn mã đơn giữ nguyên nên nhóm hỗ trợ vẫn tra được đơn. Bạn cũng ghi lại thời hạn giữ log và ai được đọc.",
           ending: "good",
         },
       },
@@ -163,9 +163,9 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         loc: {
-          text: "Truy vấn giờ lọc theo nhóm của người hỏi, lấy từ danh tính đã xác thực. Một tuần sau, người dùng chuyển từ phòng nhân sự sang kinh doanh nhưng vẫn xem được tài liệu cũ. Nguyên nhân?",
+          text: "Truy vấn giờ lọc theo nhóm của người hỏi, lấy từ danh tính đã xác thực. Một tuần sau, kế hoạch lương được chuyển từ nhóm chung sang chỉ phòng nhân sự, nhưng nhân viên kinh doanh vẫn nhận được đoạn trích từ nó. Nguyên nhân?",
           choices: [
-            { label: "Quyền được sao vào siêu dữ liệu lúc nạp và không bao giờ cập nhật", next: "cu" },
+            { label: "Nhóm của tài liệu được chép vào chỉ mục lúc nạp và không được cập nhật", next: "cu" },
             { label: "Bộ lọc quyền viết sai nên cho qua mọi tài liệu", next: "sai" },
             { label: "Mô hình nhớ tài liệu từ các lần trả lời trước", next: "nho" },
           ],
@@ -179,7 +179,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         cu: {
-          text: "Chỉ mục nhớ quyền của lúc nạp. Bạn đồng bộ quyền theo sự kiện hoặc kiểm với hệ thống gốc lúc truy vấn, và thêm nhóm của người hỏi vào khoá cache để người này không nhận câu trả lời của người khác. Người đổi phòng mất quyền cũ ngay.",
+          text: "Chỉ mục nhớ quyền của lúc nạp. Bạn đồng bộ quyền theo sự kiện khi tài liệu đổi nhóm chia sẻ, hoặc kiểm với hệ thống gốc lúc truy vấn, và thêm nhóm của người hỏi vào khoá cache. Tài liệu đổi quyền là có hiệu lực ngay.",
           ending: "good",
         },
       },
@@ -589,7 +589,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         het: {
-          text: "Một lỗi lint làm đỏ cả build và test, tạo ra ba thông báo lỗi khó đọc. Người sửa phải lần xem cái nào mới là gốc. Thông báo CI không còn chỉ thẳng vào dòng lỗi.",
+          text: "Một lỗi cú pháp làm đỏ cả lint, build và test, tạo ra ba thông báo lỗi khó đọc. Người sửa phải lần xem cái nào mới là gốc. Thông báo CI không còn chỉ thẳng vào dòng lỗi.",
           ending: "bad",
         },
         lint: {
@@ -615,7 +615,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         gop: {
-          text: "Chỉ còn một máy, các bước vẫn chạy tuần tự, nên không nhanh hơn. Thêm nữa, khi một bước hỏng bạn phải đọc log dài của cả job để biết bước nào, thay vì nhìn ngay job nào đỏ.",
+          text: "Nhanh hơn một chút, vì bớt ba lần khởi động máy và ba lần checkout, npm ci. Nhưng bạn mất hẳn khả năng chạy song song: test và build sẽ mãi nối đuôi nhau. Thêm nữa, khi một bước hỏng bạn phải đọc log dài của cả job để biết bước nào, thay vì nhìn ngay job nào đỏ.",
           ending: "bad",
         },
         bolint: {
@@ -639,7 +639,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         if: {
-          text: "Deploy chờ cả test lẫn build xanh, và chỉ chạy trên nhánh main nên pull request không bao giờ chạm môi trường thật. Đường tới hạn giờ là lint rồi tới job dài hơn trong test và build, ngắn hơn rõ rệt so với 14 phút lúc đầu.",
+          text: "Deploy chờ cả test lẫn build xanh, và chỉ chạy trên nhánh main nên pull request không bao giờ chạm môi trường thật. Đường tới hạn giờ là lint, job dài hơn trong test và build, rồi deploy, ngắn hơn rõ rệt so với 14 phút lúc đầu.",
           ending: "good",
         },
       },
@@ -661,7 +661,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         chia: {
-          text: "Tám máy nhưng 12 phút còn lại nằm ở bước cài thư viện, không phải kiểm thử. Bạn trả tiền thêm máy để tăng tốc phần không chậm. Đo trước rồi mới tối ưu.",
+          text: "Tám máy nhưng 9 phút nằm ở bước cài thư viện, không phải kiểm thử. Bạn trả tiền thêm máy để tăng tốc phần không chậm. Đo trước rồi mới tối ưu.",
           ending: "bad",
         },
         xoa: {
@@ -685,7 +685,7 @@ export const R23_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         bam: {
-          text: "Khoá là giá trị băm của tệp khoá, nên thêm thư viện thì khoá đổi và cache được dựng lại, không đổi thì trúng ngay. Cài thư viện còn khoảng một phút. Bạn còn huỷ lần chạy bị thay thế trên cùng pull request. Nhanh hơn mà vẫn đúng.",
+          text: "Bạn đổi sang cache ~/.npm với khoá là giá trị băm của tệp khoá và vẫn chạy npm ci, nên thêm thư viện thì khoá đổi và cache được dựng lại, không đổi thì trúng ngay. Cài thư viện còn khoảng một phút. Bạn còn huỷ lần chạy bị thay thế trên cùng pull request. Nhanh hơn mà vẫn đúng.",
           ending: "good",
         },
       },

@@ -49,7 +49,7 @@ export const R24_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "start",
       nodes: {
         start: {
-          text: "Bản mới của dịch vụ thanh toán vừa được đưa cho 5% lưu lượng. Mười phút sau, tỉ lệ lỗi của nhóm canary là 2,1% (số minh hoạ), trong khi nhóm bản cũ chạy cùng lúc ở 0,4%. Bạn quyết định gì?",
+          text: "Bản mới của dịch vụ thanh toán vừa được đưa cho 5% lưu lượng. Mười phút sau (khoảng 8.000 yêu cầu), tỉ lệ lỗi của nhóm canary là 2,1% (số minh hoạ), trong khi nhóm bản cũ chạy cùng lúc ở 0,4%. Bạn quyết định gì?",
           choices: [
             { label: "Tăng lên 25% để có thêm dữ liệu, chênh lệch có thể là nhiễu", next: "grow" },
             { label: "Tạm dừng ở 5% và chờ thêm vài giờ xem có tự hết không", next: "wait" },
@@ -129,7 +129,7 @@ export const R24_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "report",
       nodes: {
         report: {
-          text: "Chức năng xuất báo cáo đọc 40.000 dòng dữ liệu và cộng lại. Có khách báo tổng sai vài đồng, và bạn chưa thấy lỗi trên máy mình. Bước đầu tiên của bạn là gì?",
+          text: "Chức năng xuất báo cáo đọc 40.000 dòng dữ liệu và cộng lại. Có khách báo tổng thấp hơn sổ sách của họ 0,5 đồng, và bạn chưa thấy lỗi trên máy mình. Bước đầu tiên của bạn là gì?",
           choices: [
             { label: "Đọc lại toàn bộ hàm cộng xem dòng nào có vẻ lạ", next: "read" },
             { label: "Lấy dữ liệu của khách đó và chạy lại để tái hiện lỗi", next: "repro" },
@@ -152,11 +152,11 @@ export const R24_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         linear: {
-          text: "Bạn kiểm tới dòng thứ 6.000 thì hết giờ và chưa thấy gì, trong khi chia đôi chỉ cần chừng mười lăm lần chạy cho 40.000 dòng. Phương pháp chậm này chỉ thắng khi lỗi nằm ngay đầu.",
+          text: "Bạn kiểm tới dòng thứ 6.000 thì hết giờ và chưa thấy gì, trong khi chia đôi chỉ cần chừng mười sáu lần chạy cho 40.000 dòng. Phương pháp chậm này chỉ thắng khi lỗi nằm ngay đầu.",
           ending: "bad",
         },
         bisect: {
-          text: "Sau vài lần chia đôi bạn còn hai dòng, một trong đó có giá trị 0,1 và 0,2 cộng bằng số thực nên ra 0,30000000000000004. Bạn phát biểu thành giả thuyết kiểm chứng được, sửa bằng số nguyên tính theo đồng, và giữ lại hai dòng đó làm ví dụ tái hiện.",
+          text: "Sau vài lần chia đôi bạn còn đúng một dòng: số tiền ghi \"12,5\" với dấu phẩy, bộ đọc số dừng ở dấu phẩy nên cộng 12 thay vì 12,5. Bạn phát biểu thành giả thuyết kiểm được (sửa riêng dòng đó thành 12.5 thì tổng phải khớp), xác nhận, sửa bộ đọc số, và giữ dòng đó làm ca kiểm thử hồi quy.",
           ending: "good",
         },
       },
@@ -249,7 +249,7 @@ export const R24_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "oversold",
       nodes: {
         oversold: {
-          text: "Cửa hàng còn đúng 1 chiếc áo trong kho, nhưng sau đợt giảm giá có hai đơn cùng mua nó và số tồn kho thành -1. Mã của bạn đọc tồn kho, nếu còn thì trừ đi rồi lưu. Bạn nghi điều gì?",
+          text: "Cửa hàng còn đúng 1 chiếc áo trong kho, nhưng sau đợt giảm giá có hai đơn cùng mua nó và tồn kho về 0 dù đã có hai đơn được xác nhận. Mã của bạn đọc tồn kho, nếu còn thì trừ đi rồi lưu. Bạn nghi điều gì?",
           choices: [
             { label: "Hai yêu cầu cùng đọc thấy còn 1 trước khi một bên kịp lưu", next: "race" },
             { label: "JavaScript chạy một luồng nên không thể xảy ra, lỗi ở nơi khác", next: "single" },
@@ -305,7 +305,7 @@ export const R24_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         test: {
-          text: "Bạn viết kiểm thử tái hiện đúng điều kiện đã làm sập thanh toán, chạy lên đỏ trên mã cũ rồi xanh sau hotfix. Giờ bạn viết bản xem lại sự cố. Phần nào bạn đặt ở trung tâm?",
+          text: "Bạn viết kiểm thử tái hiện đúng điều kiện đã làm sập thanh toán, chạy lên đỏ trên mã cũ rồi xanh sau hotfix. Giờ bạn viết bản postmortem. Phần nào bạn đặt ở trung tâm?",
           choices: [
             { label: "Tên người sai sót và mức độ cẩn thận họ cần cải thiện", next: "person" },
             { label: "Dòng thời gian và chuỗi nguyên nhân hệ thống, không đổ lỗi", next: "chain" },

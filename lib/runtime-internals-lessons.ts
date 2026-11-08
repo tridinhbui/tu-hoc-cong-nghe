@@ -26,72 +26,72 @@ export const RUNTIME_INTERNALS_LESSONS: Lesson[] = [
       "Vì các kết nối và tài nguyên bên ngoài đã được khởi tạo xong sau vài lượt gọi"
     ],
     "correctOption": 0,
-    "explanation": "Máy ảo bắt đầu bằng cách thông dịch, đồng thời đếm xem phần nào chạy nhiều. Vượt ngưỡng thì nó biên dịch phần đó thành lệnh máy và còn tối ưu dựa trên những gì đã quan sát được. Ba lựa chọn kia đều là hiện tượng thật và đều nhỏ hơn nhiều - đây là lý do một phép đo hiệu năng không có giai đoạn làm nóng gần như luôn sai.",
+    "explanation": "Máy ảo bắt đầu bằng cách thông dịch, đồng thời đếm xem phần nào chạy nhiều. Vượt ngưỡng thì nó biên dịch phần đó thành lệnh máy và còn tối ưu dựa trên những gì đã quan sát được. Bộ nhớ đệm ấm dần và tài nguyên khởi tạo xong là hiện tượng thật, nhưng nhỏ hơn nhiều. Còn hệ điều hành thì làm gần như ngược lại: bộ lập lịch nghiêng về tiến trình tương tác, hay chờ I/O, chứ không thưởng thêm ưu tiên cho tiến trình chiếm CPU liên tục. Đây là lý do một phép đo hiệu năng không có giai đoạn làm nóng gần như luôn sai.",
     "diagram": [
       {
-        "label": "Thông dịch trước, đồng thời ĐẾM phần nào chạy nhiều",
+        "label": "Mã nguồn → bytecode; trình thông dịch chạy ngay và ĐẾM",
         "arrow": true
       },
       {
-        "label": "Vượt ngưỡng → biên dịch thành lệnh máy, tối ưu theo quan sát",
+        "label": "Mã nóng → JIT biên dịch, đặt cược theo kiểu đã thấy",
         "arrow": true
       },
       {
-        "label": "Nên đo mà không làm nóng thì gần như luôn sai",
+        "label": "Gắn thẳng (inlining) mở đường cho các tối ưu khác",
         "arrow": true
       },
       {
-        "label": "Và tối ưu dựa trên giả định có thể bị huỷ khi giả định sai"
+        "label": "Cược sai → huỷ tối ưu (deoptimization), về lại thông dịch"
       }
     ],
     "realWorldExample": {
-      "company": "Tối ưu dựa trên giả định",
-      "description": "Nếu một lượt gọi phương thức luôn rơi vào cùng một kiểu đối tượng, máy ảo giả định điều đó và gắn thẳng phần mã cần chạy. Khi một kiểu khác xuất hiện, giả định bị huỷ và phần mã đó quay lại trạng thái chậm - điều này giải thích vì sao một thay đổi nhỏ có thể làm chậm hẳn một vòng lặp."
+      "company": "Tối ưu dựa trên giả định trong V8",
+      "description": "V8 - máy ảo JavaScript của Chrome và Node.js - ghi lại bố cục đối tượng đã đi qua từng chỗ đọc thuộc tính. Nếu chỗ đó luôn gặp cùng một bố cục, bản tối ưu đọc thẳng ở vị trí cố định và gắn thẳng hàm cần gọi. Khi một bố cục khác xuất hiện, giả định bị huỷ và phần mã đó quay lại trạng thái chậm - điều này giải thích vì sao một thay đổi nhỏ có thể làm chậm hẳn một vòng lặp."
     },
     "quiz": [
       {
         "question": "Vì sao đo hiệu năng mà không làm nóng thì kết quả sai?",
         "options": [
           "Vì phần lớn thời gian đo rơi vào giai đoạn mã còn đang được thông dịch",
-          "Vì bộ nhớ đệm của bộ xử lý chưa chứa dữ liệu nên mọi truy cập đều chậm",
-          "Vì máy ảo cần khoảng thời gian để cấp phát đủ bộ nhớ cho vùng làm việc",
+          "Vì bộ nhớ đệm của bộ xử lý chưa chứa dữ liệu nên mọi truy cập đều phải chờ lâu",
+          "Vì máy ảo cần thêm thời gian để cấp phát đủ bộ nhớ cho vùng làm việc (heap)",
           "Vì các lượt đo đầu tiên bị ảnh hưởng bởi thời gian khởi động tiến trình"
         ],
         "correct": 0,
-        "explanation": "Chênh lệch giữa mã thông dịch và mã đã biên dịch thường là hàng chục lần, nên nếu phần lớn lượt đo rơi vào giai đoạn đầu thì con số bạn có nói về một chương trình khác với chương trình chạy thật."
+        "explanation": "Với vòng lặp tính toán, chênh lệch giữa mã thông dịch và mã đã biên dịch có thể tới hàng chục lần, nên nếu phần lớn lượt đo rơi vào giai đoạn đầu thì con số bạn có nói về một chương trình khác với chương trình chạy thật."
       },
       {
-        "question": "Tối ưu dựa trên giả định hoạt động thế nào?",
+        "question": "```\nfunction area(s) { return s.w * s.h; }\nfor (let i = 0; i < 1000000; i++) area({ w: 3, h: 4 });\narea({ h: 4, w: 3 });\n```\nChạy bằng node --trace-deopt, lượt gọi cuối cùng in ra reason: wrong map. Vì sao?",
         "options": [
-          "Máy ảo giả định điều đã quan sát được và huỷ tối ưu khi giả định không còn đúng",
-          "Máy ảo phân tích mã nguồn để suy ra các trường hợp có thể xảy ra khi chạy",
-          "Máy ảo dùng thông tin từ những lần chạy trước được lưu lại giữa các phiên",
-          "Máy ảo áp dụng các quy tắc tối ưu chuẩn cho từng mẫu mã thường gặp"
+          "{ h, w } có bố cục (map) khác { w, h }, nên phép kiểm của bản tối ưu thất bại",
+          "Đối tượng mới chưa nằm trong bộ nhớ đệm nên lượt đọc s.w phải ra bộ nhớ chính",
+          "Vòng lặp đã vượt ngưỡng đếm nên máy ảo tự huỷ bản tối ưu cũ của area",
+          "Máy ảo coi area là mã mới nên phải thông dịch và đếm lại từ đầu"
         ],
         "correct": 0,
-        "explanation": "Đây là điều làm máy ảo khác trình biên dịch tĩnh: nó tối ưu dựa trên thứ ĐANG xảy ra chứ không phải thứ có thể xảy ra. Đổi lại, nó phải sẵn sàng rút lui khi thực tế đổi."
+        "explanation": "V8 gắn cho mỗi đối tượng một map mô tả bố cục: có những thuộc tính nào, nằm ở vị trí nào, theo đúng thứ tự được thêm vào. Bản tối ưu của area đặt cược vào map của { w, h } và trước khi đọc chỉ kiểm lại đúng map đó. { h, w } có map khác nên phép kiểm thất bại và V8 huỷ tối ưu. Bộ nhớ đệm không sinh ra thông báo này; máy ảo không huỷ tối ưu vì đếm quá ngưỡng - vượt ngưỡng là lý do nó tối ưu; và mã của area không hề đổi."
       },
       {
         "question": "Vì sao một thay đổi nhỏ có thể làm chậm hẳn một vòng lặp?",
         "options": [
           "Vì nó làm xuất hiện thêm một kiểu đối tượng, khiến giả định tối ưu bị huỷ",
-          "Vì nó làm mã dài hơn ngưỡng mà máy ảo chấp nhận để gắn thẳng vào",
-          "Vì nó thay đổi thứ tự truy cập bộ nhớ nên bộ nhớ đệm hoạt động kém đi",
+          "Vì nó làm vòng lặp gọi thêm một hàm, mà mỗi lượt gọi đều tốn chi phí",
+          "Vì nó thay đổi thứ tự truy cập bộ nhớ nên bộ nhớ đệm hoạt động kém hiệu quả đi",
           "Vì nó thêm một lượt kiểm tra điều kiện vào bên trong thân vòng lặp"
         ],
         "correct": 0,
-        "explanation": "Ba lựa chọn kia đều là cơ chế thật và đều gây chậm ở mức vài phần trăm. Việc huỷ tối ưu thì đưa đoạn mã về trạng thái chậm hơn hàng chục lần, và nó xảy ra mà không có dấu hiệu nào trong mã."
+        "explanation": "Thêm một lượt kiểm tra, hay một lượt gọi hàm mà JIT vẫn gắn thẳng được, chỉ tốn vài chu kỳ mỗi vòng. Thứ tự truy cập bộ nhớ có thể quan trọng thật (bài sau), nhưng một thay đổi nhỏ trong logic hiếm khi đổi bố cục dữ liệu. Huỷ tối ưu thì khác bậc: đoạn mã về lại thông dịch, rồi nếu được biên dịch lại thì với giả định rộng hơn và có thể không còn gắn thẳng được - chậm đi nhiều lần, mà không có dấu hiệu nào trong mã."
       },
       {
-        "question": "Vì sao gắn thẳng phần mã của hàm được gọi lại quan trọng?",
+        "question": "Vì sao gắn thẳng (inlining) thân hàm được gọi vào nơi gọi lại quan trọng?",
         "options": [
           "Vì nó mở đường cho các tối ưu khác vốn không nhìn qua được ranh giới hàm",
           "Vì nó loại bỏ chi phí của lượt gọi hàm, vốn khá lớn ở ngay trong vòng lặp nóng",
-          "Vì nó cho phép máy ảo sắp xếp lại thứ tự các lệnh để chạy song song",
-          "Vì nó giảm số lượng khung ngăn xếp cần tạo ra trong quá trình chạy"
+          "Vì nó cho phép máy ảo sắp xếp lại thứ tự các lệnh để chạy song song trên nhiều lõi",
+          "Vì nó làm mã máy sinh ra gọn hơn, nên vừa vặn hơn trong bộ nhớ đệm lệnh của CPU"
         ],
         "correct": 0,
-        "explanation": "Lựa chọn “Vì nó loại bỏ…” là lợi ích trực tiếp và nó nhỏ hơn nhiều. Lợi ích thật là gián tiếp: sau khi gắn thẳng, các tối ưu như loại bỏ tính toán thừa hay đưa biểu thức bất biến ra ngoài vòng lặp mới áp dụng được."
+        "explanation": "Lựa chọn “Vì nó loại bỏ…” là lợi ích trực tiếp và nó nhỏ hơn nhiều. Lợi ích thật là gián tiếp: sau khi gắn thẳng, các tối ưu như loại bỏ tính toán thừa hay đưa biểu thức bất biến ra ngoài vòng lặp mới áp dụng được. Mã máy thì không gọn đi mà phình ra theo mỗi lần gắn - chính vì thế chỉ hàm nhỏ được gắn; còn chia việc ra nhiều lõi là việc của luồng (thread) mà bạn tự tạo, không phải của gắn thẳng."
       },
       {
         "question": "Hệ quả nào cho việc viết mã hiệu năng cao?",
@@ -102,32 +102,32 @@ export const RUNTIME_INTERNALS_LESSONS: Lesson[] = [
           "Gộp các hàm nhỏ lại thành hàm lớn để giảm số lượt gọi trong vòng lặp"
         ],
         "correct": 0,
-        "explanation": "Lựa chọn “Gộp các hàm nhỏ…” là điều nhiều người làm theo trực giác và nó NGƯỢC: hàm lớn quá ngưỡng thì không được gắn thẳng, nên gộp tay lại làm mất chính tối ưu mà bạn đang cố đạt."
+        "explanation": "Lựa chọn “Gộp các hàm nhỏ…” là điều nhiều người làm theo trực giác và nó NGƯỢC: máy ảo vốn đã tự gắn thẳng hàm nhỏ ở đúng những chỗ nóng, còn hàm gộp thì vượt ngưỡng kích thước nên chính nó không được gắn vào những nơi gọi nó. Gộp tay lại làm mất chính tối ưu mà bạn đang cố đạt."
       }
     ],
     "keyTakeaways": [
-      "Máy ảo thông dịch trước, ĐẾM, rồi biên dịch phần chạy nhiều thành lệnh máy.",
-      "Đo mà không làm nóng thì đo một chương trình khác - chênh lệch hàng chục lần.",
-      "Tối ưu dựa trên GIẢ ĐỊNH, và giả định bị huỷ thì mã về lại trạng thái chậm.",
-      "Gắn thẳng hàm quan trọng vì nó MỞ ĐƯỜNG cho các tối ưu khác, không vì tiết kiệm lượt gọi.",
-      "Gộp hàm nhỏ thành hàm lớn là đi ngược - quá ngưỡng thì không được gắn thẳng."
+      "Mã nguồn thành bytecode; trình thông dịch chạy ngay, ĐẾM, và JIT biên dịch phần nóng thành lệnh máy.",
+      "Đo mà không làm nóng (warm-up) thì đo một chương trình đang đổi giữa chừng - báo riêng lần đầu và trạng thái ổn định.",
+      "JIT tối ưu dựa trên GIẢ ĐỊNH về kiểu đã thấy; giả định sai thì huỷ tối ưu (deoptimization) và mã về lại trạng thái chậm.",
+      "Inlining quan trọng vì nó MỞ ĐƯỜNG cho các tối ưu khác, không vì tiết kiệm lượt gọi.",
+      "Gộp hàm nhỏ thành hàm lớn là đi ngược - hàm gộp quá ngưỡng thì chính nó không được gắn thẳng."
     ],
     "practicePrompt": {
       "question": "Vòng lặp của bạn chậm hẳn sau khi thêm một nhánh xử lý kiểu mới. Nghi ngờ gì?",
       "options": [
-        "Đường gọi vốn đơn điệu về kiểu nay có hai kiểu, nên tối ưu gắn thẳng bị huỷ",
+        "Chỗ gọi vốn đơn hình nay gặp hai kiểu, nên bản tối ưu bị huỷ rồi biên dịch lại",
         "Nhánh mới thêm một lượt kiểm tra điều kiện làm chậm mỗi vòng lặp",
         "Kiểu mới có kích thước lớn hơn nên gây thêm áp lực lên bộ nhớ đệm",
-        "Mã trở nên dài hơn nên vượt quá ngưỡng mà máy ảo chấp nhận biên dịch"
+        "Nhánh mới gọi thêm một hàm, và lượt gọi hàm nào cũng cộng thêm chi phí vào vòng lặp"
       ],
       "correct": 0,
-      "explanation": "Ba lựa chọn kia đều giải thích được mức chậm vài phần trăm. Chỉ việc huỷ tối ưu giải thích được mức chậm hàng chục lần, và mức đó mới khớp với chữ chậm hẳn."
+      "explanation": "Một lượt kiểm tra hay một lượt gọi hàm chỉ tốn vài chu kỳ mỗi vòng, và một kiểu mới đi qua một nhánh không đổi bố cục của phần dữ liệu còn lại. Chỗ gọi mất tính đơn hình (monomorphic) thì khác bậc: guard của bản tối ưu thất bại, đoạn mã về lại thông dịch - có thể chậm hơn hàng chục lần - cho tới khi được biên dịch lại với giả định rộng hơn, và bản mới phải rẽ nhánh theo từng bố cục ở mỗi lượt đọc. Với hai kiểu, JIT vẫn gắn thẳng được; chỉ khi số kiểu tăng tới mức megamorphic thì mất cả gắn thẳng."
     },
     "summary": {
-      "keyIdea": "Giữa mã bạn viết và lệnh bộ xử lý chạy có vài lớp bạn không nhìn thấy.",
-      "formula": "Thông dịch → đếm → biên dịch có giả định → huỷ tối ưu khi giả định sai.",
+      "keyIdea": "JIT đặt cược vào kiểu đã thấy: cược đúng thì mã chạy nhanh, cược sai thì về lại thông dịch.",
+      "formula": "Bytecode → thông dịch và đếm → JIT có giả định → inlining → huỷ tối ưu khi giả định sai.",
       "commonMistake": "Đo hiệu năng mà không làm nóng, rồi tin vào con số thu được.",
-      "action": "Kiểm xem phép đo hiệu năng của bạn có giai đoạn làm nóng không."
+      "action": "Báo riêng lần chạy đầu và trạng thái ổn định, đừng gộp chúng thành một con số trung bình."
     },
     "application": {
       "title": "Làm ngay hôm nay",
@@ -137,49 +137,41 @@ export const RUNTIME_INTERNALS_LESSONS: Lesson[] = [
     "sections": [
       {
         "type": "lead",
-        "text": "Phần lớn kết quả đo hiệu năng gây bất ngờ đều giải thích được bằng một lớp mà người viết mã không nhìn thấy."
+        "text": "Chạy cùng một hàm một triệu lần trên Node.js, những lượt đầu chậm hơn rõ rệt những lượt sau dù mã không đổi một ký tự. Thứ thay đổi là hiểu biết của máy ảo về mã của bạn: nó vừa chạy vừa quan sát, rồi dùng điều đã thấy để sinh lệnh máy nhanh hơn. V8 (Chrome, Node.js), HotSpot (Java) và PyPy đều làm vậy, theo cùng một chuỗi bước - và mỗi bước giải thích một loại bất ngờ khi đo hiệu năng."
       },
       {
         "type": "heading",
-        "text": "Máy ảo làm gì"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Bắt đầu bằng THÔNG DỊCH, chạy ngay mà không cần chờ biên dịch.",
-          "Đồng thời ĐẾM xem phần nào chạy nhiều.",
-          "Vượt ngưỡng thì BIÊN DỊCH phần đó thành lệnh máy, và tối ưu dựa trên những gì đã quan sát được."
-        ]
-      },
-      {
-        "type": "callout",
-        "label": "Hệ quả đầu tiên",
-        "text": "Một phép đo hiệu năng không có giai đoạn làm nóng gần như luôn sai. Chênh lệch giữa mã thông dịch và mã đã biên dịch thường là hàng chục lần, nên con số bạn có nói về một chương trình khác với chương trình chạy thật."
-      },
-      {
-        "type": "heading",
-        "text": "Tối ưu dựa trên giả định"
-      },
-      {
-        "type": "comparison",
-        "left": {
-          "label": "Trình biên dịch tĩnh",
-          "text": "Tối ưu dựa trên thứ CÓ THỂ xảy ra. An toàn hơn, và bỏ lỡ nhiều cơ hội."
-        },
-        "right": {
-          "label": "Máy ảo",
-          "text": "Tối ưu dựa trên thứ ĐANG xảy ra. Mạnh hơn nhiều, và phải sẵn sàng rút lui khi thực tế đổi."
-        }
+        "text": "Máy ảo chạy ngay bằng thông dịch, rồi chỉ biên dịch phần đáng biên dịch"
       },
       {
         "type": "paragraph",
-        "text": "Đây là lời giải thích cho một hiện tượng khó hiểu: một thay đổi nhỏ làm chậm hẳn một vòng lặp. Nếu nó làm xuất hiện thêm một kiểu đối tượng trên đường gọi vốn đơn điệu, giả định bị huỷ và đoạn mã quay về trạng thái chậm - không có dấu hiệu nào trong mã."
+        "text": "**Bytecode.** Mã nguồn được dịch một lần sang bytecode - lệnh gọn cho một bộ xử lý tưởng tượng, chưa phải lệnh CPU (javac ghi chúng vào tệp .class).\n**Thông dịch (interpreter).** Trình thông dịch thực hiện từng lệnh bytecode. Chạy được ngay, nhưng mỗi lệnh tốn công giải mã, và nó không được giả định gì: mỗi phép nhân phải hỏi lại hai vế là số nguyên, số thực hay thứ khác.\n**Đếm và ghi kiểu (profiling).** Trong lúc đó máy ảo đếm số lần mỗi hàm, mỗi vòng lặp chạy, và ghi kiểu dữ liệu đã đi qua từng chỗ: tham số này tới giờ luôn là số nguyên nhỏ, chỗ đọc s.w này tới giờ chỉ gặp một bố cục đối tượng.\n**Biên dịch JIT (just-in-time).** Phần vượt ngưỡng đếm - mã nóng (hot code) - được biên dịch thành lệnh máy, dùng chính những kiểu đã ghi để bỏ bớt kiểm tra. V8 tối ưu qua nhiều tầng (Maglev rồi TurboFan), HotSpot qua C1 rồi C2. Mã chỉ chạy vài lần thì không được tối ưu, vì biên dịch tốn hơn phần tiết kiệm được."
+      },
+      {
+        "type": "callout",
+        "label": "Bẫy thường gặp: đo khi máy ảo còn lạnh",
+        "text": "Mỗi bước trên làm mã nhanh hơn, nên phép đo tính giờ từ lượt gọi đầu tiên đang đo một chương trình đổi giữa chừng: trung bình của phần thông dịch và phần mã máy không mô tả phần nào. Với vòng lặp tính toán, hai trạng thái có thể chênh nhau hàng chục lần.\n**Cách đo đúng:** làm nóng (warm-up) vài nghìn lượt trước khi tính giờ, rồi báo riêng lần chạy đầu - thứ người dùng gặp khi vừa mở tính năng - và trạng thái ổn định (steady state). Java có JMH làm sẵn việc này.\n**Giới hạn:** CPython chuẩn gần như chỉ thông dịch (JIT của bản 3.13 còn là thử nghiệm, tắt mặc định), nên hiệu ứng làm nóng ở đó nhỏ hơn nhiều so với V8, HotSpot hay PyPy."
+      },
+      {
+        "type": "heading",
+        "text": "JIT nhanh vì dám đặt cược vào những gì đã thấy - và có lúc thua cược"
+      },
+      {
+        "type": "code",
+        "language": "javascript",
+        "runnable": true,
+        "caption": "Đầu ra thật trên Node 24.7 (V8), đã lọc còn các dòng về area và rút gọn địa chỉ bộ nhớ. Bản tối ưu của area đọc s.w và s.h ở vị trí cố định trong đối tượng, vì mọi đối tượng nó từng gặp có cùng bố cục; trước lần đọc chỉ còn một phép so map rẻ. Đối tượng tạo với thứ tự thuộc tính khác có map khác, phép so thất bại, và V8 bỏ bản tối ưu để quay về thông dịch - phép tính vẫn ra 12000012, chỉ đi đường chậm. Nút Run trong trình duyệt chỉ in được dòng cuối; hai dòng dấu vết cần chạy bằng node với hai cờ ở dòng đầu.",
+        "code": "// Chạy trên máy: node --trace-opt --trace-deopt area.js\nfunction area(s) {\n  return s.w * s.h;\n}\n\nlet total = 0;\nfor (let i = 0; i < 1000000; i++) total += area({ w: 3, h: 4 });\n// → [marking … <JSFunction area …> for optimization to MAGLEV, …, reason: hot and stable]\n//   Đủ nóng, và chỗ đọc s.w, s.h tới giờ chỉ gặp một bố cục: { w, h }.\n\ntotal += area({ h: 4, w: 3 }); // cùng hai thuộc tính, chỉ khác thứ tự\n// → [bailout (kind: deopt-eager, reason: wrong map): … deoptimizing … <JSFunction area …>]\n//   \"map\" là tên V8 gọi bố cục đối tượng: { h, w } có map khác { w, h }.\n\nconsole.log(total); // → 12000012"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Vì sao phải đặt cược.** Trình biên dịch trước (AOT) như của C hay Go sinh lệnh máy trước khi chạy, nên chỉ được tối ưu theo thứ CÓ THỂ xảy ra - trừ khi dùng tối ưu theo hồ sơ (PGO, profile-guided optimization), và khi đó hồ sơ là của một lần chạy mẫu chứ không phải lần đang chạy. JIT tối ưu theo thứ ĐANG xảy ra: ở ví dụ trên, chỗ đọc s.w tới giờ chỉ gặp bố cục { w, h } - nó đơn hình (monomorphic) - nên bản tối ưu đọc thẳng ở vị trí cố định, sau một phép kiểm rẻ (guard).\n**Gắn thẳng (inlining)** là cú cược đáng giá nhất. Khi chỗ gọi đơn hình, JIT biết chắc hàm nào sẽ chạy và chép thân hàm đó vào ngay nơi gọi. Tiết kiệm một lượt gọi chỉ là phần nhỏ. Phần lớn là vì bộ tối ưu chỉ nhìn được bên trong một đơn vị biên dịch: sau khi gắn thẳng, nó mới tính sẵn được hằng số truyền vào, bỏ được nhánh không bao giờ chạy, và đưa được phép tính bất biến ra ngoài vòng lặp. Vì mã phình ra theo mỗi lần gắn, chỉ hàm nhỏ được gắn: HotSpot mặc định giới hạn ở 35 byte bytecode, hoặc 325 byte nếu hàm rất nóng.\n**Huỷ tối ưu (deoptimization)** là lúc thua cược: guard thất bại, máy ảo bỏ bản mã máy và chạy tiếp bằng thông dịch - kết quả vẫn đúng, chỉ chậm. Hàm có thể được biên dịch lại với giả định rộng hơn, nhưng chỗ gọi đa hình (polymorphic) phải rẽ nhánh theo từng bố cục, và từ năm bố cục trở lên - V8 gọi là megamorphic - thì thường không gắn thẳng được nữa. Vì thế một thay đổi nhìn vô hại có thể làm vòng lặp chậm đi nhiều lần.\n**Hệ quả khi viết mã:** giữ đường nóng đơn điệu về kiểu - cùng thuộc tính, khởi tạo theo cùng thứ tự - và cứ viết hàm nhỏ. Gộp tay hàm nhỏ thành hàm lớn không cho máy ảo thêm gì, vì nó đã tự gắn thẳng ở đúng chỗ nóng; hàm gộp còn vượt ngưỡng nên chính nó không được gắn vào những nơi gọi nó."
       },
       {
         "type": "closing",
         "lines": [
-          "GẮN THẲNG phần mã của hàm được gọi là tối ưu quan trọng nhất, và không phải vì nó tiết kiệm chi phí gọi hàm. Nó MỞ ĐƯỜNG: sau khi gắn thẳng, các tối ưu khác mới nhìn qua được ranh giới hàm.",
-          "Nên gộp tay các hàm nhỏ thành hàm lớn là đi ngược - quá ngưỡng thì không được gắn thẳng, và bạn mất chính tối ưu mình đang cố đạt."
+          "Mọi bất ngờ trong bài có chung một gốc: JIT tối ưu theo lịch sử chạy, nên tốc độ của một dòng mã phụ thuộc vào những gì đã đi qua nó trước đó, chứ không chỉ vào chính dòng mã ấy.",
+          "Bài sau xuống thêm một tầng: dù lệnh máy đã được tối ưu, cách dữ liệu nằm trong bộ nhớ vẫn có thể quyết định tốc độ hơn cả thuật toán."
         ]
       }
     ]

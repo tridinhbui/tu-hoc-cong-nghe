@@ -1,0 +1,48 @@
+id,slug,track,difficulty,blocks,proseWords,listWords,paragraphs,paragraphBlocks,headings,maxListRun,codeBlocks,exercises,codeShowsOutput,hasMistakeSection,hasComplexity,practice,visual,quizCount,codeQuestions,quizExplMedian,repeatedSentences,types
+1860,llm-nhin-tu-phia-api,professional,Trung bình,12,155,0,2,2,2,1,1,1,false,false,false,2,1,5,0,305,0,lead|feynman|heading|paragraph|heading|code|paragraph|conceptTable|callout|exercise|aiLab|closing
+1861,cau-truc-mot-loi-goi-llm,professional,Trung bình,13,78,57,0,0,2,1,2,1,true,false,false,2,1,5,0,278,0,lead|heading|code|list|heading|code|conceptTable|callout|comparison|exercise|flow|scenario|closing
+1862,dau-ra-co-cau-truc-tu-llm,professional,Khó,10,158,49,1,1,1,1,1,1,true,false,false,2,1,5,0,260,0,lead|heading|code|paragraph|list|exercise|callout|flow|scenario|closing
+1863,chi-phi-va-do-tre-llm,professional,Khó,10,160,0,1,1,2,1,0,1,,false,false,2,1,5,0,277,0,lead|heading|paragraph|exercise|heading|conceptTable|callout|chart|scenario|closing
+1864,do-tin-cay-khi-goi-llm,professional,Khó,11,155,90,1,1,1,1,1,1,false,false,false,2,1,5,0,295,0,lead|conceptTable|heading|exercise|paragraph|code|list|callout|flow|sim|closing
+1865,chon-mo-hinh-va-nha-cung-cap-llm,professional,Trung bình,11,126,68,1,1,1,2,1,0,true,false,false,1,1,5,0,310,0,lead|conceptTable|paragraph|heading|code|list|comparison|callout|scenario|flow|closing
+1870,rag-vi-sao-va-luong-co-ban,professional,Trung bình,12,140,0,1,1,2,1,1,1,false,false,false,2,1,5,0,271,0,lead|feynman|heading|conceptTable|heading|paragraph|code|callout|comparison|exercise|scenario|closing
+1871,rag-chia-nho-tai-lieu-chunking,professional,Trung bình,11,131,57,1,1,1,1,1,1,false,false,false,2,1,5,0,292,0,lead|heading|comparison|paragraph|code|list|exercise|callout|chart|scenario|closing
+1872,rag-embedding-va-do-tuong-dong,professional,Khó,10,131,0,1,1,1,1,1,1,false,false,false,2,1,5,0,264,1,lead|heading|paragraph|conceptTable|code|exercise|callout|feynman|scenario|closing
+1873,rag-truy-xuat-tot-hon,professional,Khó,12,147,0,2,2,2,1,1,1,false,false,false,2,1,5,0,277,0,lead|heading|conceptTable|paragraph|heading|code|paragraph|callout|exercise|flow|scenario|closing
+1874,rag-tra-loi-bam-nguon-va-phan-quyen,professional,Khó,13,141,62,1,1,2,2,2,1,false,false,false,2,1,5,0,284,0,lead|heading|code|paragraph|code|heading|comparison|list|callout|exercise|flow|aiLab|closing
+1875,rag-danh-gia-he-thong,professional,Khó,11,128,79,1,1,1,1,1,1,false,false,false,2,1,5,0,296,0,lead|heading|conceptTable|code|exercise|paragraph|list|callout|chart|aiLab|closing
+1880,giao-thuc-goi-cong-cu-tool-calling,professional,Trung bình,13,128,58,1,1,2,1,2,1,false,false,false,2,1,5,0,249,0,lead|feynman|heading|paragraph|code|heading|code|comparison|callout|list|exercise|scenario|closing
+1881,viet-vong-lap-agent-bang-ma,professional,Khó,10,110,47,1,1,1,1,1,1,false,false,false,2,1,5,0,247,0,lead|heading|code|list|callout|exercise|paragraph|flow|scenario|closing
+1882,mcp-model-context-protocol,professional,Trung bình,12,139,51,1,1,2,2,1,0,false,false,false,1,1,5,0,262,0,lead|heading|conceptTable|list|paragraph|code|heading|comparison|callout|scenario|flow|closing
+1883,quyen-toi-thieu-cho-agent,professional,Khó,10,147,0,1,1,1,1,1,1,false,false,false,2,1,5,0,251,0,lead|heading|paragraph|conceptTable|code|exercise|callout|flow|scenario|closing
+1884,workflow-hay-agent,professional,Trung bình,9,74,0,0,0,1,1,1,0,false,false,false,1,1,5,0,256,0,lead|heading|conceptTable|code|comparison|callout|scenario|chart|closing
+1885,quan-sat-agent-observability,professional,Khó,12,152,65,1,1,2,1,1,1,true,false,false,2,1,5,0,261,0,lead|heading|conceptTable|code|exercise|heading|paragraph|list|callout|flow|scenario|closing
+1890,eval-khong-phai-thu-vai-cau,professional,Trung bình,12,131,91,1,1,1,2,1,1,false,false,false,2,1,5,0,285,0,lead|feynman|heading|list|comparison|code|paragraph|conceptTable|callout|exercise|scenario|closing
+1891,bo-du-lieu-vang-golden-set,professional,Trung bình,12,149,77,1,1,2,2,1,0,false,false,false,1,1,5,0,290,0,lead|heading|list|code|callout|heading|paragraph|comparison|conceptTable|scenario|chart|closing
+1892,kiem-tat-dinh-cho-dau-ra-llm,professional,Trung bình,10,119,0,1,1,0,1,1,1,false,false,false,2,1,5,0,251,0,lead|conceptTable|code|callout|exercise|paragraph|comparison|flow|scenario|closing
+1893,llm-lam-giam-khao,professional,Khó,11,140,91,1,1,1,1,1,1,false,false,false,2,1,5,0,296,0,lead|heading|list|code|conceptTable|callout|exercise|paragraph|feynman|aiLab|closing
+1894,eval-trong-ci,professional,Khó,12,138,55,1,1,1,1,2,1,false,false,false,2,1,5,0,273,0,lead|heading|list|code|code|paragraph|exercise|callout|comparison|flow|scenario|closing
+1895,danh-gia-sau-khi-ra-mat,professional,Khó,12,141,115,1,1,2,1,1,0,false,false,false,1,1,5,0,294,1,lead|heading|list|code|paragraph|callout|comparison|heading|list|scenario|flow|closing
+1902,ro-ri-du-lieu-trong-ung-dung-llm,professional,Trung bình,14,275,74,3,3,2,1,1,1,false,false,false,2,1,5,0,267,0,lead|heading|list|callout|heading|paragraph|exercise|paragraph|code|comparison|paragraph|flow|scenario|closing
+1903,dau-ra-llm-la-du-lieu-khong-tin-cay,professional,Trung bình,14,159,62,1,1,2,1,3,1,true,false,false,2,1,5,0,276,0,lead|heading|list|code|code|heading|paragraph|code|callout|comparison|exercise|flow|scenario|closing
+1904,phan-quyen-trong-rag-va-da-nguoi-thue,professional,Khó,12,217,0,2,2,1,1,1,1,false,false,false,2,1,5,0,261,0,lead|heading|paragraph|code|comparison|exercise|conceptTable|callout|paragraph|flow|scenario|closing
+1905,quan-tri-he-thong-llm,professional,Trung bình,14,336,70,2,2,3,1,1,0,false,false,false,1,1,5,1,305,0,lead|heading|code|list|heading|conceptTable|callout|heading|paragraph|paragraph|comparison|scenario|flow|closing
+1910,pipeline-du-lieu-cho-ai,professional,Trung bình,11,87,68,0,0,1,2,1,1,false,false,false,2,1,5,0,272,0,lead|feynman|heading|list|conceptTable|code|exercise|comparison|callout|scenario|closing
+1911,quan-ly-phien-ban-prompt-va-mo-hinh,professional,Trung bình,12,127,64,1,1,1,1,2,1,false,false,false,2,1,5,0,277,0,lead|heading|list|code|code|comparison|callout|paragraph|exercise|flow|scenario|closing
+1913,giam-sat-llm-trong-san-xuat,professional,Trung bình,10,67,62,0,0,1,1,1,1,true,false,false,2,1,5,0,279,0,lead|conceptTable|code|heading|exercise|list|callout|flow|scenario|closing
+1914,du-an-bot-tai-lieu-noi-bo-ban-ky-su,professional,Khó,14,90,154,0,0,3,2,2,1,false,false,false,2,1,5,0,243,0,lead|heading|code|code|callout|heading|list|heading|list|comparison|exercise|flow|scenario|closing
+1915,du-an-agent-cskh-len-production,professional,Khó,13,95,87,0,0,2,1,2,1,false,false,false,2,1,5,0,280,0,lead|heading|code|code|comparison|heading|list|callout|comparison|exercise|flow|scenario|closing
+1920,container-la-gi-va-khong-phai-la-gi,professional,Trung bình,8,99,0,0,0,1,1,1,0,true,false,false,1,1,5,0,270,0,lead|feynman|heading|conceptTable|code|callout|sim|closing
+1921,dockerfile-va-bo-nho-dem-tung-lop,professional,Trung bình,10,99,54,1,1,1,2,1,1,false,false,false,2,1,5,0,238,0,lead|code|heading|paragraph|comparison|list|exercise|flow|sim|closing
+1923,volume-bien-moi-truong-va-container-phu-du,professional,Trung bình,8,74,0,0,0,0,1,1,1,false,false,false,2,1,5,0,287,0,lead|conceptTable|code|callout|exercise|flow|sim|closing
+1924,nhieu-dich-vu-voi-compose,professional,Trung bình,9,84,0,1,1,1,1,1,1,false,false,false,2,1,5,0,251,0,lead|code|heading|paragraph|comparison|exercise|flow|scenario|closing
+1925,du-an-dong-goi-mot-ung-dung,professional,Khó,9,40,87,0,0,1,1,2,1,false,false,false,2,1,5,0,213,0,lead|code|code|heading|list|exercise|flow|sim|closing
+1930,ci-la-gi-va-vi-sao-can-no,professional,Trung bình,8,87,55,0,0,1,1,0,1,,false,false,2,1,5,0,247,0,lead|feynman|heading|list|callout|exercise|scenario|closing
+1932,cache-va-song-song-trong-pipeline,professional,Trung bình,8,33,67,0,0,1,1,1,1,false,false,false,2,1,5,0,247,0,lead|code|heading|list|exercise|flow|scenario|closing
+1933,bi-mat-va-quyen-trong-pipeline,professional,Khó,9,81,0,0,0,1,1,1,1,false,false,false,2,1,5,0,225,0,lead|code|heading|comparison|callout|exercise|flow|scenario|closing
+1934,trien-khai-tu-dong-canary-va-quay-lai,professional,Khó,8,74,0,0,0,0,1,1,1,false,false,false,2,1,5,0,276,0,lead|conceptTable|code|callout|exercise|flow|scenario|closing
+1935,test-chap-chon-va-giu-pipeline-xanh,professional,Trung bình,8,45,70,0,0,0,1,1,1,false,false,false,2,1,5,0,243,0,lead|comparison|code|list|exercise|flow|scenario|closing
+1940,tai-hien-thu-hep-gia-thuyet,professional,Trung bình,8,81,76,0,0,1,1,0,1,,false,false,2,1,5,1,267,0,lead|feynman|heading|list|callout|exercise|scenario|closing
+1942,git-bisect-tim-commit-gay-loi,professional,Trung bình,7,77,0,0,0,0,1,1,1,false,false,false,2,1,5,0,236,0,lead|code|callout|exercise|flow|sim|closing
+1944,loi-tranh-chap-va-loi-luc-co-luc-khong,professional,Khó,7,46,0,0,0,0,1,1,1,false,false,false,2,1,5,0,294,0,lead|comparison|code|exercise|flow|scenario|closing
+1945,viet-lai-su-co-va-kiem-thu-hoi-quy,professional,Trung bình,7,35,0,0,0,0,1,1,1,false,false,false,2,1,5,0,238,0,lead|code|comparison|exercise|flow|scenario|closing

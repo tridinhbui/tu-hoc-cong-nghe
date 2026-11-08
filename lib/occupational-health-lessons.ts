@@ -802,16 +802,16 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
     "emoji": "🏁",
     "track": "personal",
     "isFundamental": false,
-    "whyItMatters": "Cả bốn rủi ro trong chặng đều có chung một tính chất: chúng tích tụ âm thầm và chỉ báo khi đã muộn. Một danh sách kiểm ngắn chạy đều còn hơn nhiều so với sự cảnh giác, vì cảnh giác cũng cạn.",
+    "whyItMatters": "Cả bốn rủi ro trong chặng đều có chung một tính chất: chúng tích tụ âm thầm và chỉ báo rõ khi đã muộn. Một danh sách kiểm ngắn chạy đều còn hơn nhiều so với sự cảnh giác, vì cảnh giác cũng cạn.",
     "openingQuestion": "Điểm chung của cả bốn rủi ro trong chặng này là gì?",
     "openingOptions": [
-      "Chúng tích tụ âm thầm và chỉ phát tín hiệu khi tổn thương đã đáng kể",
+      "Chúng tích tụ âm thầm, dấu hiệu sớm mờ nhạt nên thường bị bỏ qua tới khi đã muộn",
       "Chúng đều bắt nguồn từ việc làm việc quá nhiều giờ trong thời gian dài",
       "Chúng đều có thể phòng tránh hoàn toàn nếu công ty có chính sách phù hợp",
       "Chúng đều xuất hiện rõ rệt hơn khi người làm nghề bước qua tuổi trung niên"
     ],
     "correctOption": 0,
-    "explanation": "Kiệt sức có ba biểu hiện mà biểu hiện đầu bị nhầm với mệt thường. Lệ thuộc công cụ chỉ lộ ra khi có sự cố. Chấn thương do lặp lại không đau lúc đang hình thành. Và nhịp làm việc kém thì biểu hiện thành công việc phải sửa lại chứ không thành cảm giác nào rõ ràng. Chính tính chất chung đó là lý do một danh sách kiểm chạy đều hiệu quả hơn sự cảnh giác.",
+    "explanation": "Kiệt sức có ba biểu hiện mà biểu hiện đầu bị nhầm với mệt thường. Lệ thuộc công cụ chỉ lộ ra khi có sự cố. Chấn thương do lặp lại thường chỉ hơi tê hoặc mỏi lúc đang hình thành, dễ bị bỏ qua. Và nhịp làm việc kém thì biểu hiện thành công việc phải sửa lại chứ không thành cảm giác nào rõ ràng. Cả bốn đều có tín hiệu sớm, chỉ là tín hiệu nhỏ và đến từ từ, nên không ai để ý nếu không có một giờ cố định để nhìn vào chúng.",
     "diagram": [
       {
         "label": "Kiệt sức: mức kiểm soát, không phải số giờ",
@@ -831,19 +831,19 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
     ],
     "realWorldExample": {
       "company": "Vì sao danh sách kiểm hơn cảnh giác",
-      "description": "Cảnh giác đòi bạn nhớ ra đúng lúc, mà đúng lúc là khi bạn đang bận và mệt - tức là lúc trí nhớ hoạt động kém nhất. Danh sách kiểm chạy vào một thời điểm cố định thì không phụ thuộc vào việc bạn có nhớ hay không."
+      "description": "Phi công và kíp mổ dùng danh sách kiểm không phải vì họ kém trí nhớ, mà vì bước dễ bị bỏ nhất thường là bước quen nhất, làm vào lúc áp lực nhất. Bốn câu hỏi cuối tuần dùng cùng nguyên lý ở quy mô nhỏ: đặt việc nhận ra vào một giờ cố định, thay vì trông vào lúc bạn chợt nhớ."
     },
     "quiz": [
       {
         "question": "Vì sao danh sách kiểm hiệu quả hơn việc tự nhắc mình cảnh giác?",
         "options": [
           "Vì cảnh giác đòi bạn nhớ ra đúng lúc bạn đang bận và mệt nhất",
-          "Vì danh sách kiểm bao quát được nhiều loại rủi ro hơn hẳn so với trí nhớ của một người",
-          "Vì danh sách kiểm có thể chia sẻ cho cả đội cùng thực hiện một cách đồng bộ",
-          "Vì việc ghi lại kết quả kiểm tra giúp theo dõi được xu hướng qua thời gian"
+          "Vì danh sách kiểm bắt được mọi rủi ro, kể cả những thứ nó không hỏi tới",
+          "Vì cảnh giác chỉ hỏng khi bạn lười, còn danh sách thì ép bạn phải chăm hơn",
+          "Vì danh sách kiểm hằng tuần thay được việc đi khám khi tay tê kéo dài"
         ],
         "correct": 0,
-        "explanation": "Đây là cùng lập luận với bốn cơ chế chống thiên kiến ở chặng rà soát code: thứ có tác dụng là thứ không đòi bạn nhận ra đúng lúc. Ba lợi ích còn lại đều có thật nhưng chúng là lợi ích phụ."
+        "explanation": "Đây là cùng lập luận với bốn cơ chế chống thiên kiến ở chặng rà soát code: thứ có tác dụng là thứ không đòi bạn nhận ra đúng lúc. Cảnh giác hỏng vì bận và mệt chứ không vì lười. Và danh sách có giới hạn rõ: nó chỉ bắt được thứ nó hỏi, còn tê hoặc đau kéo dài nhiều tuần là lý do đi khám chứ không phải một dòng để tự chấm."
       },
       {
         "question": "Câu hỏi nào kiểm tra được nguy cơ kiệt sức nhanh nhất?",
@@ -854,7 +854,7 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
           "Tuần qua tôi có hoàn thành được các mục tiêu đã đặt ra từ đầu tuần không"
         ],
         "correct": 0,
-        "explanation": "Vì mức kiểm soát mới là yếu tố dự báo nên câu hỏi phải nhắm vào đó. Câu về số giờ nghe hợp lý nhất nhưng nó đo sai thứ - đúng cái nhầm lẫn mà bài đầu chặng đã chỉ ra."
+        "explanation": "Mức kiểm soát dự báo kiệt sức tốt hơn số giờ đơn thuần, nên câu hỏi nhanh nhất nhắm vào đó. Số giờ vẫn đáng ghi như một tín hiệu phụ, vì khối lượng việc cũng góp vào kiệt sức; nhưng nếu chỉ hỏi số giờ thì bạn bỏ sót người làm ít giờ mà mất dần quyền quyết - đúng cái nhầm lẫn bài đầu chặng đã chỉ ra. Mệt cuối ngày là biểu hiện đầu dễ nhầm với mệt thường, còn hoàn thành mục tiêu đo năng suất chứ không đo rủi ro."
       },
       {
         "question": "Câu hỏi nào kiểm tra được mức lệ thuộc công cụ?",
@@ -871,27 +871,27 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
         "question": "Vì sao nên chọn một thay đổi thay vì làm cả bốn cùng lúc?",
         "options": [
           "Vì làm bốn cùng lúc thì vài tuần sau bạn duy trì được không cái nào",
-          "Vì mỗi thay đổi cần thời gian để thấy được kết quả nên phải làm lần lượt",
-          "Vì bốn rủi ro có mức độ nghiêm trọng khác nhau nên cần xử lý theo thứ tự ưu tiên",
-          "Vì thay đổi nhiều thứ cùng lúc khiến bạn không biết thứ nào mang lại hiệu quả"
+          "Vì mười phút mỗi tuần của danh sách không đủ thời gian cho bốn thay đổi",
+          "Vì ba mục còn lại sẽ tự lên điểm khi mục thấp nhất đã được sửa xong",
+          "Vì kiệt sức nguy hiểm nhất nên luôn phải sửa nó trước ba rủi ro còn lại"
         ],
         "correct": 0,
-        "explanation": "Đây là cùng kết luận với bài tổng kết chặng rà soát code, và nó lặp lại vì nó là sai lầm phổ biến nhất khi đọc xong một danh sách các thứ nên làm. Việc không biết thứ nào hiệu quả là vấn đề thật nhưng nhỏ hơn nhiều."
+        "explanation": "Đây là cùng kết luận với bài tổng kết chặng rà soát code: sức duy trì thói quen mới của một người có hạn, chia cho bốn thì không cái nào đủ. Mười phút là thời gian chấm điểm, không phải thời gian sửa. Bốn rủi ro có cơ chế khác nhau nên sửa một mục không kéo ba mục kia lên. Và thứ tự sửa đi theo điểm bạn chấm, không theo rủi ro nào nghe đáng sợ nhất."
       },
       {
         "question": "Thay đổi nào trong chặng này rẻ nhất so với tác dụng nó mang lại?",
         "options": [
-          "Nâng màn hình lên ngang tầm mắt, vì nó tốn ít tiền và chỉ phải làm đúng một lần",
-          "Gom các cuộc họp trong ngày lại thành một khối để lấy thời gian liền mạch",
-          "Tự nghĩ cách giải trước khi hỏi công cụ để giữ được kỹ năng nền của mình",
-          "Giành lại quyền quyết ở một phần công việc để giảm nguy cơ kiệt sức về lâu dài"
+          "Nâng màn hình máy tính lên ngang tầm mắt",
+          "Gom các cuộc họp trong ngày thành một khối",
+          "Tự nghĩ cách giải trước khi hỏi công cụ",
+          "Giành lại quyền quyết ở một phần công việc"
         ],
         "correct": 0,
-        "explanation": "Điểm phân biệt là ba thay đổi kia đều đòi duy trì hằng ngày hoặc đòi thoả thuận với người khác. Nâng màn hình thì làm một lần rồi nó tự có tác dụng mãi mãi mà không cần bạn nhớ tới nó nữa."
+        "explanation": "Điểm phân biệt là ba thay đổi kia đều đòi duy trì hằng ngày hoặc đòi thoả thuận với người khác. Kê lại màn hình tốn ít tiền và chỉ làm một lần, sau đó không cần bạn nhớ tới nữa."
       }
     ],
     "keyTakeaways": [
-      "Cả bốn rủi ro đều tích tụ âm thầm và chỉ báo khi đã muộn.",
+      "Cả bốn rủi ro đều tích tụ âm thầm và chỉ báo rõ khi đã muộn.",
       "Danh sách kiểm hơn cảnh giác, vì cảnh giác đòi bạn nhớ ra đúng lúc đang bận nhất.",
       "Kiệt sức hỏi về mức KIỂM SOÁT, không hỏi về số giờ.",
       "Lệ thuộc công cụ hỏi về khả năng GIẢI THÍCH, không hỏi về tỷ lệ sử dụng.",
@@ -900,42 +900,42 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
     "practicePrompt": {
       "question": "Bạn muốn bắt đầu bằng một thay đổi duy nhất. Nên chọn theo tiêu chí nào?",
       "options": [
-        "Chọn cái làm một lần rồi có tác dụng mãi, thay vì cái đòi duy trì hằng ngày",
-        "Chọn cái nhắm vào đúng rủi ro mà bạn đang có nhiều dấu hiệu nhất trong cả bốn cái",
+        "Mục bạn chấm thấp nhất; nếu hai mục ngang nhau, chọn cái chỉ cần làm một lần",
+        "Luôn chọn cái làm một lần rồi có tác dụng mãi, kể cả khi mục đó đang được chấm cao",
         "Chọn cái dễ thực hiện nhất để tạo đà rồi mới chuyển sang những cái khó hơn",
         "Chọn cái mà đội của bạn cũng đang quan tâm để có thêm sự hỗ trợ từ mọi người"
       ],
       "correct": 0,
-      "explanation": "Lựa chọn thứ hai nghe đúng nhất nhưng nó bỏ qua vấn đề duy trì - mà duy trì mới là chỗ phần lớn nỗ lực thất bại. Một thay đổi một lần thì không cần bạn nhớ tới nó nữa, nên nó không cạnh tranh với bất cứ thứ gì."
+      "explanation": "Mục chấm thấp nhất là chỗ bạn đang có nhiều dấu hiệu nhất, tức là chỗ tổn hại đang tích tụ - đó là luật bài này dạy, và cũng là luật mà bài tập chấm điểm trong bài này dùng. Thay đổi làm một lần là cách phá thế hoà: khi hai mục ngang điểm, nó thắng vì không cần duy trì nên không cạnh tranh với thứ gì. Nhưng chọn nó bất kể điểm là sửa chỗ đang ổn trong khi dấu hiệu thật vẫn tích tụ. Chọn cái dễ nhất tạo được đà nhưng có thể nhắm sai chỗ; sự quan tâm của đội giúp duy trì, nhưng không cho bạn biết rủi ro đang nằm ở đâu."
     },
     "summary": {
-      "keyIdea": "Bốn rủi ro cùng một tính chất: tích tụ âm thầm, báo khi đã muộn.",
-      "formula": "Danh sách kiểm chạy đều > cảnh giác, vì cảnh giác cũng cạn.",
+      "keyIdea": "Bốn rủi ro cùng một tính chất: tích tụ âm thầm, chỉ báo rõ khi đã muộn.",
+      "formula": "Chấm bốn mục 1-5 mỗi tuần → sửa mục thấp nhất → hoà điểm thì chọn thứ làm một lần.",
       "commonMistake": "Đọc xong bốn bài rồi quyết tâm làm cả bốn thứ cùng lúc.",
       "action": "Chạy bốn câu hỏi kiểm tra và chọn đúng một thay đổi."
     },
     "application": {
       "title": "Làm ngay hôm nay",
       "message": "Chạy bốn câu hỏi: tuần qua tôi có quyền quyết gì, tôi có đưa vào sản phẩm thứ gì mình không giải thích được, màn hình có ngang tầm mắt, và tôi có được khối liền mạch nào không.",
-      "secondary": "Rồi chọn ĐÚNG MỘT thay đổi. Nếu phải gợi ý: nâng màn hình lên ngang tầm mắt, vì đó là thứ duy nhất làm một lần rồi có tác dụng mãi mà không cần bạn nhớ tới nữa."
+      "secondary": "Chấm mỗi câu từ 1 đến 5, rồi chọn ĐÚNG MỘT thay đổi: mục bạn chấm thấp nhất, hoà điểm thì mục chỉ cần làm một lần. Ghi luôn ngày bạn sẽ làm nó vào lịch."
     },
     "sections": [
       {
         "type": "lead",
-        "text": "Chặng này đi qua bốn rủi ro mà nghề lập trình đặt lên người làm nghề: kiệt sức, lệ thuộc công cụ, chấn thương do lặp lại, và nhịp làm việc kém."
+        "text": "Chặng này đi qua bốn rủi ro mà nghề lập trình đặt lên người làm nghề: kiệt sức (burnout), lệ thuộc công cụ, chấn thương do lặp lại (RSI), và nhịp làm việc kém.\nBài tổng kết không nhắc lại từng bài. Nó trả lời một câu khác: vì sao bốn rủi ro rất khác nhau lại cần cùng một cách phòng - một danh sách kiểm (checklist) ngắn - và cách đó trông như thế nào trong mười phút mỗi tuần."
       },
       {
         "type": "heading",
-        "text": "Điểm chung của cả bốn"
+        "text": "Bốn rủi ro khác nhau, cùng một cách lộ ra muộn"
       },
       {
         "type": "callout",
-        "label": "Chúng chỉ báo khi đã muộn",
-        "text": "Kiệt sức có biểu hiện đầu bị nhầm với mệt thường. Lệ thuộc công cụ chỉ lộ ra khi có sự cố. Chấn thương do lặp lại không đau lúc đang hình thành. Nhịp làm việc kém biểu hiện thành công việc phải sửa lại chứ không thành cảm giác nào rõ ràng."
+        "label": "Chúng chỉ báo rõ khi đã muộn",
+        "text": "Kiệt sức có biểu hiện đầu bị nhầm với mệt thường, nên người ta nghỉ một cuối tuần rồi coi như xong. Lệ thuộc công cụ chỉ lộ ra khi có sự cố, vì lúc mọi thứ chạy thì không ai phải tự giải thích đoạn mã. Chấn thương do lặp lại thường chỉ hơi tê hoặc mỏi lúc đang hình thành, đỡ đi sau một đêm ngủ, nên dễ bị bỏ qua cho tới khi thành đau kéo dài. Nhịp làm việc kém biểu hiện thành công việc phải sửa lại chứ không thành cảm giác nào rõ ràng.\nĐiểm chung không phải là không có tín hiệu. Tín hiệu sớm có thật nhưng nhỏ, và mỗi ngày chỉ tệ hơn hôm qua một chút. Đó đúng là loại thay đổi người ta kém nhận ra nhất, vì bạn so hôm nay với hôm qua chứ không so với ba tháng trước. Tê hoặc đau kéo dài nhiều tuần là lý do đi khám, không phải việc để một danh sách kiểm tự xử lý."
       },
       {
         "type": "paragraph",
-        "text": "Chính vì vậy mà một danh sách kiểm chạy đều hiệu quả hơn sự cảnh giác. Cảnh giác đòi bạn nhớ ra đúng lúc, mà đúng lúc là khi bạn đang bận và mệt - tức là lúc trí nhớ hoạt động kém nhất."
+        "text": "Chính vì vậy mà một danh sách kiểm chạy đều hiệu quả hơn sự cảnh giác. Cảnh giác đòi bạn nhớ ra đúng lúc, mà đúng lúc là khi bạn đang bận và mệt - tức là lúc trí nhớ hoạt động kém nhất.\nDanh sách kiểm đổi hai thứ. Nó dời việc nhận ra từ lúc bận sang một giờ cố định, ví dụ mười phút chiều thứ Sáu, nên không còn phụ thuộc vào việc bạn có chợt nhớ hay không. Và nó cho bạn một con số để so với tuần trước: điểm 3 về mức kiểm soát tuần này chưa nói lên gì, nhưng 4, 4, 3, 2 qua bốn tuần là một xu hướng mà cảm giác không bao giờ cho bạn thấy.\nGiới hạn của nó cũng rõ: danh sách chỉ bắt được thứ nó hỏi. Bốn câu dưới đây nhắm vào bốn rủi ro của chặng này, không thay cho khám sức khoẻ, và chỉ có ích khi bạn chấm thật chứ không chấm cho đẹp."
       },
       {
         "type": "heading",
@@ -948,7 +948,7 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
           {
             "vi": "Kiểm soát",
             "en": "autonomy",
-            "def": "Tuần qua tôi có quyền quyết gì trong công việc của mình, và điều đó có đang giảm không? Hỏi về kiểm soát, KHÔNG hỏi về số giờ."
+            "def": "Tuần qua tôi có quyền quyết gì trong công việc của mình, và điều đó có đang giảm không? Hỏi về kiểm soát trước; số giờ chỉ là tín hiệu phụ."
           },
           {
             "vi": "Đánh giá được",
@@ -975,18 +975,18 @@ export const OCCUPATIONAL_HEALTH_LESSONS: Lesson[] = [
         "type": "comparison",
         "left": {
           "label": "Thứ làm một lần",
-          "text": "Nâng màn hình lên ngang tầm mắt. Làm một lần rồi nó tự có tác dụng mãi mãi, không cần bạn nhớ tới nó nữa - nên nó không cạnh tranh với bất cứ thứ gì."
+          "text": "Nâng màn hình lên ngang tầm mắt. Làm một lần rồi nó tự có tác dụng mãi, không cần bạn nhớ tới nó nữa - nên nó không cạnh tranh với bất cứ thứ gì. Đây là lựa chọn khi các mục ngang điểm nhau, hoặc khi chính mục thân thể là mục thấp nhất."
         },
         "right": {
           "label": "Thứ phải duy trì",
-          "text": "Gom họp, tự nghĩ trước khi hỏi công cụ, giành lại quyền quyết. Tác dụng lớn hơn, nhưng chúng đòi duy trì hằng ngày hoặc đòi thoả thuận với người khác."
+          "text": "Gom họp, tự nghĩ trước khi hỏi công cụ, giành lại quyền quyết. Chúng đòi duy trì hằng ngày hoặc đòi thoả thuận với người khác. Nhưng nếu mục của chúng là mục bạn chấm thấp nhất, đó vẫn là chỗ cần sửa trước: rẻ mà sai chỗ thì không đáng."
         }
       },
       {
         "type": "closing",
         "lines": [
-          "Đọc xong bốn bài rồi quyết tâm làm cả bốn thứ cùng lúc là sai lầm phổ biến nhất - vài tuần sau bạn duy trì được không cái nào. Đây là cùng kết luận với chặng rà soát code, và nó lặp lại vì cùng một lý do.",
-          "Nếu phải gợi ý một thứ để bắt đầu: cột bên trái. Nó rẻ nhất so với tác dụng, và nó không đòi gì ở bạn sau lần đầu."
+          "Đọc xong bốn bài rồi quyết tâm làm cả bốn thứ cùng lúc là sai lầm phổ biến nhất. Đây là cùng kết luận với chặng rà soát code, và nó lặp lại vì cùng một lý do: sức duy trì thói quen mới của một người có hạn.",
+          "Thứ tự chọn: mục chấm thấp nhất trước, hoà điểm thì chọn thứ làm một lần. Rồi đặt mười phút chiều thứ Sáu vào lịch ngay hôm nay - một danh sách chưa có giờ chạy thì vẫn chỉ là một lời tự nhắc."
         ]
       }
     ]

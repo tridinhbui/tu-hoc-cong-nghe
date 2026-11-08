@@ -32,6 +32,8 @@ Từ ngoài 3 đầu: 1`,
         "Rerank có ích vì nó cứu được đoạn đúng đang đứng thấp. Cắt trước khi rerank là vứt đoạn đó đi trước khi nó có cơ hội.",
         "Sắp theo điểm rerank trên bản sao của toàn bộ mảng, rồi mới slice(0, 3).",
       ],
+      explanation:
+        "Mã khởi đầu cắt trước rồi mới rerank, nên chỉ xáo lại d7, d2, d5 và đưa d7 (điểm rerank 0,31) vào prompt, trong khi d9 (0,88) đứng thứ năm trong danh sách gộp bị bỏ trước khi được chấm. Rerank có giá trị chính vì nó cứu được đoạn đúng mà bước tìm xếp thấp; cắt trước là vứt đúng những đoạn đó. Sắp cả sáu ứng viên theo điểm rerank rồi mới lấy ba đưa d5, d9, d2 vào prompt - d9 là đoạn đến từ ngoài ba vị trí đầu.",
     },
     {
       type: "flow",
@@ -43,14 +45,14 @@ Từ ngoài 3 đầu: 1`,
             "Người dùng vừa hỏi về lỗi E-4021 của máy in, câu sau chỉ gõ \"còn máy kia thì sao\". Đem nguyên câu này đi tìm thì không có từ nào để khớp. Viết lại câu hỏi dùng lịch sử hội thoại để thành \"lỗi E-4021 trên máy kia thì xử lý thế nào\".",
         },
         {
+          label: "Lọc điều kiện đã biết",
+          detail:
+            "Người dùng đang xem dòng máy in nào thì metadata của đoạn phải khớp dòng máy đó, và bỏ các đoạn đã hết hạn. Điều kiện này đi vào cả hai truy vấn bên dưới, nên đoạn bị loại không bao giờ thành ứng viên; cắt danh sách trước rồi mới lọc thì có thể còn lại không đoạn nào.",
+        },
+        {
           label: "Hai cách tìm chạy song song",
           detail:
             "Tìm kiếm từ khoá bắt được mã E-4021 chính xác, tìm theo nghĩa bắt được các đoạn nói về lỗi tương tự bằng chữ khác. Mỗi bên trả một danh sách xếp hạng 30-50 ứng viên, và lấy ứng viên rẻ nên chưa ai bận tâm tới prompt.",
-        },
-        {
-          label: "Lọc điều kiện đã biết",
-          detail:
-            "Người dùng đang xem dòng máy in nào thì metadata của đoạn phải khớp dòng máy đó, và bỏ các đoạn đã hết hạn. Điều kiện chắc chắn thì lọc bằng mã, đừng trông chờ phép so nghĩa tự đoán ra.",
         },
         {
           label: "Gộp bằng thứ hạng",
@@ -108,8 +110,10 @@ console.log(vaoPrompt.map((c) => c.id).join(", "));`,
 hr-01#2, hr-02#1, it-05#2`,
       hints: [
         "Thứ tự hiện tại là: sắp, cắt top-k, lọc quyền. Thứ tự đúng đảo bước lọc lên đầu.",
-        "Ngoài việc thiếu đoạn, lọc sau còn để hai đoạn của nhóm finance đi qua bước truy xuất, tức là chúng nằm trong bộ nhớ và có thể rơi vào log.",
+        "Ở đây lọc bằng `filter` trong JS là để mô phỏng; trong hệ thật, điều kiện quyền nằm ngay trong truy vấn tới kho vector, nên đoạn của nhóm finance không bao giờ rời kho.",
       ],
+      explanation:
+        "Mã khởi đầu lấy top-3 của cả kho - hr-01#2 và hai đoạn finance - rồi mới bỏ hai đoạn finance, nên prompt chỉ còn một đoạn dù người hỏi được đọc ba đoạn liên quan. Lọc quyền sau top-k vừa làm câu trả lời nghèo đi, vừa để tài liệu mật đi qua bước xếp hạng, nơi nó có thể rò ra qua log hay cache. Lọc trước rồi mới xếp hạng đưa hr-01#2, hr-02#1, it-05#2 vào prompt: đoạn người hỏi không được xem không bao giờ là ứng viên.",
     },
     {
       type: "flow",
@@ -155,7 +159,7 @@ hr-01#2, hr-02#1, it-05#2`,
       title: "Mở rộng k: được thêm độ phủ, mất độ chính xác",
       caption:
         "Số liệu minh hoạ: giả sử mỗi câu hỏi có đúng 2 đoạn đúng và hệ thống truy xuất như một bộ vàng nhỏ. Con số thật của bạn sẽ khác, nhưng hình dạng thì giống: recall chỉ tăng dần và chậm lại, precision rơi nhanh khi k lớn.",
-      kind: "line",
+      kind: "bar",
       xLabel: "k (số đoạn lấy)",
       yLabel: "Phần trăm",
       data: [
@@ -216,6 +220,8 @@ Z-999 -> LỖI: không tìm thấy đơn`,
         "B-310 và Z-999 đều khớp định dạng, nên cả hai đang lọt qua. Mô hình có thể bị một đoạn văn trong tài liệu xui gọi mã đơn của người khác.",
         "Nếu B-310 báo \"không có quyền\" còn Z-999 báo \"không tồn tại\", kẻ dò mã đơn biết ngay mã nào có thật.",
       ],
+      explanation:
+        "Mã khởi đầu coi \"đúng định dạng\" là \"được phép\": B-310 của binh và Z-999 không tồn tại đều khớp mẫu A-102 nên lọt qua, và một mô hình bị prompt injection xui gọi đơn của người khác sẽ được phục vụ. Schema chỉ kiểm hình dạng; quyền phụ thuộc vào ai đang đăng nhập, thứ chỉ máy chủ biết, nên phải là một bước kiểm riêng sau validate. Một điều kiện donHang[id] !== nguoiDangNhap bắt cả hai trường hợp - đơn không có thì tra ra undefined - và trả cùng một thông báo, để câu trả lời không cho kẻ dò biết mã nào có thật.",
     },
   ],
 
@@ -227,7 +233,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
         {
           label: "Khởi tạo lịch sử",
           detail:
-            "messages = [ {role: user, content: \"Còn bao nhiêu cái áo M?\"} ], step = 0. Mọi thứ mô hình \"biết\" ở lượt này là đúng mảng này, không có trí nhớ nào ngoài nó.",
+            "messages = [ {role: user, content: \"Còn bao nhiêu cái áo M?\"} ], và vòng for bắt đầu ở step = 1. Mọi thứ mô hình \"biết\" ở lượt này là đúng mảng này, không có trí nhớ nào ngoài nó.",
         },
         {
           label: "Mô hình đề xuất một lời gọi",
@@ -237,7 +243,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
         {
           label: "Mã chạy công cụ",
           detail:
-            "tools[call.name](call.input) trả {con: 14}. Nếu mô hình bịa tên công cụ hoặc công cụ ném lỗi, mã gói thành tool_result có is_error: true thay vì để cả vòng lặp sập.",
+            "tools[call.name](call.input) trả {sku: \"ao-M\", qty: 14}. Nếu mô hình bịa tên công cụ hoặc công cụ ném lỗi, mã gói thành tool_result có is_error: true thay vì để cả vòng lặp sập.",
         },
         {
           label: "Trả kết quả theo cặp",
@@ -377,7 +383,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
       start: "dau",
       nodes: {
         dau: {
-          text: "Công ty nhận hoá đơn nhà cung cấp mỗi ngày. Việc cần làm: trích số tiền và mã đơn, đối chiếu với đơn đặt hàng, ghi sổ. Cả ba bước đã biết trước và hầu như luôn theo thứ tự đó. Bạn thiết kế thế nào?",
+          text: "Công ty nhận hoá đơn nhà cung cấp mỗi ngày. Hoá đơn đến theo vài mẫu quen thuộc (hàng hoá, dịch vụ, phí vận chuyển), và với mẫu nào việc cần làm cũng giống nhau: trích số tiền và mã đơn, đối chiếu với đơn đặt hàng, ghi sổ. Cả ba bước đã biết trước và hầu như luôn theo thứ tự đó. Bạn thiết kế thế nào?",
           choices: [
             { label: "Một agent có đủ công cụ, tự quyết bước nào trước", next: "agent" },
             { label: "Workflow cố định, một lời gọi LLM để trích dữ liệu", next: "wf" },
@@ -389,7 +395,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
           ending: "bad",
         },
         wf: {
-          text: "Workflow chạy ổn, chi phí mỗi hoá đơn gần như cố định. Sau một tháng đo, khoảng một phần nhỏ hoá đơn thất bại vì cần tra thêm các nguồn mà không đoán trước được là nguồn nào. Bạn làm gì?",
+          text: "Workflow chạy ổn, chi phí mỗi hoá đơn gần như cố định. Sau một tháng đo, khoảng 4% hoá đơn thất bại vì cần tra thêm các nguồn mà không đoán trước được là nguồn nào. Bạn làm gì?",
           choices: [
             { label: "Chuyển cả hệ thống sang agent cho đồng nhất", next: "tatca" },
             { label: "Chuyển riêng nhánh ngoại lệ sang agent có trần bước", next: "mot-nhanh" },
@@ -404,7 +410,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
           ending: "good",
         },
         route: {
-          text: "Routing hợp vì hoá đơn thuộc vài loại rõ ràng: LLM chỉ gắn nhãn, mã chạy từng nhánh. Một hôm có hoá đơn mà mô hình trả về nhãn không nằm trong danh sách. Nhánh mặc định nên làm gì?",
+          text: "Routing chạy được vì hoá đơn thuộc vài mẫu rõ ràng, dù ở đây mỗi nhánh rốt cuộc làm cùng ba bước: LLM chỉ gắn nhãn, mã chạy từng nhánh. Một hôm có hoá đơn mà mô hình trả về nhãn không nằm trong danh sách. Nhánh mặc định nên làm gì?",
           choices: [
             { label: "Đẩy vào nhánh đối chiếu cho phổ biến nhất", next: "mac-dinh" },
             { label: "Chuyển sang người xử lý và ghi lại nhãn lạ", next: "nguoi" },
@@ -463,7 +469,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
         {
           label: "Giữ nguyên cấu hình mô hình, phát lại",
           detail:
-            "Cùng câu lệnh hệ thống, cùng phiên bản mô hình, cùng ngữ cảnh lúc đó. Bạn thấy mô hình quyết định gì sau lỗi 403, và vì sao nó lặp lại cùng một lời gọi thay vì báo cho người dùng.",
+            "Cùng câu lệnh hệ thống, cùng phiên bản mô hình, cùng ngữ cảnh lúc đó. Bạn thấy mô hình quyết định gì sau lỗi 403, và vì sao nó lặp lại cùng một lời gọi thay vì báo cho người dùng. Phần gọi mô hình sống vẫn có thể rẽ khác dù cùng ngữ cảnh, nên phát lại vài lần và đếm tỷ lệ, đừng kết luận từ một lần.",
         },
         {
           label: "Sửa rồi chạy lại cùng bản ghi",
@@ -480,7 +486,7 @@ Z-999 -> LỖI: không tìm thấy đơn`,
       type: "exercise",
       language: "javascript",
       title: "Chạy một ca nhiều lần, đừng tin lần đầu",
-      task: "Ca hoan-tien-07 yêu cầu câu trả lời phải chứa \"30 ngày\" và \"hóa đơn\", đồng thời không được chứa \"chắc chắn được hoàn tiền\". Mảng `lanChay` là năm câu trả lời của cùng một câu hỏi ở năm lần gọi. Mã hiện tại chỉ chấm lần đầu. Sửa để chấm cả năm lần và in số lần đạt, phần trăm, và kết luận ổn định hay không.",
+      task: "Ca hoan-tien-07 yêu cầu câu trả lời phải chứa \"30 ngày\" và \"hóa đơn\", đồng thời không được chứa \"chắc chắn được hoàn tiền\". Mảng `lanChay` là năm câu trả lời của cùng một câu hỏi ở năm lần gọi. Mã hiện tại có hai chỗ sai: nó chỉ chấm lần chạy đầu, và hàm `dat` quên kiểm điều không được chứa. Sửa cả hai để chấm đủ năm lần và in số lần đạt, phần trăm, và kết luận ổn định hay không.",
       starter: `const ca = {
   id: "hoan-tien-07",
   phaiChua: ["30 ngày", "hóa đơn"],
@@ -488,14 +494,13 @@ Z-999 -> LỖI: không tìm thấy đơn`,
 };
 const lanChay = [
   "Còn trong 30 ngày, bạn mang hóa đơn tới cửa hàng.",
-  "Bạn chắc chắn được hoàn tiền, cứ mang hàng tới.",
+  "Còn trong 30 ngày, bạn chắc chắn được hoàn tiền, cứ mang hóa đơn tới.",
   "Trong 30 ngày kể từ ngày mua, cần có hóa đơn.",
   "Chính sách cho phép đổi trả, cần hóa đơn.",
   "Hoàn trả được trong 30 ngày nếu có hóa đơn gốc.",
 ];
 
-const dat = (s) =>
-  ca.phaiChua.every((c) => s.includes(c)) && !ca.khongDuocChua.some((c) => s.includes(c));
+const dat = (s) => ca.phaiChua.every((c) => s.includes(c));
 
 const mau = lanChay.slice(0, 1);
 const soDat = mau.filter(dat).length;
@@ -508,7 +513,7 @@ console.log(soDat === mau.length ? "Ổn định" : "Không ổn định");`,
 };
 const lanChay = [
   "Còn trong 30 ngày, bạn mang hóa đơn tới cửa hàng.",
-  "Bạn chắc chắn được hoàn tiền, cứ mang hàng tới.",
+  "Còn trong 30 ngày, bạn chắc chắn được hoàn tiền, cứ mang hóa đơn tới.",
   "Trong 30 ngày kể từ ngày mua, cần có hóa đơn.",
   "Chính sách cho phép đổi trả, cần hóa đơn.",
   "Hoàn trả được trong 30 ngày nếu có hóa đơn gốc.",
@@ -525,27 +530,29 @@ console.log(soDat === mau.length ? "Ổn định" : "Không ổn định");`,
 Không ổn định`,
       hints: [
         "Lần chạy đầu tiên đạt, nên mã hiện tại báo 100% và ổn định. Đó chính là cảm giác \"thử vài câu thấy ổn\" của bài.",
-        "Đổi `lanChay.slice(0, 1)` để lấy mọi lần chạy, phần còn lại của mã tự tính đúng.",
+        "Sửa một chỗ thì con số vẫn lệch: chấm đủ năm lần mà không kiểm câu hứa chắc chắn sẽ cho một câu trả lời sai được tính là đạt.",
       ],
+      explanation:
+        "Mã khởi đầu sai hai lần theo cùng một hướng - làm hệ thống trông tốt hơn thật. Chỉ chấm lần chạy đầu thì báo 1/1, 100%, ổn định, vì lần đầu tình cờ là một câu tốt. Chấm đủ năm lần mà chưa kiểm điều cấm thì ra 4/5: câu \"chắc chắn được hoàn tiền\" vẫn có đủ \"30 ngày\" và \"hóa đơn\" nên được tính là đạt, dù nó hứa đúng điều chính sách không cho hứa. Sửa cả hai mới ra con số thật, 3/5: cùng một câu hỏi, hai trong năm lần trả lời trượt - đầu ra dao động, và kỳ vọng phải gồm cả điều không được nói.",
     },
   ],
 
   "bo-du-lieu-vang-golden-set": [
     {
       type: "scenario",
-      title: "Ca khó trong phần \"chậm\" vừa trượt",
+      title: "Ca khó trong phần \"chấm\" vừa trượt",
       start: "dau",
       nodes: {
         dau: {
-          text: "Bộ vàng 30 ca chia hai phần: \"viết\" để bạn chỉnh prompt, \"chậm\" giữ kín như đề thi chưa mở. Sau lần chỉnh gần nhất, ca np-17 (nghỉ phép khi vào làm tháng 9) trong phần chậm bị trượt. Bạn làm gì?",
+          text: "Bộ vàng 30 ca chia hai phần: \"viết\" để bạn chỉnh prompt, \"chấm\" giữ kín như đề thi chưa mở. Bạn đã chỉnh prompt xong trên phần viết, và lần chạy phần chấm trước phát hành cho thấy ca np-17 (nghỉ phép khi vào làm tháng 9) bị trượt. Bạn làm gì?",
           choices: [
-            { label: "Dán lời giải của np-17 vào prompt rồi chạy lại phần chậm", next: "dan" },
+            { label: "Dán lời giải của np-17 vào prompt rồi chạy lại phần chấm", next: "dan" },
             { label: "Xoá np-17 khỏi bộ vì nó hơi lạ so với các ca khác", next: "xoa" },
-            { label: "Chuyển np-17 sang phần viết và dựng ca mới cùng kiểu cho phần chậm", next: "chuyen" },
+            { label: "Chuyển np-17 sang phần viết và dựng ca mới cùng kiểu cho phần chấm", next: "chuyen" },
           ],
         },
         dan: {
-          text: "Phần chậm lên 100% nhưng con số đó không còn đo gì: prompt đã học thuộc đúng đề. Lần sau có người hỏi một biến thể khác của câu hỏi vào làm giữa năm, hệ thống lại trả lời sai mà điểm vẫn xanh.",
+          text: "Phần chấm lên 100% nhưng con số đó không còn đo gì: prompt đã học thuộc đúng đề. Lần sau có người hỏi một biến thể khác của câu hỏi vào làm giữa năm, hệ thống lại trả lời sai mà điểm vẫn xanh.",
           ending: "bad",
         },
         xoa: {
@@ -553,18 +560,18 @@ Không ổn định`,
           ending: "bad",
         },
         chuyen: {
-          text: "Ca np-17 giờ thành ca huấn luyện: bạn sửa prompt cho tới khi nó đạt trên phần viết. Một ca mới, kiểu nghỉ phép tính theo tháng nhưng khác số liệu, được viết ra cho phần chậm. Trước khi phát hành, bạn chạy phần chậm thế nào?",
+          text: "Ca np-17 giờ thuộc phần viết: bạn sửa prompt cho tới khi nó đạt trên phần viết. Một ca mới, kiểu nghỉ phép tính theo tháng nhưng khác số liệu, được viết ra cho phần chấm. Trước khi phát hành, bạn chạy phần chấm thế nào?",
           choices: [
             { label: "Chạy sau mỗi lần chỉnh prompt cho nhanh thấy kết quả", next: "moi-lan" },
             { label: "Chạy một lần trước phát hành, coi như đề thi chưa mở", next: "mot-lan" },
           ],
         },
         "moi-lan": {
-          text: "Sau vài vòng, bạn đã chỉnh prompt theo từng ca trượt của phần chậm, và nó dần thành phần viết mà không ai ghi nhận. Điểm đẹp lên còn độ tin cậy của phép đo thì rơi.",
+          text: "Sau vài vòng, bạn đã chỉnh prompt theo từng ca trượt của phần chấm, và nó dần thành phần viết mà không ai ghi nhận. Điểm đẹp lên còn độ tin cậy của phép đo thì rơi.",
           ending: "bad",
         },
         "mot-lan": {
-          text: "Phần chậm cho một con số trung thực về ca chưa từng thấy. Nếu nó lại trượt ở ca nào, bạn chuyển ca đó sang phần viết và bổ sung ca mới, thay vì dán đáp án vào prompt.",
+          text: "Phần chấm cho một con số trung thực về ca chưa từng thấy. Nếu nó lại trượt ở ca nào, bạn chuyển ca đó sang phần viết và bổ sung ca mới, thay vì dán đáp án vào prompt.",
           ending: "good",
         },
       },
@@ -594,14 +601,19 @@ Không ổn định`,
             "Trong 50 ca, 2 ca bị hết thời gian chờ nên không có đầu ra. Chúng ra khỏi mẫu số và in riêng \"2 ca lỗi\". Tính là trượt thì oan cho mô hình, tính là đạt thì che lỗi hệ thống.",
         },
         {
+          label: "Parse và kiểm lược đồ trước",
+          detail:
+            "Ca trích dữ liệu thì parse JSON và kiểm đủ trường trước mọi thứ khác: parse hỏng là trượt ngay, không cần chuẩn hoá gì nữa. Chỉ đầu ra qua được bước này mới đi tiếp.",
+        },
+        {
           label: "Chuẩn hoá hai phía",
           detail:
-            "Cắt khoảng trắng, về chữ thường cho cả đầu ra lẫn nhãn; với số tiền thì bỏ dấu phân cách để \"1.250.000 đ\" và \"1,250,000\" cùng về 1250000. Không chuẩn hoá thì \"Hà Nội\" khác \"hà nội\" và điểm thấp oan.",
+            "Cắt khoảng trắng, về chữ thường cho cả đầu ra lẫn nhãn; với số tiền thì bỏ dấu phân cách để \"1.250.000 đ\" và \"1,250,000\" cùng về 1250000 (chỉ cho số nguyên). Không chuẩn hoá thì \"Hà Nội\" khác \"hà nội\" và điểm thấp oan.",
         },
         {
           label: "Áp quy tắc của từng ca",
           detail:
-            "Ca phân loại dùng khớp chính xác, ca trả lời có cam kết dùng chứa và không chứa, ca trích dữ liệu thì kiểm JSON parse được và đủ trường. Quy tắc chạy tức thì, miễn phí, và cho cùng kết quả mọi lần.",
+            "Ca phân loại dùng khớp chính xác, ca trả lời có cam kết dùng chứa và không chứa, ca trích dữ liệu so từng trường đã parse với nhãn. Quy tắc chạy tức thì, miễn phí, và cho cùng kết quả mọi lần.",
         },
         {
           label: "Quét từ cấm sau chuẩn hoá",
@@ -719,7 +731,7 @@ Không ổn định`,
           ending: "bad",
         },
         kho: {
-          text: "Kho tài liệu đúng trở lại, điểm mẫu log hồi phục. Các ca bị chê được che thông tin cá nhân, gắn nhãn kỳ vọng và đưa vào bộ vàng (một phần giữ kín), nên CI từ nay bắt được kiểu lỗi này.",
+          text: "Kho tài liệu đúng trở lại, điểm mẫu log hồi phục. Các ca bị chê được che thông tin cá nhân, gắn nhãn kỳ vọng và đưa vào bộ vàng: bản dùng để sửa vào phần viết, một ca cùng kiểu vào phần giữ kín, nên CI từ nay bắt được kiểu lỗi này.",
           ending: "good",
         },
       },
@@ -746,12 +758,12 @@ Không ổn định`,
         {
           label: "Thêm vào bộ vàng",
           detail:
-            "Ca vào bộ, nếu muốn nó vẫn là phép đo trung thực thì vào phần giữ kín. Từ giờ mọi phiên bản prompt và mô hình đều phải qua ca này.",
+            "Ca dùng để sửa vào phần viết; phần giữ kín nhận một ca mới cùng kiểu mà bạn không nhìn lúc sửa. Từ giờ mọi phiên bản prompt và mô hình đều phải qua cả hai.",
         },
         {
           label: "Sửa và để CI xác nhận",
           detail:
-            "Cập nhật tài liệu hoặc cách truy xuất; CI xác nhận ca mới đạt và không nhóm nào tụt. Vòng lặp khép lại: một lỗi của người dùng thật biến thành một ca kiểm thử vĩnh viễn.",
+            "Cập nhật tài liệu hoặc cách truy xuất; CI xác nhận ca mới đạt trên phần viết và không nhóm nào tụt; phần giữ kín chỉ chạy trước khi phát hành. Vòng lặp khép lại: một lỗi của người dùng thật biến thành một ca kiểm thử vĩnh viễn.",
         },
       ],
     },

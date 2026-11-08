@@ -38,7 +38,7 @@ export const P45_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       steps: [
         {
           label: "Khách gõ câu hỏi",
-          detail: "\"Đơn của tôi, số 0912 345 678, chưa tới.\" Nguyên văn câu này đang nằm trong yêu cầu HTTP, và mọi bước sau đều có thể giữ một bản sao.",
+          detail: "\"Đơn 10234 của tôi chưa tới, gọi tôi số 0912 345 678.\" Nguyên văn câu này đang nằm trong yêu cầu HTTP, và mọi bước sau đều có thể giữ một bản sao.",
         },
         {
           label: "Che PII trước khi rời hệ thống",
@@ -111,6 +111,8 @@ dauRa.forEach((raw, i) => console.log((i + 1) + ": " + kiem(raw)));`,
 4: tu choi: so tien vuot gia tri don
 5: tu choi: khong phai JSON
 6: tu choi: hanh dong khong cho phep`,
+      explanation:
+        "Mã khởi đầu dừng ở tên hành động, nên ba đầu ra hỏng vẫn được chấp nhận: số tiền âm, đơn 99999 không thuộc khách, và 900.000 cho một đơn trị giá 120.000. Kiểm quyền sở hữu đứng trước số tiền vì trần số tiền là giá trị của đúng đơn ấy - với một đơn không thuộc khách thì không có trần nào để so. Danh sách đơn lấy từ phiên chứ không từ chuỗi mô hình trả, nên một đầu ra bị lái không tự cấp quyền cho mình được. Number.isInteger cùng điều kiện lớn hơn 0 loại cả số âm, số thập phân lẫn chuỗi \"50000\".",
       hints: [
         "Kiểm tra theo thứ tự: hành động, rồi đơn có thuộc khách không, rồi mới tới số tiền. Đơn 99999 phải bị từ chối vì không thuộc khách, dù số tiền của nó có hợp lệ.",
         "Object.hasOwn(donCuaKhach, o.ma_don) cho biết đơn có thuộc khách này không, và donCuaKhach[o.ma_don] là trần của số tiền.",
@@ -130,11 +132,11 @@ dauRa.forEach((raw, i) => console.log((i + 1) + ": " + kiem(raw)));`,
         },
         {
           label: "Validate schema",
-          detail: "Đủ trường, đúng kiểu, giá trị trong khoảng. so_tien = -50000 qua được parse nhưng chết ở bước này.",
+          detail: "Đủ trường hanh_dong, ma_don, so_tien, đúng kiểu. Thiếu một trường là từ chối; giá trị nào cần dữ liệu của phiên để xét thì chưa xét ở đây.",
         },
         {
-          label: "Allowlist và quyền sở hữu",
-          detail: "Hành động có nằm trong danh sách cho tính năng này không, mã đơn có thuộc khách đang chat không. Quyền lấy từ phiên của mã, không lấy từ chuỗi mô hình trả.",
+          label: "Allowlist, quyền sở hữu, rồi số tiền",
+          detail: "Hành động có nằm trong danh sách cho tính năng này không, mã đơn có thuộc khách đang chat không, rồi mới tới số tiền: so_tien = -50000 hay lớn hơn giá trị đơn bị chặn ở đây, đúng thứ tự trong bài tập. Quyền lấy từ phiên của mã, không lấy từ chuỗi mô hình trả.",
         },
         {
           label: "Đưa tới nơi dùng bằng API an toàn",
@@ -307,9 +309,11 @@ for (const [ten, cfg] of Object.entries(cfgs)) {
 tom_tat: model chua ghim
 phan_loai: thieu phien ban prompt; canary qua lon
 chuyen_ngu: model chua ghim; canary qua lon`,
+      explanation:
+        "Mã khởi đầu chỉ biết một quy tắc, nên phan_loai - prompt rỗng, canary 40% - được báo \"on\", còn chuyen_ngu chỉ bị báo một nửa. Mỗi quy tắc là một if riêng, không nối bằng else: một cấu hình có thể sai nhiều chỗ cùng lúc, và viết else if thì chuyen_ngu chỉ còn báo lỗi đầu tiên. Lợi ích của việc viết thành hàm là nó chạy cho mọi tính năng ở mỗi pull request: prompt rỗng làm mô hình chạy không có câu lệnh hệ thống, -latest để nhà cung cấp đổi hành vi thay bạn, và canary 40% đem gần một nửa người dùng ra thử một bản chưa kiểm.",
       hints: [
         "Mỗi kiểm tra là một dòng if đẩy một chuỗi vào mảng loi; giữ đúng thứ tự model, prompt, canary để dòng in ra khớp.",
-        "Prompt rỗng so sánh bằng cfg.prompt === \"\", canary quá lớn là cfg.canary > 10.",
+        "Prompt rỗng và canary quá lớn là hai điều kiện riêng; mỗi cái một dòng if, đúng thứ tự trong đề.",
       ],
     },
     {
@@ -334,7 +338,7 @@ chuyen_ngu: model chua ghim; canary qua lon`,
         },
         {
           label: "Nâng hoặc lui bằng một con số",
-          detail: "Ổn thì tăng canary lên dần, rồi đổi stable. Hỏng thì đặt canary_percent về 0, và hôm sau vẫn trả lời được \"cái gì đã đổi\" trong năm phút.",
+          detail: "Ổn thì tăng canary lên dần, rồi đổi stable. Hỏng thì đặt canary_percent về 0, và câu hỏi \"cái gì đã đổi\" trả lời được bằng một truy vấn log theo prompt_version.",
         },
       ],
     },
@@ -347,11 +351,11 @@ chuyen_ngu: model chua ghim; canary qua lon`,
       steps: [
         {
           label: "Kiểm hạn mức của người dùng",
-          detail: "Trước mọi việc khác, kiểm số yêu cầu và token của người này trong phút và trong ngày. Vượt thì trả lỗi rõ ràng, chưa tốn xu nào cho mô hình.",
+          detail: "Trước mọi việc khác, đếm yêu cầu và token còn lại của người này trong phút và trong ngày. Vượt thì trả mã 429 kèm Retry-After để ứng dụng biết lúc nào được hỏi lại, chưa tốn xu nào cho mô hình.",
         },
         {
           label: "Chuẩn hoá và tra cache kết quả",
-          detail: "Cắt hai đầu, gộp khoảng trắng, NFC, chữ thường, ghép với prompt_version và model_id làm khoá. Trúng thì trả luôn, không gọi mô hình.",
+          detail: "Cắt hai đầu, gộp khoảng trắng, NFC, chữ thường, ghép với prompt_version, model_id và phạm vi quyền của người hỏi làm khoá. Trúng thì trả luôn, không gọi mô hình.",
         },
         {
           label: "Trượt cache, dựng prompt có thứ tự",
@@ -362,8 +366,8 @@ chuyen_ngu: model chua ghim; canary qua lon`,
           detail: "Agent có số vòng và số token tối đa. Một vòng lặp lỗi chạy 200 lượt sẽ dừng ở trần thay vì chạy qua đêm.",
         },
         {
-          label: "Ghi chi phí vào ngân sách ngày",
-          detail: "Token vào và ra cộng vào ngân sách của tính năng. Cảnh báo ở 50% và 80%, và cảnh báo riêng khi tốc độ tiêu tăng bất thường, nên bạn biết trước khi hết tiền.",
+          label: "Ghi chi phí theo tính năng và theo người dùng",
+          detail: "Token vào và ra nhân giá của đúng model_id, cộng vào ngân sách của tính năng và của người hỏi. Ghi theo cả hai chiều thì khi cảnh báo kêu, bạn thấy ngay đó là một tính năng hay một tài khoản đang đốt tiền.",
         },
       ],
     },
@@ -403,7 +407,7 @@ chuyen_ngu: model chua ghim; canary qua lon`,
       type: "exercise",
       language: "python",
       title: "Khoá cache thiếu nhóm làm lộ tài liệu",
-      task: "Bot trả lời theo tài liệu mà nhóm của người hỏi được xem. Mô phỏng dưới đây có cache: khoá hiện chỉ gồm câu hỏi, nên khi phòng Kinh doanh hỏi sau phòng Tài chính, cache trả nhầm câu trả lời trích tài liệu tài chính. Sửa cach_key để nhóm nằm trong khoá. Chương trình in từng lượt (trúng hay trượt cache, tài liệu nào được trả) và số lượt rò rỉ.",
+      task: "Bot trả lời theo tài liệu mà nhóm của người hỏi được xem. Mô phỏng dưới đây có cache: khoá hiện chỉ gồm câu hỏi, nên khi phòng Kinh doanh hỏi sau phòng Tài chính, cache trả nhầm câu trả lời trích tài liệu tài chính. Sửa cache_key để nhóm nằm trong khoá. Chương trình in từng lượt (trúng hay trượt cache, tài liệu nào được trả) và số lượt rò rỉ.",
       starter: `cache = {}
 yeu_cau = [
     ("tai_chinh", "luong quy nay"),
@@ -413,7 +417,7 @@ yeu_cau = [
     ("tai_chinh", "luong quy nay"),
 ]
 
-def cach_key(nhom, cau_hoi):
+def cache_key(nhom, cau_hoi):
     return cau_hoi
 
 def tra_loi(nhom, cau_hoi):
@@ -422,7 +426,7 @@ def tra_loi(nhom, cau_hoi):
 ro_ri = 0
 trung = 0
 for nhom, cau_hoi in yeu_cau:
-    key = cach_key(nhom, cau_hoi)
+    key = cache_key(nhom, cau_hoi)
     if key in cache:
         kq, tt = cache[key], "HIT"
         trung += 1
@@ -444,7 +448,7 @@ yeu_cau = [
     ("tai_chinh", "luong quy nay"),
 ]
 
-def cach_key(nhom, cau_hoi):
+def cache_key(nhom, cau_hoi):
     return (cau_hoi, nhom)
 
 def tra_loi(nhom, cau_hoi):
@@ -453,7 +457,7 @@ def tra_loi(nhom, cau_hoi):
 ro_ri = 0
 trung = 0
 for nhom, cau_hoi in yeu_cau:
-    key = cach_key(nhom, cau_hoi)
+    key = cache_key(nhom, cau_hoi)
     if key in cache:
         kq, tt = cache[key], "HIT"
         trung += 1
@@ -473,6 +477,8 @@ kinh_doanh | hoan ung | MISS | tai lieu kinh_doanh
 tai_chinh | luong quy nay | HIT | tai lieu tai_chinh
 Trung cache: 1/5
 Ro ri: 0/5`,
+      explanation:
+        "Khoá chỉ có câu hỏi nên phòng Kinh doanh hỏi cùng câu sau phòng Tài chính sẽ trúng mục cache của phòng Tài chính, và nhận câu trả lời trích tài liệu tài chính mà không lần tìm kiếm có lọc quyền nào chạy. Đưa nhóm vào khoá thì mỗi phòng có mục riêng; lượt thứ năm vẫn trúng vì cùng nhóm hỏi lại cùng câu, nên cache vẫn bớt được lời gọi mà không còn là đường vòng qua bộ lọc. Trong hệ thật, khoá còn có prompt_version và model_id, và với người thuộc nhiều nhóm thì dùng danh sách nhóm đã sắp xếp, để cùng một tập nhóm luôn ra cùng một khoá.",
       hints: [
         "Hai người ở hai nhóm khác nhau hỏi cùng một câu phải ra hai khoá khác nhau; hãy đưa nhóm vào khoá.",
         "Trả về một bộ (cau_hoi, nhom) là đủ. Cùng nhóm hỏi lại vẫn trúng cache, nên lượt thứ năm là HIT.",
@@ -480,7 +486,7 @@ Ro ri: 0/5`,
     },
     {
       type: "flow",
-      title: "Một câu hỏi đi qua bảy hộp của bot tài liệu",
+      title: "Một câu hỏi đi qua đường truy vấn của bot tài liệu",
       steps: [
         {
           label: "SSO cho ra danh sách nhóm",
@@ -515,54 +521,59 @@ Ro ri: 0/5`,
       type: "exercise",
       language: "python",
       title: "Quy tắc chuyển người bằng mã, không bằng mô hình",
-      task: "should_handoff quyết định có chuyển hội thoại cho nhân viên không. Quy tắc: chuyển nếu tin nhắn chứa một trong các từ khoá (nhân viên, kiện, luật sư), HOẶC công cụ lỗi liên tiếp từ 2 lần trở lên, HOẶC số tiền khách yêu cầu hoàn lớn hơn 2.000.000. Mã hiện chỉ biết từ \"nhân viên\", nên ba trường hợp còn lại vẫn để agent tự xử lý. Ngưỡng tiền là minh hoạ; ngưỡng thật do đội CSKH ký duyệt.",
+      task: "should_handoff quyết định có chuyển hội thoại cho nhân viên không. Quy tắc: chuyển nếu tin nhắn chứa một trong các từ khoá (nhân viên, sẽ kiện, luật sư), HOẶC công cụ lỗi liên tiếp từ 2 lần trở lên, HOẶC số tiền khách yêu cầu hoàn lớn hơn 2.000.000. Mã hiện chỉ biết từ \"nhân viên\", nên ba trường hợp còn lại vẫn để agent tự xử lý. Ngưỡng tiền là minh hoạ; ngưỡng thật do đội CSKH ký duyệt.",
       starter: `TU_KHOA = ["nhân viên"]
 NGUONG_TIEN = 2_000_000
 NGUONG_LOI = 2
 
-casos = [
+ca = [
     ("Đơn 10234 giao tới đâu rồi?", 0, 0),
     ("Cho tôi gặp nhân viên", 0, 0),
     ("Tra giúp đơn 10234", 2, 0),
     ("Hoàn cho tôi 3.500.000đ", 0, 3_500_000),
     ("Hoàn cho tôi 150.000đ", 0, 150_000),
     ("Tôi sẽ kiện các bạn", 0, 0),
+    ("Kiện hàng của tôi đâu rồi?", 0, 0),
 ]
 
 def should_handoff(text, loi, tien):
     t = text.lower()
     return any(k in t for k in TU_KHOA)
 
-for i, (text, loi, tien) in enumerate(casos, 1):
+for i, (text, loi, tien) in enumerate(ca, 1):
     print(str(i) + ": " + ("chuyen nguoi" if should_handoff(text, loi, tien) else "agent xu ly"))`,
-      solution: `TU_KHOA = ["nhân viên", "kiện", "luật sư"]
+      solution: `TU_KHOA = ["nhân viên", "sẽ kiện", "luật sư"]
 NGUONG_TIEN = 2_000_000
 NGUONG_LOI = 2
 
-casos = [
+ca = [
     ("Đơn 10234 giao tới đâu rồi?", 0, 0),
     ("Cho tôi gặp nhân viên", 0, 0),
     ("Tra giúp đơn 10234", 2, 0),
     ("Hoàn cho tôi 3.500.000đ", 0, 3_500_000),
     ("Hoàn cho tôi 150.000đ", 0, 150_000),
     ("Tôi sẽ kiện các bạn", 0, 0),
+    ("Kiện hàng của tôi đâu rồi?", 0, 0),
 ]
 
 def should_handoff(text, loi, tien):
     t = text.lower()
     return any(k in t for k in TU_KHOA) or loi >= NGUONG_LOI or tien > NGUONG_TIEN
 
-for i, (text, loi, tien) in enumerate(casos, 1):
+for i, (text, loi, tien) in enumerate(ca, 1):
     print(str(i) + ": " + ("chuyen nguoi" if should_handoff(text, loi, tien) else "agent xu ly"))`,
       expectedOutput: `1: agent xu ly
 2: chuyen nguoi
 3: chuyen nguoi
 4: chuyen nguoi
 5: agent xu ly
-6: chuyen nguoi`,
+6: chuyen nguoi
+7: agent xu ly`,
+      explanation:
+        "Mã khởi đầu chỉ có một từ khoá, nên ba ca phải chuyển người - công cụ lỗi hai lần, đòi hoàn 3.500.000đ, dọa kiện - vẫn để agent tự xử lý. Ba điều kiện nối bằng or vì chỉ cần một tín hiệu là đủ chuyển; ngưỡng lỗi dùng >= vì quy tắc nói \"từ 2 lần trở lên\", ngưỡng tiền dùng > vì quy tắc nói \"lớn hơn\". Từ khoá là cụm \"sẽ kiện\" chứ không phải \"kiện\": so chuỗi con với \"kiện\" thì ca 7 \"Kiện hàng của tôi đâu rồi?\" cũng bị chuyển, và nhân viên nhận cả những câu hỏi giao hàng thường ngày. Vì quyết định nằm trong mã, một bộ ca như thế này kiểm được nó - điều không làm được với một lời dặn trong prompt.",
       hints: [
         "Có ba điều kiện nối bằng or: từ khoá, số lần lỗi, số tiền. Từ khoá cần cập nhật cả danh sách TU_KHOA.",
-        "Hằng NGUONG_LOI và NGUONG_TIEN đã khai báo sẵn; dùng loi >= NGUONG_LOI và tien > NGUONG_TIEN.",
+        "Hằng NGUONG_LOI và NGUONG_TIEN đã khai báo sẵn; để ý \"từ 2 lần trở lên\" và \"lớn hơn\" khác nhau ở dấu so sánh. Câu 7 nói về kiện hàng, không phải kiện tụng.",
       ],
     },
     {
@@ -625,8 +636,8 @@ for i, (text, loi, tien) in enumerate(casos, 1):
           detail: "File CSS vừa sửa nằm trong nội dung được chép, nên đầu vào khác. Đây là bước đầu tiên bị dựng lại, và nó nhanh vì chỉ chép tệp.",
         },
         {
-          label: "CMD và các bước sau",
-          detail: "Mọi bước đứng sau một lớp đã đổi phải dựng lại, dù bản thân không đổi. Vì vậy việc đặt COPY . . xuống sau npm ci quyết định cả lần dựng nhanh hay chậm.",
+          label: "EXPOSE và CMD",
+          detail: "Với BuildKit, hai dòng này chỉ ghi vào cấu hình image, không phải bước dựng, nên không có gì để chạy lại. Nếu dưới COPY . . có một RUN (như npm run build), RUN đó sẽ dựng lại dù dòng lệnh không đổi, vì lớp cha đã khác. Vì vậy đặt RUN npm ci phía trên COPY . . quyết định lần dựng mất vài giây hay vài phút.",
         },
       ],
     },
@@ -651,7 +662,7 @@ for i, (text, loi, tien) in enumerate(casos, 1):
         },
         {
           label: "COPY --from chỉ lấy thành phẩm",
-          detail: "Chỉ node_modules và dist được chép sang. Những gì không được nêu tên thì không có mặt trong image cuối.",
+          detail: "Chỉ package.json, node_modules và dist được chép sang. Những gì không được nêu tên thì không có mặt trong image cuối.",
         },
         {
           label: "USER node rồi quét lỗ hổng",
@@ -684,7 +695,7 @@ for i, (text, loi, tien) in enumerate(casos, 1):
         },
         {
           label: "Dọn dẹp mà không xoá nhầm",
-          detail: "docker system prune --volumes coi volume không gắn vào container đang chạy là không dùng. Nếu cơ sở dữ liệu đang dừng đúng lúc đó, dữ liệu của bạn đi cùng.",
+          detail: "docker system prune xoá container đã dừng trước, nên volume của chúng không còn ai dùng; thêm --volumes thì những volume ấy bị xoá theo - từ Docker Engine 23 mặc định chỉ volume vô danh, như volume Postgres tự tạo khi quên -v. Đặt tên cho volume, và đừng chạy prune --volumes trên máy có cơ sở dữ liệu đang dừng.",
         },
       ],
     },
@@ -705,7 +716,7 @@ for i, (text, loi, tien) in enumerate(casos, 1):
         },
         {
           label: "Healthcheck của db chạy định kỳ",
-          detail: "Compose gọi một kiểm tra nhỏ (ví dụ hỏi Postgres đã sẵn sàng chưa) cho tới khi nó báo khoẻ. Đây là khoảnh khắc \"đã sẵn sàng\", khác với \"đã khởi động\".",
+          detail: "Docker Engine chạy định kỳ một kiểm tra nhỏ bên trong container (ví dụ pg_isready hỏi Postgres đã sẵn sàng chưa) cho tới khi nó báo khoẻ; Compose chỉ khai báo lệnh kiểm và đọc trạng thái. Đây là khoảnh khắc \"đã sẵn sàng\", khác với \"đã khởi động\".",
         },
         {
           label: "app chờ đúng điều kiện",

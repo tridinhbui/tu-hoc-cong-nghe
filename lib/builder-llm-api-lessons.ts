@@ -39,22 +39,22 @@ export const BUILDER_LLM_API_LESSONS: Lesson[] = [
       { label: "Ứng dụng tự lưu lịch sử cho lượt sau" },
     ],
     realWorldExample: {
-      company: "Bot chăm sóc khách hàng nội bộ",
+      company: "OpenAI: Chat Completions và Responses API",
       description:
-        "Một nhóm thấy chi phí mỗi hội thoại tăng dần theo số lượt dù câu hỏi ngắn. Nguyên nhân: mỗi lượt gửi lại toàn bộ lịch sử, nên lượt thứ 30 mang theo 29 lượt trước. Họ chuyển sang giữ 6 lượt gần nhất cộng một bản tóm tắt phần cũ, và chi phí mỗi lượt thôi tăng theo độ dài hội thoại.",
+        "Chat Completions API của OpenAI không giữ hội thoại: tài liệu hướng dẫn gửi lại các tin trước trong mảng messages ở mỗi lời gọi. Responses API ra sau cho phép trỏ tới phản hồi trước bằng previous_response_id để máy chủ tự nối chuỗi, nhưng tài liệu nói rõ token của các lượt trước trong chuỗi vẫn được tính là token vào. Lưu phía máy chủ đỡ việc cho lập trình viên; nó không làm lượt thứ 30 rẻ đi.",
     },
     quiz: [
       {
-        question: "Token là gì, nhìn từ phía API?",
+        question: "Đoạn mã này in ra gì?\n```\nconst SYSTEM = 300;\nconst MOI_TIN = 50;\nconst luot = 5;\n\nconst vao = SYSTEM + (luot - 1) * 2 * MOI_TIN + MOI_TIN;\nconsole.log(vao);\n```",
         options: [
-          "Một từ trọn vẹn, nên số token luôn bằng số từ trong câu",
-          "Mẩu văn bản mô hình đọc và sinh, đơn vị tính giới hạn và tiền",
-          "Một ký tự, nên câu 100 chữ cái tốn đúng 100 token khi gửi",
-          "Mã xác thực gửi kèm mỗi lời gọi để nhà cung cấp tính phí",
+          "350 (= 300 + 50, như thể API tự nhớ)",
+          "750 (= 300 + 4 × 2 × 50 + 50, đủ 4 cặp cũ)",
+          "550 (= 300 + 4 × 50 + 50, bỏ sót câu trả lời cũ)",
+          "800 (= 300 + 5 × 2 × 50, tính cả cặp lượt 5 chưa có)",
         ],
         correct: 1,
         explanation:
-          "Token là mẩu văn bản do bộ tách từ (tokenizer) cắt ra: có khi là cả từ, có khi là một phần từ hoặc dấu câu. Tiếng Việt có dấu thường tốn nhiều token hơn tiếng Anh cho cùng nội dung. Giới hạn cửa sổ ngữ cảnh, max tokens và giá đều tính bằng token, nên phải ước lượng bằng token chứ không bằng từ hay ký tự.",
+          "Lượt 5 gửi system prompt (300), bốn cặp hỏi-đáp của lượt 1-4 (4 × 2 × 50 = 400) và câu hỏi mới (50): 750 token vào. Bỏ sót câu trả lời cũ của mô hình (550) là lỗi hay gặp khi tự lưu lịch sử - mô hình sẽ không biết mình đã nói gì. 350 là con số của một API có trạng thái, thứ LLM API không phải. 800 đếm luôn câu trả lời của lượt 5, thứ chưa tồn tại lúc gửi.",
       },
       {
         question: "Cửa sổ ngữ cảnh (context window) giới hạn điều gì?",
@@ -66,7 +66,7 @@ export const BUILDER_LLM_API_LESSONS: Lesson[] = [
         ],
         correct: 0,
         explanation:
-          "Cửa sổ ngữ cảnh là lượng token tối đa mô hình xử lý trong một lời gọi, gồm cả phần bạn gửi lên và phần nó sinh ra. Số lời gọi mỗi phút là giới hạn tốc độ (rate limit), một thứ khác. Vì API không trạng thái, không có khái niệm máy chủ lưu bao nhiêu lượt - ứng dụng gửi gì thì mô hình thấy nấy.",
+          "Cửa sổ ngữ cảnh là lượng token tối đa mô hình xử lý trong một lời gọi, gồm cả phần bạn gửi lên và phần nó sinh ra. Số lời gọi mỗi phút là giới hạn tốc độ (rate limit), một thứ khác. Cửa sổ đếm token trong một lời gọi, không đếm lượt được lưu: kể cả khi nhà cung cấp có tính năng lưu hội thoại phía máy chủ, các lượt cũ vẫn được nạp lại vào ngữ cảnh và vẫn chiếm chỗ trong cùng cái trần đó.",
       },
       {
         question: "Vì sao chi phí mỗi lượt chat tăng dần khi hội thoại dài ra?",
@@ -78,7 +78,7 @@ export const BUILDER_LLM_API_LESSONS: Lesson[] = [
         ],
         correct: 2,
         explanation:
-          "Không trạng thái nghĩa là mô hình đọc lại toàn bộ lịch sử ở mỗi lượt. Lượt 1 gửi một tin, lượt 20 gửi hai mươi tin - token vào tăng tuyến tính mỗi lượt, tổng chi phí cả hội thoại tăng gần như bình phương. Cách xử lý là cắt bớt, tóm tắt phần cũ, hoặc dùng prompt caching cho phần tiền tố cố định.",
+          "Không trạng thái nghĩa là mô hình đọc lại toàn bộ lịch sử ở mỗi lượt. Lượt 1 gửi một tin, lượt 20 gửi lại 19 cặp hỏi-đáp cộng câu hỏi mới - token vào tăng tuyến tính mỗi lượt, tổng chi phí cả hội thoại tăng gần như bình phương. Cách xử lý là cắt bớt, tóm tắt phần cũ, hoặc dùng prompt caching cho phần tiền tố cố định.",
       },
       {
         question: "Đặt nhiệt độ (temperature) = 0 cho tác vụ trích xuất dữ liệu có tác dụng gì?",
@@ -139,7 +139,7 @@ export const BUILDER_LLM_API_LESSONS: Lesson[] = [
     sections: [
       {
         type: "lead",
-        text: "Chặng này dạy bạn gọi mô hình ngôn ngữ lớn (LLM) từ mã như một kỹ sư: mỗi lời gọi tốn bao nhiêu, chậm bao lâu, hỏng ra sao. Bài đầu đặt nền: mô hình trông thế nào từ phía API.",
+        text: "Chặng này dạy bạn gọi mô hình ngôn ngữ lớn (LLM) từ mã như một kỹ sư: mỗi lời gọi tốn bao nhiêu, chậm bao lâu, hỏng ra sao.\nBài đầu đặt nền bằng một hình ảnh: từ phía API, mô hình là một hàm nhận một dãy token và trả một dãy token, không giữ gì giữa hai lần gọi. Lưu lịch sử ở đâu, cắt bớt thế nào, tính tiền ra sao - các bài sau đều suy ra từ hình ảnh đó.",
       },
       {
         type: "feynman",
@@ -154,19 +154,19 @@ export const BUILDER_LLM_API_LESSONS: Lesson[] = [
         ],
         oneLiner: "LLM API là một tổng đài không nhớ bạn: muốn nó biết gì, mỗi lần gọi phải nói lại, và nói bao nhiêu trả tiền bấy nhiêu.",
       },
-      { type: "heading", text: "Token: đơn vị của mọi thứ" },
+      { type: "heading", text: "Mô hình đọc token, và mọi giới hạn đều đếm bằng token" },
       {
         type: "paragraph",
-        text: "Mô hình đọc token - mẩu văn bản do bộ tách từ cắt ra, có khi cả từ, có khi một phần từ. Tiếng Việt có dấu thường tốn nhiều token hơn tiếng Anh. Cửa sổ ngữ cảnh, max tokens và giá đều tính bằng token, nên ước lượng bằng token chứ không bằng từ; số chính xác nằm ở trường usage trong phản hồi.",
+        text: "**Token là gì.** Trước khi tới mô hình, văn bản đi qua bộ tách từ (tokenizer). Bộ này có một từ vựng cố định, cỡ vài chục nghìn tới vài trăm nghìn mẩu, được chọn lúc huấn luyện sao cho chuỗi hay gặp thành một mẩu: một từ tiếng Anh phổ biến thường là một token, còn từ hiếm bị cắt thành vài mảnh. Mô hình chỉ thấy dãy số hiệu của các mẩu đó, và sinh đầu ra cũng từng token một.\n**Vì sao tiếng Việt thường tốn hơn.** Dữ liệu dựng bộ tách từ thường nghiêng về tiếng Anh, nên ít chuỗi tiếng Việt được gộp thành một mẩu, và chữ có dấu chiếm nhiều byte hơn trong UTF-8. Cùng một ý, bản tiếng Việt thường ra nhiều token hơn bản tiếng Anh; chênh bao nhiêu tuỳ bộ tách từ.\n**Hệ quả cho mã.** Cửa sổ ngữ cảnh, max tokens và giá đều tính bằng token, nên ước lượng bằng token chứ không bằng từ hay ký tự. Mỗi nhà cung cấp có bộ tách từ riêng, nên cùng một câu cho số token khác nhau giữa các mô hình; con số chính xác nằm ở trường usage trong phản hồi.",
       },
       { type: "heading", text: "Không trạng thái: lịch sử là việc của bạn" },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Token vào mỗi lượt khi gửi lại cả lịch sử (giả định: 60 token mỗi tin, system prompt 400)",
-        code: `const SYSTEM = 400;
-const MOI_TIN = 60;
+        caption: "Giả định 60 token mỗi tin, system prompt 400. Mỗi lượt gửi lại mọi cặp hỏi-đáp cũ, nên token vào của một lượt tăng đều, còn tổng cả hội thoại tăng theo bình phương số lượt: 66.000 token, gần gấp năm lần con số 30 × 460 = 13.800 mà người ta hay nhẩm.",
+        code: `const SYSTEM = 400;   // token của system prompt, gửi ở mọi lượt
+const MOI_TIN = 60;   // giả định mỗi tin (hỏi hoặc đáp) 60 token
 let tongVao = 0;
 
 for (let luot = 1; luot <= 30; luot++) {
@@ -177,31 +177,30 @@ for (let luot = 1; luot <= 30; luot++) {
     console.log("Lượt " + luot + ": " + vao + " token vào");
   }
 }
-console.log("Cả hội thoại: " + tongVao + " token vào");`,
+console.log("Cả hội thoại: " + tongVao + " token vào");
+// → Lượt 1: 460 token vào
+// → Lượt 10: 1540 token vào
+// → Lượt 30: 3940 token vào
+// → Cả hội thoại: 66000 token vào`,
       },
       {
         type: "paragraph",
-        text: "Mô hình không nhớ gì, nên lượt 30 mang theo cả 29 lượt trước và tốn gấp khoảng mười lần lượt 1.",
+        text: "**Vì sao mô hình không nhớ.** Ở mỗi lời gọi, mô hình tính token kế tiếp từ đúng dãy token nằm trong lời gọi đó; xong lời gọi, không còn gì được giữ lại cho lượt sau. \"Trí nhớ\" của một chatbot thực ra là ứng dụng lưu lịch sử rồi gửi lại. Vì thế lượt 30 ở trên mang theo 29 cặp hỏi-đáp và tốn gần gấp chín lần lượt 1 (3.940 so với 460 token), dù người dùng chỉ gõ một câu ngắn.\n**Giới hạn của bức tranh này.** Một số nhà cung cấp có API lưu hội thoại phía máy chủ, hoặc prompt caching để xử lý lại phần đầu prompt rẻ hơn. Cả hai là lớp tiện ích: lịch sử vẫn nằm trong ngữ cảnh của mỗi lượt, vẫn chiếm chỗ trong cửa sổ ngữ cảnh và thường vẫn được tính tiền - rẻ hơn nếu trúng cache, không phải miễn phí.",
       },
       {
-        type: "conceptTable",
-        title: "Ba tham số hay bị hiểu lầm",
-        concepts: [
-          { vi: "Cửa sổ ngữ cảnh", en: "Context window", def: "Trần token vào + ra của một lời gọi. Hiểu lầm hay gặp: nghĩ là chỉ giới hạn đầu vào." },
-          { vi: "Max tokens", en: "Max tokens", def: "Trần token đầu ra của lời gọi này. Hiểu lầm hay gặp: nghĩ là độ dài mô hình sẽ viết." },
-          { vi: "Nhiệt độ", en: "Temperature", def: "Độ ngẫu nhiên khi lấy mẫu token: thấp thì ổn định hơn, không đúng hơn. Hiểu lầm hay gặp: nghĩ nhiệt độ 0 thì không bịa." },
-        ],
+        type: "paragraph",
+        text: "**Cửa sổ ngữ cảnh chứa cả hai chiều.** Context window là trần số token của một lời gọi, tính cả phần gửi lên lẫn phần mô hình sinh ra. Lịch sử càng dài thì chỗ còn lại cho câu trả lời càng ít.\n**Max tokens là trần, không phải mục tiêu.** Tham số này giới hạn token đầu ra của riêng lời gọi đó. Mô hình không cố viết cho đủ con số; nó viết tới khi xong hoặc bị cắt ngang.\n**Nhiệt độ chỉnh cách lấy mẫu, không chỉnh sự thật.** Ở mỗi bước, mô hình cho ra một phân bố xác suất trên mọi token có thể đi tiếp. Nhiệt độ (temperature) làm phân bố đó nhọn hơn (thấp) hoặc phẳng hơn (cao) trước khi bốc một token. Gần 0, mô hình gần như luôn chọn token có xác suất cao nhất, nên đầu ra ổn định giữa các lần gọi - nhưng một câu sai mà có xác suất cao vẫn được chọn đều đặn. Nhiều hệ thống cũng không bảo đảm nhiệt độ 0 cho kết quả giống hệt từng ký tự. Việc cần đa dạng, như viết nhiều phương án tiêu đề, thì cần nhiệt độ cao hơn.",
       },
       {
         type: "callout",
-        label: "Sắp chạm trần thì làm gì",
-        text: "Giữ vài lượt gần nhất, tóm tắt phần cũ. Đừng tăng max tokens - nó chỉ nới phần đầu ra và ăn thêm chỗ của lịch sử.",
+        label: "Sai lầm thường gặp: nới max tokens khi sắp chạm trần",
+        text: "Khi hội thoại sắp chạm trần cửa sổ ngữ cảnh, tăng max tokens không giúp gì: nó chỉ nới phần đầu ra, và vì cửa sổ chứa cả hai chiều nên còn lấy thêm chỗ của lịch sử. Cách hay dùng là cửa sổ trượt cộng tóm tắt: giữ nguyên vài lượt gần nhất, nén phần cũ thành một đoạn ngắn do ứng dụng lưu. Cái giá là chi tiết của phần cũ có thể mất - một con số khách nhắc ở lượt 3 có thể không còn trong bản tóm tắt.",
       },
       {
         type: "closing",
         lines: [
-          "Từ phía API, mô hình là một hàm: token vào, token ra, không nhớ gì.",
-          "Bài sau: cấu trúc một lời gọi, từng trường một.",
+          "Chi phí tăng theo lượt, trần cửa sổ ngữ cảnh và việc phải tự lưu lịch sử không phải ba vấn đề riêng - cả ba cùng một gốc là lời gọi không giữ gì lại.",
+          "Bài sau mở một lời gọi ra từng trường: vai trò, lịch sử, max tokens và lý do dừng.",
         ],
       },
     ],
@@ -235,9 +234,9 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
       { label: "Phản hồi: nội dung + lý do dừng + usage" },
     ],
     realWorldExample: {
-      company: "Công cụ tóm tắt biên bản họp",
+      company: "OpenAI: max_completion_tokens cho mô hình suy luận",
       description:
-        "Một công cụ nội bộ lưu bản tóm tắt vào wiki. Với cuộc họp dài, bản tóm tắt dừng lửng giữa mục \"Việc cần làm\" mà không ai để ý suốt nhiều tuần, vì ứng dụng không đọc lý do dừng. Sửa bằng một dòng kiểm tra: lý do dừng khác kết thúc tự nhiên thì không lưu và cảnh báo.",
+        "Khi OpenAI ra dòng mô hình suy luận o1 (2024), Chat Completions API dùng tham số max_completion_tokens thay cho max_tokens với các mô hình này, vì token suy luận ẩn cũng tính vào phần đầu ra. Tài liệu của họ cảnh báo: chạm trần khi mô hình còn đang suy luận thì phản hồi có thể không có chữ nào hiển thị, trong khi token vào và token suy luận vẫn bị tính tiền. Ứng dụng chỉ nhìn nội dung thấy một chuỗi rỗng khó hiểu; ứng dụng đọc lý do dừng thấy ngay \"length\".",
     },
     quiz: [
       {
@@ -245,12 +244,12 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
         options: [
           "Trong system prompt, nơi đặt luật chơi cho cả hội thoại",
           "Trong tin nhắn assistant đầu tiên, để mô hình tưởng mình đã hứa",
-          "Nối vào cuối mỗi tin user, để mô hình đọc nó ngay trước khi trả lời",
+          "Trong tin user đầu tiên, rồi bỏ khỏi lịch sử ở các lượt sau",
           "Trong tham số nhiệt độ, vì luật chơi là một dạng giới hạn lấy mẫu",
         ],
         correct: 0,
         explanation:
-          "System prompt (lời nhắn hệ thống) là chỗ dành cho vai trò, luật chơi và định dạng áp dụng xuyên suốt. Nhét luật vào tin user lặp lại tốn token và trộn lẫn với nội dung người dùng gõ, dễ bị ghi đè. Tên trường khác nhau: có API đặt system là tham số riêng, có API đặt nó như một message có role \"system\".",
+          "System prompt (lời nhắn hệ thống) là chỗ dành cho vai trò, luật chơi và định dạng áp dụng xuyên suốt, và được gửi ở mọi lời gọi. Đặt luật trong tin user đầu rồi cắt khỏi lịch sử thì từ lượt sau mô hình không còn thấy luật nữa - API không trạng thái. Luật trộn trong tin user cũng lẫn với nội dung người dùng gõ. Tên trường khác nhau: có API đặt system là tham số riêng, có API đặt nó như một message có role \"system\".",
       },
       {
         question: "Vai trò \"assistant\" trong mảng messages dùng để làm gì?",
@@ -277,16 +276,16 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
           "Max tokens là trần cứng cho phần đầu ra của lời gọi này. Mô hình không nhắm tới con số đó - nó viết tới khi xong hoặc bị cắt. Muốn câu ngắn thì yêu cầu trong prompt; max tokens là rào an toàn chống chi phí và độ trễ vượt tầm, và khi nó cắt thì lý do dừng báo cho bạn biết.",
       },
       {
-        question: "Trường usage trong phản hồi có ích gì cho ứng dụng?",
+        question: "Ứng dụng đặt max_tokens = 20 và nhận phản hồi HTTP 200 dưới đây. Kết luận đúng?\n```\n{\n  \"content\": [\n    { \"type\": \"text\", \"text\": \"Tóm tắt: khách muốn đổi địa chỉ giao đơn 1024 sang\" }\n  ],\n  \"stop_reason\": \"max_tokens\",\n  \"usage\": { \"input_tokens\": 410, \"output_tokens\": 20 }\n}\n```",
         options: [
-          "Cho số token vào và ra thực tế, để tính chi phí từng lời gọi",
-          "Cho biết mô hình đã dùng bao nhiêu phần trăm độ chính xác",
-          "Cho biết số lần người dùng đã gọi API trong ngày hôm đó",
-          "Cho biết còn bao nhiêu token trong hạn mức tháng của tài khoản",
+          "Đầu ra bị cắt ở trần 20 token; không lưu như bản tóm tắt",
+          "Dùng được, vì có HTTP 200 và trong content đã có chữ",
+          "Lời gọi bị cắt nên nhà cung cấp không tính tiền 410 + 20 token",
+          "Mô hình tự dừng vì chưa biết địa chỉ mới, cần hỏi lại khách hàng",
         ],
         correct: 0,
         explanation:
-          "Usage trả số token vào và ra do chính nhà cung cấp đếm, bằng bộ tách từ của mô hình đó. Đây là nguồn đúng nhất để tính chi phí và phát hiện lời gọi phình bất thường. Nó không đo chất lượng, không đếm người dùng, và hạn mức tài khoản thường xem ở trang quản trị hoặc header riêng.",
+          "stop_reason là max_tokens và output_tokens đúng bằng trần 20: câu dừng giữa chừng vì chạm trần, không phải vì mô hình nói xong. HTTP 200 chỉ nói lời gọi đã được xử lý. usage cho thấy cả 410 token vào và 20 token ra đều được đếm - lời gọi bị cắt vẫn tính tiền, nên ghi usage cho mọi lời gọi chứ không chỉ lời gọi dùng được. Nếu mô hình tự dừng để hỏi lại, lý do dừng sẽ là kết thúc tự nhiên kèm một câu hỏi, không phải max_tokens.",
       },
       {
         question: "Lý do dừng báo mô hình muốn gọi công cụ (tool use). Ứng dụng làm gì tiếp?",
@@ -322,8 +321,8 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
     },
     summary: {
       keyIdea: "Một lời gọi = system + messages + tham số; một phản hồi = nội dung + lý do dừng + usage.",
-      formula: "Dùng kết quả khi và chỉ khi: HTTP 2xx VÀ lý do dừng là kết thúc tự nhiên (hoặc tool use có xử lý).",
-      commonMistake: "Chỉ kiểm HTTP 200 rồi lưu câu trả lời bị cắt ở max tokens như thể nó hoàn chỉnh.",
+      formula: "Dùng kết quả khi và chỉ khi: HTTP 2xx VÀ lý do dừng là kết thúc tự nhiên hoặc chuỗi dừng đã khai báo; tool use thì chạy công cụ rồi gọi tiếp.",
+      commonMistake: "Chỉ đọc content và trạng thái HTTP, bỏ qua stop_reason và usage - hai trường nói câu trả lời có xong chưa và lời gọi tốn bao nhiêu.",
       action: "Thêm một nhánh xử lý cho mọi lý do dừng khác \"kết thúc tự nhiên\" trong mã gọi API của bạn.",
     },
     application: {
@@ -335,13 +334,13 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
     sections: [
       {
         type: "lead",
-        text: "Nhà cung cấp nào cũng có SDK riêng, nhưng bên dưới đều là một lời gọi HTTP gửi JSON và nhận JSON. Đọc được hai khối JSON đó thì đổi SDK hay đổi nhà cung cấp chỉ là đổi tên trường.",
+        text: "Nhà cung cấp nào cũng có SDK riêng, nhưng bên dưới đều là một lời gọi HTTP gửi JSON và nhận JSON. Đọc được hai khối JSON đó thì đổi SDK hay đổi nhà cung cấp chỉ là đổi tên trường.\nBài này đọc từng phần của hai khối ấy để trả lời hai câu: trường nào quyết định mô hình thấy gì, và trường nào quyết định bạn có được dùng câu trả lời hay không.",
       },
-      { type: "heading", text: "Request: ba phần" },
+      { type: "heading", text: "Request gói mọi thứ mô hình được thấy vào ba phần" },
       {
         type: "code",
         language: "json",
-        caption: "Dạng chung của một request (tên trường thay đổi theo nhà cung cấp)",
+        caption: "Dạng chung của một request (tên trường khác nhau giữa nhà cung cấp). Câu \"Đổi địa chỉ giao được không?\" chỉ có nghĩa vì hai tin trước được gửi kèm - bỏ chúng đi, mô hình không biết đang nói về đơn nào.",
         code: `{
   "model": "ten-mo-hinh",
   "max_tokens": 500,
@@ -355,18 +354,14 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
 }`,
       },
       {
-        type: "list",
-        items: [
-          "Mô hình và tham số: model, max_tokens (có nơi gọi max_output_tokens), temperature.",
-          "system: luật chơi. Có API để nó là trường riêng, có API để nó là một message role \"system\" đứng đầu mảng.",
-          "messages: lịch sử user và assistant xen kẽ, kết thúc bằng lượt user mới. Đây là \"trí nhớ\" duy nhất mô hình có.",
-        ],
+        type: "paragraph",
+        text: "**Tham số.** model chọn mô hình; max_tokens (có API gọi là max_output_tokens hay max_completion_tokens) đặt trần đầu ra; temperature chỉnh cách lấy mẫu như bài trước.\n**Vai trò là nhãn trên một dãy token.** Phía nhà cung cấp, system và messages được ghép thành một dãy token duy nhất, mỗi đoạn mang dấu đánh dấu vai trò, rồi mô hình viết tiếp từ chỗ đánh dấu lượt của assistant (với các mô hình mở, khuôn ghép này - chat template - được công bố). Mô hình được huấn luyện để coi system là luật chơi và lượt user là yêu cầu cần đáp. Có API để system là trường riêng, có API để nó là một message role \"system\" đứng đầu mảng; bên dưới cùng một cơ chế.\n**messages là trí nhớ duy nhất.** Vì API không trạng thái, mảng này phải chứa lịch sử user và assistant xen kẽ, thường kết thúc bằng lượt user mới. Lượt assistant cũ là câu trả lời trước của mô hình mà ứng dụng gửi lại; thiếu nó, mô hình không biết mình đã hứa gì.\n**Giới hạn: system không phải hàng rào bảo mật.** Mô hình thường ưu tiên system hơn tin user, nhưng đó là thói quen học được chứ không phải quyền được thực thi. Người dùng vẫn có thể thuyết phục mô hình bỏ qua luật, nên kiểm tra quyền và chặn dữ liệu nhạy cảm phải nằm trong mã, không chỉ trong prompt.",
       },
       { type: "heading", text: "Response: đọc ba thứ, không phải một" },
       {
         type: "code",
         language: "json",
-        caption: "Dạng chung của một response",
+        caption: "Dạng chung của một response. content là mảng vì một phản hồi có thể gồm nhiều khối (văn bản, yêu cầu gọi công cụ). Ba thứ phải đọc: nội dung, stop_reason, và usage - 142 token vào và 31 token ra là số bạn bị tính tiền cho lời gọi này.",
         code: `{
   "id": "msg_abc123",
   "model": "ten-mo-hinh",
@@ -379,35 +374,28 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
       },
       {
         type: "conceptTable",
-        title: "Bốn lý do dừng và việc ứng dụng nên làm",
+        title: "Bốn lý do dừng hay gặp và việc ứng dụng nên làm",
         concepts: [
-          { vi: "Kết thúc tự nhiên (end_turn / stop)", en: "end_turn / stop", def: "Mô hình tự nói xong. Ứng dụng nên: dùng kết quả." },
-          { vi: "Chạm trần (max_tokens / length)", en: "max_tokens / length", def: "Đầu ra bị cắt. Ứng dụng nên: không lưu; nâng trần hoặc yêu cầu ngắn hơn." },
-          { vi: "Gọi công cụ (tool_use / tool_calls)", en: "tool_use / tool_calls", def: "Mô hình chờ bạn chạy công cụ. Ứng dụng nên: chạy, gửi kết quả, gọi tiếp." },
-          { vi: "Chuỗi dừng (stop_sequence)", en: "stop_sequence", def: "Gặp chuỗi bạn đã khai báo. Ứng dụng nên: dùng kết quả tới điểm đó." },
+          { vi: "Kết thúc tự nhiên", en: "end_turn / stop", def: "Mô hình tự nói xong. Ứng dụng nên: dùng kết quả." },
+          { vi: "Chạm trần đầu ra", en: "max_tokens / length", def: "Đầu ra bị cắt. Ứng dụng nên: không lưu; nâng trần hoặc yêu cầu ngắn hơn." },
+          { vi: "Gọi công cụ", en: "tool_use / tool_calls", def: "Mô hình chờ bạn chạy công cụ. Ứng dụng nên: chạy, gửi kết quả, gọi tiếp." },
+          { vi: "Chuỗi dừng", en: "stop_sequence", def: "Gặp chuỗi bạn đã khai báo; chuỗi đó không nằm trong đầu ra. Có API báo trường hợp này chung một giá trị với kết thúc tự nhiên (\"stop\"). Ứng dụng nên: dùng kết quả tới điểm đó." },
         ],
       },
       {
         type: "callout",
         label: "Lỗi im lặng đắt nhất",
-        text: "Câu trả lời bị cắt ở max tokens trông gần như bình thường. Không kiểm lý do dừng, bạn sẽ lưu nửa bản tóm tắt, nửa đoạn JSON, và chỉ phát hiện khi người dùng phàn nàn.",
+        text: "Mô hình sinh từng token và thường không được báo trần max tokens là bao nhiêu, nên câu trả lời bị cắt không có dấu hiệu gì ở cuối: nó dừng giữa câu, giữa đoạn JSON, và trông gần như bình thường. Không kiểm lý do dừng, bạn sẽ lưu nửa bản tóm tắt và chỉ phát hiện khi người dùng phàn nàn.\nNgoài bốn giá trị trên còn có giá trị khác, ví dụ khi bộ lọc nội dung chặn hoặc mô hình từ chối. Mã an toàn coi mọi lý do dừng chưa biết là chưa dùng được, thay vì đoán.",
       },
       {
-        type: "comparison",
-        left: {
-          label: "Kiểm tra thiếu",
-          text: "Chỉ kiểm HTTP 200 rồi lưu nội dung; tin mọi câu trả lời có chữ; không ghi usage.",
-        },
-        right: {
-          label: "Kiểm tra đủ",
-          text: "Kiểm HTTP rồi kiểm lý do dừng; nhánh riêng cho bị cắt và gọi công cụ; ghi usage mỗi lời gọi để tính tiền.",
-        },
+        type: "paragraph",
+        text: "**tool_use nghĩa là \"tới lượt bạn\".** Mô hình không tự chạy công cụ nào. Khi request có khai báo công cụ, mô hình có thể dừng với lý do tool_use (có API gọi là tool_calls) và trả về tên công cụ cùng tham số dạng JSON. Mã của bạn chạy công cụ, rồi gửi lời gọi mới gồm lịch sử cũ, lượt assistant chứa yêu cầu đó, và kết quả công cụ (khối tool_result ở API này, message role \"tool\" ở API khác). Mô hình đọc kết quả rồi trả lời tiếp - hoặc xin gọi thêm công cụ.\n**Vì sao vòng lặp cần trần.** Mỗi vòng là một lời gọi tính tiền với lịch sử dài hơn vòng trước. Đặt số vòng tối đa, vì một mô hình cứ xin gọi lại cùng công cụ sẽ đốt tiền tới khi có người để ý. Chặng về agent dựng vòng lặp này đầy đủ.",
       },
       {
         type: "closing",
         lines: [
-          "Request có ba phần, response có ba thứ phải đọc.",
-          "Bài sau: khi bạn cần dữ liệu chứ không cần văn - đầu ra có cấu trúc.",
+          "Request quyết định mô hình thấy gì; response chỉ dùng được khi lý do dừng nói nó đã xong.",
+          "Bài sau: khi mã của bạn cần dữ liệu để đọc chứ không cần văn - đầu ra có cấu trúc.",
         ],
       },
     ],
@@ -433,7 +421,7 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
     ],
     correctOption: 1,
     explanation:
-      "Văn bản tự do đổi cách diễn đạt giữa các lần gọi: \"hoàn tiền\" thành \"trả lại tiền\", \"cao\" thành \"khẩn\". Regex bám vào câu chữ sẽ gãy im lặng. Cách bền là yêu cầu đầu ra JSON theo một schema cố định (nhiều nhà cung cấp có chế độ structured output hoặc ép qua định nghĩa công cụ), rồi LUÔN kiểm tra bằng mã: parse được không, đủ trường không, giá trị có nằm trong tập cho phép không. Sai thì sửa nhẹ nếu an toàn, hoặc gọi lại kèm thông báo lỗi, và giới hạn số lần thử. Một lời gọi LLM thứ hai chỉ chuyển văn bản tự do sang một văn bản tự do khác.",
+      "Văn bản tự do đổi cách diễn đạt giữa các lần gọi: \"hoàn tiền\" thành \"trả lại tiền\", \"cao\" thành \"khẩn\". Regex bám vào câu chữ sẽ gãy im lặng. Cách bền là đổi hình dạng của đầu ra: yêu cầu JSON theo một schema cố định, rồi kiểm tra bằng mã trước khi dùng. Một lời gọi LLM thứ hai chỉ chuyển văn bản tự do sang một văn bản tự do khác, còn cắt chuỗi theo vị trí thì gãy ngay khi mô hình thêm một chữ.",
     diagram: [
       { label: "Prompt kèm schema JSON", arrow: true },
       { label: "Mô hình trả chuỗi JSON", arrow: true },
@@ -441,22 +429,22 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
       { label: "Hợp lệ: dùng. Sai: gọi lại kèm lỗi, tối đa N lần" },
     ],
     realWorldExample: {
-      company: "Hệ thống định tuyến ticket hỗ trợ",
+      company: "OpenAI Structured Outputs (8/2024)",
       description:
-        "Một đội dùng LLM gán nhãn ticket và định tuyến theo nhãn. Ban đầu họ tìm từ khoá trong câu trả lời; khi đổi sang mô hình mới, cách diễn đạt đổi và một phần ticket rơi vào hàng đợi mặc định mà không có lỗi nào. Chuyển sang JSON với tập nhãn cố định và kiểm tra bằng mã, nhãn lạ bị bắt ngay và được ghi log.",
+        "Tháng 8/2024 OpenAI ra Structured Outputs: khi bật chế độ strict, đầu ra được ép khớp JSON Schema đã khai báo bằng giải mã có ràng buộc, chặt hơn JSON mode vốn chỉ bảo đảm JSON hợp lệ. Ngay trong tài liệu của tính năng, họ vẫn chỉ ra hai đường đầu ra không khớp schema: mô hình từ chối (trả về trường refusal thay cho dữ liệu), và đầu ra bị cắt khi chạm trần token. Nhà cung cấp bảo đảm chặt nhất cũng dặn bạn kiểm tra trước khi dùng.",
     },
     quiz: [
       {
-        question: "Vì sao không nên dùng regex để rút dữ liệu từ câu trả lời văn bản tự do?",
+        question: "Hàm kiểm tra dưới đây in ra gì?\n```\nfunction validate(o) {\n  if (!o.intent || !o.priority) return \"thiếu trường\";\n  if (o.priority < 1 || o.priority > 3) return \"ngoài miền\";\n  return \"hợp lệ\";\n}\n\nconsole.log(validate({ intent: \"hoi_dap\", priority: \"2\", summary: \"Hỏi phí ship\" }));\nconsole.log(validate({ intent: \"hoi_dap\", priority: 0, summary: \"Hỏi giờ mở cửa\" }));\n```",
         options: [
-          "Vì regex chạy quá chậm so với thời gian mô hình sinh xong câu trả lời",
-          "Cách diễn đạt đổi giữa các lần gọi, regex gãy mà không báo lỗi",
-          "Vì các nhà cung cấp cấm xử lý đầu ra bằng biểu thức chính quy",
-          "Vì regex không đọc được tiếng Việt có dấu trong mọi ngôn ngữ lập trình",
+          "hợp lệ, rồi thiếu trường (0 bị !o.priority bắt)",
+          "hợp lệ, rồi ngoài miền (vì 0 nhỏ hơn 1)",
+          "ngoài miền hai lần (chuỗi \"2\" và số 0 đều sai miền)",
+          "TypeError ở phép so sánh \"2\" < 1, như Python 3",
         ],
-        correct: 1,
+        correct: 0,
         explanation:
-          "Vấn đề không phải tốc độ hay dấu: là hợp đồng. Văn bản tự do không có hợp đồng - mô hình có quyền nói \"trả lại tiền\" thay vì \"hoàn tiền\", và regex trả về rỗng mà không báo gì. JSON theo schema cho bạn một hợp đồng để kiểm tra, và khi vi phạm thì vi phạm lộ ra.",
+          "Chuỗi \"2\" khác rỗng nên !o.priority là false, và phép < hay > tự đổi \"2\" thành số 2 - nên một priority sai kiểu lọt qua với kết quả hợp lệ. Số 0 thì ngược lại: 0 là falsy, nên !o.priority bắt nó ở dòng đầu và báo nhầm thiếu trường, chưa tới dòng kiểm miền. JavaScript không ném lỗi khi so chuỗi với số như Python 3. Cả hai lỗi biến mất khi kiểm có mặt bằng \"k in obj\" và kiểm kiểu bằng Number.isInteger trước khi so miền.",
       },
       {
         question: "Đã bật chế độ JSON của nhà cung cấp. Còn cần kiểm tra đầu ra bằng mã không?",
@@ -475,12 +463,12 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
         options: [
           "Điền giá trị mặc định cho trường thiếu rồi lưu, để hệ thống không dừng",
           "Gọi lại, đưa thông báo lỗi cụ thể vào lời gọi, giới hạn số lần thử",
-          "Gọi lại vô hạn lần cho tới khi mô hình trả về đủ tất cả các trường",
+          "Gọi lại đúng prompt cũ, không kèm lỗi, vì lần sau mô hình thường tự sửa",
           "Lưu đầu ra như cũ và để người dùng tự sửa khi phát hiện ra lỗi",
         ],
         correct: 1,
         explanation:
-          "Gửi lại kèm lỗi cụ thể (\"thiếu trường priority\") thường sửa được ở lần thử sau. Phải giới hạn số lần: hết lượt thì trả lỗi rõ hoặc đưa người duyệt. Điền mặc định im lặng biến lỗi thành dữ liệu sai trông hợp lệ - ví dụ mọi ticket thiếu ưu tiên đều thành \"thấp\".",
+          "Gửi lại kèm lỗi cụ thể (\"thiếu trường priority\") thường sửa được ở lần thử sau. Gọi lại y nguyên prompt cũ thì mô hình không biết mình sai ở đâu và hay lặp đúng lỗi đó. Phải giới hạn số lần: hết lượt thì trả lỗi rõ hoặc đưa người duyệt. Điền mặc định im lặng biến lỗi thành dữ liệu sai trông hợp lệ - ví dụ mọi ticket thiếu ưu tiên đều thành \"thấp\".",
       },
       {
         question: "Trường intent chỉ được là một trong ba giá trị. Trong schema, khai báo nó thế nào?",
@@ -488,11 +476,11 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
           "Là một chuỗi, ghi chú \"thường là một trong ba giá trị\" trong mô tả",
           "Là enum liệt kê đúng ba giá trị, và mã kiểm lại đúng tập đó",
           "Là một số nguyên 0-2, để mô hình khỏi phải viết chữ",
-          "Không khai báo, để mô hình tự chọn giá trị phù hợp nhất",
+          "Là ba trường boolean is_hoan_tien, is_doi_hang, is_hoi_dap",
         ],
         correct: 1,
         explanation:
-          "Enum cho mô hình biết rõ tập hợp lệ, và cho mã của bạn một phép kiểm đơn giản. Chỉ ghi chú trong mô tả là lời khuyên, không phải ràng buộc. Mã số 0-2 kiểm được nhưng mất nghĩa - mô hình dễ nhầm số nào là nhãn nào hơn là nhầm chữ, và log khó đọc.",
+          "Enum cho mô hình biết rõ tập hợp lệ, và cho mã của bạn một phép kiểm đơn giản. Chỉ ghi chú trong mô tả là lời khuyên, không phải ràng buộc. Mã số 0-2 kiểm được nhưng mất nghĩa - mô hình dễ nhầm số nào là nhãn nào hơn là nhầm chữ, và log khó đọc. Ba trường boolean cho phép hai trường cùng true hoặc cả ba cùng false, nên schema hợp lệ mà dữ liệu vẫn vô nghĩa.",
       },
       {
         question: "Mô hình trả \"Chắc chắn rồi! Đây là kết quả: {...}\". Cách xử lý bền nhất?",
@@ -512,19 +500,19 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
       "Chế độ JSON giảm lỗi cú pháp, không thay được kiểm tra bằng mã.",
       "Kiểm: parse được, đủ trường, đúng kiểu, đúng miền giá trị.",
       "Sai thì gọi lại kèm lỗi cụ thể, có giới hạn số lần thử.",
-      "Không điền mặc định im lặng - đó là dữ liệu sai trông hợp lệ.",
+      "Chỉ sửa nhẹ khi quy tắc hẹp, viết sẵn và có ghi log; còn lại thì từ chối.",
     ],
     practicePrompt: {
       question: "Schema yêu cầu priority là số nguyên 1-3. Mô hình trả \"priority\": \"2\" (chuỗi). Nên làm gì?",
       options: [
-        "Chuyển \"2\" thành số 2 nếu quy tắc đó được viết rõ, rồi kiểm miền 1-3",
+        "Đổi \"2\" thành số 2 theo quy tắc viết rõ, ghi log, rồi kiểm miền 1-3",
         "Từ chối và gọi lại ngay, vì bất kỳ sai lệch kiểu nào cũng là lỗi nặng",
-        "Lưu nguyên chuỗi \"2\", vì cơ sở dữ liệu sẽ tự chuyển kiểu khi so sánh",
+        "Lưu nguyên chuỗi \"2\", vì cơ sở dữ liệu tự chuyển kiểu khi so sánh",
         "Đặt priority = 3 cho an toàn, vì ưu tiên cao thì không bỏ sót ticket",
       ],
       correct: 0,
       explanation:
-        "Sửa nhẹ (coercion) một lỗi hẹp, có quy tắc rõ và không đổi nghĩa là chấp nhận được - rồi vẫn kiểm miền. Gọi lại tốn thêm một lời gọi cho lỗi mã sửa được. Để cơ sở dữ liệu tự chuyển kiểu là giấu lỗi. Tự đặt 3 là bịa dữ liệu.",
+        "Ép kiểu (coercion) chấp nhận được khi nó tường minh và được ghi lại: quy tắc hẹp viết sẵn trong mã, không đổi nghĩa, mỗi lần sửa ghi một dòng log để thấy mô hình lệch kiểu bao nhiêu - rồi vẫn kiểm miền. Ép kiểu im lặng, không ai biết đã xảy ra, thì lại là giấu lỗi. Gọi lại tốn thêm một lời gọi cho lỗi mã sửa được. Để cơ sở dữ liệu tự chuyển kiểu là giấu lỗi. Tự đặt 3 là bịa dữ liệu.",
     },
     summary: {
       keyIdea: "Đầu ra LLM là dữ liệu không đáng tin cho tới khi mã của bạn kiểm tra xong.",
@@ -541,13 +529,13 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
     sections: [
       {
         type: "lead",
-        text: "Người đọc tha thứ cho một câu văn diễn đạt lạ. Mã thì không. Bài này về ranh giới giữa mô hình và phần còn lại của hệ thống: đầu ra phải có hình dạng cố định, và có người gác cổng.",
+        text: "Người đọc tha thứ cho một câu văn diễn đạt lạ. Mã thì không: một nhãn viết khác đi một chữ là một ticket đi nhầm hàng đợi, và không dòng nào báo lỗi.\nBài này trả lời hai câu: làm sao bắt mô hình trả dữ liệu đúng hình dạng, và vì sao dù đã bắt được, mã của bạn vẫn phải gác cổng.",
       },
-      { type: "heading", text: "Khai báo schema" },
+      { type: "heading", text: "Schema là hợp đồng giữa mô hình và mã của bạn" },
       {
         type: "code",
         language: "json",
-        caption: "Schema JSON cho đầu ra phân loại ticket",
+        caption: "Schema JSON cho đầu ra phân loại ticket. enum khoá intent vào ba giá trị, minimum/maximum khoá priority vào 1-3, required liệt kê trường không được thiếu. Đây cũng là danh sách mã của bạn sẽ kiểm lại - không chỉ là lời dặn cho mô hình.",
         code: `{
   "type": "object",
   "properties": {
@@ -560,16 +548,11 @@ console.log("Cả hội thoại: " + tongVao + " token vào");`,
       },
       {
         type: "paragraph",
-        text: "Có ba cách đưa schema cho mô hình: mô tả trong prompt kèm ví dụ; chế độ JSON hoặc structured output của nhà cung cấp (tên và mức đảm bảo khác nhau); hoặc khai báo nó như tham số đầu vào của một công cụ và bắt mô hình \"gọi\" công cụ đó. Cách nào cũng vậy, bước tiếp theo là giống nhau: kiểm tra bằng mã của bạn.",
+        text: "**Ba cách đưa schema cho mô hình, ba mức bảo đảm.** Một: mô tả schema trong prompt kèm một ví dụ - mô hình thường làm theo, nhưng không gì bảo đảm. Hai: bật chế độ JSON (JSON mode) - đầu ra là JSON hợp lệ, nhưng chưa chắc đúng schema của bạn. Ba: chế độ bám schema (structured output), hoặc khai báo schema làm tham số của một công cụ rồi yêu cầu mô hình \"gọi\" công cụ đó. Tên gọi và mức bảo đảm khác nhau giữa nhà cung cấp, nên đọc tài liệu của đúng API bạn dùng.\n**Cơ chế bên dưới: giải mã có ràng buộc.** Mô hình vẫn sinh từng token. Ở chế độ bám schema chặt, trước mỗi bước nhà cung cấp loại bỏ những token làm chuỗi lệch khỏi cú pháp của schema - ngay sau \"priority\": thì token chữ cái không còn được chọn. Vì vậy hình dạng được bảo đảm theo cách mà một lời dặn trong prompt không làm được.",
       },
       {
-        type: "list",
-        items: [
-          "Parse: chuỗi có phải JSON không.",
-          "Đủ trường: mọi trường required đều có mặt.",
-          "Đúng kiểu và miền: enum nằm trong tập, số nằm trong khoảng.",
-          "Sai thì gọi lại kèm thông báo lỗi cụ thể, tối đa 2-3 lần; hết lượt thì báo lỗi hoặc chuyển người duyệt.",
-        ],
+        type: "paragraph",
+        text: "**Vì sao vẫn phải kiểm bằng mã.** Ràng buộc chỉ bảo đảm hình dạng, không bảo đảm nghĩa: intent hoi_dap cho một ticket đòi hoàn tiền vẫn khớp schema. Đầu ra còn hỏng theo những đường schema không chặn được: bị cắt ở max tokens giữa chừng (lý do dừng ở bài trước), mô hình từ chối trả lời, hoặc API không hỗ trợ đủ từ khoá của JSON Schema - minimum, maximum có thể chỉ còn là lời dặn. Còn nếu chỉ mô tả trong prompt thì cả cú pháp cũng không ai bảo đảm.\n**Thứ tự kiểm đi từ rẻ tới đắt.** Parse trước, vì không parse được thì chưa có gì để kiểm. Rồi đủ trường, rồi đúng kiểu và miền giá trị. Mỗi bước trả về một thông báo lỗi cụ thể (\"thiếu trường priority\"), vì chính thông báo đó được gửi lại cho mô hình ở lần gọi lại - tối đa hai tới ba lần, hết lượt thì chuyển người duyệt.",
       },
       {
         type: "exercise",
@@ -627,7 +610,7 @@ function validate(raw) {
   }
   if (!INTENTS.includes(obj.intent)) return "lỗi: intent không hợp lệ";
   if (!Number.isInteger(obj.priority) || obj.priority < 1 || obj.priority > 3) {
-    return "lỗi: priority ngoài 1-3";
+    return "lỗi: priority phải là số nguyên 1-3";
   }
   return "hợp lệ";
 }
@@ -643,23 +626,25 @@ console.log("Hợp lệ: " + ok + "/" + dauRa.length);`,
 #2 lỗi: không phải JSON
 #3 lỗi: thiếu trường priority
 #4 lỗi: intent không hợp lệ
-#5 lỗi: priority ngoài 1-3
+#5 lỗi: priority phải là số nguyên 1-3
 Hợp lệ: 1/5`,
         hints: [
           "Dùng toán tử in hoặc hasOwnProperty để kiểm trường có mặt.",
           "Number.isInteger(\"cao\") là false - một phép kiểm bắt được cả sai kiểu lẫn số lẻ.",
         ],
+        explanation:
+          "Mã khởi đầu coi \"parse được\" là \"dùng được\" - đúng cái sai mà chế độ JSON khiến người ta mắc. JSON.parse chỉ bắt được #2; #3 thiếu priority, #4 có intent ngoài tập, #5 có priority là chữ, cả ba đều là JSON hợp lệ. Mỗi lớp kiểm bắt một kiểu lỗi khác nhau, và thông báo riêng của từng lớp là thứ bạn gửi lại cho mô hình khi gọi lại. Dùng \"k in obj\" chứ không dùng !obj[k], vì priority = 0 là falsy và sẽ bị báo nhầm là thiếu.",
       },
       {
         type: "callout",
-        label: "Đừng điền mặc định im lặng",
-        text: "Gán priority = 1 khi thiếu trường giúp hệ thống chạy tiếp, và biến mọi lỗi của mô hình thành dữ liệu sai trông hoàn toàn hợp lệ. Lỗi phải lộ ra: trong log, trong số liệu tỷ lệ từ chối, hoặc ở hàng đợi người duyệt.",
+        label: "Sai lầm thường gặp: điền mặc định để hệ thống chạy tiếp",
+        text: "Gán priority = 1 khi thiếu trường làm mọi lỗi của mô hình thành dữ liệu trông hợp lệ: ticket \"bị trừ tiền hai lần\" nằm cùng hàng với câu hỏi giờ mở cửa, và không số liệu nào cho thấy mô hình đang hỏng nhiều hơn. Lỗi phải lộ ra - trong log, trong tỷ lệ từ chối, hoặc ở hàng đợi người duyệt. Sửa nhẹ chỉ ổn khi quy tắc hẹp, không đổi nghĩa và được ghi log, như đổi chuỗi \"2\" thành số 2 rồi vẫn kiểm miền; sửa mà không ghi lại thì cũng là một kiểu điền mặc định im lặng.",
       },
       {
         type: "closing",
         lines: [
           "Mô hình đề xuất, mã của bạn quyết định cái gì được đi tiếp.",
-          "Bài sau: chi phí và độ trễ của từng lời gọi.",
+          "Bài sau: mỗi lần gọi lại để sửa lỗi là thêm một lời gọi tính tiền - chi phí và độ trễ của từng lời gọi.",
         ],
       },
     ],
@@ -679,7 +664,7 @@ Hợp lệ: 1/5`,
       "Giá giả định: token vào 3 USD mỗi 1 triệu token, token ra 15 USD mỗi 1 triệu. Một yêu cầu dùng 1.000 token vào và 1.000 token ra. Chi phí yêu cầu đó?",
     openingOptions: [
       "0,018 USD (= 1.000 × 3/1.000.000 + 1.000 × 15/1.000.000)",
-      "0,009 USD (= 2.000 × (3 + 15) ÷ 2 ÷ 2.000.000, lấy trung bình giá)",
+      "0,003 USD (= 1.000 × 3/1.000.000, quên cộng phần token ra)",
       "18 USD (= 1.000 × 3/1.000 + 1.000 × 15/1.000, nhầm giá theo 1 nghìn)",
       "0,006 USD (= 2.000 × 3/1.000.000, tính cả đầu ra theo giá đầu vào)",
     ],
@@ -693,30 +678,30 @@ Hợp lệ: 1/5`,
       { label: "Cắt: caching, mô hình nhỏ, ít token ra" },
     ],
     realWorldExample: {
-      company: "Tính năng tóm tắt email trong một ứng dụng doanh nghiệp",
+      company: "Anthropic: prompt caching (8/2024)",
       description:
-        "Bản thử nội bộ tốn rất ít mỗi tháng. Trước khi mở cho toàn bộ khách hàng, nhóm nhân chi phí mỗi yêu cầu với lưu lượng dự kiến và thấy con số vượt ngân sách nhiều lần. Họ chuyển phần phân loại sang mô hình nhỏ, bật caching cho system prompt dài, và giới hạn độ dài tóm tắt trước khi ra mắt.",
+        "Khi đưa prompt caching vào Claude API tháng 8/2024, Anthropic công bố mức giảm tới 90% chi phí và tới 85% độ trễ cho prompt dài, với điều kiện phần đầu prompt được đánh dấu để cache và giống hệt giữa các lời gọi; cache hết hạn sau vài phút không dùng. Các ví dụ họ nêu đều cùng một hình dạng: một tài liệu dài hay một bộ chỉ dẫn lớn gửi kèm mọi lời gọi, còn câu hỏi thì ngắn. Với prompt ngắn hoặc phần đầu đổi liên tục, đòn bẩy này gần như không có tác dụng.",
     },
     quiz: [
       {
-        question: "Vì sao phải tách token vào và token ra khi tính chi phí?",
+        question: "Đoạn mã này in ra gì?\n```\nconst GIA_VAO = 2;   // USD mỗi 1 triệu token (giả định)\nconst GIA_RA = 10;   // USD mỗi 1 triệu token (giả định)\nconst vao = 2000;\nconst ra = 500;\n\nconst moiYeuCau = (vao + ra) * GIA_VAO / 1000000;\nconsole.log(moiYeuCau.toFixed(4));\n```",
         options: [
-          "Vì token ra chỉ tính khi người dùng thực sự đọc câu trả lời",
-          "Hai chiều thường có giá khác nhau, token ra thường đắt hơn",
-          "Vì token vào được miễn phí trong hầu hết các gói trả phí",
-          "Vì hai chiều dùng hai bộ tách từ khác nhau nên đếm khác nhau",
+          "0.0050 (= 2.500 × 2 ÷ 1.000.000, giá vào)",
+          "0.0090 (= (2.000 × 2 + 500 × 10) ÷ 1.000.000)",
+          "0.0300 (= 2.500 × (2 + 10) ÷ 1.000.000)",
+          "5.0000 (= 2.500 × 2 ÷ 1.000, đọc nhầm đơn vị)",
         ],
-        correct: 1,
+        correct: 0,
         explanation:
-          "Sinh mỗi token ra tốn tính toán hơn đọc mỗi token vào, nên bảng giá thường tách hai chiều và token ra đắt hơn nhiều lần. Một tác vụ đọc nhiều viết ít (phân loại) và một tác vụ đọc ít viết nhiều (soạn văn bản) có thể chênh chi phí rất xa dù tổng token bằng nhau.",
+          "Mã cộng token hai chiều rồi nhân cả tổng với GIA_VAO, nên in 0.0050 - và GIA_RA được khai báo mà không dùng tới. 0.0090 là chi phí đúng mà mã lẽ ra phải tính, không phải thứ nó in: đọc mã theo ý định thay vì theo dòng lệnh là cách lỗi này lọt qua review. Lỗi đánh giá thấp gần một nửa (0,005 so với 0,009 USD), vì 500 token ra đắt gấp năm lần mỗi token mà bị tính theo giá vào.",
       },
       {
         question: "Chi phí mỗi yêu cầu 0,01 USD, 50.000 yêu cầu mỗi ngày. Chi phí 30 ngày?",
         options: [
-          "15.000 USD (= 0,01 × 50.000 × 30)",
+          "15.000 USD (= 0,01 × 50.000 × 30 ngày)",
           "500 USD (= 0,01 × 50.000, quên nhân số ngày)",
           "1.500 USD (= 0,01 × 5.000 × 30, sai một chữ số 0)",
-          "15 USD (= 0,01 × 50.000 × 30 ÷ 1.000, chia thêm lần nữa)",
+          "15 USD (= 0,01 × 50.000 × 30 ÷ 1.000, chia thừa)",
         ],
         correct: 0,
         explanation:
@@ -737,7 +722,7 @@ Hợp lệ: 1/5`,
       {
         question: "Streaming giúp gì cho trải nghiệm người dùng?",
         options: [
-          "Giảm tổng thời gian sinh xong câu trả lời xuống một nửa",
+          "Giảm một nửa tổng thời gian sinh xong câu trả lời",
           "Giảm số token ra vì mô hình biết câu trả lời được đọc dần",
           "Người dùng thấy chữ đầu tiên sớm, giảm độ trễ cảm nhận",
           "Giảm chi phí vì chỉ tính phí phần người dùng đã đọc tới",
@@ -751,7 +736,7 @@ Hợp lệ: 1/5`,
         options: [
           "Giữ nguyên, vì mô hình lớn nhất luôn cho kết quả phân loại an toàn nhất",
           "Thử mô hình nhỏ trên bộ ví dụ có nhãn; đủ tốt thì chuyển",
-          "Chuyển thẳng sang mô hình nhỏ nhất, vì phân loại là việc dễ",
+          "Chuyển ngay sang mô hình nhỏ nhất vì phân loại dễ",
           "Giảm max tokens xuống 1 để chi phí mô hình lớn gần bằng mô hình nhỏ",
         ],
         correct: 1,
@@ -767,7 +752,7 @@ Hợp lệ: 1/5`,
       "Việc dễ thì thử mô hình nhỏ - và đo trước khi chuyển.",
     ],
     practicePrompt: {
-      question: "Bot tư vấn có system prompt 3.000 token giống nhau ở mọi lời gọi, câu hỏi người dùng khoảng 100 token. Đòn bẩy chi phí lớn nhất?",
+      question: "Bot tư vấn có system prompt 3.000 token giống nhau ở mọi lời gọi; câu hỏi khoảng 100 token, câu trả lời khoảng 150 token. Đòn bẩy chi phí lớn nhất?",
       options: [
         "Bật prompt caching cho phần system prompt lặp lại ở mọi lời gọi",
         "Giảm max tokens đầu ra từ 500 xuống 100 cho mọi câu trả lời",
@@ -776,12 +761,12 @@ Hợp lệ: 1/5`,
       ],
       correct: 0,
       explanation:
-        "Khoảng 97% token vào là system prompt lặp lại - đúng hình dạng mà prompt caching nhắm tới. Giảm max tokens có thể cắt cụt câu trả lời mà chỉ đụng tới phần nhỏ. Streaming không đổi chi phí. Nhiệt độ không điều khiển độ dài.",
+        "Với giá giả định 3 USD và 15 USD mỗi triệu token vào và ra, system prompt chiếm 3.000 × 3 = 9.000 trên tổng 3.100 × 3 + 150 × 15 = 11.550 phần triệu USD, tức gần 80% chi phí mỗi lời gọi - đúng hình dạng mà prompt caching nhắm tới. Hạ max tokens xuống 100 cắt cụt những câu trả lời cần 150 token, mà tiết kiệm nhiều nhất 50 × 15 = 750, chưa tới 7%. Streaming không đổi chi phí. Nhiệt độ không điều khiển độ dài.",
     },
     summary: {
       keyIdea: "Chi phí LLM = token × giá × lưu lượng; độ trễ cảm nhận khác tổng độ trễ.",
       formula: "Chi phí tháng = (vào × giá vào + ra × giá ra) ÷ đơn vị giá × yêu cầu/ngày × 30.",
-      commonMistake: "Nhầm đơn vị giá (mỗi 1 triệu với mỗi 1 nghìn token) hoặc dùng một giá cho cả hai chiều.",
+      commonMistake: "Tính chi phí trên vài yêu cầu thử rồi dừng ở đó, không nhân với lưu lượng thật và không tách phần token ra đắt hơn.",
       action: "Lập một bảng tính: token vào, token ra, giá, lưu lượng - cho từng tính năng LLM của bạn.",
     },
     application: {
@@ -793,18 +778,18 @@ Hợp lệ: 1/5`,
     sections: [
       {
         type: "lead",
-        text: "Bài này có một phép tính và bốn đòn bẩy. Phép tính cho bạn biết một tính năng sẽ tốn bao nhiêu mỗi tháng; đòn bẩy cho bạn cách giảm nó mà không đổi sản phẩm.",
+        text: "Bài này có một phép tính và bốn đòn bẩy. Phép tính cho bạn biết một tính năng sẽ tốn bao nhiêu mỗi tháng; đòn bẩy cho bạn cách giảm nó mà không đổi sản phẩm.\nCả hai đều dễ dùng sai nếu không biết vì sao token ra đắt hơn token vào, và vì sao một câu trả lời dài lại chậm - nên bài bắt đầu từ cơ chế đó.",
       },
-      { type: "heading", text: "Phép tính" },
+      { type: "heading", text: "Chi phí là token nhân giá, và hai chiều có hai giá" },
       {
         type: "paragraph",
-        text: "Bảng giá thường ghi theo mỗi 1 triệu token (có nơi, có thời điểm ghi theo 1 nghìn token), và tách giá vào, giá ra. Chi phí mỗi yêu cầu là token vào nhân giá vào cộng token ra nhân giá ra, sau khi quy về cùng một đơn vị. Nhân tiếp với số yêu cầu mỗi ngày và số ngày là ra chi phí tháng. Mọi con số dưới đây là giá giả định.",
+        text: "**Phép tính.** Bảng giá thường ghi theo mỗi 1 triệu token (có nơi, có thời điểm ghi theo 1 nghìn) và tách giá vào, giá ra. Chi phí mỗi yêu cầu = token vào × giá vào + token ra × giá ra, sau khi quy về cùng đơn vị; nhân tiếp với số yêu cầu mỗi ngày và số ngày là ra chi phí tháng. Mọi con số trong bài là giá giả định.\n**Vì sao token ra đắt hơn.** Mô hình xử lý toàn bộ đầu vào trong một lượt tính song song (giai đoạn prefill). Đầu ra thì khác: mỗi token mới cần một lượt tính riêng và phải chờ token trước nó, nên sinh 500 token là 500 bước nối tiếp nhau (giai đoạn decode). Tính trên mỗi token, phần ra chiếm máy lâu hơn hẳn - đó là lý do bảng giá thường để token ra đắt gấp vài lần token vào.\n**Cùng cơ chế ấy quyết định độ trễ.** Thời gian tới token đầu tiên (time to first token) gồm thời gian xếp hàng và prefill, tăng theo độ dài đầu vào. Sau đó mỗi token ra cộng thêm một khoảng gần như cố định. Ví dụ minh hoạ: nếu mô hình sinh 50 token mỗi giây, câu trả lời 500 token mất thêm khoảng 10 giây sau token đầu tiên, dù đầu vào ngắn tới đâu.",
       },
       {
         type: "exercise",
         language: "javascript",
         title: "Chi phí tháng của một tính năng",
-        task: "Giá giả định: token vào 3 USD mỗi 1 triệu token, token ra 15 USD mỗi 1 triệu token. Mỗi yêu cầu trung bình 1.200 token vào, 300 token ra; 20.000 yêu cầu mỗi ngày; 30 ngày. Mã hiện tại in ra một con số lớn tới mức không ai duyệt nổi - nó chia giá sai đơn vị. Sửa để in đúng chi phí mỗi yêu cầu và mỗi tháng.",
+        task: "Giá giả định: token vào 3 USD mỗi 1 triệu token, token ra 15 USD mỗi 1 triệu token. Mỗi yêu cầu trung bình 1.200 token vào, 300 token ra; 20.000 yêu cầu mỗi ngày; 30 ngày. Mã hiện tại in ra một con số không ai duyệt nổi, và nó có HAI lỗi: sửa xong một lỗi, con số trông hợp lý mà vẫn sai. Sửa để in đúng phần vào, phần ra, chi phí mỗi yêu cầu và mỗi tháng.",
         starter: `const GIA_VAO = 3;   // USD mỗi 1 triệu token (giả định)
 const GIA_RA = 15;   // USD mỗi 1 triệu token (giả định)
 const DON_VI = 1000;
@@ -814,9 +799,12 @@ const tokenRa = 300;
 const yeuCauMoiNgay = 20000;
 const soNgay = 30;
 
-const moiYeuCau = (tokenVao * GIA_VAO + tokenRa * GIA_RA) / DON_VI;
+const phanVao = tokenVao * GIA_VAO / DON_VI;
+const phanRa = tokenRa * GIA_VAO / DON_VI;
+const moiYeuCau = phanVao + phanRa;
 const moiThang = moiYeuCau * yeuCauMoiNgay * soNgay;
 
+console.log("Phần vào: $" + phanVao.toFixed(4) + ", phần ra: $" + phanRa.toFixed(4));
 console.log("Mỗi yêu cầu: $" + moiYeuCau.toFixed(4));
 console.log("Mỗi tháng: $" + moiThang.toFixed(2));`,
         solution: `const GIA_VAO = 3;   // USD mỗi 1 triệu token (giả định)
@@ -828,39 +816,45 @@ const tokenRa = 300;
 const yeuCauMoiNgay = 20000;
 const soNgay = 30;
 
-const moiYeuCau = (tokenVao * GIA_VAO + tokenRa * GIA_RA) / DON_VI;
+const phanVao = tokenVao * GIA_VAO / DON_VI;
+const phanRa = tokenRa * GIA_RA / DON_VI;
+const moiYeuCau = phanVao + phanRa;
 const moiThang = moiYeuCau * yeuCauMoiNgay * soNgay;
 
+console.log("Phần vào: $" + phanVao.toFixed(4) + ", phần ra: $" + phanRa.toFixed(4));
 console.log("Mỗi yêu cầu: $" + moiYeuCau.toFixed(4));
 console.log("Mỗi tháng: $" + moiThang.toFixed(2));`,
-        expectedOutput: `Mỗi yêu cầu: $0.0081
+        expectedOutput: `Phần vào: $0.0036, phần ra: $0.0045
+Mỗi yêu cầu: $0.0081
 Mỗi tháng: $4860.00`,
         hints: [
           "Giá ghi \"mỗi 1 triệu token\", vậy token × giá phải chia cho bao nhiêu?",
-          "Kiểm nhanh: 1.200 token vào ở 3 USD/1 triệu phải ra 0,0036 USD.",
+          "Kiểm từng chiều bằng tay: 1.200 token vào ở 3 USD mỗi triệu phải ra 0,0036 USD. Rồi làm tương tự cho 300 token ra.",
         ],
+        explanation:
+          "Lỗi thứ nhất là đơn vị: giá ghi theo 1 triệu token mà mã chia 1.000, nên mọi con số lớn gấp đúng một nghìn lần. Sửa riêng lỗi đó, mã in 2.700 USD mỗi tháng - một con số trông hoàn toàn hợp lý, và đó là lý do lỗi thứ hai nguy hiểm hơn: phần ra đang tính theo GIA_VAO. 300 token ra ở giá 15 USD đắt hơn cả 1.200 token vào ở giá 3 USD (0,0045 so với 0,0036), nên dùng một giá cho cả hai chiều đánh giá thấp gần một nửa hoá đơn. In riêng từng phần là cách nhanh nhất để thấy chiều nào đang sai.",
       },
-      { type: "heading", text: "Bốn đòn bẩy" },
+      { type: "heading", text: "Ba đòn bẩy cắt một số hạng của phép tính, đòn thứ tư chỉ cắt độ trễ cảm nhận" },
       {
         type: "conceptTable",
         title: "Bốn đòn bẩy chi phí và độ trễ",
         concepts: [
-          { vi: "Prompt caching", en: "Prompt caching", def: "Giảm: chi phí và độ trễ của tiền tố lặp lại. Đánh đổi: tiền tố phải giống hệt; cache có thời hạn." },
-          { vi: "Mô hình nhỏ cho việc dễ", en: "Smaller model", def: "Giảm: chi phí và độ trễ mọi token. Đánh đổi: phải đo chất lượng trên dữ liệu của bạn." },
-          { vi: "Ít token ra", en: "Fewer output tokens", def: "Giảm: phần đắt nhất của bảng giá. Đánh đổi: yêu cầu ngắn trong prompt, không chỉ hạ max tokens." },
-          { vi: "Streaming", en: "Streaming", def: "Giảm: độ trễ cảm nhận. Đánh đổi: không giảm chi phí; khó kiểm đầu ra trước khi hiện." },
+          { vi: "Prompt caching", en: "Prompt caching", def: "Giảm: chi phí và thời gian prefill của phần đầu prompt lặp lại. Cơ chế: nhà cung cấp giữ kết quả tính của phần đầu đó, lời gọi sau có cùng phần đầu thì bỏ qua bước tính lại. Đánh đổi: phải giống hệt từ token đầu tiên; cache hết hạn sau một thời gian ngắn; cách bật và cách tính giá khác nhau giữa nhà cung cấp." },
+          { vi: "Mô hình nhỏ cho việc dễ", en: "Smaller model", def: "Giảm: giá mỗi token và thời gian sinh mỗi token. Đánh đổi: chất lượng phải đo trên dữ liệu của bạn." },
+          { vi: "Ít token ra", en: "Fewer output tokens", def: "Giảm: số hạng đắt nhất của bảng giá và phần lớn tổng thời gian. Đánh đổi: phải yêu cầu ngắn trong prompt; chỉ hạ max tokens thì câu trả lời bị cắt chứ không ngắn lại." },
+          { vi: "Streaming", en: "Streaming", def: "Giảm: độ trễ cảm nhận, vì người dùng đọc từ token đầu tiên. Đánh đổi: không giảm chi phí hay tổng thời gian; khó kiểm đầu ra trước khi hiện." },
         ],
       },
       {
         type: "callout",
         label: "Độ trễ có hai con số",
-        text: "Thời gian tới token đầu tiên quyết định người dùng thấy ứng dụng nhanh hay chậm; tổng thời gian quyết định khi nào bạn có đủ đầu ra để kiểm tra. Đầu ra có cấu trúc phải chờ đủ mới validate được, nên streaming giúp ít hơn ở đó.",
+        text: "Thời gian tới token đầu tiên quyết định người dùng thấy ứng dụng nhanh hay chậm; tổng thời gian quyết định khi nào bạn có đủ đầu ra để kiểm tra. Đầu ra có cấu trúc phải chờ đủ mới validate được, nên streaming giúp ít ở đó - với JSON, bớt token ra mới là đòn bẩy độ trễ thật.",
       },
       {
         type: "closing",
         lines: [
-          "Một con số nhỏ nhân với lưu lượng thật không còn nhỏ.",
-          "Bài sau: API sẽ hỏng - thiết kế cho lúc đó.",
+          "Một con số nhỏ nhân với lưu lượng thật không còn nhỏ - và token ra là chỗ nó lớn nhanh nhất.",
+          "Bài sau: API sẽ hỏng, và mỗi lần thử lại cũng là một lời gọi tính tiền - thiết kế cho lúc đó.",
         ],
       },
     ],
@@ -894,16 +888,16 @@ Mỗi tháng: $4860.00`,
       { label: "Lỗi dồn dập: circuit breaker mở, dừng gọi" },
     ],
     realWorldExample: {
-      company: "Trợ lý soạn thảo trong một công cụ văn phòng",
+      company: "AWS Architecture Blog: \"Exponential Backoff And Jitter\" (2015)",
       description:
-        "Khi nhà cung cấp chính gặp sự cố kéo dài, trợ lý của một nhóm chuyển sang mô hình dự phòng của nhà cung cấp khác sau vài lần thử thất bại, và hiện thông báo \"chất lượng có thể khác thường lệ\". Người dùng vẫn làm việc được; nhóm xem tỷ lệ fallback trên bảng theo dõi để biết khi nào nhà cung cấp chính hồi phục.",
+        "Marc Brooker (AWS) mô phỏng nhiều client cùng tranh một tài nguyên và so retry với backoff luỹ thừa không jitter, full jitter và vài biến thể. Không jitter, các client vẫn dồn tới theo từng đợt và tổng số lời gọi cao nhất; thêm jitter làm cả số lời gọi lẫn thời gian hoàn thành giảm rõ. Cách tính full jitter trong bài này lấy từ bài viết đó, và các SDK của AWS mặc định thử lại bằng backoff có jitter.",
     },
     quiz: [
       {
         question: "Lỗi nào KHÔNG nên retry nguyên trạng?",
         options: [
           "429 Too Many Requests khi vừa vượt giới hạn tốc độ",
-          "400 Bad Request vì request sai định dạng",
+          "400 Bad Request vì chính request bị sai định dạng",
           "503 Service Unavailable khi dịch vụ đang quá tải tạm thời",
           "Timeout khi không nhận được phản hồi trong thời hạn đặt ra",
         ],
@@ -912,16 +906,16 @@ Mỗi tháng: $4860.00`,
           "Lỗi 4xx (trừ 429 và vài trường hợp như 408) là do request của bạn: sai định dạng, sai khoá, vượt cửa sổ ngữ cảnh. Gửi lại y hệt sẽ lỗi y hệt, chỉ tốn thời gian. 429, 5xx và timeout thường là tạm thời nên đáng thử lại có backoff. Phân loại lỗi là bước đầu của mọi chiến lược retry.",
       },
       {
-        question: "Base 1 giây, backoff luỹ thừa, không jitter. Khoảng chờ trước lần thử thứ 4?",
+        question: "Đoạn mã này in ra gì?\n```\nBASE, CAP = 1, 4\nfor k in range(4):\n    print(min(CAP, BASE * 2 ** k), end=\" \")\n```",
         options: [
-          "4 giây (= 1 × 4, tăng tuyến tính theo số lần)",
-          "8 giây (= 1 × 2³, lần chờ thứ tư với k = 3)",
-          "16 giây (= 1 × 2⁴, đếm lệch một lần thử)",
-          "3 giây (= 1 + 2, cộng dồn hai khoảng đầu)",
+          "1 2 4 8 (bỏ qua min, chỉ lấy 2 ** k)",
+          "1 2 4 4 (trần CAP = 4 chặn lần cuối)",
+          "2 4 4 4 (tưởng range(4) đếm k từ 1)",
+          "0 2 4 4 (đọc 2 ** k thành 2 * k)",
         ],
         correct: 1,
         explanation:
-          "Lần chờ thứ k (đếm từ 0) là base × 2^k: 1, 2, 4, 8 giây trước các lần thử 1, 2, 3, 4 sau lần gọi đầu. Tăng tuyến tính (1, 2, 3, 4) không đủ nhanh để giảm tải khi dịch vụ quá tải; đếm lệch một lần là lỗi off-by-one phổ biến. Thực tế luôn đặt thêm một trần, ví dụ 30 giây.",
+          "range(4) cho k = 0, 1, 2, 3, nên base × 2^k là 1, 2, 4, 8 - và min với CAP = 4 kéo lần cuối về 4. Bỏ qua min là quên rằng trần tồn tại để một lần chờ không vượt ngân sách người dùng. Đếm k từ 1 là lỗi off-by-one hay gặp, làm lần chờ đầu dài gấp đôi. ** là luỹ thừa, * là nhân: 2 * k chỉ tăng tuyến tính, đúng kiểu khoảng chờ quá chậm để giảm tải.",
       },
       {
         question: "Jitter trong retry nhằm mục đích gì?",
@@ -994,19 +988,13 @@ Mỗi tháng: $4860.00`,
     sections: [
       {
         type: "lead",
-        text: "Mọi lời gọi mạng đều có thể hỏng, và lời gọi LLM hỏng thường hơn nhiều dịch vụ khác: giới hạn tốc độ chặt, tải dao động mạnh, và mỗi lời gọi kéo dài nhiều giây. Bài này là bộ công cụ tiêu chuẩn của hệ thống phân tán, áp vào LLM.",
+        text: "Mọi lời gọi mạng đều có thể hỏng, và lời gọi LLM hỏng thường hơn phần lớn API bạn quen gọi: giới hạn tốc độ chặt, tải dao động mạnh, và mỗi lời gọi kéo dài nhiều giây.\nBài này là bộ công cụ tiêu chuẩn của hệ thống phân tán, áp vào LLM, theo đúng thứ tự một lỗi đi qua: phân loại, chờ rồi thử lại, chuyển dự phòng, và ngừng gọi khi sự cố kéo dài.",
       },
       {
-        type: "conceptTable",
-        title: "Phân loại lỗi trước khi retry",
-        concepts: [
-          { vi: "429", en: "Too Many Requests", def: "Vượt giới hạn tốc độ hoặc hạn mức. Xử lý: retry có backoff, tôn trọng Retry-After." },
-          { vi: "500, 502, 503 và mã quá tải riêng", en: "Server errors", def: "Lỗi hoặc quá tải phía nhà cung cấp. Xử lý: retry có backoff; kéo dài thì fallback." },
-          { vi: "Timeout", en: "Timeout", def: "Không có phản hồi trong thời hạn. Xử lý: retry nếu idempotent; đặt timeout theo độ dài đầu ra." },
-          { vi: "400, 401, 403", en: "Client errors", def: "Request sai, khoá sai, không đủ quyền. Xử lý: không retry; sửa request hoặc báo lỗi." },
-        ],
+        type: "paragraph",
+        text: "**Bước một: phân loại lỗi.** 429 (Too Many Requests) là vượt giới hạn tốc độ hoặc hạn mức; 500, 502, 503 và mã quá tải riêng của từng nhà cung cấp là sự cố phía họ; timeout là không có phản hồi trong thời hạn bạn đặt. Ba loại này thường tạm thời, nên đáng thử lại. 400, 401, 403 thì khác: request sai (kể cả vượt cửa sổ ngữ cảnh), khoá sai, không đủ quyền - gửi lại y hệt sẽ lỗi y hệt, nên sửa request hoặc báo lỗi, không thử lại.\n**Vì sao không thử lại ngay.** Khi dịch vụ đang quá tải, mỗi lần thử lại là thêm tải vào đúng chỗ đang nghẽn. Hai ý tưởng giải quyết chuyện đó: chờ lâu dần sau mỗi lần thất bại, để tổng lượng thử lại giảm nhanh và dịch vụ có thời gian hồi phục; và làm các client chờ những khoảng khác nhau, để chúng không quay lại cùng một lúc.",
       },
-      { type: "heading", text: "Backoff luỹ thừa có trần, cộng jitter" },
+      { type: "heading", text: "Chờ lâu dần và lệch nhau: backoff luỹ thừa cộng jitter" },
       {
         type: "exercise",
         language: "python",
@@ -1042,52 +1030,78 @@ Lần 5: trần 8.00s, chờ 0.80s
 Lần 6: trần 8.00s, chờ 6.40s
 Tổng chờ: 12.05s`,
         hints: [
-          "Luỹ thừa trong Python viết là 2 ** k.",
+          "Trần của lần sau phải gấp đôi lần trước, chứ không chỉ cộng thêm một BASE.",
           "Lần 5 và 6 chạm trần CAP - đó là lý do phải có min().",
         ],
+        explanation:
+          "Khoảng chờ tuyến tính (0,5; 1; 1,5...) tăng quá chậm: khi dịch vụ quá tải, mọi client vẫn quay lại dày đặc đúng lúc nó cần thở. Nhân đôi mỗi lần làm lượng thử lại dồn lên dịch vụ giảm nhanh, còn trần CAP giữ cho một lần chờ không dài vô lý - thiếu min(), lần 6 sẽ là 16 × 0,8 = 12,8 giây. Hệ số jitter làm mỗi client chờ một khoảng khác nhau trong [0, trần], nên chúng không quay lại cùng một giây.",
       },
       {
         type: "paragraph",
-        text: "Cách nhân jitter ở trên gọi là full jitter: khoảng chờ nằm ngẫu nhiên từ 0 tới trần. Có biến thể giữ một phần cố định; điểm chung là không để các client đồng bộ. Tổng thời gian chờ phải nằm trong ngân sách của người dùng - một khung chat không chờ nổi một phút.",
+        text: "**Full jitter và các biến thể.** Cách nhân hệ số ngẫu nhiên ở bài tập gọi là full jitter: khoảng chờ rải đều từ 0 tới trần. Một nghìn client cùng lỗi lúc 10:00:00 vì thế quay lại rải rác trong cả khoảng, thay vì cùng lúc 10:00:00,5 và cùng lỗi tiếp. Có biến thể giữ lại một phần cố định của trần; điểm chung là không để các client đồng bộ.\n**Retry-After thắng công thức.** Nếu phản hồi 429 có header Retry-After, nhà cung cấp đang nói cho bạn biết khi nào hạn mức được đặt lại - chờ đúng khoảng đó thay vì tự đoán.\n**Tổng thời gian chờ có ngân sách.** Lịch ở bài tập tốn 12 giây chỉ để chờ, chưa tính thời gian của chính các lời gọi. Một khung chat không chờ nổi một phút, nên vòng thử lại phải dừng khi lần chờ kế tiếp vượt ngân sách - và chuyển sang dự phòng.",
       },
       {
         type: "code",
         language: "javascript",
-        caption: "Khung một lời gọi có retry, fallback và idempotency (goiApi là hàm của bạn)",
-        code: `async function goiCoDuPhong(request, { moHinh, duPhong, soLanToiDa = 3 }) {
-  const idemKey = request.idempotencyKey ?? crypto.randomUUID();
-  for (const model of [moHinh, duPhong]) {
-    for (let k = 0; k < soLanToiDa; k++) {
+        runnable: true,
+        caption: "Vòng thử lại có ngân sách thời gian và fallback, chạy được: mô hình chính giả lập đang trả 503, dự phòng trả lời được. Lần thử cuối của mô hình chính không chờ - chờ xong mà không thử nữa chỉ phí thời gian người dùng - và mọi lần chờ đều kiểm ngân sách 20 giây trước. Mã thật dùng async/await và đặt thêm timeout cho từng lời gọi.",
+        code: `// Giả lập: mô hình chính đang quá tải (503), mô hình dự phòng trả lời được.
+// Mã thật dùng async/await; ở đây ngu() chỉ cộng vào đồng hồ giả để chạy ngay.
+let dongHo = 0;                                // ms đã trôi qua
+const ngu = (ms) => { dongHo += ms; };
+const JITTER = [0.6, 0.2, 0.9];                // thực tế: Math.random()
+
+function goiApi(model) {
+  dongHo += 300;                               // mỗi lời gọi mất 300 ms
+  if (model === "chinh") throw { status: 503 };
+  return "trả lời từ " + model;
+}
+
+// 429, 5xx và timeout là lỗi tạm thời; 400, 401 thì thử lại cũng vô ích.
+const coTheThuLai = (err) => err.status === 429 || err.status >= 500 || err.timeout === true;
+
+function goiCoDuPhong(models, soLan = 3, nganSachMs = 20000) {
+  for (const model of models) {
+    for (let k = 0; k < soLan; k++) {
       try {
-        return await goiApi({ ...request, model, idemKey }, { timeoutMs: 20000 });
+        const kq = goiApi(model);
+        console.log(dongHo + " ms: " + model + " lần " + (k + 1) + " → OK");
+        return kq;
       } catch (err) {
-        if (!coTheThuLai(err)) throw err;          // 400, 401: không retry
+        console.log(dongHo + " ms: " + model + " lần " + (k + 1) + " → " + err.status);
+        if (!coTheThuLai(err)) throw err;
+        if (k === soLan - 1) break;            // lần cuối: không chờ, sang dự phòng
         const tran = Math.min(8000, 500 * 2 ** k);
-        await ngu(err.retryAfterMs ?? Math.random() * tran);
+        const cho = err.retryAfterMs ?? JITTER[k] * tran;
+        if (dongHo + cho > nganSachMs) break;  // chờ nữa là vượt ngân sách người dùng
+        ngu(cho);
       }
     }
   }
-  throw new Error("Hết lượt thử ở cả mô hình chính và dự phòng");
-}`,
+  throw new Error("Hết lượt ở cả mô hình chính và dự phòng");
+}
+
+console.log(goiCoDuPhong(["chinh", "du-phong"]));
+// → 300 ms: chinh lần 1 → 503
+// → 900 ms: chinh lần 2 → 503
+// → 1400 ms: chinh lần 3 → 503
+// → 1700 ms: du-phong lần 1 → OK
+// → trả lời từ du-phong`,
       },
       {
-        type: "list",
-        items: [
-          "Fallback: mô hình khác cùng nhà cung cấp hoặc nhà cung cấp khác. Prompt có thể cần chỉnh cho từng mô hình, và chất lượng có thể khác - đo và báo cho người dùng khi cần.",
-          "Circuit breaker: khi tỷ lệ lỗi vượt ngưỡng, ngừng gọi nhà cung cấp một lúc, đi thẳng đường dự phòng, rồi thử lại vài yêu cầu trước khi mở lại hoàn toàn.",
-          "Idempotency: gắn khoá cho mỗi thao tác logic, để retry sau timeout không gửi email hai lần hay tạo hai ticket.",
-        ],
+        type: "paragraph",
+        text: "**Fallback giữ sản phẩm chạy.** Hết lượt ở mô hình chính thì chuyển sang mô hình khác, cùng hoặc khác nhà cung cấp, như vòng lặp ngoài của đoạn mã trên. Prompt có thể cần chỉnh cho từng mô hình và chất lượng có thể khác, nên đo trước và ghi lại tỷ lệ fallback.\n**Circuit breaker ngừng gọi khi sự cố kéo dài.** Retry xử lý lỗi lẻ tẻ; khi nhà cung cấp sập hẳn, mỗi yêu cầu vẫn đốt ba lần thử và hơn một giây như trên trước khi tới dự phòng. Breaker đếm tỷ lệ lỗi gần đây: vượt ngưỡng thì \"mở\" - yêu cầu mới đi thẳng đường dự phòng, không gọi nhà cung cấp nữa. Sau một khoảng, nó \"nửa mở\": cho vài yêu cầu thử; thành công thì đóng lại, lỗi thì mở tiếp.\n**Idempotency cho bước có tác dụng phụ.** Timeout không cho biết thao tác đã chạy hay chưa. Gọi lại chính mô hình thường chỉ tốn thêm tiền; nhưng nếu sau lời gọi là gửi email hay tạo ticket, gắn cho mỗi thao tác logic một idempotency key cố định qua mọi lần thử, để bên nhận bỏ qua bản trùng thay vì làm hai lần.",
       },
       {
         type: "callout",
         label: "Retry cũng tốn tiền",
-        text: "Một lời gọi timeout ở phía bạn có thể vẫn đang chạy và vẫn được tính phí ở phía nhà cung cấp. Retry dồn dập vừa làm quá tải thêm vừa nhân chi phí. Giới hạn số lần thử là giới hạn cả thời gian lẫn tiền.",
+        text: "Một lời gọi timeout ở phía bạn có thể vẫn đang chạy và vẫn được tính phí ở phía nhà cung cấp. Ba lần thử trên mô hình chính rồi một lần ở dự phòng là bốn lời gọi có thể đều bị tính tiền cho một câu trả lời. Giới hạn số lần thử là giới hạn cả thời gian lẫn tiền.",
       },
       {
         type: "closing",
         lines: [
           "Nhà cung cấp sẽ hỏng; câu hỏi là ứng dụng của bạn hỏng theo, hay xuống cấp nhẹ nhàng.",
-          "Bài sau: chọn mô hình và nhà cung cấp.",
+          "Fallback cần một mô hình thứ hai đã được đo trước - bài sau là cách đo và chọn nó.",
         ],
       },
     ],
@@ -1121,22 +1135,22 @@ Tổng chờ: 12.05s`,
       { label: "Chọn, sau một lớp trừu tượng mỏng" },
     ],
     realWorldExample: {
-      company: "Phòng pháp chế của một doanh nghiệp tài chính",
+      company: "OpenAI ngừng các mô hình Completions cũ (2023-2024)",
       description:
-        "Một nhóm kỹ thuật chọn xong mô hình tốt nhất cho việc tóm tắt hợp đồng, rồi bị chặn ở khâu duyệt: điều khoản của gói họ dùng chưa cam kết không dùng dữ liệu để huấn luyện, và dữ liệu được xử lý ngoài vùng yêu cầu. Họ phải chọn lại. Bài học của nhóm: đưa câu hỏi dữ liệu và điều khoản vào danh sách tiêu chí ngay từ đầu.",
+        "Tháng 7/2023 OpenAI thông báo ngừng nhóm mô hình Completions cũ, trong đó có text-davinci-003, và tắt hẳn vào ngày 4/1/2024. Ứng dụng ghi cứng tên mô hình ở nhiều chỗ phải tìm và sửa từng nơi, rồi đoán xem prompt cũ có còn chạy tốt trên mô hình thay thế hay không. Nhóm có một hàm gọi chung và một bộ ví dụ có đáp án thì đổi tên mô hình ở một chỗ và biết kết quả sau một lần chạy. Nhà cung cấp nào cũng ngừng mô hình theo chu kỳ, nên đây là việc sẽ lặp lại chứ không phải sự cố hiếm.",
     },
     quiz: [
       {
-        question: "Tiêu chí nào nên đo đầu tiên khi chọn mô hình cho một tính năng?",
+        question: "Bộ chuyển đổi cho nhà cung cấp B in ra gì?\n```\nconst LY_DO = { end_turn: \"xong\", stop: \"xong\", max_tokens: \"bi_cat\" };\n\nfunction chuanB(r) {\n  return LY_DO[r.choices[0].finish_reason] ?? \"khong_ro\";\n}\n\nconsole.log(chuanB({ choices: [{ finish_reason: \"length\" }] }));\n```",
         options: [
-          "Chất lượng trên bộ ví dụ thật của chính tính năng đó",
-          "Thứ hạng trên bảng xếp hạng công khai mới nhất tháng này",
-          "Kích thước cửa sổ ngữ cảnh, vì cửa sổ lớn hơn thì mô hình giỏi hơn",
-          "Số tham số của mô hình, vì mô hình to hơn thì chính xác hơn",
+          "bi_cat, vì length và max_tokens cùng nghĩa là bị cắt",
+          "khong_ro, vì \"length\" chưa có trong bảng LY_DO",
+          "undefined, vì ?? chỉ thay null chứ không thay undefined",
+          "Lỗi TypeError, vì đọc một khoá không có trong LY_DO",
         ],
-        correct: 0,
+        correct: 1,
         explanation:
-          "Mọi tiêu chí khác chỉ có nghĩa khi mô hình đủ tốt cho việc của bạn, và chỉ đo trên việc của bạn mới biết. Bảng xếp hạng là tín hiệu để chọn ứng viên, không phải để quyết định. Cửa sổ ngữ cảnh là một ràng buộc (đủ hay không), không phải thước đo độ giỏi; số tham số thường không được công bố và không dự báo chất lượng trên việc cụ thể.",
+          "Đọc một khoá không tồn tại trên object JavaScript trả về undefined chứ không ném lỗi (khác dict của Python, nơi nó ném KeyError), và ?? thay cả null lẫn undefined - nên hàm in khong_ro. Mã không tự biết length và max_tokens cùng nghĩa: chính bảng ánh xạ phải nói điều đó. Đây là lỗi thật của một lớp trừu tượng: B báo bị cắt bằng chữ length, nên mọi câu trả lời bị cắt của B thành khong_ro. Mặc định khong_ro là an toàn chỉ khi mã gọi coi nó là chưa dùng được; sửa tận gốc là thêm length: \"bi_cat\" vào bảng.",
       },
       {
         question: "Vì sao nơi lưu dữ liệu và điều khoản huấn luyện là tiêu chí kỹ thuật, không chỉ pháp lý?",
@@ -1177,14 +1191,14 @@ Tổng chờ: 12.05s`,
       {
         question: "Nhà cung cấp ra mô hình mới. Khi nào nên chuyển?",
         options: [
-          "Ngay lập tức, vì mô hình mới luôn tốt hơn mô hình cũ trên mọi việc",
+          "Ngay khi ra mắt, vì bản mới cùng dòng thường vượt bản cũ trên benchmark",
           "Khi chạy bộ ví dụ của bạn thấy nó tốt hơn hoặc rẻ hơn mà đủ tốt",
-          "Không bao giờ, vì đã tối ưu prompt cho mô hình hiện tại rồi",
-          "Khi mô hình cũ bị ngừng hỗ trợ, và không cần kiểm tra gì thêm",
+          "Chỉ khi bản cũ bị ngừng, vì prompt hiện tại đã tối ưu cho bản cũ",
+          "Khi bảng xếp hạng cho thấy nó hơn ở hạng mục gần việc của bạn",
         ],
         correct: 1,
         explanation:
-          "Mô hình mới có thể tốt hơn trung bình mà kém hơn ở đúng việc của bạn, hoặc đổi định dạng đầu ra làm gãy phần parse. Bộ ví dụ biến câu hỏi \"có nên chuyển\" thành một lần chạy. Ngay cả khi buộc phải chuyển vì mô hình cũ ngừng hỗ trợ, vẫn phải chạy bộ ví dụ trước để biết cần sửa gì.",
+          "Mô hình mới có thể tốt hơn trung bình mà kém hơn ở đúng việc của bạn, hoặc đổi định dạng đầu ra làm gãy phần parse - benchmark và bảng xếp hạng, kể cả ở hạng mục gần, đều đo trên dữ liệu của người khác. Bộ ví dụ biến câu hỏi \"có nên chuyển\" thành một lần chạy. Chờ tới khi bản cũ bị ngừng thì bỏ lỡ những lần chuyển rẻ hơn mà đủ tốt, và khi buộc phải chuyển vẫn phải chạy bộ ví dụ trước để biết prompt cần sửa gì.",
       },
     ],
     keyTakeaways: [
@@ -1237,47 +1251,51 @@ Tổng chờ: 12.05s`,
       },
       {
         type: "paragraph",
-        text: "Thứ tự quan trọng: ràng buộc cứng loại ứng viên trước, rồi mới đo. Đo chất lượng tốn công; đừng tốn nó cho mô hình mà pháp chế sẽ gạch tên.",
+        text: "**Loại trước, đo sau.** Ràng buộc cứng - nơi xử lý dữ liệu, điều khoản huấn luyện, cửa sổ ngữ cảnh - chỉ có đạt hay không, và kiểm bằng cách đọc tài liệu, rẻ. Đo chất lượng tốn công; đừng tốn nó cho mô hình mà pháp chế sẽ gạch tên.\n**Vì sao bảng xếp hạng không trả lời câu hỏi của bạn.** Benchmark công khai đo một bộ bài chung, thường bằng tiếng Anh, theo định dạng của người ra đề. Việc của bạn có ngôn ngữ, định dạng và trường hợp khó riêng; một mô hình hơn vài điểm trên benchmark vẫn có thể kém hẳn trên hoá đơn tiếng Việt chụp mờ. Bảng xếp hạng giúp chọn ứng viên, không giúp quyết định.\n**Một bộ ví dụ nhỏ đo được gì, và không đo được gì.** Với 30 ví dụ có đáp án, mỗi ví dụ là khoảng 3,3 điểm phần trăm. 27/30 so với 18/30 là khác biệt thật; 26/30 so với 25/30 chỉ là hơn kém một ví dụ, và có thể đảo ngược khi đổi bộ ví dụ. Bộ nhỏ đủ để loại mô hình kém hẳn và bắt lỗi định dạng; muốn tách hai mô hình sát nhau thì cần nhiều ví dụ hơn - lúc đó độ trễ (đo p50 và p95 trên chính request của bạn) và chi phí thường là thứ quyết định.",
       },
-      { type: "heading", text: "Lớp trừu tượng mỏng" },
+      { type: "heading", text: "Giữ quyền chọn lại bằng một lớp trừu tượng mỏng" },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Một giao diện nội bộ, hai bộ chuyển đổi giả lập hai nhà cung cấp với tên trường khác nhau",
-        code: `// Mỗi nhà cung cấp đặt tên trường khác nhau; ứng dụng chỉ thấy dạng chuẩn.
+        caption: "Một giao diện nội bộ, hai bộ chuyển đổi giả lập hai nhà cung cấp. Đổi tên trường là phần dễ; phần hay bị quên là giá trị: \"max_tokens\" của A và \"length\" của B cùng nghĩa là bị cắt, và mã gọi goiLLM chỉ nên phải biết một tên.",
+        code: `// A theo dạng Messages API của Anthropic, B theo dạng Chat Completions của OpenAI.
+// Tên trường khác nhau, và giá trị lý do dừng cũng khác nhau.
 const nhaCungCap = {
   a: {
-    goi: (req) => ({ content: [{ text: "Xin chào từ A" }], stop_reason: "end_turn",
+    goi: (req) => ({ content: [{ type: "text", text: "Xin chào từ A" }], stop_reason: "end_turn",
                      usage: { input_tokens: 12, output_tokens: 4 } }),
     chuan: (r) => ({ text: r.content[0].text, stop: r.stop_reason,
                      vao: r.usage.input_tokens, ra: r.usage.output_tokens }),
   },
   b: {
-    goi: (req) => ({ choices: [{ message: { content: "Xin chào từ B" }, finish_reason: "stop" }],
-                     usage: { prompt_tokens: 12, completion_tokens: 4 } }),
+    goi: (req) => ({ choices: [{ message: { content: "Xin chào từ B, hôm" }, finish_reason: "length" }],
+                     usage: { prompt_tokens: 12, completion_tokens: 6 } }),
     chuan: (r) => ({ text: r.choices[0].message.content, stop: r.choices[0].finish_reason,
                      vao: r.usage.prompt_tokens, ra: r.usage.completion_tokens }),
   },
 };
 
+// Chuẩn hoá cả giá trị: "max_tokens" của A và "length" của B cùng nghĩa là bị cắt.
+// Giá trị chưa có trong bảng thì coi là chưa dùng được, không đoán.
+const LY_DO = { end_turn: "xong", stop: "xong", max_tokens: "bi_cat", length: "bi_cat" };
+
 function goiLLM(ten, req) {
   const p = nhaCungCap[ten];
-  return p.chuan(p.goi(req));
+  const kq = p.chuan(p.goi(req));
+  return { ...kq, stop: LY_DO[kq.stop] ?? "khong_ro" };
 }
 
 for (const ten of ["a", "b"]) {
   const kq = goiLLM(ten, { system: "...", messages: [] });
   console.log(ten + ": " + kq.text + " | dừng: " + kq.stop + " | token " + kq.vao + "/" + kq.ra);
-}`,
+}
+// → a: Xin chào từ A | dừng: xong | token 12/4
+// → b: Xin chào từ B, hôm | dừng: bi_cat | token 12/6`,
       },
       {
-        type: "list",
-        items: [
-          "Giao diện chỉ gồm những gì bạn dùng hôm nay: system, messages, maxTokens, và kết quả text, lý do dừng, usage.",
-          "Một chỗ để gắn retry, fallback, timeout, log chi phí - thay vì rải khắp mã.",
-          "Không bọc trước tính năng riêng bạn chưa dùng; thêm khi cần. Prompt có thể vẫn phải chỉnh theo mô hình - lớp trừu tượng không xoá được khác biệt đó.",
-        ],
+        type: "paragraph",
+        text: "**Giao diện chỉ gồm những gì bạn dùng hôm nay.** system, messages, maxTokens đi vào; text, lý do dừng đã chuẩn hoá và usage đi ra. Đổi nhà cung cấp thì viết thêm một bộ chuyển đổi, không sửa chỗ gọi.\n**Một chỗ cho mọi thứ dùng chung.** Retry, fallback, timeout và ghi usage để tính tiền - các bài 2, 4 và 5 của chặng này - gắn một lần ở đây thay vì rải khắp mã.\n**Lớp mỏng không xoá được khác biệt.** Prompt tốt cho mô hình này có thể kém ở mô hình kia; tính năng riêng như cách khai báo công cụ, chế độ bám schema hay prompt caching mỗi nơi một kiểu. Đừng bọc trước tính năng bạn chưa dùng - thêm vào giao diện khi thật sự cần, và chạy lại bộ ví dụ mỗi khi đổi mô hình phía sau nó.",
       },
       {
         type: "comparison",
@@ -1293,12 +1311,12 @@ for (const ten of ["a", "b"]) {
       {
         type: "callout",
         label: "Bộ ví dụ là tài sản",
-        text: "Vài chục ví dụ thật có đáp án cho bạn câu trả lời mỗi khi có mô hình mới, giá mới hay nhà cung cấp mới - trong một lần chạy thay vì một cuộc tranh luận. Chặng đánh giá (evals) sẽ biến nó thành quy trình.",
+        text: "Mô hình, giá và nhà cung cấp sẽ đổi nhiều lần trong đời sản phẩm; bộ ví dụ có đáp án là thứ duy nhất trong bài này không cũ đi theo chúng. Gom nó một lần, giữ đáp án cập nhật, và mỗi lựa chọn sau chỉ còn là chạy lại. Chặng đánh giá (evals) sẽ biến nó thành quy trình.",
       },
       {
         type: "closing",
         lines: [
-          "Chọn bằng phép đo trên việc của bạn, và giữ quyền chọn lại.",
+          "Chọn bằng phép đo trên việc của bạn, và giữ quyền chọn lại - giá đổi, mô hình mới ra, mô hình cũ bị ngừng sẽ cho bạn lý do dùng tới quyền đó.",
           "Hết chặng LLM API. Chặng sau: đưa tài liệu của riêng bạn vào mô hình bằng RAG.",
         ],
       },

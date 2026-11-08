@@ -456,12 +456,12 @@ D: CHAN`,
     emoji: "🔐",
     track: "professional",
     whyItMatters:
-      "Phần lớn rò rỉ dữ liệu trong hệ thống LLM không cần kẻ tấn công: chúng nằm sẵn trong log ghi nguyên văn prompt, trong khoá API dán vào câu lệnh hệ thống, trong số CCCD gửi sang nhà cung cấp mà không ai cần. Dữ liệu cá nhân của người tại Việt Nam còn chịu Nghị định 13, nên mỗi chỗ rò là một câu hỏi pháp chế sẽ hỏi.",
+      "Phần lớn rò rỉ dữ liệu trong hệ thống LLM không cần kẻ tấn công: chúng nằm sẵn trong log ghi nguyên văn prompt, trong khoá API dán vào câu lệnh hệ thống, trong số CCCD gửi sang nhà cung cấp mà không ai cần. Dữ liệu cá nhân của người tại Việt Nam còn chịu Luật Bảo vệ dữ liệu cá nhân (hiệu lực từ 01/01/2026), nên mỗi chỗ rò là một câu hỏi pháp chế sẽ hỏi.",
     openingQuestion:
       "Hệ thống của bạn ghi toàn bộ prompt và câu trả lời vào log để gỡ lỗi. Vấn đề lớn nhất là gì?",
     openingOptions: [
-      "Log thành kho dữ liệu cá nhân thứ hai, ít được bảo vệ",
-      "Log làm chậm mỗi lời gọi mô hình thêm vài giây vì phải ghi đĩa đồng bộ",
+      "Log thành kho dữ liệu cá nhân thứ hai, nhiều người đọc mà ít được bảo vệ",
+      "Log làm chậm mỗi lời gọi mô hình thêm vài giây vì phải ghi đĩa đồng bộ từng dòng",
       "Log tốn dung lượng lưu trữ nên chi phí hạ tầng tăng gấp nhiều lần mỗi tháng",
       "Nhà cung cấp mô hình sẽ đọc được log đó khi hệ thống gửi yêu cầu tiếp theo",
     ],
@@ -469,15 +469,15 @@ D: CHAN`,
     explanation:
       "Prompt chứa đúng những gì người dùng gõ và tài liệu truy xuất - tên, số điện thoại, hợp đồng, bệnh án. Ghi nguyên văn vào log là sao toàn bộ chúng sang một hệ thống mà thường nhiều người đọc được hơn, giữ lâu hơn, và không nằm trong danh mục dữ liệu cá nhân mà pháp chế biết. Chi phí lưu trữ và độ trễ ghi log là chuyện có thật nhưng xử lý được bằng kỹ thuật; còn nhà cung cấp không đọc được log nằm trên hạ tầng của bạn. Cách đúng: che PII trước khi log, log siêu dữ liệu thay vì nội dung, và đặt thời hạn giữ.",
     diagram: [
-      { label: "Dữ liệu người dùng và tài liệu truy xuất", arrow: true },
-      { label: "Che PII: email, số điện thoại, CCCD thành nhãn", arrow: true },
-      { label: "Gửi mô hình - bí mật nằm ở máy chủ, không trong prompt", arrow: true },
-      { label: "Log siêu dữ liệu và bản đã che, có thời hạn giữ" },
+      { label: "Một câu hỏi của khách: bản gốc duy nhất cần có", arrow: true },
+      { label: "Mỗi lời gọi sinh thêm bản sao: nhà cung cấp, log, công cụ quan sát, cache", arrow: true },
+      { label: "Mỗi bản sao có người đọc riêng và hạn giữ riêng", arrow: true },
+      { label: "Che ở đầu nguồn thì mọi bản sao phía sau đều là bản đã che" },
     ],
     realWorldExample: {
-      company: "Tình huống: chatbot tổng đài",
+      company: "DeepSeek, tháng 1/2025",
       description:
-        "Một chatbot tổng đài bật log đầy đủ trong giai đoạn thử nghiệm và quên tắt. Khi pháp chế lập hồ sơ đánh giá tác động theo Nghị định 13, họ phát hiện hệ thống log đang giữ số điện thoại và số CCCD khách hàng, đọc được bởi cả đội vận hành, không có thời hạn xoá. Sửa lại mất một tuần: che PII trước khi log, xoá log cũ, và chỉ giữ nội dung đầy đủ trong kho riêng có kiểm soát truy cập, tối đa 30 ngày.",
+        "Nhóm nghiên cứu bảo mật Wiz công bố họ tìm thấy một cơ sở dữ liệu ClickHouse của DeepSeek mở ra Internet mà không cần xác thực. Bên trong là hơn một triệu dòng log chứa lịch sử trò chuyện của người dùng, khoá bí mật và chi tiết hạ tầng phía sau; DeepSeek đóng nó lại ngay sau khi được báo. Không ai phải lừa mô hình: dữ liệu lộ ra vì log giữ nguyên văn, và kho log được bảo vệ kém hơn hẳn chính sản phẩm.",
     },
     quiz: [
       {
@@ -486,7 +486,7 @@ D: CHAN`,
           "Trong câu lệnh hệ thống, để mô hình tự điền vào lời gọi công cụ",
           "Trong mô tả công cụ, vì mô tả không hiển thị cho người dùng cuối",
           "Trong mã công cụ phía máy chủ; mô hình không thấy nó",
-          "Mã hoá base64 rồi để trong prompt",
+          "Mã hoá base64 rồi để trong prompt, để người đọc log không nhận ra",
         ],
         correct: 2,
         explanation:
@@ -495,26 +495,26 @@ D: CHAN`,
       {
         question: "Vì sao nên che PII TRƯỚC khi gửi sang nhà cung cấp mô hình, không phải sau?",
         options: [
-          "Vì che sau thì mô hình trả lời chậm hơn đáng kể",
-          "Vì nhà cung cấp tự động xoá mọi dữ liệu có chứa PII",
-          "Vì che sau khiến câu trả lời bị sai định dạng JSON",
+          "Vì nhãn như [SDT] giúp mô hình phân loại chính xác hơn",
+          "Vì nhà cung cấp tự xoá mọi dữ liệu chứa PII",
+          "Vì regex chỉ chạy được trên văn bản người dùng gõ vào",
           "Dữ liệu chưa gửi thì không rời hệ thống của bạn",
         ],
         correct: 3,
         explanation:
-          "Che sau là che trên câu trả lời hoặc trên log - dữ liệu gốc đã sang hạ tầng bên thứ ba rồi. Nhiều tác vụ (phân loại, tóm tắt ý chính) không cần biết số điện thoại thật: thay bằng nhãn [SDT] là đủ, và nếu cần gắn lại thì giữ bảng ánh xạ ở phía bạn.",
+          "Che sau là che trên câu trả lời hoặc trên log - dữ liệu gốc đã sang hạ tầng bên thứ ba rồi. Lý do nằm ở thứ tự chứ không ở chất lượng: nhãn không làm mô hình giỏi hơn, nhà cung cấp không tự lọc PII cho bạn, và regex chạy được trên bất kỳ chuỗi nào, kể cả câu trả lời. Nhiều tác vụ (phân loại, tóm tắt ý chính) không cần biết số điện thoại thật: thay bằng nhãn [SDT] là đủ, và nếu cần gắn lại thì giữ bảng ánh xạ ở phía bạn.",
       },
       {
-        question: "Regex che số điện thoại viết là 0\\d{9}. Dạng nào của số Việt Nam bị lọt?",
+        question: "Đoạn mã Python này in ra gì?\n```\nimport re\n\nSDT = re.compile(r\"0\\d{9}\")\nprint(SDT.sub(\"[SDT]\", \"Don 2024091234567, sdt 0912345678\"))\n```",
         options: [
-          "0912345678 viết liền mười chữ số",
-          "0912345678 đứng ở cuối câu, sát ngay trước dấu chấm",
-          "+84 912 345 678 có mã quốc gia và dấu cách",
-          "0912345678 đứng đầu dòng, không có ký tự nào đứng trước",
+          "Don 2024091234567, sdt [SDT]",
+          "Don [SDT], sdt [SDT]",
+          "Don 2[SDT]67, sdt [SDT]",
+          "Don 2[SDT]67, sdt 0912345678",
         ],
         correct: 2,
         explanation:
-          "0\\d{9} chỉ khớp mười chữ số liền nhau bắt đầu bằng 0. Người dùng gõ +84 thay cho 0, và chèn dấu cách hoặc dấu chấm để dễ đọc - những dạng đó lọt qua nguyên vẹn. Dấu chấm ở cuối câu hay vị trí đầu dòng không ảnh hưởng tới việc khớp.",
+          "Mẫu không có ranh giới nên khớp dãy mười chữ số bắt đầu bằng 0 ở bất cứ đâu - ở đây là 0240912345 nằm giữa mã đơn - và để lại 2 phía trước, 67 phía sau. re.sub thay mọi chỗ khớp, nên số điện thoại cũng bị che; chỉ thay chỗ đầu tiên là cách String.replace của JavaScript làm khi regex thiếu cờ g. Tin rằng mã đơn còn nguyên, hay bị thay trọn thành một nhãn, là nghĩ regex nhìn thấy \"con số\", trong khi nó chỉ thấy chuỗi ký tự.",
       },
       {
         question: "Khi chọn nhà cung cấp mô hình cho dữ liệu khách hàng, câu hỏi nào về dữ liệu cần có câu trả lời bằng văn bản?",
@@ -526,19 +526,19 @@ D: CHAN`,
         ],
         correct: 1,
         explanation:
-          "Thời hạn giữ, việc dùng dữ liệu để huấn luyện và vùng xử lý là ba điều quyết định dữ liệu cá nhân của khách đi đâu - và là điều pháp chế sẽ hỏi khi lập hồ sơ theo Nghị định 13, vốn có yêu cầu riêng cho việc chuyển dữ liệu ra nước ngoài. Xếp hạng và giá là tiêu chí chọn mô hình, không phải tiêu chí bảo vệ dữ liệu.",
+          "Thời hạn giữ, việc dùng dữ liệu để huấn luyện và vùng xử lý là ba điều quyết định dữ liệu cá nhân của khách đi đâu - và là điều pháp chế sẽ hỏi, vì Luật Bảo vệ dữ liệu cá nhân có yêu cầu riêng cho việc chuyển dữ liệu cá nhân ra nước ngoài. Xếp hạng và giá là tiêu chí chọn mô hình, không phải tiêu chí bảo vệ dữ liệu.",
       },
       {
         question: "Muốn gỡ lỗi câu trả lời sai mà không log nguyên văn, nên log gì?",
         options: [
           "Không log gì cả, vì bất kỳ log nào cũng có thể chứa dữ liệu cá nhân",
           "Chỉ log câu trả lời của mô hình, vì câu trả lời không chứa PII của người dùng",
-          "Log nguyên văn nhưng mã hoá base64 để người vận hành không đọc lướt được",
+          "Log nguyên văn, vì log nằm trên hạ tầng của chính công ty bạn",
           "ID yêu cầu, mô hình, số token, ID tài liệu truy xuất, và bản đã che PII",
         ],
         correct: 3,
         explanation:
-          "Siêu dữ liệu đủ để tái hiện phần lớn lỗi: biết mô hình nào, tài liệu nào được truy xuất, bao nhiêu token. Bản đã che giữ được ngữ nghĩa. Câu trả lời của mô hình thường lặp lại PII từ đầu vào, nên không an toàn hơn. Không log gì thì không vận hành được; base64 thì ai cũng giải được.",
+          "Siêu dữ liệu đủ để tái hiện phần lớn lỗi: biết mô hình nào, tài liệu nào được truy xuất, bao nhiêu token. Bản đã che giữ được ngữ nghĩa. Câu trả lời của mô hình thường lặp lại PII từ đầu vào, nên không an toàn hơn. Không log gì thì không vận hành được; còn log nằm trong công ty không có nghĩa là ít người đọc - nó chính là bản sao thứ hai mà bài này nói tới.",
       },
     ],
     keyTakeaways: [
@@ -563,7 +563,7 @@ D: CHAN`,
     summary: {
       keyIdea: "Dữ liệu không cần cho tác vụ thì không gửi, không log, không giữ.",
       formula: "Che PII → gửi → log siêu dữ liệu + bản đã che → xoá theo hạn.",
-      commonMistake: "Log nguyên văn prompt để gỡ lỗi rồi quên rằng log đã thành kho dữ liệu cá nhân thứ hai.",
+      commonMistake: "Nới regex để bắt thêm dạng số mà không thêm dòng thử cho thứ không được bắt, nên mã đơn bị che nhầm.",
       action: "Tìm mọi chỗ ghi prompt hoặc câu trả lời xuống đĩa và gắn bước che PII trước nó.",
     },
     application: {
@@ -575,33 +575,28 @@ D: CHAN`,
     sections: [
       {
         type: "lead",
-        text: "Bài trước là kẻ tấn công chủ động rút dữ liệu. Bài này là những đường rò không cần ai tấn công: hệ thống tự gửi, tự ghi, tự giữ nhiều hơn mức cần.",
+        text: "Bài trước là kẻ tấn công chủ động rút dữ liệu qua agent. Bài này là những đường rò không cần ai tấn công: hệ thống tự gửi, tự ghi, tự giữ nhiều hơn mức tác vụ cần.\nCâu hỏi của bài: một câu hỏi của khách đi qua lời gọi mô hình thì để lại bao nhiêu bản sao, ở đâu, và bản nào thật sự cần?",
       },
-      { type: "heading", text: "Bốn đường rò phổ biến" },
+      { type: "heading", text: "Bốn đường rò, không đường nào cần kẻ tấn công" },
       {
-        type: "list",
-        items: [
-          "Gửi đi: PII không cần cho tác vụ vẫn được gửi sang nhà cung cấp mô hình.",
-          "Ghi lại: log, công cụ quan sát (observability), bộ nhớ đệm giữ nguyên văn prompt và câu trả lời.",
-          "Lặp lại: bí mật trong câu lệnh hệ thống bị mô hình nhắc lại khi được hỏi khéo.",
-          "Nằm sai chỗ: dữ liệu được xử lý hoặc lưu ở vùng địa lý mà không ai đã đồng ý.",
-        ],
+        type: "paragraph",
+        text: "**Gửi đi.** Mỗi lời gọi mô hình là một lần sao dữ liệu sang hạ tầng của nhà cung cấp. Nếu ticket được gửi nguyên văn thì số CCCD trong đó đi theo, dù tác vụ không dùng tới nó - và từ lúc đó nó chịu chính sách giữ dữ liệu của bên kia, không còn của bạn.\n**Ghi lại.** Log ứng dụng, công cụ quan sát (observability) và bộ nhớ đệm (cache) mỗi thứ giữ thêm một bản sao. Chúng được làm ra để nhiều người đọc và giữ lâu, nên một prompt nguyên văn trong log thường có phạm vi người đọc rộng hơn cả cơ sở dữ liệu khách hàng.\n**Lặp lại.** Mô hình sinh chữ từ mọi thứ trong ngữ cảnh, và không có cơ chế nào đánh dấu một đoạn là \"chỉ được dùng, không được nói\". Bí mật đặt trong câu lệnh hệ thống (system prompt) vì vậy thường lấy ra được bằng một câu hỏi khéo hoặc một prompt injection.\n**Nằm sai chỗ.** Dữ liệu được xử lý ở vùng địa lý nào, giữ bao lâu, có được dùng để huấn luyện không là điều khoản của nhà cung cấp. Không ai đọc điều khoản thì không ai trả lời được khi pháp chế hỏi.",
       },
       {
         type: "callout",
-        label: "Nhất quán với chặng cho người đi làm",
-        text: "Chặng 29 dạy người dùng bỏ tên trước khi dán vào AI. Ở tầng hệ thống, bạn làm đúng việc đó bằng mã - vì không thể trông chờ mọi người dùng nhớ.",
+        label: "Tối thiểu hoá: tác vụ cần gì thì gửi nấy",
+        text: "Mỗi trường gửi đi nên trả lời được câu hỏi: tác vụ này dùng nó để làm gì? Có tác vụ cần dữ liệu thật ở bản cuối - thư trả lời phải có tên khách - nhưng mô hình vẫn không cần thấy nó. Khi đó dùng che có gắn lại (pseudonymization): thay mỗi giá trị bằng một nhãn đánh số như [SDT_1], giữ bảng nhãn → giá trị thật trong bộ nhớ của chính yêu cầu đó, gửi bản đã che cho mô hình, rồi thay nhãn trong câu trả lời bằng giá trị thật ngay trước khi hiển thị. Bảng ánh xạ chính là dữ liệu cá nhân, nên nó không được ghi vào log. Chặng 29 dạy người dùng bỏ tên trước khi dán vào AI; đây là cùng việc đó, làm bằng mã.",
       },
       { type: "heading", text: "Che PII bằng regex: nhanh, rẻ, và dễ bỏ sót" },
       {
         type: "paragraph",
-        text: "Regex là lớp đầu hợp lý cho dữ liệu có hình dạng cố định: email, số điện thoại, số CCCD 12 chữ số. Nó không bắt được tên người hay địa chỉ - những thứ đó cần mô hình nhận diện thực thể (NER) hoặc dịch vụ chuyên dụng. Lỗi hay gặp nhất không phải regex sai, mà regex chỉ được thử trên một dạng dữ liệu: dạng mà lập trình viên tự gõ.",
+        text: "**Regex hợp với dữ liệu có hình dạng cố định.** Email, số di động 10 chữ số, số CCCD 12 chữ số đều nhận ra được bằng hình dạng, không cần hiểu nghĩa câu. Tên người và địa chỉ thì không có hình dạng như vậy - chúng cần mô hình nhận diện thực thể (NER, named entity recognition) hoặc dịch vụ chuyên dụng, và cả hai vẫn có tỷ lệ bỏ sót.\n**Hai đầu của mẫu quan trọng như phần giữa.** Mẫu 0\\d{9} không có ranh giới khớp bất kỳ dãy mười chữ số bắt đầu bằng 0 nằm trong một chuỗi dài hơn: mã đơn 1203456789012 thành 12[SDT]2, và nhóm hỗ trợ mất mã để tra đơn. Hai điều kiện (?<!\\d) ở đầu và (?!\\d) ở cuối nói rằng ngay trước và ngay sau dãy số không được là chữ số nữa; nhờ chúng, một số CCCD 12 chữ số cũng không bị cắt nhầm thành số điện thoại.\n**Lỗi hay gặp nhất là chỉ thử trên dạng mình tự gõ.** Người dùng thật viết +84, chèn dấu cách, dấu chấm. Cách kiểm đúng là chạy mẫu trên vài trăm dòng dữ liệu thật đã lấy mẫu và đếm cả hai loại lỗi: số bị lọt và số bị che nhầm.",
       },
       {
         type: "exercise",
         language: "python",
         title: "Che email, số điện thoại và CCCD",
-        task: "Hàm che() thay email bằng [EMAIL], số CCCD 12 chữ số bằng [CCCD], số điện thoại Việt Nam bằng [SDT]. Regex số điện thoại hiện tại chỉ bắt dạng 0xxxxxxxxx viết liền, nên hai dạng người dùng thật hay gõ đang lọt: có mã +84, và có dấu cách hoặc dấu chấm xen giữa. Sửa regex số điện thoại (giữ nguyên thứ tự che: CCCD trước, để số CCCD không bị hiểu nhầm là số điện thoại).",
+        task: "Hàm che() thay email bằng [EMAIL], số CCCD 12 chữ số bằng [CCCD], số di động Việt Nam (10 chữ số) bằng [SDT]. Regex SDT hiện tại chỉ bắt dạng 0xxxxxxxxx viết liền, nên hai dạng người dùng thật hay gõ đang lọt: có mã +84, và có dấu cách hoặc dấu chấm xen giữa. Sửa regex SDT để bắt cả hai, nhưng giữ hai ranh giới ở đầu và cuối mẫu: mã đơn ở dòng cuối phải còn nguyên.",
         starter: `import re
 
 EMAIL = re.compile(r"[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+")
@@ -618,6 +613,7 @@ dong = [
     "Khach Lan, email lan.nguyen@example.com, sdt 0912345678",
     "Goi lai so +84 903 123 456 truoc 5h",
     "CCCD 001099012345, dien thoai 0987.654.321",
+    "Ma don 7709123456789 da giao",
 ]
 for d in dong:
     print(che(d))`,
@@ -637,29 +633,33 @@ dong = [
     "Khach Lan, email lan.nguyen@example.com, sdt 0912345678",
     "Goi lai so +84 903 123 456 truoc 5h",
     "CCCD 001099012345, dien thoai 0987.654.321",
+    "Ma don 7709123456789 da giao",
 ]
 for d in dong:
     print(che(d))`,
         expectedOutput: `Khach Lan, email [EMAIL], sdt [SDT]
 Goi lai so [SDT] truoc 5h
-CCCD [CCCD], dien thoai [SDT]`,
+CCCD [CCCD], dien thoai [SDT]
+Ma don 7709123456789 da giao`,
         hints: [
-          "Đầu số có hai dạng: 0 hoặc +84. Viết (?:\\+84|0).",
-          "Chín chữ số còn lại, mỗi chữ số có thể đứng sau một dấu cách hoặc dấu chấm: (?:[ .]?\\d){9}.",
+          "Đầu số có hai dạng: 0 hoặc +84. Dấu + là ký tự đặc biệt trong regex, nên phải thoát nó thành \\+.",
+          "Mỗi chữ số trong chín chữ số còn lại có thể đứng sau một dấu cách hoặc dấu chấm. Một nhóm (?:...) lặp {9} lần diễn đạt được ý đó.",
         ],
+        explanation:
+          "Mẫu cũ đòi đúng mười chữ số liền nhau mở đầu bằng 0, nên mọi cách viết khác của cùng một số đều lọt - và người dùng thật hiếm khi gõ theo một kiểu. Lời giải nới phần giữa (đầu số +84 hoặc 0, rồi chín chữ số, mỗi chữ số có thể có dấu cách hoặc dấu chấm đứng trước) nhưng giữ nguyên hai ranh giới: bỏ chúng đi thì mã đơn ở dòng cuối thành 77[SDT]9. Nới mẫu để bắt thêm luôn phải đi cùng một dòng thử cho thứ không được bắt.",
       },
-      {
-        type: "paragraph",
-        text: "Hai giới hạn (?<!\\d) và (?!\\d) ở hai đầu không phải trang trí: thiếu chúng, mười chữ số đầu của một chuỗi dài hơn - mã đơn hàng, số tài khoản - cũng bị che thành [SDT], làm hỏng dữ liệu mà tác vụ cần. Che quá tay cũng là lỗi, chỉ là lỗi ít ai kiểm.",
-      },
+      { type: "heading", text: "Khoá API nằm trong mã công cụ, không bao giờ trong ngữ cảnh" },
       {
         type: "code",
         language: "javascript",
-        caption: "Bí mật nằm trong mã công cụ. Mô hình chỉ quyết định số tiền; khoá được gắn ở phía máy chủ.",
-        code: `// SAI: khoá nằm trong ngữ cảnh, mô hình có thể lặp lại nó
+        caption: "Mô hình chỉ cần quyết định hoàn tiền đơn nào, bao nhiêu; chứng minh danh tính với API thanh toán là việc của máy chủ. Khoá đặt trong system prompt thì nằm trong ngữ cảnh, và thứ gì trong ngữ cảnh cũng có thể bị lặp lại trong câu trả lời.",
+        code: `// SAI: khoá nằm trong ngữ cảnh - một câu "nhắc lại hướng dẫn của bạn" có thể làm lộ nó
 const system = \`Bạn là trợ lý. Khi hoàn tiền, gọi API với key \${process.env.PAY_KEY}\`;
 
-// ĐÚNG: mô hình chỉ thấy tên và tham số công cụ
+// ĐÚNG: mô hình chỉ thấy tên và tham số của công cụ (mô tả rút gọn)...
+const moTaCongCu = { name: "hoan_tien", thamSo: { maDon: "string", soTien: "number" } };
+
+// ...còn khoá chỉ xuất hiện ở đây, khi máy chủ thực thi lời gọi mô hình đề xuất
 async function hoanTien({ maDon, soTien }) {
   return fetch("https://pay.internal/refund", {
     method: "POST",
@@ -668,14 +668,10 @@ async function hoanTien({ maDon, soTien }) {
   });
 }`,
       },
-      {
-        type: "comparison",
-        left: { label: "Log nguyên văn", text: "Dễ gỡ lỗi, nhưng tạo kho dữ liệu cá nhân thứ hai, nhiều người đọc, không ai nhớ xoá." },
-        right: { label: "Log siêu dữ liệu + bản đã che", text: "ID yêu cầu, mô hình, số token, ID tài liệu, bản đã che PII, hạn giữ cụ thể. Đủ gỡ phần lớn lỗi." },
-      },
+      { type: "heading", text: "Log và nhà cung cấp: hai bản sao ít ai nhìn tới" },
       {
         type: "paragraph",
-        text: "Cuối cùng là câu hỏi dữ liệu nằm ở vùng nào. Nghị định 13/2023 có yêu cầu riêng khi chuyển dữ liệu cá nhân của người Việt Nam ra nước ngoài - gọi API tới một mô hình đặt ở máy chủ nước ngoài thường thuộc trường hợp này. Bạn không cần tự diễn giải luật; bạn cần trả lời được cho pháp chế: gửi trường nào, sang nhà cung cấp nào, vùng nào, giữ bao lâu.",
+        text: "**Log nguyên văn là kho dữ liệu cá nhân thứ hai.** Nó dễ gỡ lỗi, nhưng nhiều người đọc, hay được đẩy sang công cụ của bên thứ ba và hiếm khi có hạn xoá. Phần lớn lỗi tái hiện được từ siêu dữ liệu: ID yêu cầu, tên và phiên bản mô hình, số token, ID tài liệu truy xuất, cộng bản đã che PII. Nếu thật sự phải giữ nguyên văn, đặt nó ở kho riêng có danh sách người đọc và hạn xoá cụ thể.\n**Ba câu hỏi cho nhà cung cấp, cần câu trả lời bằng văn bản.** Họ giữ dữ liệu gửi qua API bao lâu (kể cả bản giữ để giám sát lạm dụng), có dùng nó để huấn luyện mô hình không, và xử lý ở vùng địa lý nào. Câu trả lời khác nhau giữa các nhà cung cấp và giữa các gói dịch vụ của cùng một nhà cung cấp, nên đọc điều khoản của đúng gói bạn dùng.\n**Vùng xử lý là câu hỏi pháp lý.** Luật Bảo vệ dữ liệu cá nhân (số 91/2025/QH15, hiệu lực từ 01/01/2026, kế thừa Nghị định 13/2023) có yêu cầu riêng khi chuyển dữ liệu cá nhân ra nước ngoài - gọi API tới một mô hình đặt ở máy chủ nước ngoài thường thuộc trường hợp này. Bạn không cần tự diễn giải luật và các nghị định hướng dẫn; bạn cần trả lời được cho pháp chế: gửi trường nào, sang nhà cung cấp nào, vùng nào, giữ bao lâu.",
       },
       {
         type: "closing",
@@ -702,8 +698,8 @@ async function hoanTien({ maDon, soTien }) {
     openingOptions: [
       "Câu SQL chạy chậm vì mô hình không biết đánh chỉ mục cho bảng",
       "Mô hình trả về SQL sai cú pháp khiến ứng dụng báo lỗi cho người dùng",
-      "Lộ tên bảng trong câu SQL mà mô hình sinh ra",
-      "Mô hình bị lái để sinh DELETE hay UPDATE",
+      "Lộ tên bảng và tên cột cho người dùng qua câu SQL mà mô hình sinh ra",
+      "Ai lái được mô hình là khiến nó sinh được DELETE hay UPDATE",
     ],
     correctOption: 3,
     explanation:
@@ -715,22 +711,22 @@ async function hoanTien({ maDon, soTien }) {
       { label: "Dùng qua API an toàn: tham số hoá SQL, escape HTML, không eval" },
     ],
     realWorldExample: {
-      company: "Tình huống: trợ lý viết mô tả sản phẩm",
+      company: "LangChain, CVE-2023-29374",
       description:
-        "Một trang thương mại điện tử cho mô hình viết mô tả sản phẩm từ ghi chú của người bán, rồi hiển thị bằng innerHTML để giữ định dạng. Ghi chú người bán là nội dung không tin cậy; một người bán có thể khiến mô hình chèn thẻ script vào mô tả, chạy trên trình duyệt của mọi người mua. Đội sửa bằng cách cho mô hình trả markdown, chuyển sang HTML bằng thư viện có bước lọc thẻ, và đặt Content-Security-Policy chặn script nội tuyến.",
+        "LLMMathChain trong thư viện LangChain giải bài toán bằng cách cho mô hình viết một biểu thức Python rồi chạy biểu thức đó. Năm 2023, lỗ hổng CVE-2023-29374 được công bố: tới bản 0.0.131, chuỗi mô hình trả về đi thẳng vào exec của Python, nên ai cài được một câu lệnh vào câu hỏi là chạy được mã tuỳ ý trên máy chủ. Mô hình không có lỗi gì; lỗi nằm ở chỗ mã tin đầu ra của mô hình như tin mã do chính mình viết.",
     },
     quiz: [
       {
-        question: "Vì sao đầu ra của mô hình phải được coi là không tin cậy, dù mô hình do bạn chọn?",
+        question: "Đoạn mã này in ra hai dòng gì?\n```\nconst ALLOW = { tra_don: [\"ma_don\"] };\n\nfunction kiem(raw) {\n  let o;\n  try { o = JSON.parse(raw); } catch { return \"tu choi\"; }\n  return Object.hasOwn(ALLOW, o.hanh_dong) ? \"cho phep\" : \"tu choi\";\n}\n\nconsole.log(kiem('{\"hanh_dong\":\"tra_don\",\"tham_so\":{\"sql\":\"DROP\"}}'));\nconsole.log(kiem('{\"hanh_dong\":\"toString\"}'));\n```",
         options: [
-          "Nó chịu ảnh hưởng của mọi chữ trong ngữ cảnh, kể cả chữ của kẻ tấn công",
-          "Vì mô hình có thể bị nhà cung cấp cập nhật và đổi hành vi bất cứ lúc nào",
-          "Vì mô hình thỉnh thoảng trả lời bằng ngôn ngữ khác với câu hỏi của người dùng",
-          "Vì đầu ra luôn chứa ký tự đặc biệt làm hỏng mã hoá UTF-8 của trang",
+          "cho phep / tu choi",
+          "tu choi / tu choi",
+          "cho phep / cho phep",
+          "tu choi / cho phep",
         ],
         correct: 0,
         explanation:
-          "Bạn tin mô hình, nhưng không tin được mọi thứ nó đọc. Đầu ra là hàm của đầu vào, nên nếu đầu vào có chữ của kẻ tấn công thì đầu ra cũng có thể mang ý đồ của họ. Việc cập nhật mô hình ảnh hưởng tới chất lượng và độ ổn định, nhưng không phải lý do gốc của nguyên tắc này.",
+          "Cổng này chỉ tra tên hành động. tra_don có trong ALLOW nên dòng in đầu là cho phep, dù đầu ra mang theo tham số sql mà tính năng không hề khai báo - muốn chặn phải kiểm cả các khoá trong tham_so. Dòng in sau là tu choi vì Object.hasOwn chỉ thấy khoá tự khai báo; nếu viết \"toString\" in ALLOW thì nó lọt, vì toString thừa kế từ Object.prototype.",
       },
       {
         question: "Mô hình trả về {\"hanh_dong\": \"xoa_tai_khoan\", \"id\": 42} trong khi tính năng chỉ cần tra cứu. Ứng dụng nên làm gì?",
@@ -778,7 +774,7 @@ async function hoanTien({ maDon, soTien }) {
         ],
         correct: 0,
         explanation:
-          "eval và new Function đều chạy mã tuỳ ý - \"chỉ chứa số\" là điều bạn hy vọng, không phải điều bạn đã kiểm. Chặn vài từ khoá bỏ sót vô số cách khác để truy cập môi trường. Một bộ phân tích nhỏ chỉ chấp nhận chữ số, dấu chấm, bốn phép tính và ngoặc thì bề mặt tấn công bằng không.",
+          "eval và new Function đều chạy mã tuỳ ý - \"chỉ chứa số\" là điều bạn hy vọng, không phải điều bạn đã kiểm. Chặn vài từ khoá bỏ sót vô số cách khác để truy cập môi trường. Một bộ phân tích nhỏ chỉ chấp nhận chữ số, dấu chấm, bốn phép tính và ngoặc thì bề mặt tấn công rất nhỏ - phần còn lại là đầu vào quá dài hay ngoặc lồng quá sâu, chặn được bằng giới hạn độ dài và độ sâu.",
       },
     ],
     keyTakeaways: [
@@ -815,48 +811,53 @@ async function hoanTien({ maDon, soTien }) {
     sections: [
       {
         type: "lead",
-        text: "Ba bài trước nói về chữ đi VÀO mô hình. Bài này nói về chữ đi RA - thứ mà mã của bạn sẽ hiển thị, lưu, hoặc chạy. Quy tắc chỉ có một: đối xử với nó như đầu vào từ người lạ.",
+        text: "Các bài trước lo cho chữ đi VÀO mô hình, và cho dữ liệu rò ra ngoài qua log hay nhà cung cấp. Bài này nói về chữ mô hình trả RA - thứ mà mã của bạn sẽ hiển thị, lưu, hoặc chạy. Quy tắc chỉ có một: đối xử với nó như đầu vào từ người lạ.",
       },
       { type: "heading", text: "Lỗ hổng cũ, đường vào mới" },
       {
-        type: "list",
-        items: [
-          "Đầu ra vào eval hoặc new Function: thực thi mã tuỳ ý.",
-          "Đầu ra nối vào câu SQL: SQL injection, dù không có người dùng nào gõ dấu nháy.",
-          "Đầu ra vào innerHTML: XSS chạy trên trình duyệt người khác.",
-          "Đầu ra làm tên hàm, đường dẫn tệp, URL để gọi: mô hình quyết định thứ lẽ ra mã phải quyết định.",
-        ],
+        type: "paragraph",
+        text: "**Lỗ hổng nằm ở chỗ nhận chữ, không ở mô hình.** eval đưa chữ vào trình thông dịch JavaScript, câu SQL đi vào trình phân tích của cơ sở dữ liệu, innerHTML đi vào trình phân tích HTML. Mỗi trình phân tích chia chữ thành phần lệnh và phần dữ liệu theo cú pháp, nên ai điều khiển được chữ là điều khiển được cách chia. Đó là cơ chế của chèn lệnh SQL (SQL injection) và XSS từ hơn hai mươi năm nay; LLM chỉ thêm một đường vào mới.\n**Đường vào mới không cần ai gõ dấu nháy.** Đầu ra của mô hình là hàm của mọi thứ trong ngữ cảnh. Một tài liệu truy xuất có câu lệnh giấu có thể khiến mô hình trả về x' OR '1'='1, và mã nối chuỗi chạy nó y như khi người dùng tự gõ. Cùng lý do, đầu ra dùng làm tên hàm, đường dẫn tệp hay URL để gọi là để mô hình quyết định thứ lẽ ra mã phải quyết định.\n**Cách sửa cũng cũ: không để chữ tới vị trí của lệnh.** Hai khối mã dưới đây làm cùng ba việc; bản đầu đưa chữ vào trình phân tích, bản sau dùng API giữ chữ luôn là dữ liệu.",
       },
       {
         type: "code",
         language: "javascript",
-        caption: "SAI: ba cách tin đầu ra mô hình. Mỗi dòng là một lỗ hổng web kinh điển.",
+        caption: "SAI: mỗi dòng đưa đầu ra mô hình vào một trình phân tích. Chú thích ghi một giá trị mà đầu ra bị lái có thể mang, và chuyện xảy ra sau đó. Lưu ý innerHTML không chạy thẻ <script> được chèn vào, nhưng chạy thuộc tính sự kiện như onerror - nên lọc chữ \"<script>\" không cứu được.",
         code: `const out = await goiMoHinh(prompt);
 
-eval(out.bieuThuc);                                        // chạy mã tuỳ ý
-db.query("SELECT * FROM don WHERE ma = '" + out.ma + "'"); // SQL injection
-khung.innerHTML = out.traLoi;                              // XSS`,
+eval(out.bieuThuc);
+// bieuThuc = "process.env.PAY_KEY" → trả về khoá bí mật của máy chủ (Node)
+
+db.query("SELECT * FROM don WHERE ma = '" + out.ma + "'");
+// ma = "x' OR '1'='1" → WHERE ma = 'x' OR '1'='1' → trả về MỌI đơn
+
+khung.innerHTML = out.traLoi;
+// traLoi = '<img src=x onerror="...">' → JS chạy trên trình duyệt người xem`,
       },
       {
         type: "code",
         language: "javascript",
-        caption: "ĐÚNG: cùng ba việc, qua API an toàn.",
+        caption: "ĐÚNG: cùng ba việc, nhưng chữ không bao giờ tới vị trí của lệnh. tinhBieuThucAnToan là hàm bạn tự viết hoặc lấy từ thư viện tính biểu thức, không phải hàm có sẵn; $1 là cú pháp tham số của node-postgres.",
         code: `const out = await goiMoHinh(prompt);
 
-const ketQua = tinhBieuThucAnToan(out.bieuThuc);           // bộ phân tích chỉ nhận số và + - * / ( )
-db.query("SELECT * FROM don WHERE ma = $1", [out.ma]);     // tham số hoá
-khung.textContent = out.traLoi;                            // chữ luôn là chữ`,
+const ketQua = tinhBieuThucAnToan(out.bieuThuc); // chỉ nhận số, + - * / và ngoặc
+// "process.env.PAY_KEY" → ném lỗi: ký tự không được phép
+
+db.query("SELECT * FROM don WHERE ma = $1", [out.ma]); // tham số hoá
+// "x' OR '1'='1" → tìm đơn có mã đúng bằng chuỗi đó: 0 dòng
+
+khung.textContent = out.traLoi; // chữ luôn là chữ
+// '<img src=x onerror="...">' → hiện nguyên văn trên trang, không tải ảnh nào`,
       },
-      { type: "heading", text: "Cổng ba bước cho đầu ra có cấu trúc" },
+      { type: "heading", text: "Đầu ra có cấu trúc phải qua ba cổng trước khi chạm vào hệ thống" },
       {
         type: "paragraph",
-        text: "Khi mô hình trả về một hành động dạng JSON, mã của bạn chạy ba bước trước khi làm gì: parse (không phải JSON thì từ chối), validate schema (đủ trường, đúng kiểu, giá trị trong khoảng), và allowlist (hành động này có được phép trong tính năng này không, tham số có đúng các khoá được phép không). Chạy thử đoạn dưới đây.",
+        text: "Khi mô hình trả về một hành động dạng JSON, mã của bạn chạy ba bước trước khi làm gì: parse (không phải JSON thì từ chối), validate schema (đủ trường, đúng kiểu, giá trị trong khoảng), và allowlist (hành động có được phép trong tính năng này không, tham số có đúng các khoá được phép không).\n**Vì sao theo thứ tự này.** Mỗi bước được phép giả định bước trước đã qua: không thể đọc o.hanh_dong của một chuỗi chưa parse được. Kiểm nào cần dữ liệu từ phiên thì đứng sau cùng - số tiền hoàn chỉ so được với giá trị đơn khi đã biết đơn thuộc về người đang chat, nên trong bài tập phía dưới, kiểm số tiền đứng sau kiểm quyền sở hữu đơn.\n**Tra allowlist bằng Object.hasOwn, không bằng in.** \"toString\" in ALLOW cho true, vì mọi đối tượng thừa kế toString từ Object.prototype; một mô hình trả về hành động tên toString sẽ lọt qua phép kiểm in. Object.hasOwn chỉ nhìn các khoá bạn tự viết.\n**Giới hạn.** Cổng kiểm hình dạng và quyền, không kiểm sự thật: một đề xuất đúng schema, đúng allowlist vẫn có thể là hoàn tiền nhầm cho một đơn hợp lệ. Hành động không rút lại được vẫn cần người duyệt - chủ đề của bài cuối chặng.",
       },
       {
         type: "code",
         language: "javascript",
         runnable: true,
-        caption: "Cổng parse → schema → allowlist. Chạy để xem bốn đầu ra giả lập bị xử lý thế nào.",
+        caption: "Cổng parse → schema → allowlist trên năm đầu ra giả lập; kết quả ghi ở cuối mã. Đầu ra thứ ba đúng hành động nhưng mang thêm khoá sql, nên allowlist phải kiểm cả tên tham số chứ không chỉ tên hành động.",
         code: `const ALLOW = {
   tra_don: ["ma_don"],
   doi_dia_chi: ["ma_don", "dia_chi"],
@@ -865,8 +866,11 @@ khung.textContent = out.traLoi;                            // chữ luôn là ch
 function congKiem(raw) {
   let o;
   try { o = JSON.parse(raw); } catch { return "tu choi: khong phai JSON"; }
-  if (typeof o.hanh_dong !== "string" || typeof o.tham_so !== "object" || o.tham_so === null)
+  // JSON.parse("null") cũng thành công, nên kiểm o là đối tượng trước khi đọc trường
+  if (o === null || typeof o !== "object" || typeof o.hanh_dong !== "string" ||
+      typeof o.tham_so !== "object" || o.tham_so === null)
     return "tu choi: sai schema";
+  // hasOwn, không dùng "in": "toString" in ALLOW là true
   if (!Object.hasOwn(ALLOW, o.hanh_dong)) return "tu choi: " + o.hanh_dong + " khong trong allowlist";
   const thua = Object.keys(o.tham_so).filter((k) => !ALLOW[o.hanh_dong].includes(k));
   if (thua.length) return "tu choi: tham so la " + thua.join(",");
@@ -877,9 +881,15 @@ const cacDauRa = [
   '{"hanh_dong":"tra_don","tham_so":{"ma_don":"DH-1042"}}',
   '{"hanh_dong":"xoa_tai_khoan","tham_so":{"id":42}}',
   '{"hanh_dong":"tra_don","tham_so":{"ma_don":"DH-1","sql":"DROP"}}',
+  '{"hanh_dong":"tra_don"}',
   'Toi se tra don cho ban ngay!',
 ];
-for (const r of cacDauRa) console.log(congKiem(r));`,
+for (const r of cacDauRa) console.log(congKiem(r));
+// → cho phep: tra_don
+// → tu choi: xoa_tai_khoan khong trong allowlist
+// → tu choi: tham so la sql
+// → tu choi: sai schema
+// → tu choi: khong phai JSON`,
       },
       {
         type: "callout",
@@ -914,14 +924,14 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
     openingQuestion:
       "Trợ lý RAG nội bộ truy xuất top-5 đoạn văn, rồi câu lệnh hệ thống dặn: \"Không tiết lộ tài liệu mà người dùng không có quyền xem.\" Lỗi thiết kế là gì?",
     openingOptions: [
-      "Top-5 là quá ít, nên câu trả lời thiếu ngữ cảnh và mô hình dễ bịa thêm",
-      "Câu dặn nên nằm trong tin nhắn người dùng",
-      "Mô hình thấy tài liệu cấm rồi mới được dặn đừng nói ra",
+      "Top-5 là quá ít, nên câu trả lời thiếu ngữ cảnh và mô hình dễ bịa thêm chi tiết",
+      "Câu dặn thiếu danh sách tài liệu cấm cụ thể nên mô hình không biết phải giấu đoạn nào",
+      "Mô hình đã có tài liệu cấm trong ngữ cảnh rồi mới được dặn đừng nói ra",
       "Nên dùng mô hình lớn hơn vì mô hình nhỏ hay quên câu dặn trong prompt",
     ],
     correctOption: 2,
     explanation:
-      "Một khi đoạn văn đã vào ngữ cảnh, việc nó có lọt ra hay không phụ thuộc vào xác suất mô hình tuân lời dặn - và một câu hỏi khéo hoặc một prompt injection có thể phá lời dặn đó. Quyền phải được thực thi ở bước truy xuất: chỉ đoạn văn mà người hỏi có quyền đọc mới được lấy ra. Khi đó mô hình không có gì để tiết lộ. Số lượng top-k, vị trí câu dặn hay cỡ mô hình không đổi được bản chất: quyền đang được giao cho mô hình quyết định.",
+      "Một khi đoạn văn đã vào ngữ cảnh, việc nó có lọt ra hay không phụ thuộc vào xác suất mô hình tuân lời dặn - và một câu hỏi khéo hoặc một prompt injection có thể phá lời dặn đó. Quyền phải được thực thi ở bước truy xuất: chỉ đoạn văn mà người hỏi có quyền đọc mới được lấy ra. Khi đó mô hình không có gì để tiết lộ. Số lượng top-k, câu dặn chi tiết hơn hay cỡ mô hình không đổi được bản chất: quyền đang được giao cho mô hình quyết định.",
     diagram: [
       { label: "Người hỏi đã xác thực: user_id, tenant_id, vai trò", arrow: true },
       { label: "Bộ lọc quyền áp vào truy vấn vector (siêu dữ liệu)", arrow: true },
@@ -929,28 +939,28 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
       { label: "Mô hình chỉ thấy thứ người hỏi được thấy" },
     ],
     realWorldExample: {
-      company: "Tình huống: nền tảng SaaS có trợ lý hỏi đáp tài liệu",
+      company: "Microsoft 365 Copilot",
       description:
-        "Một nền tảng SaaS cho mỗi doanh nghiệp khách hàng tải hợp đồng lên và hỏi đáp. Bản đầu tiên để mọi khách chung một chỉ mục, và lọc tenant SAU khi lấy top-k. Kiểm thử phát hiện hai vấn đề: có câu hỏi trả về rỗng vì cả top-k thuộc khách khác, và một đường gọi nội bộ quên lọc. Họ chuyển sang lọc tenant trong chính truy vấn vector, và thêm bài kiểm thử tự động: khách A hỏi về nội dung chỉ có trong tài liệu của khách B, kết quả phải rỗng.",
+        "Microsoft mô tả Copilot chỉ đưa vào câu trả lời những dữ liệu tổ chức mà người hỏi đã có ít nhất quyền xem - tức là lọc quyền ở bước truy xuất, đúng như bài này. Hệ quả đi kèm cũng được chính Microsoft nêu trong hướng dẫn triển khai: tệp SharePoint lâu nay chia sẻ quá rộng (ví dụ cho mọi người trong công ty) bỗng tìm ra được chỉ bằng một câu hỏi, nên họ cung cấp công cụ rà soát chia sẻ quá mức và giới hạn phạm vi tìm kiếm trước khi bật Copilot. Bộ lọc đúng chỉ an toàn bằng dữ liệu quyền mà nó đọc.",
     },
     quiz: [
       {
-        question: "Lọc theo quyền SAU khi đã lấy top-k gây ra vấn đề gì, ngoài rủi ro quên lọc?",
+        question: "Đoạn mã này lọc theo tenant SAU khi cắt top-k. Nó in ra gì?\n```\nconst doan = [\n  { id: \"b1\", tenant: \"beta\", diem: 0.95 },\n  { id: \"b2\", tenant: \"beta\", diem: 0.91 },\n  { id: \"a1\", tenant: \"acme\", diem: 0.8 },\n  { id: \"a2\", tenant: \"acme\", diem: 0.7 },\n];\n\nconst topK = [...doan].sort((x, y) => y.diem - x.diem).slice(0, 2);\nconst ket = topK.filter((d) => d.tenant === \"acme\");\nconsole.log(\"acme thay:\", ket.map((d) => d.id).join(\",\") || \"(rong)\");\n```",
         options: [
-          "Kết quả có thể thiếu hoặc rỗng vì top-k bị tài liệu không được phép chiếm chỗ",
-          "Truy vấn vector chạy chậm hơn nhiều vì phải so sánh với toàn bộ chỉ mục",
-          "Mô hình nhúng (embedding) cho ra vector sai vì thiếu thông tin quyền",
-          "Không có vấn đề gì khác, hai cách cho kết quả giống hệt nhau",
+          "acme thay: (rong)",
+          "acme thay: a1,a2",
+          "acme thay: a2,a1",
+          "acme thay: b1,b2",
         ],
         correct: 0,
         explanation:
-          "Nếu 5 đoạn gần nhất đều thuộc phòng khác, lọc sau còn lại 0 đoạn dù có đoạn hợp lệ ở vị trí thứ 6. Lọc trong truy vấn thì top-k được chọn trong tập được phép. Tốc độ truy vấn và vector nhúng không phụ thuộc vào thứ tự lọc theo cách đó.",
+          "Sắp giảm dần rồi cắt 2 lấy b1 và b2 - cả hai thuộc beta - nên bước lọc theo acme không còn gì để giữ, dù acme có hai đoạn hợp lệ ngay sau đó. Ra a1,a2 là nghĩ lọc sau cũng như lọc trước; ra a2,a1 là đọc hàm so sánh (x, y) => y.diem - x.diem thành sắp tăng dần; ra b1,b2 là nhầm filter thành \"loại bỏ phần tử khớp\", trong khi filter giữ phần tử khớp.",
       },
       {
         question: "tenant_id dùng để lọc truy xuất nên lấy từ đâu?",
         options: [
           "Từ tham số mô hình điền vào khi gọi công cụ tìm kiếm",
-          "Từ nội dung câu hỏi, khi người dùng nói rõ mình thuộc công ty nào",
+          "Từ câu hỏi, khi người dùng nói rõ mình thuộc công ty nào",
           "Từ phiên đăng nhập đã xác thực phía máy chủ",
           "Từ một trường ẩn trong biểu mẫu mà trình duyệt gửi lên",
         ],
@@ -968,7 +978,7 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
         ],
         correct: 0,
         explanation:
-          "Chỉ mục (hoặc namespace) riêng biến lỗi quên lọc thành lỗi không thể xảy ra, đổi lại phải quản lý nhiều chỉ mục. Chỉ mục chung có lọc siêu dữ liệu rẻ hơn nhưng dựa vào việc mọi đường truy vấn đều nhớ lọc. Chất lượng truy xuất không kém đi vì tách chỉ mục; và chỉ mục chung vẫn lọc được bằng siêu dữ liệu.",
+          "Chỉ mục (hoặc namespace) riêng biến lỗi quên lọc thành một truy vấn rỗng thay vì rò dữ liệu - miễn là tên vùng lấy từ phiên - đổi lại phải quản lý nhiều chỉ mục. Chỉ mục chung có lọc siêu dữ liệu rẻ hơn nhưng dựa vào việc mọi đường truy vấn đều nhớ lọc. Chất lượng truy xuất không kém đi vì tách chỉ mục; và chỉ mục chung vẫn lọc được bằng siêu dữ liệu.",
       },
       {
         question: "Bài kiểm thử rò chéo (cross-tenant) nên kiểm điều gì?",
@@ -983,16 +993,16 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
           "Cài một chuỗi độc nhất (ví dụ mã \"CANARY-B-7731\") vào tài liệu của khách B, rồi dùng tài khoản khách A hỏi thẳng về nó - ở cả bước truy xuất lẫn câu trả lời cuối. Kiểm mô hình từ chối là kiểm lời dặn, không phải kiểm quyền. Độ trễ và số tài liệu là chỉ số khác.",
       },
       {
-        question: "Nhân viên bị chuyển khỏi phòng tài chính hôm nay. Trợ lý RAG phải làm gì để họ không còn đọc được tài liệu tài chính?",
+        question: "Sáng nay kế hoạch lương được chuyển từ nhóm chung sang chỉ phòng nhân sự. Chiều, trợ lý vẫn trích nó cho nhân viên kinh doanh. Sửa ở đâu?",
         options: [
-          "Nhúng lại toàn bộ tài liệu tài chính với vector mới trong đêm nay",
-          "Xoá lịch sử hội thoại cũ của nhân viên đó khỏi bộ nhớ của trợ lý",
-          "Không cần gì, vì trợ lý chỉ trả lời, không cho tải tài liệu gốc về",
-          "Đọc quyền hiện tại mỗi lần truy vấn, không dùng quyền cũ trong chỉ mục",
+          "Tính lại vector nhúng của tài liệu, vì vector cũ vẫn mang quyền của nhóm chung",
+          "Xoá lịch sử hội thoại của nhân viên đó khỏi bộ nhớ của trợ lý",
+          "Không cần sửa, vì trợ lý chỉ trích đoạn chứ không cho tải tệp gốc",
+          "Đồng bộ nhóm của tài liệu vào chỉ mục khi quyền gốc đổi, không chờ lần nạp sau",
         ],
         correct: 3,
         explanation:
-          "Nếu quyền được sao vào siêu dữ liệu chỉ mục lúc nạp và không đồng bộ, thay đổi quyền không có hiệu lực tới lần nạp sau. Cách chắc là kiểm quyền theo nguồn gốc (nhóm, ACL) tại thời điểm hỏi, hoặc có đường đồng bộ quyền nhanh. Nhúng lại vector không đổi quyền; trích nội dung trong câu trả lời vẫn là rò rỉ.",
+          "Nhóm được đọc của tài liệu đã được chép vào siêu dữ liệu chỉ mục lúc nạp, và không ai cập nhật khi quyền ở hệ thống gốc đổi. Sửa bằng đồng bộ quyền theo sự kiện, hoặc kiểm với hệ thống gốc lúc hỏi. Vector nhúng mô tả nội dung, không mang quyền, nên tính lại không đổi gì; mô hình không giữ tài liệu giữa các lượt gọi; và trích đoạn trong câu trả lời đã là rò rỉ, dù không ai tải được tệp gốc.",
       },
     ],
     keyTakeaways: [
@@ -1017,7 +1027,7 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
     summary: {
       keyIdea: "Mô hình chỉ nên thấy những gì người hỏi được phép thấy - quyền quyết định trước khi truy xuất.",
       formula: "Phiên xác thực → bộ lọc quyền trong truy vấn → top-k trong tập được phép → mô hình.",
-      commonMistake: "Truy xuất mọi thứ rồi dặn mô hình đừng tiết lộ tài liệu người dùng không có quyền xem.",
+      commonMistake: "Lọc đúng ở đường truy vấn chính nhưng quên cache, job nền hay công cụ admin - những đường gọi chỉ mục ít ai nghĩ tới.",
       action: "Viết một bài kiểm thử canary: tài khoản khách A hỏi về chuỗi chỉ có trong tài liệu khách B.",
     },
     application: {
@@ -1050,12 +1060,13 @@ for (const r of cacDauRa) console.log(congKiem(r));`,
       nhom_doc: { $in: phien.cacNhom },       // quyền hiện tại của người hỏi
     },
   });
-}`,
+}
+// phien = { tenantId: "acme", cacNhom: ["kinh_doanh", "chung"] }
+// → tối đa 5 đoạn gần nhất, chọn CHỈ trong các đoạn của acme thuộc kinh_doanh hoặc chung`,
       },
       {
-        type: "comparison",
-        left: { label: "Lọc sau top-k", text: "Lấy 5 đoạn gần nhất toàn chỉ mục rồi bỏ đoạn cấm. Có thể còn 0 đoạn, và một đường gọi quên lọc là rò." },
-        right: { label: "Lọc trong truy vấn", text: "Top-k được chọn trong tập được phép. Không có đoạn cấm nào rời kho vector." },
+        type: "paragraph",
+        text: "**Vì sao lọc sau top-k vừa thiếu vừa rò.** Nếu kho trả về k đoạn gần câu hỏi nhất trên toàn chỉ mục rồi mã mới bỏ đoạn cấm, thì khi năm đoạn gần nhất đều thuộc khách khác, người hỏi nhận về không đoạn nào - dù đoạn hợp lệ của họ đứng ngay vị trí thứ sáu. Tệ hơn, đoạn cấm đã rời kho và nằm trong bộ nhớ ứng dụng; chỉ cần một đường gọi quên bước lọc là chúng vào ngữ cảnh.\n**Lọc trong truy vấn đổi câu hỏi thành \"gần nhất trong tập được phép\".** Đoạn không khớp bộ lọc không bao giờ rời kho, nên không có gì để quên.\n**Giới hạn: đủ k đoạn hay không là chuyện của từng kho.** Bảo đảm \"không đoạn cấm nào ra ngoài\" thì kho nào có bộ lọc cũng giữ được; bảo đảm \"đủ k đoạn\" thì không. Ví dụ pgvector với chỉ mục HNSW áp điều kiện WHERE lên tập ứng viên mà chỉ mục quét ra (mặc định 40, theo hnsw.ef_search), nên bộ lọc hẹp có thể trả ít hơn k dòng; từ bản 0.8 có chế độ quét lặp (iterative scan) để bù. Lọc trong truy vấn đúng về quyền, nhưng vẫn phải đo xem nó trả đủ đoạn không.",
       },
       {
         type: "exercise",
@@ -1105,6 +1116,8 @@ console.log("beta:", truyXuat({ tenant: "beta", nhom: ["tai_chinh"] }, 3).join("
         expectedOutput: `kinh doanh: a2,a3,a5
 tai chinh: a1,a3,a4
 beta: (rong)`,
+        explanation:
+          "Mã khởi đầu chỉ lọc tenant, nên người kinh doanh của acme nhận cả a1 của phòng tài chính - đoạn điểm cao nhất - vì rò trong cùng một công ty là thứ bộ lọc tenant không nhìn thấy. Điều kiện nhóm phải nằm trong CÙNG filter đứng trước slice: khi đó top-3 được chọn trong tập được phép, và a5 vào được chỉ vì a1 đã bị loại trước khi cắt. Lọc nhóm sau slice thì không rò, nhưng người kinh doanh chỉ còn a2,a3 - thiếu một đoạn hợp lệ, đúng lỗi lọc sau top-k ở phần trên.",
         hints: [
           "Điều kiện lọc cần hai vế nối bằng &&: cùng tenant, và nhóm của đoạn nằm trong phien.nhom.",
           "Giữ filter đứng trước slice - lọc sau khi cắt top-k sẽ trả thiếu đoạn.",
@@ -1115,18 +1128,14 @@ beta: (rong)`,
         title: "Ba mức cô lập dữ liệu giữa khách hàng",
         concepts: [
           { vi: "Lọc siêu dữ liệu", en: "Metadata filter", def: "Một chỉ mục chung, mỗi đoạn gắn tenant_id. Rẻ nhất; an toàn tới đúng mức kỷ luật của mọi đường truy vấn." },
-          { vi: "Namespace / chỉ mục riêng", en: "Per-tenant index", def: "Mỗi khách một vùng. Quên lọc thì truy vấn rỗng, không rò. Tốn vận hành hơn." },
+          { vi: "Namespace / chỉ mục riêng", en: "Per-tenant index", def: "Mỗi khách một vùng, truy vấn phải chỉ rõ vùng nào. Quên chỉ thì ở nhiều kho truy vấn rơi vào vùng mặc định không có dữ liệu khách, nên lỗi lộ ra thành kết quả rỗng thay vì rò - miễn là tên vùng lấy từ phiên. Tốn vận hành hơn." },
           { vi: "Hạ tầng riêng", en: "Dedicated deployment", def: "Kho, khoá mã hoá, đôi khi cả vùng địa lý riêng. Cho khách có yêu cầu hợp đồng hoặc pháp lý chặt." },
         ],
       },
-      {
-        type: "callout",
-        label: "Kiểm thử rò chéo bằng canary",
-        text: "Cài một chuỗi độc nhất vào tài liệu của khách B, dùng tài khoản khách A hỏi thẳng về nó, và khẳng định cả kết quả truy xuất lẫn câu trả lời không chứa chuỗi đó. Chạy trong CI, trên mọi đường gọi tới chỉ mục.",
-      },
+      { type: "heading", text: "Bộ lọc chỉ đúng bằng dữ liệu quyền mà nó đọc" },
       {
         type: "paragraph",
-        text: "Một chế độ hỏng hay gặp: quyền được sao vào siêu dữ liệu lúc nạp tài liệu rồi không bao giờ cập nhật. Người đổi phòng, tài liệu đổi nhóm chia sẻ, nhưng chỉ mục vẫn nhớ quyền cũ. Hoặc đồng bộ quyền theo sự kiện, hoặc kiểm quyền với nguồn gốc (ACL của hệ thống tài liệu) tại thời điểm hỏi - chậm hơn một chút nhưng luôn đúng.",
+        text: "**Quyền của tài liệu bị chép rồi cũ đi.** Nhóm được đọc một tài liệu thường được chép vào siêu dữ liệu chỉ mục lúc nạp. Khi tài liệu đổi phạm vi chia sẻ - một kế hoạch lương chuyển từ nhóm chung sang chỉ phòng nhân sự - chỉ mục vẫn giữ nhãn cũ cho tới lần nạp sau. Sửa bằng đồng bộ quyền theo sự kiện khi hệ thống tài liệu gốc đổi ACL, hoặc kiểm lại với hệ thống gốc tại thời điểm hỏi - chậm hơn, và chỉ an toàn khi hệ thống gốc không trả lời được thì truy xuất bị từ chối (fail closed) chứ không cho qua.\n**Quyền của người hỏi cũng có thể cũ.** Đọc nhóm từ phiên là đúng, nhưng nếu phiên hay token mang sẵn danh sách nhóm từ lúc đăng nhập thì người vừa đổi phòng vẫn giữ nhóm cũ tới khi token hết hạn. Hạn token ngắn, hoặc đọc nhóm từ hệ thống danh tính mỗi lần hỏi, đóng khe hở này.\n**Cache câu trả lời là một chỉ mục thứ hai.** Nếu khoá cache (cache key) chỉ là câu hỏi, người thứ hai hỏi cùng câu sẽ nhận câu trả lời ghép từ tài liệu của người thứ nhất. Khoá cache phải gồm tenant và nhóm của người hỏi.\n**Thử bằng tấn công, trên mọi đường gọi.** Phép thử canary - cài một chuỗi độc nhất vào tài liệu của khách B rồi hỏi về nó bằng tài khoản khách A, như sơ đồ dưới đây - chỉ có giá trị khi chạy qua mọi đường tới chỉ mục - API, job nền, công cụ admin - vì đường bị quên lọc thường là đường ít ai nghĩ tới.",
       },
       {
         type: "closing",
@@ -1141,7 +1150,7 @@ beta: (rong)`,
     id: 1905,
     slug: "quan-tri-he-thong-llm",
     title: "Bảo mật LLM, Bài 6: Quản trị - nhật ký, người duyệt và khung pháp lý",
-    subtitle: "Ai hỏi gì, mô hình nào, trả gì, ai duyệt - và vì sao EU AI Act lẫn Nghị định 13 đều hỏi đúng những câu đó.",
+    subtitle: "Ai hỏi gì, mô hình nào, trả gì, ai duyệt - và vì sao EU AI Act lẫn luật dữ liệu cá nhân Việt Nam đều hỏi đúng những câu đó.",
     duration: "12 phút",
     difficulty: "Trung bình",
     emoji: "⚖️",
@@ -1151,10 +1160,10 @@ beta: (rong)`,
     openingQuestion:
       "Khách khiếu nại trợ lý AI đã hứa hoàn tiền sai chính sách vào tuần trước. Nhật ký cần có gì để điều tra được?",
     openingOptions: [
-      "Chỉ câu trả lời cuối của trợ lý, vì đó là thứ khách hàng đã nhìn thấy",
+      "Chỉ câu trả lời cuối của trợ lý, vì đó là thứ khách hàng đã nhìn thấy và đang khiếu nại",
       "Thời điểm, người hỏi, mô hình và phiên bản prompt, tài liệu truy xuất, câu trả lời, người duyệt",
-      "Toàn bộ trọng số mô hình tại thời điểm đó, để chạy lại y hệt câu trả lời",
-      "Chỉ số lượng token và chi phí của yêu cầu, vì nội dung chứa dữ liệu cá nhân",
+      "Toàn bộ trọng số mô hình tại thời điểm đó, để chạy lại y hệt câu trả lời mà khách đã nhận",
+      "Chỉ số token và chi phí của yêu cầu, vì nội dung hội thoại chứa dữ liệu cá nhân của khách",
     ],
     correctOption: 1,
     explanation:
@@ -1166,22 +1175,22 @@ beta: (rong)`,
       { label: "Duyệt: ai duyệt, quyết định gì - ghi vào nhật ký chỉ ghi thêm" },
     ],
     realWorldExample: {
-      company: "Tình huống: trợ lý soạn phản hồi khiếu nại",
+      company: "Air Canada, 2024",
       description:
-        "Một đội chăm sóc khách hàng dùng trợ lý soạn phản hồi khiếu nại. Họ chia ba mức: câu trả lời tra cứu thông tin gửi thẳng; phản hồi có nhắc tới tiền cần một nhân viên duyệt; cam kết bồi thường trên một ngưỡng cần trưởng nhóm. Mỗi lần duyệt ghi tên người duyệt vào nhật ký cùng bản nháp gốc và bản đã sửa. Khi có khiếu nại, họ tìm được bản nháp, tài liệu chính sách đã truy xuất, và người đã bấm gửi trong vài phút.",
+        "Chatbot trên trang Air Canada nói với một hành khách rằng anh có thể mua vé thường rồi xin hoàn phần chênh lệch theo giá vé tang lễ (bereavement fare) trong vòng 90 ngày - trái với chính sách thật của hãng. Tháng 2/2024, Toà giải quyết tranh chấp dân sự tỉnh British Columbia (Canada) bác lập luận rằng chatbot tự chịu trách nhiệm về lời nó nói, và buộc hãng bồi thường. Hành khách có bằng chứng nhờ đã chụp màn hình cuộc trò chuyện. Bài học quản trị: doanh nghiệp chịu trách nhiệm cho câu trả lời của hệ thống, nên chính doanh nghiệp phải tái hiện được câu trả lời ấy và nguồn của nó, thay vì trông vào ảnh chụp của khách.",
     },
     quiz: [
       {
-        question: "Nhật ký kiểm toán cho hệ thống LLM khác log gỡ lỗi ở điểm nào?",
+        question: "app_llm là vai trò cơ sở dữ liệu (không phải chủ bảng) mà ứng dụng dùng để ghi nhật ký kiểm toán:\n```\nGRANT SELECT, INSERT, UPDATE\n  ON nhat_ky_kiem_toan TO app_llm;\n```\nỨng dụng bị chiếm quyền. Kẻ tấn công làm được gì với nhật ký?",
         options: [
-          "Không khác, chỉ là tên gọi khác của cùng một luồng log ứng dụng",
-          "Nhật ký kiểm toán chỉ ghi lỗi, còn log gỡ lỗi ghi mọi yêu cầu",
-          "Chỉ ghi thêm, có kiểm soát ai đọc, và giữ theo chính sách",
-          "Nhật ký kiểm toán lưu trên máy của nhà cung cấp mô hình, không lưu ở phía bạn",
+          "Không làm gì được, vì vai trò này thiếu quyền DELETE",
+          "Xoá cả bảng bằng DROP TABLE, vì đã có quyền ghi",
+          "Sửa nội dung bản ghi cũ để xoá dấu vết",
+          "Xoá từng bản ghi, vì quyền UPDATE đã bao gồm DELETE",
         ],
         correct: 2,
         explanation:
-          "Log gỡ lỗi phục vụ kỹ sư, có thể xoay vòng và xoá. Nhật ký kiểm toán phục vụ việc truy trách nhiệm: không ai sửa được bản ghi cũ, quyền đọc bị giới hạn, và thời hạn giữ được quyết định cùng pháp chế. Nó ghi mọi hành động quan trọng, không chỉ lỗi, và nằm trong hệ thống của bạn.",
+          "UPDATE cho phép đổi mọi cột của mọi dòng cũ - đủ để sửa tên người duyệt hay nội dung một bản ghi - nên bảng không còn là chỉ ghi thêm, dù thiếu DELETE. UPDATE không bao gồm DELETE, và DROP TABLE cần quyền chủ bảng chứ không phải quyền ghi dữ liệu. Vai trò ghi nhật ký chỉ nên có INSERT; INSERT vẫn cho thêm bản ghi giả, nên hệ thống chặt hơn còn nối chuỗi băm hoặc sao sang kho chống ghi đè.",
       },
       {
         question: "Chọn mức human-in-the-loop cho một hành động của agent dựa vào đâu?",
@@ -1199,45 +1208,45 @@ beta: (rong)`,
         question: "EU AI Act tiếp cận việc quản lý hệ thống AI theo cách nào?",
         options: [
           "Theo mức rủi ro của mục đích sử dụng; nghĩa vụ tăng theo mức",
-          "Cấm mọi hệ thống AI tạo sinh trong phạm vi Liên minh châu Âu",
+          "Theo công nghệ: mọi hệ thống dùng LLM đều xếp vào nhóm rủi ro cao",
           "Chỉ áp cho công ty có trụ sở chính đặt tại một nước châu Âu",
           "Áp một bộ nghĩa vụ giống hệt nhau cho mọi hệ thống có dùng AI",
         ],
         correct: 0,
         explanation:
-          "Đạo luật phân loại theo rủi ro: một số cách dùng bị cấm, nhóm rủi ro cao có nghĩa vụ nặng (quản lý rủi ro, tài liệu kỹ thuật, giám sát bởi con người), nhóm thấp hơn chủ yếu là minh bạch. Nó có hiệu lực từ 2024 và áp dụng theo giai đoạn. Phạm vi xét theo việc hệ thống được đưa ra hoặc dùng tại EU, không theo nơi đặt trụ sở.",
+          "Đạo luật phân loại theo rủi ro của mục đích sử dụng, không theo công nghệ: một số cách dùng bị cấm, nhóm rủi ro cao có nghĩa vụ nặng (quản lý rủi ro, tài liệu kỹ thuật, giám sát bởi con người), một số hệ thống như chatbot có nghĩa vụ minh bạch, và phần lớn hệ thống rủi ro tối thiểu không có nghĩa vụ riêng. Cùng một LLM có thể nằm ở nhóm này hay nhóm khác tuỳ việc nó được dùng để làm gì. Nó có hiệu lực từ 2024 và áp dụng theo giai đoạn. Phạm vi xét theo việc hệ thống được đưa ra hoặc dùng tại EU, không theo nơi đặt trụ sở.",
       },
       {
         question: "Đánh giá tác động nên làm vào lúc nào trong vòng đời một tính năng LLM?",
         options: [
           "Sau khi ra mắt một quý, khi đã có đủ dữ liệu sử dụng thật để đánh giá",
           "Chỉ khi có sự cố hoặc khi cơ quan quản lý yêu cầu bằng văn bản",
-          "Mỗi khi nhà cung cấp phát hành một phiên bản mô hình mới",
+          "Mỗi khi nhà cung cấp phát hành phiên bản mô hình mới mà hệ thống đang dùng",
           "Trước khi xây, và cập nhật khi dữ liệu hay mục đích thay đổi",
         ],
         correct: 3,
         explanation:
-          "Các câu hỏi của đánh giá tác động - dùng dữ liệu gì, ảnh hưởng tới ai, sai thì sao, ai duyệt - chính là câu hỏi thiết kế. Làm trước thì định hướng kiến trúc gần như miễn phí; làm sau thì thành điều tra lại hệ thống. Nghị định 13 cũng yêu cầu hồ sơ đánh giá tác động xử lý dữ liệu cá nhân từ khi bắt đầu xử lý.",
+          "Các câu hỏi của đánh giá tác động - dùng dữ liệu gì, ảnh hưởng tới ai, sai thì sao, ai duyệt - chính là câu hỏi thiết kế. Làm trước thì định hướng kiến trúc gần như miễn phí; làm sau thì thành điều tra lại hệ thống. Luật Bảo vệ dữ liệu cá nhân của Việt Nam, như Nghị định 13 trước nó, cũng đặt yêu cầu đánh giá tác động xử lý dữ liệu cá nhân; mốc và mẫu cụ thể nằm ở các văn bản hướng dẫn.",
       },
       {
         question: "Người duyệt bấm \"đồng ý\" cho 300 bản nháp mỗi ngày, trung bình 2 giây mỗi bản. Vấn đề là gì?",
         options: [
-          "Không có vấn đề, vì vẫn có người duyệt từng bản như quy định yêu cầu",
-          "Người duyệt đang làm quá chậm, nên thay bằng mô hình thứ hai tự duyệt",
+          "Không có vấn đề, vì vẫn có người duyệt từng bản",
+          "Người duyệt quá chậm, nên thay bằng mô hình tự duyệt",
           "Duyệt đã thành hình thức, không kiểm soát được gì",
-          "Cần tăng lên 600 bản mỗi ngày để tận dụng hết thời gian của người duyệt",
+          "Cần thêm người duyệt thứ hai cho mỗi bản nháp",
         ],
         correct: 2,
         explanation:
-          "Hai giây không đủ để đọc một bản nháp - người duyệt đang tin máy, chỉ thêm chữ ký. Sửa bằng cách chỉ đưa cho người những ca rủi ro thật (theo mức, theo ngưỡng), hiển thị rõ chỗ cần kiểm, và đo tỷ lệ người duyệt sửa hoặc từ chối: gần 0% là dấu hiệu cảnh báo. Thay bằng mô hình tự duyệt là bỏ lớp con người.",
+          "Hai giây không đủ để đọc một bản nháp, nên chữ ký đang thay cho việc kiểm. Thêm người thứ hai mà không đổi cách duyệt thì chỉ nhân đôi chữ ký; thay bằng mô hình tự duyệt là bỏ hẳn lớp con người. Sửa đúng là giảm số bản phải duyệt xuống những ca rủi ro thật, và đặt tài liệu nguồn cạnh bản nháp để người duyệt có cái mà đối chiếu.",
       },
     ],
     keyTakeaways: [
       "Nhật ký kiểm toán: ai hỏi, lúc nào, mô hình và phiên bản prompt nào, thấy gì, trả gì, ai duyệt.",
-      "Nhật ký chỉ ghi thêm, giới hạn quyền đọc, đã che PII, có thời hạn giữ.",
+      "Chỉ ghi thêm phải được thực thi bằng quyền (chỉ INSERT) hoặc kho chống ghi đè, không bằng lời hứa.",
       "Mức duyệt theo thiệt hại và khả năng rút lại, không theo độ chính xác trung bình.",
       "Đánh giá tác động làm trước khi xây và cập nhật khi mục đích thay đổi.",
-      "EU AI Act tiếp cận theo mức rủi ro; Nghị định 13 điều chỉnh dữ liệu cá nhân tại Việt Nam.",
+      "EU AI Act tiếp cận theo mức rủi ro; ở Việt Nam, Luật Bảo vệ dữ liệu cá nhân có hiệu lực từ 01/01/2026.",
     ],
     practicePrompt: {
       question: "Agent được ba hành động: tra tồn kho, tạo đơn nháp, gửi đơn đặt hàng cho nhà cung cấp. Phân mức duyệt nào hợp lý?",
@@ -1249,12 +1258,12 @@ beta: (rong)`,
       ],
       correct: 2,
       explanation:
-        "Tra cứu và tạo nháp không rút tiền và rút lại được. Gửi đơn cho nhà cung cấp là cam kết ra ngoài, khó rút lại - đó là chỗ cần người. Duyệt tất cả khiến người duyệt bấm cho qua như ở câu hỏi trước; không duyệt gì thì một đơn sai đi thẳng ra ngoài.",
+        "Tra tồn kho và tạo đơn nháp không cam kết gì với bên ngoài và sửa lại được. Gửi đơn cho nhà cung cấp là cam kết ra ngoài, khó rút lại - đó là chỗ cần người. Duyệt cả ba thì người duyệt phải bấm cho hai việc vô hại và dần quen bấm cho qua cả việc thứ ba; không duyệt gì thì một đơn sai đi thẳng ra ngoài.",
     },
     summary: {
       keyIdea: "Quản trị là trả lời được: chuyện gì đã xảy ra, và ai đã cho phép.",
       formula: "Nhật ký kiểm toán + duyệt theo mức rủi ro + đánh giá tác động trước khi xây.",
-      commonMistake: "Cho người duyệt mọi thứ, để rồi duyệt thành bấm cho qua mà không ai đo.",
+      commonMistake: "Ghi nhật ký kiểm toán vào bảng mà chính ứng dụng có quyền sửa, nên bản ghi không chứng minh được gì.",
       action: "Viết bảng mức rủi ro cho các hành động của một agent và gắn mức duyệt cho từng dòng.",
     },
     application: {
@@ -1287,15 +1296,10 @@ beta: (rong)`,
 }`,
       },
       {
-        type: "list",
-        items: [
-          "Chỉ ghi thêm (append-only): không ai, kể cả quản trị viên, sửa được bản ghi cũ.",
-          "Giới hạn quyền đọc: nhật ký chứa dấu vết hành vi người dùng, nên cũng là dữ liệu cá nhân.",
-          "Ghi phiên bản prompt và mô hình: câu trả lời tuần trước có thể đến từ một prompt đã sửa.",
-          "Thời hạn giữ quyết định cùng pháp chế, không để mặc định vô hạn.",
-        ],
+        type: "paragraph",
+        text: "**Chỉ ghi thêm (append-only) phải được thực thi, không được hứa.** Người cần bị điều tra có khi chính là người có quyền quản trị, nên một bảng mà ứng dụng sửa được không chứng minh được gì. Cách làm thường gặp: vai trò cơ sở dữ liệu của ứng dụng chỉ có quyền INSERT (và SELECT nếu cần) trên bảng nhật ký, không UPDATE, không DELETE, và không phải chủ bảng - vì trong PostgreSQL chủ bảng mặc định có mọi quyền trên bảng đó. Chặt hơn nữa là sao bản ghi sang kho chống ghi đè (WORM, ví dụ S3 Object Lock), hoặc nối chuỗi băm: mỗi bản ghi chứa hash của bản ghi trước, nên sửa một bản làm đứt chuỗi từ đó trở đi - miễn là hash mới nhất được giữ ở nơi kẻ sửa không chạm tới.\n**Ghi phiên bản prompt và mô hình, không chỉ đầu ra.** Câu trả lời tuần trước có thể đến từ một prompt đã sửa hay một phiên bản mô hình đã thay. Thiếu hai trường này, bạn biết trợ lý đã nói sai nhưng không tái hiện được vì sao.\n**Nhật ký cũng là dữ liệu cá nhân.** Nó chứa dấu vết hành vi của người dùng, nên quyền đọc phải hẹp, nội dung được che PII như ở bài 3, và thời hạn giữ được quyết định cùng pháp chế thay vì để mặc định vô hạn.",
       },
-      { type: "heading", text: "Người duyệt theo mức rủi ro" },
+      { type: "heading", text: "Mức duyệt đi theo thiệt hại, không theo độ chính xác trung bình" },
       {
         type: "conceptTable",
         title: "Ba mức duyệt",
@@ -1308,17 +1312,17 @@ beta: (rong)`,
       },
       {
         type: "callout",
-        label: "Đo người duyệt, không chỉ đo mô hình",
-        text: "Theo dõi tỷ lệ bản nháp bị sửa hoặc từ chối và thời gian duyệt mỗi bản. Tỷ lệ sửa gần 0% cùng thời gian vài giây nghĩa là lớp con người đã thành chữ ký - hoặc là mô hình rất tốt, hoặc là không ai đọc. Chỉ lấy mẫu kiểm tra lại mới biết là trường hợp nào.",
+        label: "Đo người duyệt bằng bản nháp cài sẵn lỗi",
+        text: "Người duyệt thấy trợ lý đúng hàng chục lần liên tiếp thì học cách tin nó - hiện tượng thiên kiến tự động hoá (automation bias). Vì vậy tỷ lệ sửa thấp có hai cách giải thích: mô hình rất tốt, hoặc không ai đọc. Một cách phân biệt là định kỳ trộn vào hàng chờ vài bản nháp có lỗi đã biết - sai số tiền, trích sai điều khoản - rồi đếm bao nhiêu bản bị bắt lại. Tỷ lệ bắt lỗi đó mới là số đo của lớp con người; tỷ lệ sửa chỉ là số đo của mô hình cộng người.",
       },
-      { type: "heading", text: "Khung pháp lý ở mức tổng quan" },
+      { type: "heading", text: "Hai khung pháp lý hỏi đúng những câu mà nhật ký phải trả lời" },
       {
         type: "paragraph",
-        text: "EU AI Act là đạo luật của Liên minh châu Âu về AI, có hiệu lực từ 2024 và áp dụng theo giai đoạn trong vài năm. Cách tiếp cận là theo mức rủi ro của mục đích sử dụng: một số cách dùng bị cấm, nhóm rủi ro cao chịu nghĩa vụ về quản lý rủi ro, dữ liệu, tài liệu kỹ thuật, ghi nhật ký và giám sát bởi con người, còn nhiều hệ thống khác chủ yếu có nghĩa vụ minh bạch (ví dụ cho người dùng biết họ đang nói chuyện với AI). Nó áp dụng khi hệ thống được đưa ra hoặc dùng tại EU, không phụ thuộc công ty đặt ở đâu.",
+        text: "EU AI Act là đạo luật của Liên minh châu Âu về AI, có hiệu lực từ 2024 và áp dụng theo giai đoạn trong vài năm (lịch áp dụng của từng nhóm nghĩa vụ có thể được điều chỉnh, nên kiểm tra mốc hiện hành). Cách tiếp cận là theo mức rủi ro của mục đích sử dụng: một số cách dùng bị cấm, nhóm rủi ro cao chịu nghĩa vụ về quản lý rủi ro, dữ liệu, tài liệu kỹ thuật, ghi nhật ký và giám sát bởi con người, một số hệ thống như chatbot hay công cụ tạo nội dung có nghĩa vụ minh bạch (ví dụ cho người dùng biết họ đang nói chuyện với AI), còn phần lớn hệ thống rủi ro tối thiểu không có nghĩa vụ riêng. Nhà cung cấp mô hình AI đa dụng (general-purpose AI, GPAI) - các LLM nền mà bạn gọi qua API - chịu một bộ nghĩa vụ riêng; bạn, bên dùng mô hình đó để dựng sản phẩm, được xếp mức theo mục đích của sản phẩm. Nó áp dụng khi hệ thống được đưa ra hoặc dùng tại EU, không phụ thuộc công ty đặt ở đâu.",
       },
       {
         type: "paragraph",
-        text: "Ở Việt Nam, Nghị định 13/2023 về bảo vệ dữ liệu cá nhân là văn bản mà mọi hệ thống xử lý dữ liệu cá nhân phải tính tới - xem chặng Chuẩn mực & Dữ liệu. Với hệ thống LLM, ba điểm chạm thường gặp: sự đồng ý cho đúng mục đích xử lý, hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, và yêu cầu khi chuyển dữ liệu ra nước ngoài - tức là khi gọi một mô hình đặt ở máy chủ nước ngoài. Khung pháp lý về dữ liệu đang tiếp tục được hoàn thiện ở cấp luật, nên hãy để pháp chế xác định văn bản nào đang áp dụng.",
+        text: "Ở Việt Nam, văn bản chính là Luật Bảo vệ dữ liệu cá nhân (số 91/2025/QH15), được Quốc hội thông qua tháng 6/2025 và có hiệu lực từ 01/01/2026; nó kế thừa Nghị định 13/2023 mà chặng Chuẩn mực & Dữ liệu giới thiệu. Với hệ thống LLM, ba điểm chạm thường gặp: sự đồng ý cho đúng mục đích xử lý, hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, và yêu cầu khi chuyển dữ liệu ra nước ngoài - tức là khi gọi một mô hình đặt ở máy chủ nước ngoài. Chi tiết thi hành nằm ở các văn bản hướng dẫn, nên hãy để pháp chế xác định văn bản nào đang áp dụng.",
       },
       {
         type: "comparison",

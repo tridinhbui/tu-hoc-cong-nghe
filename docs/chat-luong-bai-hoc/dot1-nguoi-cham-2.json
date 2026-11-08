@@ -1,0 +1,222 @@
+[
+ {
+  "slug": "mcp-model-context-protocol",
+  "id": 1882,
+  "scores": {
+   "T1": 4,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 86.25,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "\"Mô tả công cụ và kết quả của server đi thẳng vào ngữ cảnh mô hình\" (callout); same idea in sections#4 paragraph, flow step 3, scenario node 'tin', quiz#3, realWorldExample",
+    "note": "One idea restated ~6 times across fields and blocks."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "comparison: \"Một ứng dụng, vài hàm nội bộ; Ít thành phần, gỡ lỗi trong một tiến trình; Không cần ai khác nối vào.\"",
+    "note": "The 'when is MCP worth it' section is a semicolon list with capitalised fragments and no reasoning paragraph; the heading claims an argument the body does not make."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "flow 'Từ lúc ứng dụng khởi động tới khi công cụ chạy' is sections#10, after the scenario",
+    "note": "The step-by-step session mechanism comes after the decision section and the scenario; it belongs next to the JSON-RPC exchange. Only two headings in the body."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "sections#4 is one paragraph block with three bold run-ins ('Một phiên đi thế nào', 'MCP chuẩn hoá gì', 'MCP không chuẩn hoá gì')",
+    "note": "Dense; the core mechanism is packed into a single block rather than a readable sequence."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "practicePrompt option \"Cấp cho cả ba ứng dụng một khoá quản trị chung\" beside ~70-char options",
+    "note": "Short, obviously wrong option (rule 6 length band); the only practice block is a scenario whose good branches are obvious ('Cài ngay, nó chỉ thêm một công cụ nữa')."
+   }
+  ],
+  "strengths": "Precise on what MCP does and does not standardise, with a real JSON-RPC exchange including the isError vs protocol-error distinction tested by a code-reading quiz.",
+  "voice": "Natural, colleague-to-colleague Vietnamese with English terms kept, but the prompt-injection warning repeats too often."
+ },
+ {
+  "slug": "danh-gia-sau-khi-ra-mat",
+  "id": 1895,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 91.25,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "quiz#4 correct option \"...thêm vào bộ vàng, phần giữ kín hoặc phần viết\"",
+    "note": "'phần viết' is not explained in this lesson (body only mentions 'phần giữ kín'); relies on an earlier lesson's term without saying so."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz#0 \"Vì người dùng luôn bấm like dù câu trả lời có sai\"; \"Vì dislike chỉ có ý nghĩa khi đủ một nghìn lượt bấm\"",
+    "note": "Two weak distractors (absolute 'luôn', arbitrary threshold) that are not mistakes learners actually make."
+   },
+   {
+    "criterion": "T1 (minor, not an error)",
+    "evidence": "\"Tài liệu truy xuất cũng cần lưu: bản ghi trên cho thấy ngay hệ thống đang đọc một quy định cũ.\"",
+    "note": "The record only shows a filename 'qd-lam-viec-tu-xa-2024.pdf#3'; it does not by itself show the document is outdated - that is revealed later in the scenario."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "closing \"Một lỗi người dùng đã gặp, khi thành ca trong bộ vàng, sẽ bị CI chặn nếu nó quay lại.\"",
+    "note": "Restates heading #7, flow step 5 and keyTakeaway 5 rather than adding a new angle; 'eval CI xanh' also repeats in whyItMatters, opening, commonMistake, scenario."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Only two headings; callout -> comparison sit under the signals heading",
+    "note": "The drift callout and pre/post comparison are not tied in by a connecting paragraph; the second half mixes 'add case first' and canary rollout under one heading."
+   }
+  ],
+  "strengths": "Strong statistical reasoning (random vs targeted samples, standard error ≈ 2.5 points, trend over single weeks) carried through a concrete log record, a code-reading quiz with correct arithmetic, and a correctly cited Chen/Zaharia/Zou drift paper.",
+  "voice": "Clear and specific, with bold run-in leads that read well, though several fields repeat the 'CI green but users unhappy' idea."
+ },
+ {
+  "slug": "ro-ri-du-lieu-trong-ung-dung-llm",
+  "id": 1902,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 4,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 95.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "quiz#1 distractors \"Vì che sau thì mô hình trả lời chậm hơn đáng kể\", \"Vì che sau khiến câu trả lời bị sai định dạng JSON\"",
+    "note": "Not mistakes a learner actually makes; the question reduces to one plausible option."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "sections#2 and sections#10 are single blocks with 4 and 3 bold run-ins",
+    "note": "Dense multi-topic blocks; at 19 minutes the lesson is long and leans on these walls of text."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"kho dữ liệu cá nhân thứ hai\" in opening option, sections#10, summary.commonMistake; base64 rebuttal in quiz#0 and quiz#4",
+    "note": "Repeated phrasing across fields."
+   },
+   {
+    "criterion": "T1 (minor)",
+    "evidence": "flow step 3: \"Chỉ trường tác vụ cần mới được gửi: mã đơn và nội dung đã che.\" vs step 1 example \"Đơn của tôi, số 0912 345 678, chưa tới.\"",
+    "note": "The running example contains no order code, so 'mã đơn' appears from nowhere."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "scenario 'Log của chatbot chứa số điện thoại khách' is the second practice block",
+    "note": "Renders collapsed under 'Học sâu hơn', so most readers miss the over-masking lesson ('quatay' branch) that the body does not otherwise cover."
+   }
+  ],
+  "strengths": "Four concrete leak paths, a regex boundary lesson verified by both a code-reading quiz (output 'Don 2[SDT]67, sdt [SDT]' confirmed) and a fail-first exercise, plus correctly cited DeepSeek/Wiz incident and Law 91/2025/QH15.",
+  "voice": "Direct, practical Vietnamese with good English term glosses (observability, pseudonymization, NER); paragraphs are overloaded."
+ },
+ {
+  "slug": "rag-embedding-va-do-tuong-dong",
+  "id": 1872,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 4,
+   "T6": 2
+  },
+  "total": 91.25,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "feynman: \"Hai quán chỉ cùng hướng khẩu vị thì giống nhau, dù một quán đông gấp mười\"; intro \"dù một quán lớn hơn nhiều\"",
+    "note": "Analogy is incoherent: axes are spicy/sweet/fat scores, so restaurant size or crowd does not change arrow length. It is also the only lesson-specific visual and renders collapsed."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "model-mixing warning appears in whyItMatters, openingQuestion+explanation, realWorldExample, callout, quiz#4, scenario, keyTakeaways#2, summary.commonMistake",
+    "note": "Same idea ~8 times; the callout adds little after the opening explanation."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "sections#2 is one block with four bold run-ins (vector, cosine, score is a rank, near-meaning is not an answer)",
+    "note": "Only two headings; four distinct ideas packed under 'Cosine so hướng...'. The negation/rare-code limit deserves its own heading."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "callout 'Bẫy âm thầm nhất...' placed after the exercise",
+    "note": "The trap the opening question sets up is formally taught only after the exercise; flow would be better next to the SQL WHERE embedding_model."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz#4 option \"Vì cơ sở dữ liệu vector bắt buộc có trường này mới chịu lưu\"",
+    "note": "Weak distractor; the rest of the quiz is strong (code reading, arithmetic-carrying numeric distractors)."
+   }
+  ],
+  "strengths": "Cosine is built from a worked example, contrasted with raw dot product in both a code-reading quiz (d2, verified) and a fail-first exercise (B 1.000 / C 0.971, verified), with correct pgvector <=> semantics and an accurate OpenAI ada-002 vs 3-small example.",
+  "voice": "Precise and compact, but the model-mismatch point is repeated far more than needed and the visual analogy misfires."
+ },
+ {
+  "slug": "giao-thuc-goi-cong-cu-tool-calling",
+  "id": 1880,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 4,
+   "T6": 3
+  },
+  "total": 93.75,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "exercise 'Schema đúng chưa có nghĩa là được phép' has no explanation field",
+    "note": "Standard §5 asks the exercise explanation to say why the starter is wrong; only hints are given."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "sections#8 callout, #9 list, #10 exercise follow the 'Một vòng đầy đủ...' heading with no heading of their own",
+    "note": "The authorisation/validation part of the argument has no heading, so the outline read from headings stops at the protocol loop."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "feynman 'Tool calling đơn giản hơn bạn nghĩ' is sections#1",
+    "note": "Placed as the intuition opener but feynman renders collapsed at the end, so the clinic metaphor the title and closing rely on is mostly hidden (the lead mentions it only briefly)."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "explanation (opening) is five sentences repeating the body's loop and 'mã của bạn' checks; 'mô hình không chạy' idea also in subtitle, whyItMatters, lead, paragraph, flow, keyTakeaways, summary, closing",
+    "note": "Core claim restated in nearly every field."
+   },
+   {
+    "criterion": "T1 (minor)",
+    "evidence": "scenario node chay-luon: \"Đối số đi thẳng vào câu truy vấn nối chuỗi và phá bảng đơn hàng.\"",
+    "note": "The setup never says huy_don builds SQL by concatenation; the consequence assumes an unstated bug."
+   }
+  ],
+  "strengths": "Accurate, provider-specific protocol detail (stop_reason tool_use vs finish_reason tool_calls, tool_use_id vs tool_call_id, arguments as JSON string) with a code-reading quiz on schema validation and an exercise on authorisation that cannot be passed by format checks alone (both verified).",
+  "voice": "Clear, well-paced Vietnamese with English protocol terms kept; somewhat repetitive across fields."
+ }
+]

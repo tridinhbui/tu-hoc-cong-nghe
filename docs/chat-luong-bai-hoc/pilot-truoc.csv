@@ -1,0 +1,16 @@
+id,slug,track,difficulty,blocks,proseWords,listWords,paragraphs,paragraphBlocks,headings,maxListRun,codeBlocks,exercises,codeShowsOutput,hasMistakeSection,hasComplexity,practice,visual,quizCount,codeQuestions,quizExplMedian,repeatedSentences,types
+1931,viet-pipeline-dau-tien,professional,Trung bình,7,30,0,0,0,0,1,1,1,false,false,false,2,1,5,0,238,0,lead|code|conceptTable|exercise|flow|scenario|closing
+1941,doc-thong-bao-loi-va-stack-trace,professional,Dễ,7,35,0,0,0,0,1,1,1,false,false,false,2,1,5,0,252,0,lead|code|conceptTable|exercise|flow|scenario|closing
+1943,go-loi-bang-log-va-ma-yeu-cau,professional,Trung bình,7,42,88,0,0,0,1,1,1,false,false,false,2,1,5,1,249,0,lead|code|list|exercise|flow|scenario|closing
+1912,chi-phi-va-cache-cho-llm,professional,Trung bình,11,77,78,0,0,2,1,1,1,false,true,false,2,1,5,0,282,0,lead|conceptTable|heading|exercise|callout|code|heading|list|flow|scenario|closing
+1922,image-nho-va-an-toan,professional,Trung bình,9,91,84,0,0,1,1,1,1,false,false,false,2,1,5,0,233,0,lead|code|heading|list|callout|exercise|flow|scenario|closing
+1496,sql-nang-cao-join-va-window-function,professional,Khó,10,137,68,0,0,2,2,0,0,,true,false,1,1,5,0,166,0,lead|heading|conceptTable|callout|heading|comparison|list|sim|chart|closing
+1471,may-ao-lam-gi-tu-ma-nguon-toi-lenh-may,professional,Khó,11,128,42,1,1,2,1,0,1,,false,false,2,1,5,0,189,1,lead|heading|list|callout|heading|comparison|paragraph|exercise|chart|scenario|closing
+172,bon-chi-so-cach-doi-lam-viec,professional,Trung bình,11,143,0,1,1,3,1,0,0,,false,false,1,1,5,0,191,0,lead|heading|conceptTable|heading|callout|heading|comparison|paragraph|scenario|feynman|closing
+66,cac-tang-kiem-thu,professional,Trung bình,10,149,58,1,1,2,1,0,0,,false,false,1,1,5,0,163,0,lead|heading|conceptTable|heading|paragraph|callout|list|scenario|chart|closing
+11,ham-dong-goi-mot-viec,personal,Trung bình,16,283,56,3,3,3,1,1,1,false,false,false,2,1,5,1,275,0,lead|heading|paragraph|callout|heading|paragraph|code|conceptTable|heading|comparison|paragraph|list|exercise|chart|scenario|closing
+254,sap-xep-tron-va-sap-xep-nhanh,personal,Khó,15,282,77,3,3,3,1,1,1,false,false,true,2,1,5,0,236,0,lead|heading|paragraph|heading|comparison|callout|heading|list|paragraph|paragraph|code|exercise|feynman|scenario|closing
+384,danh-sach-kiem-suc-khoe-nghe-nghiep,personal,Dễ,12,129,0,1,1,3,1,0,1,,true,false,2,1,5,0,188,0,lead|heading|callout|paragraph|heading|conceptTable|heading|comparison|exercise|flow|scenario|closing
+2633,trung-binh-cua-cac-trung-binh-dung-hay-sai-khi-gop-bao-cao,personal,Trung bình,10,120,36,1,1,1,1,0,0,,false,false,2,2,5,0,262,0,lead|feynman|heading|paragraph|chart|list|scenario|aiLab|callout|closing
+2248,ghi-chu-ve-ban-de-tra-loi-dung-giong,personal,Dễ,11,150,79,1,1,1,1,0,0,,false,false,2,2,6,0,226,0,lead|feynman|heading|list|paragraph|aiLab|flow|comparison|callout|scenario|closing
+2363,dan-qua-dai-tro-ly-lan-lon-yeu-cau,personal,Dễ,10,38,40,0,0,1,1,0,0,,false,false,2,3,5,2,232,0,lead|feynman|heading|list|chart|flow|aiLab|comparison|scenario|closing
