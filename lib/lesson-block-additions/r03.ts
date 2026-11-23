@@ -25,7 +25,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         khoanh_vung: {
-          text: "Bạn gộp bản sửa lỗi với lý do được ghi rõ, rồi xem lại nguyên nhân: kiểm tra tich_hop gọi dịch vụ thanh toán thử qua mạng, mà dịch vụ này lúc nhanh lúc chậm. Sửa gốc thế nào?",
+          text: "Bạn không đụng tới cổng. Nhật ký cho thấy kiểm tra tich_hop gọi dịch vụ thanh toán thử qua mạng, mà dịch vụ này lúc nhanh lúc chậm. Bản sửa lỗi phải chờ cổng xanh vì lý do thật. Sửa gốc thế nào?",
           choices: [
             { label: "Thêm tự động thử lại năm lần trong cổng cho kiểm tra đó", next: "thu_lai" },
             { label: "Thay dịch vụ ngoài bằng bản giả trong kiểm thử, vẫn bắt buộc", next: "ban_gia" },
@@ -41,7 +41,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         ban_gia: {
-          text: "Kiểm tra giờ chạy ổn định trong vài giây, vẫn là điều kiện bắt buộc. Đỏ trở lại nghĩa là có chuyện thật, nên cả đội đọc kết quả nghiêm túc hơn.",
+          text: "Kiểm tra giờ chạy ổn định trong vài giây, vẫn là điều kiện bắt buộc. Cổng xanh vì lý do thật và bản sửa lỗi của bạn được gộp. Từ nay đỏ nghĩa là có chuyện thật, nên cả đội đọc kết quả nghiêm túc hơn.",
           ending: "good",
         },
       },
@@ -209,10 +209,10 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat_dau",
       nodes: {
         bat_dau: {
-          text: "Bảng khách hàng có cột ten, bạn cần tách thành ho_ten để lưu đầy đủ họ và tên. Hệ thống đang chạy, có nhiều máy, và việc thay từng máy mất vài phút. Bạn bắt đầu thế nào?",
+          text: "Bảng khách hàng có cột ten, bạn cần đổi tên nó thành ten_hien_thi cho khớp với ứng dụng di động. Hệ thống đang chạy, có nhiều máy, và việc thay từng máy mất vài phút. Bạn bắt đầu thế nào?",
           choices: [
             { label: "Đổi tên cột ngay trong cùng lần triển khai với mã mới", next: "doi_ngay" },
-            { label: "Thêm cột ho_ten bên cạnh, mã mới ghi cả hai cột", next: "them_ben_canh" },
+            { label: "Thêm cột ten_hien_thi bên cạnh, mã mới ghi cả hai cột", next: "them_ben_canh" },
             { label: "Tạo cột mới, sao chép dữ liệu qua đêm, xoá cột cũ luôn", next: "xoa_som" },
           ],
         },
@@ -221,7 +221,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         xoa_som: {
-          text: "Sao chép xong, cột cũ bị xoá. Sáng hôm sau phát hiện một nửa bản ghi bị cắt họ khi sao chép. Dữ liệu gốc đã mất, không còn gì để so lại.",
+          text: "Sao chép xong, cột cũ bị xoá. Sáng hôm sau phát hiện những khách đổi tên trong đêm chỉ được các máy chạy mã cũ ghi vào cột ten, nên thay đổi của họ mất cùng cột ấy. Không còn gì để so lại.",
           ending: "bad",
         },
         them_ben_canh: {
@@ -501,7 +501,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat_dau",
       nodes: {
         bat_dau: {
-          text: "Tuần này bạn đổi nút Mua ngay sang kiểu mới, và đơn hàng tăng 8% so với tuần trước. Tuần này có thêm một chiến dịch quảng cáo. Đội thiết kế muốn công bố nút mới thắng. Bạn làm gì?",
+          text: "Tuần này bạn đổi nút Mua ngay sang kiểu mới, và đơn hàng tăng 8% so với tuần trước. Tuần này cũng có một ngày lễ và một chiến dịch quảng cáo. Đội thiết kế muốn công bố nút mới thắng. Bạn làm gì?",
           choices: [
             { label: "Công bố nút mới thắng vì số liệu tăng rõ", next: "cong_bo_som" },
             { label: "Trừ phần ngày lễ và quảng cáo rồi so lại với tuần trước", next: "so_tuan_truoc" },
@@ -533,7 +533,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         du_mau: {
-          text: "Ở cỡ mẫu đã định, khác biệt còn 1,5% và vượt ngưỡng đáng phát hành mà đội đặt từ đầu. Bạn phát hành với bằng chứng cả hai phía đều tin được.",
+          text: "Ở cỡ mẫu đã định, khác biệt thu lại còn 1,5% tương đối (số minh hoạ) - nhỏ hơn con số ngày thứ ba, nhưng vượt khỏi mức dao động ngẫu nhiên ở cỡ mẫu này và cũng vượt ngưỡng đáng phát hành mà đội đặt từ đầu. Bạn phát hành với bằng chứng cả hai phía đều tin được.",
           ending: "good",
         },
       },
@@ -575,7 +575,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         them_chi_so: {
-          text: "Danh sách thưởng thành mười hai tiêu chí, ai cũng tìm được một tiêu chí để tự chấm mình đạt. Đội lại mất đúng điều bạn vừa cố giành: một thước chung.",
+          text: "Danh sách thưởng thành tám tiêu chí, ai cũng tìm được một tiêu chí để tự chấm mình đạt. Đội lại mất đúng điều bạn vừa cố giành: một thước chung.",
           ending: "bad",
         },
         chon_huong: {
@@ -597,7 +597,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           choices: [
             { label: "Hai tuần, cộng nhanh các bước đang thấy rõ", next: "cong_nhanh" },
             { label: "Chia việc theo phần đội từng làm, nói theo khoảng", next: "theo_khoang" },
-            { label: "Ba tuần, thêm đúng 20% cho an toàn", next: "them_20" },
+            { label: "Mười hai ngày làm việc, tức hai tuần cộng 20% cho an toàn", next: "them_20" },
           ],
         },
         cong_nhanh: {
@@ -617,7 +617,7 @@ export const R03_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         can_duoi: {
-          text: "Bất ngờ chỉ làm việc lâu thêm chứ không bao giờ ngắn đi, nên cận dưới gần như chắc chắn bị vượt. Bạn trễ ngay lần đầu và uy tín của mọi ước lượng sau đó giảm.",
+          text: "Bất ngờ làm việc lâu thêm nhiều hơn hẳn mức nó làm việc ngắn đi, nên cận dưới gần như chắc chắn bị vượt. Bạn trễ ngay lần đầu và uy tín của mọi ước lượng sau đó giảm.",
           ending: "bad",
         },
         tu_choi: {

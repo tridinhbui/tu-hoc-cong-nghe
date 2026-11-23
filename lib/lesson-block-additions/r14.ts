@@ -239,7 +239,7 @@ export const R14_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           text: "Tiền đã ra đủ 120 triệu, còn 90 triệu chưa phân bổ. Khi cân nhắc gia hạn hay chuyển sang B, bạn so sánh thế nào?",
           choices: [
             { label: "Coi 90 triệu chưa phân bổ là tiền còn giữ được và đòi hoàn lại", next: "doi_hoan" },
-            { label: "So phần còn lại chưa phân bổ với giá B cho cùng lượng dùng", next: "so_phan_con_lai" },
+            { label: "Chỉ so tiền còn phải chi: A gần như 0 tới hết cam kết, B trả theo giờ", next: "so_phan_con_lai" },
             { label: "So tổng 120 triệu với giá B của riêng quý 1", next: "so_lech_ky" },
           ],
         },
@@ -248,7 +248,7 @@ export const R14_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         so_phan_con_lai: {
-          text: "Chỉ phần còn lại mới đáng đưa vào so sánh, vì phần đã trả không đổi dù bạn chọn gì. Với lượng dùng tăng ở quý 3 và quý 4, A rẻ hơn B và bạn giữ nguyên cam kết.",
+          text: "Phần đã trả, kể cả 90 triệu chưa phân bổ, không đổi dù bạn chọn gì, nên không thuộc phép so. Tới hết cam kết, giữ A gần như không tốn thêm còn chuyển sang B thì trả thêm toàn bộ giá B; bạn giữ A, và tới kỳ gia hạn mới so giá một cam kết mới với giá B cho lượng dùng dự kiến.",
           ending: "good",
         },
         so_lech_ky: {

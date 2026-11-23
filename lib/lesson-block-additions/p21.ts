@@ -34,8 +34,9 @@ A/B cùng tuần: +50
 Phần do ngày lễ: 50`,
       hints: [
         "Nhóm đối chứng cũng đi qua ngày lễ, nên con số tuần này của nó chính là mốc để so.",
-        "so_ab chỉ cần lấy tuần này của nhóm thử trừ tuần này của nhóm đối chứng.",
+        "Mốc đúng là nhóm đã đi qua cùng ngày lễ nhưng không nhận thay đổi. Trong hai từ điển, con số nào thoả cả hai điều đó?",
       ],
+      explanation: "Mã gốc trừ nhóm thử cho chính nó tuần trước, nên +100 gộp cả ngày lễ lẫn thay đổi. Nhóm đối chứng cũng đi qua ngày lễ mà không có thay đổi, nên trừ nó trong cùng tuần thì phần ngày lễ triệt tiêu: còn +50 là của thay đổi, và 50 còn lại là của ngày lễ - đúng phần nhóm đối chứng tự tăng.",
     },
     {
       type: "flow",
@@ -118,7 +119,7 @@ Phần do ngày lễ: 50`,
       type: "chart",
       title: "Hiệu ứng nhỏ đi thì mẫu lớn lên bao nhiêu",
       caption:
-        "Số minh hoạ theo quy tắc ước chừng n = 16 × p(1 − p) ÷ d² mỗi nhóm (khoảng 80% khả năng phát hiện, mức tin cậy 95%). Dùng để thấy hình dạng bình phương: hiệu ứng nhỏ đi mười lần thì mẫu lớn lên khoảng một trăm lần, không phải để thay phép tính cỡ mẫu thật.",
+        "Số minh hoạ theo quy tắc ước chừng n = 16 × p(1 − p) ÷ d² mỗi nhóm (độ mạnh 80%, mức ý nghĩa α = 5% hai phía). Dùng để thấy hình dạng bình phương: hiệu ứng nhỏ đi mười lần thì mẫu lớn lên khoảng một trăm lần, không phải để thay phép tính cỡ mẫu thật.",
       kind: "line",
       xLabel: "Mức cải thiện muốn phát hiện (điểm phần trăm)",
       yLabel: "Số người dùng",
@@ -152,7 +153,7 @@ Phần do ngày lễ: 50`,
         {
           text: "Đề xuất: cắt giảm kênh hỗ trợ để giảm rời bỏ.",
           error:
-            "Quyết định dựa trên một quan hệ nhân quả chưa kiểm chứng. Nếu quan hệ thật là ngược lại, việc cắt kênh hỗ trợ không giảm được rời bỏ mà còn lấy mất kênh duy nhất cho biết khách đang gặp gì.",
+            "Quyết định dựa trên một quan hệ nhân quả chưa kiểm chứng. Nếu trục trặc mới là nguyên nhân chung của cả gọi hỗ trợ lẫn rời bỏ, việc cắt kênh hỗ trợ không giảm được rời bỏ mà còn lấy mất kênh duy nhất cho biết khách đang gặp gì.",
         },
         {
           text: "Để biết chắc, có thể ngẫu nhiên chọn một nửa người vừa gặp lỗi thanh toán để chủ động liên hệ, rồi so với nửa còn lại.",
@@ -227,10 +228,8 @@ print("Chọn:", tot_nhat["ten"])
 `,
       expectedOutput: `Loại: Rút gọn biểu mẫu
 Chọn: Gợi ý điền sẵn`,
-      hints: [
-        "Ràng buộc không chọn phương án thắng, nó chỉ loại phương án. Lọc trước, so chỉ số dẫn dắt sau.",
-        "Duyệt từng phương án: nếu chat_luong nhỏ hơn SAN_CHAT_LUONG thì in Loại, ngược lại thêm vào con_lai.",
-      ],
+      hints: ["Ràng buộc không chọn phương án thắng, nó chỉ loại phương án. Lọc trước, so chỉ số dẫn dắt sau.","Danh sách nào được đưa vào max quyết định phương án nào có thể thắng. Phương án bị loại cần được in ra trước khi chọn, theo thứ tự trong danh sách gốc."],
+      explanation: "Mã khởi đầu đưa cả bốn phương án vào max, nên Rút gọn biểu mẫu thắng nhờ 120 đăng ký dù chất lượng hồ sơ 62 đã thủng sàn 72. Ràng buộc không tham gia phép so: nó chỉ quyết định phương án nào được vào phép so. Lọc trước thì còn ba phương án, và trong số đó Gợi ý điền sẵn có nhiều đăng ký nhất (110), dù chất lượng của nó (74) thấp hơn Thêm bước xác nhận (78).",
     },
     {
       type: "flow",
@@ -446,7 +445,7 @@ print(f"Ước lượng sau hiệu chỉnh: {tho * he_so:.1f} ngày")
 Ước lượng sau hiệu chỉnh: 19.2 ngày`,
       hints: [
         "Cộng riêng cả hai danh sách, rồi chia tổng thời gian thật cho tổng ước lượng.",
-        "he_so = sum(that) / sum(uoc). Hai dòng in còn lại đã đúng sẵn.",
+        "Hệ số là một phép chia: thời gian thật của cả năm việc so với ước lượng của cả năm việc. Hai dòng in còn lại đã đúng sẵn.",
       ],
     },
     {
@@ -488,7 +487,7 @@ print(f"Ước lượng sau hiệu chỉnh: {tho * he_so:.1f} ngày")
           ending: "bad",
         },
         de: {
-          text: "Tiến độ đẹp suốt sáu tuần. Rồi tới lúc cho khách thật thử, bạn phát hiện đa số khách vẫn thích gọi điện hơn. Tin xấu đến muộn mà chỗ rủi ro nhất vẫn chưa được kiểm chứng, nên trang quản lý phục vụ một luồng ít người dùng.",
+          text: "Tiến độ đẹp suốt sáu tuần. Rồi tới lúc cho khách thật thử, bạn phát hiện đa số khách vẫn thích gọi điện hơn. Tin xấu đến ở tuần thứ bảy thay vì tuần thứ hai, và sáu tuần ấy đã xây trang quản lý cho một luồng ít người dùng.",
           ending: "bad",
         },
         lat: {
@@ -512,7 +511,7 @@ print(f"Ước lượng sau hiệu chỉnh: {tho * he_so:.1f} ngày")
       type: "chart",
       title: "Giao càng thường xuyên, học càng nhiều",
       caption:
-        "Số minh hoạ: mỗi lần giao được một phần cho người dùng thật là một điểm học. Kéo chu kỳ giao dài ra để thấy số điểm học mỗi năm tụt nhanh ra sao; với 52 tuần, giao mỗi 2 tuần cho 26 điểm và mỗi 13 tuần chỉ còn 4.",
+        "Số minh hoạ: mỗi lần giao được một phần cho người dùng thật là một điểm học. Trục ngang là chu kỳ giao, thanh trượt đổi số tuần làm việc trong năm; với 52 tuần, giao mỗi 2 tuần cho 26 điểm và mỗi 13 tuần chỉ còn 4.",
       kind: "bar",
       xLabel: "Chu kỳ giao (tuần)",
       yLabel: "Số điểm học mỗi năm",
@@ -527,7 +526,7 @@ print(f"Ước lượng sau hiệu chỉnh: {tho * he_so:.1f} ngày")
       type: "exercise",
       language: "python",
       title: "Trễ rồi: cắt phạm vi, không cắt chất lượng",
-      task: "Đợt này còn 10 ngày. Mỗi việc có giá trị (điểm) và công sức (ngày), số minh hoạ. Cắt phạm vi nghĩa là giữ các việc có giá trị trên công sức cao nhất cho tới khi hết ngày, phần còn lại ra khỏi đợt này một cách công khai. Hiện mã duyệt theo thứ tự danh sách nên giữ nhầm việc. Hãy sắp theo tỷ lệ trước.",
+      task: "Đợt này còn 10 ngày. Mỗi việc có giá trị (điểm) và công sức (ngày), số minh hoạ. Cắt phạm vi nghĩa là giữ các việc có giá trị trên công sức cao nhất cho tới khi hết ngày, phần còn lại ra khỏi đợt này một cách công khai. Hiện mã duyệt theo thứ tự danh sách nên giữ nhầm việc. Hãy sắp theo tỷ lệ trước. (Đây là quy tắc kinh nghiệm, không phải lời giải tối ưu: việc bắt buộc, như phần khách cần để ký hợp đồng, được giữ trước rồi mới xếp phần còn lại.)",
       starter: `viec = [
     ("Đăng nhập", 9, 3),
     ("Báo cáo xuất file", 6, 4),
@@ -608,11 +607,11 @@ Tổng: 10/10 ngày`,
       type: "exercise",
       language: "python",
       title: "Xếp danh sách theo chi phí trì hoãn trên công sức",
-      task: "Mỗi việc có chi phí trì hoãn (số người-ngày mất đi cho mỗi tuần hoãn) và công sức (ngày). Số minh hoạ. Hiện mã xếp theo chi phí trì hoãn riêng nên việc lớn nhưng tốn công lên đầu. Hãy xếp theo tỷ lệ giữa chi phí trì hoãn và công sức, từ cao xuống thấp.",
+      task: "Mỗi việc có chi phí trì hoãn (số người-ngày mất đi cho mỗi tuần hoãn) và công sức (ngày). Số minh hoạ. Hiện mã xếp theo chi phí trì hoãn riêng nên việc lớn nhưng tốn công lên đầu. Hãy xếp theo tỷ lệ giữa chi phí trì hoãn và công sức, từ cao xuống thấp. Tỷ lệ này giả định chi phí mỗi tuần hoãn không đổi; việc có mốc cố định phải kiểm riêng xem còn kịp mốc, nên danh sách này không có việc nào như thế.",
       starter: `viec = [
     ("Sửa lỗi xuất báo cáo", 6, 2),
     ("Giao diện tối", 1, 3),
-    ("API cho đối tác, mốc cố định", 12, 8),
+    ("API cho đối tác", 12, 8),
     ("Gỡ chặn cho ba đội", 9, 2),
     ("Tối ưu trang chủ", 2, 5),
 ]
@@ -624,7 +623,7 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
       solution: `viec = [
     ("Sửa lỗi xuất báo cáo", 6, 2),
     ("Giao diện tối", 1, 3),
-    ("API cho đối tác, mốc cố định", 12, 8),
+    ("API cho đối tác", 12, 8),
     ("Gỡ chặn cho ba đội", 9, 2),
     ("Tối ưu trang chủ", 2, 5),
 ]
@@ -635,13 +634,14 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
 `,
       expectedOutput: `1. Gỡ chặn cho ba đội (4.50)
 2. Sửa lỗi xuất báo cáo (3.00)
-3. API cho đối tác, mốc cố định (1.50)
+3. API cho đối tác (1.50)
 4. Tối ưu trang chủ (0.40)
 5. Giao diện tối (0.33)`,
       hints: [
-        "Khoá sắp xếp cần là v[1] / v[2], không phải riêng v[1].",
+        "Khoá sắp xếp cần là tỷ lệ giữa chi phí trì hoãn và công sức, không phải riêng chi phí trì hoãn.",
         "Việc hai ngày gỡ chặn cho ba đội phải nhảy lên đầu, đúng như bài nói.",
       ],
+      explanation: "Mã khởi đầu xếp theo chi phí trì hoãn riêng, nên API cho đối tác (12 mỗi tuần) đứng đầu dù nó chiếm 8 ngày - mọi việc phía sau phải chờ cả 8 ngày ấy. Chia cho công sức đổi câu hỏi thành mỗi ngày công gỡ được bao nhiêu thiệt hại: Gỡ chặn cho ba đội có tỷ lệ 9 ÷ 2 = 4,5, API chỉ 12 ÷ 8 = 1,5. Thứ tự theo tỷ lệ cho tổng thiệt hại nhỏ nhất khi chi phí mỗi tuần không đổi - giả định mà một việc có mốc cố định phá vỡ.",
     },
     {
       type: "flow",
@@ -683,7 +683,7 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
       start: "yeu-cau",
       nodes: {
         "yeu-cau": {
-          text: "Đội bạn đang chạy nước rút để giao tính năng thanh toán đúng hạn. Giám đốc kinh doanh nhờ thêm một báo cáo tuỳ biến, nói là chỉ mất vài ngày. Đội không còn dư thời gian. Bạn trả lời thế nào?",
+          text: "Đội bạn đang chạy nước rút để giao tính năng thanh toán đúng hạn. Giám đốc kinh doanh nhờ thêm một báo cáo tuỳ biến, đội ước nó tốn khoảng ba tuần. Đội không còn dư thời gian. Bạn trả lời thế nào?",
           choices: [
             { label: "Gật đầu rồi tìm cách làm thêm giờ", next: "gat" },
             { label: "Nói thẳng là đội không có thời gian cho việc này", next: "tu-choi" },
@@ -699,7 +699,7 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
           ending: "bad",
         },
         "danh-sach": {
-          text: "Họ xem danh sách, im lặng một lúc rồi nói báo cáo ấy quan trọng hơn mốc thanh toán ba tuần nữa. Bạn làm gì tiếp?",
+          text: "Họ xem danh sách, im lặng một lúc rồi nói báo cáo ấy quan trọng hơn việc giữ đúng mốc thanh toán. Bạn làm gì tiếp?",
           choices: [
             { label: "Nhận việc, nhưng chưa nói gì với bên thanh toán", next: "lang-le" },
             { label: "Ghi việc nào lùi, lùi bao lâu, và báo mọi bên ngay", next: "bao-som" },
@@ -742,7 +742,7 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
         {
           label: "Báo mọi bên liên quan",
           detail:
-            "Gửi ngay cho những người phụ thuộc vào việc bị lùi, khi họ còn thời gian điều chỉnh kế hoạch. Báo sớm là món quà, dù nó khó chịu cho bạn ở lúc nói.",
+            "Gửi ngay cho những người phụ thuộc vào việc bị lùi, khi họ còn thời gian điều chỉnh kế hoạch. Mỗi tuần báo muộn là một tuần họ mất để tự điều chỉnh.",
         },
       ],
     },
@@ -752,30 +752,13 @@ for i, (ten, tri_hoan, cong_suc) in enumerate(xep, 1):
     {
       type: "exercise",
       language: "python",
-      title: "Cân bằng chứng, đừng đếm bằng chứng",
-      task: "Đội gom được tám tín hiệu cho một tính năng mới. Bài nói không phải bằng chứng nào cũng nặng như nhau, nên mỗi loại có trọng số (số minh hoạ cho bài tập này, không phải quy tắc): đã trả giá 5, đã hỏi 2, nói sẽ dùng 0. Điểm tối thiểu để xây là 6. Hiện mã cho mọi tín hiệu cùng trọng số 1, nên tám lời nói sẽ làm đội xây nhầm.",
-      starter: `tin_hieu = ["noi_se_dung"] * 7 + ["da_hoi"]
-trong_so = {"da_tra_gia": 1, "da_hoi": 1, "noi_se_dung": 1}
-NGUONG = 6
-
-diem = sum(trong_so[t] for t in tin_hieu)
-print("Điểm bằng chứng:", diem)
-print("Quyết định:", "xây" if diem >= NGUONG else "kiểm chứng thêm")
-`,
-      solution: `tin_hieu = ["noi_se_dung"] * 7 + ["da_hoi"]
-trong_so = {"da_tra_gia": 5, "da_hoi": 2, "noi_se_dung": 0}
-NGUONG = 6
-
-diem = sum(trong_so[t] for t in tin_hieu)
-print("Điểm bằng chứng:", diem)
-print("Quyết định:", "xây" if diem >= NGUONG else "kiểm chứng thêm")
-`,
-      expectedOutput: `Điểm bằng chứng: 2
-Quyết định: kiểm chứng thêm`,
-      hints: [
-        "Chỉ cần đổi các số trong trong_so; phần tính điểm đã đúng.",
-        "Gần như vô giá trị nghĩa là nói sẽ dùng nên tính 0.",
-      ],
+      title: "Đếm khách đã trả giá, đừng đếm tín hiệu",
+      task: "Đội gom được mười tín hiệu cho một tính năng mới, mỗi tín hiệu ghi khách hàng nào và loại gì. Luật của đội: chỉ xây khi có ít nhất 3 khách KHÁC NHAU đã để lại dấu vết tự xoay xở (xuất dữ liệu ra bảng tính hoặc nhờ hỗ trợ làm tay). Mã hiện đếm mọi tín hiệu như nhau nên ra quyết định xây. Sửa dòng tính so_khach cho đúng luật.",
+      starter: "# (khách hàng, loại tín hiệu) gom từ phỏng vấn, phiếu hỗ trợ và nhật ký xuất dữ liệu\ntin_hieu = [\n    (\"an\", \"noi_se_dung\"), (\"binh\", \"noi_se_dung\"), (\"chi\", \"noi_se_dung\"),\n    (\"dung\", \"noi_se_dung\"), (\"em\", \"noi_se_dung\"),\n    (\"giang\", \"xuat_bang_tinh\"), (\"giang\", \"xuat_bang_tinh\"), (\"giang\", \"nho_ho_tro\"),\n    (\"giang\", \"xuat_bang_tinh\"), (\"hoa\", \"nho_ho_tro\"),\n]\nDA_TRA_GIA = {\"xuat_bang_tinh\", \"nho_ho_tro\"}  # tín hiệu đã tốn công sức thật\nNGUONG = 3  # cần ít nhất 3 khách KHÁC NHAU đã tự xoay xở\n\nso_khach = len(tin_hieu)  # sai: mọi tín hiệu được đếm như nhau\nprint(\"Khách có dấu vết:\", so_khach)\nprint(\"Quyết định:\", \"xây\" if so_khach >= NGUONG else \"kiểm chứng thêm\")\n",
+      solution: "# (khách hàng, loại tín hiệu) gom từ phỏng vấn, phiếu hỗ trợ và nhật ký xuất dữ liệu\ntin_hieu = [\n    (\"an\", \"noi_se_dung\"), (\"binh\", \"noi_se_dung\"), (\"chi\", \"noi_se_dung\"),\n    (\"dung\", \"noi_se_dung\"), (\"em\", \"noi_se_dung\"),\n    (\"giang\", \"xuat_bang_tinh\"), (\"giang\", \"xuat_bang_tinh\"), (\"giang\", \"nho_ho_tro\"),\n    (\"giang\", \"xuat_bang_tinh\"), (\"hoa\", \"nho_ho_tro\"),\n]\nDA_TRA_GIA = {\"xuat_bang_tinh\", \"nho_ho_tro\"}  # tín hiệu đã tốn công sức thật\nNGUONG = 3  # cần ít nhất 3 khách KHÁC NHAU đã tự xoay xở\n\nso_khach = len({khach for khach, loai in tin_hieu if loai in DA_TRA_GIA})\nprint(\"Khách có dấu vết:\", so_khach)\nprint(\"Quyết định:\", \"xây\" if so_khach >= NGUONG else \"kiểm chứng thêm\")\n",
+      expectedOutput: "Khách có dấu vết: 2\nQuyết định: kiểm chứng thêm",
+      hints: ["Hai bước: chỉ giữ tín hiệu có loại nằm trong DA_TRA_GIA, rồi đếm mỗi khách một lần.","Một tập hợp (set) tự bỏ phần trùng."],
+      explanation: "Mã khởi đầu đếm năm lời nói sẽ dùng và bốn tín hiệu của cùng một khách như mười bằng chứng độc lập. Lọc theo loại mà không bỏ trùng ra 5 - vẫn xây, vì giang được đếm bốn lần; bỏ trùng mà không lọc ra 7 - vẫn xây, vì lời nói được tính như hành vi. Chỉ khi làm cả hai mới thấy: 2 khách, chưa đủ để xây.",
     },
     {
       type: "flow",
@@ -804,7 +787,7 @@ Quyết định: kiểm chứng thêm`,
         {
           label: "Quyết định xây hay dừng",
           detail:
-            "Nếu không ai đang xoay xở, hoặc vấn đề không đủ đau, hoặc bạn chưa nhìn đúng chỗ. Cả hai đáng biết trước khi bỏ ba tháng, và đều rẻ hơn nhiều so với phát hiện sau.",
+            "Có dấu vết từ nhiều khách khác nhau và bản thô được dùng thật: xây lát nhỏ nhất. Không thấy dấu vết: hoặc vấn đề không đủ đau, hoặc bạn chưa nhìn đúng chỗ - hỏi thêm ở nhóm người dùng khác trước khi kết luận, và đừng xây khi chưa phân biệt được hai khả năng ấy.",
         },
       ],
     },
@@ -851,7 +834,7 @@ Quyết định: kiểm chứng thêm`,
     },
     {
       type: "feynman",
-      title: "Chi phí đã chìm không quay lại",
+      title: "Ba lời giải thích dễ chịu và một lời khó nghe",
       intro:
         "Một quán đã mua nguyên liệu và công thức cho món mới, nhưng sau hai tháng gần như không ai gọi. Chủ quán vẫn để nó trong thực đơn vì ngại bỏ công đã bỏ ra.",
       columns: ["Giả thuyết đội nghĩ tới", "Ví dụ ở quán", "Câu hỏi nên đặt trước"],
@@ -864,7 +847,7 @@ Quyết định: kiểm chứng thêm`,
         [
           "Thiết kế lại",
           "Đổi tên món và chụp ảnh đẹp hơn.",
-          "Khách có ngần ngại vì giao diện, hay vì họ không muốn món này?",
+          "Khách ngại vì cách trình bày món, hay vì họ không muốn món này?",
         ],
         [
           "Vấn đề không đủ đau",
@@ -900,7 +883,7 @@ Quyết định: kiểm chứng thêm`,
           ending: "bad",
         },
         dich: {
-          text: "Phương án A giao tuần sau nhưng mọi thay đổi ở vùng này về sau chậm gấp ba, với rủi ro lỗi thanh toán cao hơn. Phương án B giao muộn hai tuần nhưng dọn xong trước. Họ cho biết có khách lớn cần mốc tháng sau. Bạn làm gì?",
+          text: "Phương án A giao tuần sau nhưng mọi thay đổi ở vùng này về sau chậm gấp ba, với rủi ro lỗi thanh toán cao hơn. Phương án B dọn xong trước và giao muộn hơn ba tuần. Họ cho biết có khách lớn cần tính năng này đúng ngày 1 tháng sau, tức hai tuần nữa. Bạn làm gì?",
           choices: [
             { label: "Chọn A, ghi rõ rủi ro đã nhận, đặt lịch dọn sau", next: "chon-a" },
             { label: "Bảo vệ B và bỏ qua ràng buộc khách lớn", next: "bo-qua" },
@@ -933,7 +916,7 @@ Quyết định: kiểm chứng thêm`,
         {
           label: "Đổi sang rủi ro",
           detail:
-            "Xác suất một lỗi lọt ra người dùng đang cao, mức thiệt hại nếu hỏng là sai lệch số tiền, và thời gian khắc phục thường là nửa ngày. Ba mảnh này giúp người nghe tự ước lượng rủi ro.",
+            "Xác suất một lỗi lọt ra người dùng đang cao, mức thiệt hại nếu hỏng là sai lệch số tiền, và thời gian khắc phục - ví dụ nửa ngày cho mỗi lần. Ba mảnh này giúp người nghe tự ước lượng rủi ro.",
         },
         {
           label: "Đổi sang tiền",
@@ -973,7 +956,7 @@ Quyết định: kiểm chứng thêm`,
           text: "Phiên bản đầu: một biểu đồ duy nhất, nhắm vào giả định rủi ro nhất, bật bằng cờ tính năng cho một phần nhỏ người dùng.",
         },
         {
-          text: "Thước đo: tỷ lệ quản lý mở bảng điều khiển hằng tuần, với ngưỡng đáng làm được chốt trước khi phát hành.",
+          text: "Thước đo: số giờ mỗi tuần quản lý mất để gộp số liệu, đo ở nhóm bật cờ và nhóm đối chứng, với ngưỡng đáng làm được chốt trước khi phát hành.",
         },
         {
           text: "Sau khi giao, đội chuyển ngay sang dự án tiếp theo; kết quả sẽ được xem khi có thời gian.",

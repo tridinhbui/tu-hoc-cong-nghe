@@ -9,7 +9,10 @@ or BAO-CAO-CHAT-LUONG-BAI-HOC.md). Do not look at git history or diffs.
 1. Read `CHUAN-CHAT-LUONG-BAI-HOC.md` sections 1 (rubric, anchors 0/2/4),
    2 (shape), 4 (code), 5 (quiz), 6 (voice).
 2. Read `lib/lessons-data/bang-bam-hoat-dong-the-nao.json` fully as calibration:
-   it scores about 90 (T1 4, T2 4, T3 4, T4 4, T5 3, T6 4).
+   it is graded T1 4, T2 4, T3 4, T4 4, T5 3, T6 4, which is 97.5 by the
+   formula below. (Earlier versions of this brief said "about 90" next to
+   those levels — the two disagree. Anchor on the per-criterion levels: a 4
+   means "this good on that criterion".)
 3. For each lesson read the WHOLE `lib/lessons-data/<slug>.json`.
 
 How the page renders (matters for T4/T6):

@@ -1,0 +1,291 @@
+{
+ "fix_status": [
+  {
+   "slug": "phu-thuoc-va-ghim-phien-ban",
+   "item": "T1: npm-shrinkwrap.json exception not mentioned (sections[2])",
+   "status": "fixed",
+   "current_quote": "người cài nó giải phụ thuộc theo khoảng trong package.json của bạn chứ không theo package-lock.json của bạn (ngoại lệ là npm-shrinkwrap.json, một tệp khoá được phát hành kèm gói; npm khuyên chỉ dùng nó cho công cụ dòng lệnh, không cho thư viện)"
+  },
+  {
+   "slug": "tich-hop-lien-tuc",
+   "item": "Technical: quiz[2].explanation 'Không hệ thống CI nào tự tắt một kiểm tra...'",
+   "status": "fixed",
+   "current_quote": "cổng thông thường không tự tắt một kiểm tra; vài hệ thống lớn như ở Google tự cách ly bài chập chờn, nhưng đó là công cụ dựng có chủ đích và vẫn có người theo dõi danh sách cách ly."
+  },
+  {
+   "slug": "tich-hop-lien-tuc",
+   "item": "T1: flow step 4 'sửa hoặc gỡ ngay' contradicted scenario go_bo",
+   "status": "fixed",
+   "current_quote": "Sửa bài đỏ vặt, đừng gỡ khỏi cổng ... Nó phải được sửa ngay - thường là thay phần gọi ra ngoài bằng bản giả (mock) - chứ không gỡ khỏi danh sách bắt buộc"
+  },
+  {
+   "slug": "tu-ma-nguon-toi-thu-chay-duoc",
+   "item": "T1: quiz[3] 'hay bị quên khai báo nhất' unsourced ranking",
+   "status": "fixed",
+   "current_quote": "Loại phụ thuộc nào hay bị quên khai báo?"
+  },
+  {
+   "slug": "ra-soat-ma",
+   "item": "T1: 'chỗ duy nhất trong quy trình có người hỏi những câu đó'",
+   "status": "fixed",
+   "current_quote": "Rà soát mã (code review) là chỗ quy trình bảo đảm có một người khác hỏi những câu đó cho từng thay đổi trước khi gộp."
+  },
+  {
+   "slug": "do-phu-kiem-thu",
+   "item": "T1: caption 'cách coverage.py vẫn đo trên các bản Python trước 3.12'",
+   "status": "fixed",
+   "current_quote": "Đây là cơ chế móc theo dõi (trace hook) mà coverage.py vẫn dùng theo mặc định trên nhiều phiên bản Python, thu nhỏ lại: bản thật viết bằng C cho nhanh, và từ Python 3.12 có thêm sys.monitoring làm một lựa chọn khác."
+  },
+  {
+   "slug": "trien-khai-khong-gian-doan",
+   "item": "Technical: sections[3] readinessProbe comment '2xx'",
+   "status": "fixed",
+   "current_quote": "readinessProbe:                 # chỉ nhận lưu lượng khi /san-sang trả mã 200-399"
+  },
+  {
+   "slug": "co-tinh-nang",
+   "item": "Technical: sections[5] caption 'hai nhóm sẽ trùng trọn 496 người'",
+   "status": "fixed",
+   "current_quote": "Nếu chỉ băm mã người dùng, hai cờ sẽ chọn đúng cùng một nhóm, trùng trọn vẹn."
+  },
+  {
+   "slug": "co-tinh-nang",
+   "item": "T1: Knight Capital figures (recorded as verified, no change required)",
+   "status": "fixed",
+   "current_quote": "trong khoảng 45 phút công ty lỗ hơn 400 triệu USD. Báo cáo của SEC (2013) kể lại chuỗi sự kiện này."
+  },
+  {
+   "slug": "di-tru-du-lieu-khi-trien-khai",
+   "item": "T1: 'trong một phút' (subtitle) vs 'vài phút' (paragraph)",
+   "status": "fixed",
+   "current_quote": "Mã thì lui về bản cũ trong vài phút; cột vừa bị xoá thì không. / Quay lui mã là thay sản phẩm dựng cũ vào chỗ bản mới: vài phút"
+  },
+  {
+   "slug": "di-tru-du-lieu-khi-trien-khai",
+   "item": "T1: batch-migration quiz overstated lock ('mọi lệnh ghi khác xếp hàng')",
+   "status": "fixed",
+   "current_quote": "Để không giữ khoá các hàng quá lâu và chặn lệnh ghi vào chúng / ... với PostgreSQL, UPDATE khoá theo hàng, lệnh ghi vào hàng khác không bị chặn."
+  },
+  {
+   "slug": "di-tru-du-lieu-khi-trien-khai",
+   "item": "T1: Stripe example 'mỗi bước ... lui được' contradicted irreversible delete",
+   "status": "fixed",
+   "current_quote": "Mỗi bước là một lần triển khai riêng, và chỉ bước xoá cuối cùng là không lui được."
+  },
+  {
+   "slug": "tai-lieu-va-ban-giao-hieu-biet",
+   "item": "Technical: 'kiểm thử sai thì kiểm thử đỏ' (sections[3] paragraph + sections[2] conceptTable)",
+   "status": "fixed",
+   "current_quote": "Mã đổi mà kiểm thử không đổi theo thì kiểm thử đỏ - dù một kiểm thử chốt sai điều từ đầu vẫn có thể xanh. / conceptTable: Có vòng phản hồi: mã đổi mà kiểm thử không đổi theo thì kiểm thử đỏ. Nhưng một kiểm thử chốt sai điều từ đầu vẫn xanh."
+  },
+  {
+   "slug": "on-tap-tu-ma-nguon-toi-nguoi-dung",
+   "item": "T1: 'chỗ duy nhất đường lui có thể bị phá'",
+   "status": "fixed",
+   "current_quote": "vì đó là chỗ hay phá đường lui nhất - cùng với những thao tác ra ngoài hệ thống như gửi email hay gọi cổng thanh toán, thứ quay lui mã không rút lại được."
+  },
+  {
+   "slug": "on-tap-tu-ma-nguon-toi-nguoi-dung",
+   "item": "T1: DORA 'hơn hai mươi nghìn người'",
+   "status": "fixed",
+   "current_quote": "Nhóm nghiên cứu DORA phân tích hơn 23.000 lượt trả lời khảo sát của người làm phần mềm (2014-2017)"
+  },
+  {
+   "slug": "no-ky-thuat",
+   "item": "Technical: application 'head' prints 10 not 5",
+   "status": "fixed",
+   "current_quote": "sort | uniq -c | sort -rn | head -5 trong kho mã của bạn để thấy năm tệp bị sửa nhiều nhất ba tháng qua"
+  },
+  {
+   "slug": "no-ky-thuat",
+   "item": "T1: Fowler/Cunningham/Knight (recorded as verified, no change required)",
+   "status": "fixed",
+   "current_quote": "Martin Fowler gọi đó là nợ vô tình / Ward Cunningham đặt tên cho nó năm 1992 / công ty lỗ hơn 460 triệu USD"
+  },
+  {
+   "slug": "hau-su-co-khong-do-loi",
+   "item": "Technical: feynman intro 'cầu dao tự ngắt' / 'cắm nhầm ổ điện'",
+   "status": "fixed",
+   "current_quote": "Trong nhà có người chạm vào một đoạn dây điện hở và bị giật. Nhắc cả nhà cẩn thận hơn thì lần sau vẫn có người chạm phải. Bọc lại dây và lắp cầu dao chống giật (RCD) mới đổi được kết cục."
+  },
+  {
+   "slug": "hau-su-co-khong-do-loi",
+   "item": "T1: GitLab 2017 facts (recorded as verified, no change required)",
+   "status": "fixed",
+   "current_quote": "bản dùng được là một bản chụp tạo trước đó khoảng sáu giờ. Biên bản công khai không nêu tên người gõ lệnh"
+  },
+  {
+   "slug": "quan-sat-he-thong-dang-chay",
+   "item": "Technical: log latency_ms 3000 vs payment span 2950; caption '5 ms còn lại'",
+   "status": "fixed",
+   "current_quote": "\"latency_ms\":3000 ... trace 7f3a9c   checkout 3070 ms / cart 40 ms / inventory 25 ms / payment 3000 ms ... cart và inventory chiếm 65 ms, 5 ms còn lại là phần checkout tự xử lý, ngoài ba lời gọi con."
+  },
+  {
+   "slug": "do-cai-gi-o-san-pham",
+   "item": "T1: unverified cross-stage callback 'bit không mang ý nghĩa, kiểu mới mang'",
+   "status": "fixed",
+   "current_quote": "(sentence removed; no occurrence of 'bit không mang' or 'chặng nền tảng dữ liệu' remains in the lesson)"
+  },
+  {
+   "slug": "di-cung-nhau-va-gay-ra-nhau",
+   "item": "T1: realWorldExample presents healthy-user confounding as the settled WHI explanation",
+   "status": "fixed",
+   "current_quote": "Một cách giải thích hay được nêu là nguyên nhân chung: người chủ động dùng hormone vốn khoẻ hơn ... Giả thuyết thời điểm cũng phổ biến không kém: phụ nữ trong WHI trung bình đã ngoài 60 tuổi"
+  },
+  {
+   "slug": "thu-nghiem-a-b",
+   "item": "T1: scenario node du_mau checks only practical threshold; '1,5%' ambiguous",
+   "status": "fixed",
+   "current_quote": "khác biệt thu lại còn 1,5% tương đối (số minh hoạ) - nhỏ hơn con số ngày thứ ba, nhưng vượt khỏi mức dao động ngẫu nhiên ở cỡ mẫu này và cũng vượt ngưỡng đáng phát hành mà đội đặt từ đầu"
+  },
+  {
+   "slug": "pheu-va-cho-roi",
+   "item": "Technical: sections[5] comparison right + practicePrompt explanation claim even-drop steps have little headroom",
+   "status": "fixed",
+   "current_quote": "comparison: \"Không có một rào cản nổi bật nào để gỡ: bước nào cũng cần một việc riêng, không có chỗ sửa rẻ cho cả phễu.\" practice: \"Mỗi bước vẫn còn khoảng trống - giữ hai phần ba thì trần của riêng bước ấy là tăng tổng thêm một nửa - nhưng phải làm riêng từng bước\""
+  },
+  {
+   "slug": "pheu-va-cho-roi",
+   "item": "T1: realWorldExample Spool $300M button (recorded as verified, no change required)",
+   "status": "fixed",
+   "current_quote": "Theo Spool, số khách mua hàng tăng 45%, thêm khoảng 300 triệu USD doanh thu trong năm đầu"
+  },
+  {
+   "slug": "co-mau-va-y-nghia-thong-ke",
+   "item": "T1: 16σ²/Δ² rule attributed to Kohavi 2009",
+   "status": "fixed",
+   "current_quote": "Quy tắc 16σ²/Δ² (van Belle 2002; Kohavi, Tang và Xu 2020) ... có trong sách \"Statistical Rules of Thumb\" của Gerald van Belle (2002), và được Ron Kohavi, Diane Tang và Ya Xu dùng làm phép tính nhanh trong sách \"Trustworthy Online Controlled Experiments\" (2020)"
+  },
+  {
+   "slug": "chi-so-phu-phiem",
+   "item": "T1: practicePrompt explanation 'nghĩa là người mới vào rồi đi' overstated",
+   "status": "fixed",
+   "current_quote": "Đăng ký tăng mà doanh thu đứng yên thường là người mới vào rồi đi - hoặc ở lại mà không trả tiền."
+  },
+  {
+   "slug": "di-cung-nhau-va-gay-ra-nhau",
+   "item": "T1: aiLab error note calls the support case a reversed relation while body files it as confounder",
+   "status": "fixed",
+   "current_quote": "Nếu trục trặc mới là nguyên nhân chung của cả gọi hỗ trợ lẫn rời bỏ, việc cắt kênh hỗ trợ không giảm được rời bỏ"
+  },
+  {
+   "slug": "di-cung-nhau-va-gay-ra-nhau",
+   "item": "T1: healthy-user confounding presented as single accepted explanation, timing hypothesis omitted",
+   "status": "fixed",
+   "current_quote": "Giả thuyết thời điểm cũng phổ biến không kém ... Dù cách nào đúng hơn, dữ liệu quan sát đã không cho biết điều thử nghiệm ngẫu nhiên cho biết."
+  },
+  {
+   "slug": "chi-so-dan-dat",
+   "item": "Technical: scenario node them_chi_so '12 tiêu chí' vs 3 + 5 = 8",
+   "status": "fixed",
+   "current_quote": "Danh sách thưởng thành tám tiêu chí, ai cũng tìm được một tiêu chí để tự chấm mình đạt."
+  },
+  {
+   "slug": "uu-tien-va-chi-phi-tri-hoan",
+   "item": "T1: bolded lead 'Chi phí trì hoãn đo thời gian, không đo giá trị'",
+   "status": "fixed",
+   "current_quote": "**Đừng hỏi một việc đáng bao nhiêu; hỏi mỗi tuần chờ nó làm mất bao nhiêu.**"
+  },
+  {
+   "slug": "chia-nho-va-giao-tung-phan",
+   "item": "T1: scenario node 'de' says riskiest assumption still untested right after customers tested it",
+   "status": "fixed",
+   "current_quote": "Tin xấu đến ở tuần thứ bảy thay vì tuần thứ hai, và sáu tuần ấy đã xây trang quản lý cho một luồng ít người dùng."
+  },
+  {
+   "slug": "on-tap-quy-loi-ich-tuong-lai-ve-hien-tai",
+   "item": "T1: callout + quiz keyed 'giữ nguyên hình dạng suốt hai năm' vs ~68% survival",
+   "status": "fixed",
+   "current_quote": "callout: \"là nói rằng lời hứa ấy có khoảng hai phần ba khả năng (1 ÷ 1,05⁸ ≈ 0,68) sống qua hai năm\"; Q3 keyed: \"Rằng lợi ích có khoảng 2/3 khả năng còn nguyên sau hai năm\" (EN mirrors both)"
+  },
+  {
+   "slug": "on-tap-quy-loi-ich-tuong-lai-ve-hien-tai",
+   "item": "T1: openingQuestion 'cùng tốn một tuần làm' to save 12 hours is net-negative",
+   "status": "fixed",
+   "current_quote": "Hai phương án cùng tốn nửa ngày làm và cùng tiết kiệm 12 giờ. (EN: \"both take half a day of work and both save 12 hours\")"
+  },
+  {
+   "slug": "xay-thu-khong-ai-can",
+   "item": "T1: keyTakeaways/paragraph state no-return => 'không cần' as a rule",
+   "status": "fixed",
+   "current_quote": "keyTakeaways: \"nhiều người thử mà hiếm ai quay lại, đếm theo nhịp tự nhiên của việc, thường là bệnh không cần - hoặc khó dùng.\" paragraph: \"Đây là dấu hiệu, không phải phép chẩn đoán: người thử rồi bỏ cũng có thể vì tính năng khó dùng, và một việc vốn chỉ phát sinh mỗi tháng một lần ...\""
+  },
+  {
+   "slug": "noi-khong-va-chi-phi-co-hoi",
+   "item": "Technical: Little's law stated as every item slowing, incl. previously promised",
+   "status": "fixed",
+   "current_quote": "paragraph: \"thì thành 12 ÷ 4 = 3 tháng - trung bình. Ai chịu phần chậm đó tuỳ cách đội làm: làm lần lượt theo thứ tự đến thì việc đã hẹn vẫn xong đúng lịch cũ ...; còn nếu đội rải sức cho mọi việc dở cùng lúc (điều hay xảy ra), cả việc đã hẹn từ trước cũng chậm theo.\" Q1 expl: \"Đó là con số trung bình: nếu đội rải sức cho mọi việc dở cùng lúc, cả việc đã hẹn từ trước cũng chậm theo\""
+  },
+  {
+   "slug": "noi-khong-va-chi-phi-co-hoi",
+   "item": "T1: WWDC 1997 / four-quadrant grid (recorded as verified, no change required)",
+   "status": "fixed",
+   "current_quote": "Tại hội nghị WWDC năm ấy ông nói tập trung là biết nói không với những ý hay khác, rồi Apple thu dòng máy về một lưới bốn ô"
+  },
+  {
+   "slug": "on-tap-do-luong-va-chon-viec",
+   "item": "T1: practicePrompt explanation says asking the question reaches top-rung evidence",
+   "status": "fixed",
+   "current_quote": "Hỏi họ đang xoay xở thế nào là cách đi tìm bậc cao nhất: nếu họ đang bỏ công tự làm hay trả tiền cho giải pháp khác thì đó là bằng chứng đã trả giá; nếu họ chưa từng làm gì, đó cũng là một kết quả."
+  }
+ ],
+ "new_problems": [
+  {
+   "slug": "tu-ma-nguon-toi-thu-chay-duoc",
+   "where": "quiz[3] option 'Thư viện được cài qua trình quản lý gói' + explanation",
+   "quote": "Thư viện thì có tệp khai báo và tệp khoá nhắc tới nên khó quên.",
+   "why": "With 'nhất' removed the question now asks only which kind is 'hay bị quên khai báo', and the lesson's own scenario (CI fails 'không tìm thấy một thư viện', fix = 'Khai báo thư viện đó vào tệp phụ thuộc') and exercise (pytz used but not declared) both show a library being forgotten. A learner who took those blocks in can defend the library distractor, and the explanation's 'khó quên' contradicts them.",
+   "severity": "minor"
+  },
+  {
+   "slug": "tai-lieu-va-ban-giao-hieu-biet",
+   "where": "sections[2] conceptTable (Kiểm thử) + sections[4] paragraph",
+   "quote": "mã đổi mà kiểm thử không đổi theo thì kiểm thử đỏ",
+   "why": "Still overstated after the fix: a test goes red only when the change touches behaviour it asserts. A refactor, or a behaviour change in code no assertion covers, stays green - which is exactly what do-phu-kiem-thu (same stage) teaches. Would read better as 'mã đổi hành vi mà kiểm thử khẳng định...'.",
+   "severity": "minor"
+  },
+  {
+   "slug": "no-ky-thuat",
+   "where": "quiz[0] code vs sections[5] code",
+   "quote": "quiz: (\"thanh_toan\", 4, 2) / code block: (\"thanh_toan\",  4, 1, 30) → thanh_toan 4 giờ/tháng",
+   "why": "Same named area carries different 'giờ tốn thêm mỗi lần' in two blocks (2 h vs 1 h), so its interest is 8 h/tháng in the quiz and 4 h/tháng in the worked example. Neither answer is wrong on its own data, but the lesson states two figures for the same thing.",
+   "severity": "minor"
+  },
+  {
+   "slug": "(all 20)",
+   "where": "openingOptions / practicePrompt.options",
+   "quote": "correctOption = 0 and practicePrompt.correct = 0 in all 20 lessons",
+   "why": "Pre-existing and corpus-wide, not introduced by this pass: OpeningQuestionBlock renders options unshuffled, and across lib/lessons-data correctOption is 0 in 1,384 of 1,513 lessons (practicePrompt.correct 0 in 1,424). 'Pick A' wins the opening and practice questions. These are formative, not scored, so recorded as minor.",
+   "severity": "minor"
+  },
+  {
+   "slug": "xay-thu-khong-ai-can",
+   "where": "sections[3] code caption (vs sections[2] paragraph and scenario)",
+   "quote": "chia_se được 5/20 người thử nhưng không ai quay lại ở tuần khác - dấu hiệu của vấn đề không đủ đau",
+   "why": "The correction pass added to the paragraph that a monthly task 'như gửi báo cáo tháng, sẽ trông như không ai quay lại nếu đếm theo tuần - hãy đếm theo nhịp tự nhiên của việc đó'. The code then diagnoses the report-sharing feature (chia_se; the scenario calls it 'Tính năng chia sẻ báo cáo') as 'không đủ đau' from a weekly count over three weeks - exactly the misreading the paragraph now warns about. Caption should hedge (or the feature be renamed to a naturally weekly task).",
+   "severity": "minor"
+  },
+  {
+   "slug": "du-an-tu-y-tuong-toi-do-luong",
+   "where": "practicePrompt explanation vs keyed option",
+   "quote": "Nó có thể do lát cắt quá nhỏ, do người dùng chưa tìm thấy, hoặc do vấn đề không thật - ba nguyên nhân dẫn tới ba hành động khác nhau.",
+   "why": "Keyed option is 'Tìm hiểu vì sao, rồi chọn giữa đổi hướng và dừng lại' - only two actions. The first cause the explanation lists ('lát cắt quá nhỏ') points to building more, which is closer to distractor 'Xây tiếp các lát còn lại vì chưa đủ tính năng để thấy tác dụng'. Keyed answer is still the best option, but the explanation slightly undercuts it.",
+   "severity": "minor"
+  },
+  {
+   "slug": "chi-so-phu-phiem",
+   "where": "quiz Q3 explanation",
+   "quote": "Ba chỉ số còn lại đều tăng ngay cả khi ai vào cũng bỏ đi sau một ngày.",
+   "why": "One of the three is 'Số lượt tải ứng dụng trong tháng gần đây nhất' - a monthly flow, not cumulative; it can fall. The point (it is blind to retention) holds, but 'đều tăng' is false for that option.",
+   "severity": "minor"
+  },
+  {
+   "slug": "on-tap-quy-loi-ich-tuong-lai-ve-hien-tai",
+   "where": "EN translation sections[3] paragraph",
+   "quote": "Those three are ordinary weeks, not rare risks.",
+   "why": "Mistranslation of VI 'Ba thứ trên là chuyện thường ngày, không phải rủi ro hiếm' (= 'everyday occurrences'). 'ordinary weeks' is meaningless in English. All EN quiz/opening/practice options otherwise translate the VI option at the same index and figures agree; EN exercise solution prints its expectedOutput, starter does not.",
+   "severity": "minor"
+  }
+ ],
+ "note": "8 new_problems (all minor) fixed by the coordinator on 2026-11-08 after verification; the corpus-wide opening/practice correct-at-index-0 finding is not fixed (out of scope). Not re-verified by a fourth reader."
+}

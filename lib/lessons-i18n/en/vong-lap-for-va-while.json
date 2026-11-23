@@ -47,7 +47,7 @@
         "The loop runs exactly one round too many or too few, usually a boundary mistake",
         "A calculation inside the loop produces a result one unit away from the right one",
         "The counter variable gets increased by two instead of one after each round",
-        "The loop skips the very first element because the counter was initialised at one"
+        "The total is reset to 0 inside the loop, so it keeps only the last value"
       ],
       "explanation": "The root cause is that indexes in most languages start at zero, so the last element of a ten-element list sits at position nine. Using less-than or less-than-or-equal in the stopping condition decides whether the loop reaches the last element or runs past the end. It is common enough to have its own name."
     },
@@ -149,8 +149,9 @@
       "text": "This one is common enough to have its own name in the trade. The root is that indexes in most languages start at zero, so the last element of a five-element list sits at position four rather than five. Using less-than or less-than-or-equal in the stopping condition decides whether you visit them all, miss one, or run past the end of the list."
     },
     {
-      "type": "paragraph",
-      "text": "The way to avoid this family of bugs entirely is to use the syntax that iterates elements directly rather than managing an index yourself. Nearly every modern language has it, and it should be your default; go back to managing indexes only when you genuinely need the position."
+      "type": "code",
+      "code": "views = [120, 95, 140]\n\nfor x in views:              # x is 120, then 95, then 140 - no index to get wrong\n    print(x)\n\nfor i in range(len(views)):  # range(3) gives 0, 1, 2 - it stops BEFORE 3\n    print(\"position\", i, \"is\", views[i])",
+      "caption": "The first loop is how you avoid this family of bugs entirely: iterate the elements directly instead of managing an index yourself. Nearly every modern language has this syntax, and it should be your default. Use range(len(...)) as in the second loop only when you genuinely need the position. Try changing it to range(1, len(views)) and run again: position 0 disappears without any error."
     },
     {
       "type": "heading",

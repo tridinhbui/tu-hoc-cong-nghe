@@ -11,7 +11,7 @@
     "Yes, as long as the file is saved in the format the system specifies",
     "No, but only because the text file is encoded and has to be decoded"
   ],
-  "explanation": "A processor understands exactly one thing: machine instructions, the number sequences fixed in advance for that family of chips. The source code you write is text meant for humans to read. Between those two ends there is always a translating program - a compiler translates the whole thing before it runs, an interpreter reads and executes as it goes. Knowing which one you are using explains why some languages report an error the moment you hit run, while others run half your program before stopping.",
+  "explanation": "A processor understands exactly one thing: machine instructions, the number sequences fixed in advance for that family of chips. The source code you write is text meant for humans to read. Between those two ends there is always a translating program - a compiler translates the whole thing before it runs, an interpreter reads and executes as it goes. Knowing which one you are using explains why, for the same mistyped name, some languages report it before anything runs while others run half your program before stopping.",
   "diagram": [
     {
       "label": "Source code: the text you type"
@@ -39,7 +39,7 @@
         "A compiler runs on the server, whereas an interpreter can only ever run on a personal machine locally",
         "A compiler produces new source code, while an interpreter edits the original source file in place"
       ],
-      "explanation": "The difference is when the translation happens. A compiler processes the whole program first, so a syntax error on the last line is caught before the first line runs. An interpreter translates as far as it has got, so a program can run halfway and then stop on an error further down."
+      "explanation": "The difference is when the translation happens. A compiler checks and translates the whole program first, so a mistyped name on the last line is reported before the first line gets to run. An interpreter runs the source code directly: Python still checks the syntax of the whole file first, but a mistyped name on the last line only shows up when execution reaches it - after the lines above have already run."
     },
     {
       "question": "Why does the same source code run on several different operating systems?",
@@ -160,11 +160,11 @@
       "type": "comparison",
       "left": {
         "label": "Compiler",
-        "text": "Translates the whole program into machine instructions first, then you run the translated result. A syntax error on the last line is caught before the first line gets to run. Languages like C, Go and Rust work this way."
+        "text": "Translates the whole program into machine instructions first, then you run the translated file. Translation checks the whole program, so both syntax errors and mistakes like using a name that was never defined are reported before the first line gets to run. Languages like C, Go and Rust work this way."
       },
       "right": {
         "label": "Interpreter",
-        "text": "Reads and executes piece by piece. The program can run halfway and then stop on an error further down. Python and JavaScript, the ones beginners meet first, work this way."
+        "text": "Produces no separate machine-code file: you run the source code straight through it. Python and JavaScript, the ones beginners meet first, work this way. They still read the whole file once first, so a syntax error on the last line means no line runs at all. An error that only shows up while running, like using a name that was never defined, is different: the lines above it have already run by the time the program stops."
       }
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "type": "code",
-      "caption": "Three lines of plain text. Press Run: Python reads top to bottom, skips the comment and carries out each remaining line.",
+      "caption": "Three lines of plain text. Press Run: Python skips the comment and carries out each remaining line. Then delete the ) at the end of line 3 and run again: nothing prints, not even \"Hello!\" - Python checks the syntax of the whole file before running the first line.",
       "code": "# A line starting with # is a comment - the machine skips it.\nprint(\"Hello!\")\nprint(2 + 3)"
     },
     {

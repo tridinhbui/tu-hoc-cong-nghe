@@ -3,14 +3,14 @@
   "subtitle": "Why an hour saved next year is not worth an hour saved next month",
   "duration": "6 min",
   "whyItMatters": "Every large technical decision compares something paid now against a stream of benefit spread out later. Without bringing them to the same point they cannot be compared, and instinct always favours whichever side sounds better.",
-  "openingQuestion": "Two options both save 12 hours. A pays it all next month, B spreads it over 12 months. Which do you take?",
+  "openingQuestion": "Two options both take half a day of work and both save 12 hours. A pays it all next month, B spreads it over 12 months. Which do you take?",
   "openingOptions": [
-    "A, because benefit that arrives sooner is more certain",
-    "B, because spreading it out is steadier and easier for the team to sustain over time",
-    "They are equivalent, because the total hours saved is the same in both cases",
-    "Not enough information - you need to know the effort each option costs to build"
+    "A, because hours that arrive sooner carry less risk and can be used sooner",
+    "B, because spreading it out is steadier and easier for the whole team to sustain",
+    "They are the same, because the total hours saved are equal",
+    "You cannot choose without knowing the exact discount rate"
   ],
-  "explanation": "The same total at different times is not the same value. Twelve hours arriving next month is near enough to be certain; twelve hours spread across a year has to survive every change of direction, change of people and change of need in that year. That is the entire content of discounting.",
+  "explanation": "The same total at different times is not the same value. Twelve hours arriving next month are near enough to be certain and can be put to other work straight away; twelve hours spread across a year have to survive every change of direction, change of people and change of need in that year. You do not need the exact rate: at any positive rate, with equal cost and an equal total, the earlier option has the higher present value. In this lesson risk is the main part of discounting; the rest is the time value - an hour you get sooner can be spent on something else.",
   "diagram": [
     {
       "label": "Benefit promised, period by period"
@@ -26,13 +26,13 @@
     }
   ],
   "realWorldExample": {
-    "company": "Two proposals with the same number",
-    "description": "A team presented two load-reduction options, both claiming a 40% cut in infrastructure cost. The first reached it immediately after rollout; the second only reached the full 40% once traffic tripled, expected in two years. On the slide the two numbers looked identical. Brought back to today, the second was worth about half the first."
+    "company": "Netscape, 1998–2000",
+    "description": "Netscape decided to rewrite the core of its browser rather than keep improving the version 4 code. The promised benefit - clean code that was easy to extend - lay a long way off: there was never a version 5, and version 6 shipped at the end of 2000, more than three years after 4.0. In that gap all three eroding forces arrived: market share moved to Internet Explorer, the company passed to AOL, and the rewrite landed in a market that had changed. Joel Spolsky used this very case in his essay Things You Should Never Do (2000) to warn against rewriting from scratch."
   },
   "sections": [
     {
       "type": "lead",
-      "text": "Discounting is usually taught as a formula. It is really a question: the further out this promise is, the more easily it goes wrong, and by how much."
+      "text": "This stage's lesson on priorities compares the cost of delay between pieces of work, and its lesson on validation counts the weeks that might be wasted. Both quietly compare something paid today with a benefit in the future.\nDiscounting is how to make that comparison fair. It is usually taught as a formula, but it is really a question: the further out this promise is, where can it go wrong, and by how much?"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "None of those three is a rare risk; they are ordinary weeks. They also do not add up linearly - the chance a promise survives eight quarters intact is far lower than the chance it survives two, multiplied by four. That is why the discount factor falls geometrically rather than in equal steps."
+      "text": "**Each period takes a proportion, not an amount.** Those three are everyday events, not rare risks. A benefit in period eight only arrives if it survives all eight periods, so the chance it is still intact is the chance of surviving one period multiplied by itself eight times - and repeated multiplication is an exponent. If the promise survives each quarter with probability 0.87, after two quarters 0.87² ≈ 0.76 is left, and after eight quarters 0.87⁸ ≈ 0.33.\n**Proportional decay is slower than straight-line subtraction.** Intuition tends to get this backwards. Subtract 10% of the original value each quarter and after four quarters 60 is left; discount at 10% a quarter and about 68 is left, because each period only takes a share of what remains. Straight-line subtraction hits 0 in quarter ten; discounting never reaches 0, but in distant periods it gets small enough to reverse a comparison."
     },
     {
       "type": "formula",
@@ -57,7 +57,7 @@
         {
           "symbol": "r",
           "name": "Discount rate per period",
-          "description": "Read it as the chance this promise breaks within one period. Low for stable infrastructure, high for a product still finding its way."
+          "description": "The share of value a benefit loses by waiting one more period. Here most of r is the risk that the promise breaks: low for stable infrastructure, high for a product still finding its way. In finance r also includes the time value of money."
         },
         {
           "symbol": "n",
@@ -67,7 +67,7 @@
         {
           "symbol": "DF",
           "name": "Factor = 1 divided by (1 + r) to the power n",
-          "description": "At r = 15% a quarter, period four is 0.57 and period eight is 0.33. A promise in period eight is worth a third."
+          "description": "Each period keeps 1 ÷ (1 + r) of what is left. Read as risk, that is the probability the promise survives one period, so the probability it breaks in a period is r ÷ (1 + r): r = 15% corresponds to about 13%, close to r when r is small. At r = 15% a quarter, period four is 0.57 and period eight is 0.33."
         },
         {
           "symbol": "PV",
@@ -78,30 +78,30 @@
     },
     {
       "type": "heading",
-      "text": "Choosing a rate"
+      "text": "The discount rate says how stable you believe the context is"
     },
     {
       "type": "comparison",
       "left": {
         "label": "Low, about 5% a quarter",
-        "text": "Core infrastructure, a need clear for years, little chance of replacement. A benefit in period eight still keeps two thirds of its value."
+        "text": "Core infrastructure, a need clear for years, little chance of replacement. A benefit in period eight keeps about 0.68 of its value - more than two thirds."
       },
       "right": {
         "label": "High, about 20% a quarter",
-        "text": "A new product, direction still being found, the team could be restructured. A benefit in period eight keeps about a fifth."
+        "text": "A new product, direction still being found, the team could be restructured. A benefit in period eight keeps only about 0.23 - less than a quarter."
       }
     },
     {
       "type": "callout",
       "label": "The rate is a statement, not a constant",
-      "text": "Choosing 5% for a project on a newly launched product is saying you believe that product keeps this shape for two years. That may be true, but it has to be said out loud rather than hidden in one cell of a spreadsheet. When somebody asks why the number came out as it did, the discount rate is the first place to look."
+      "text": "Choosing 5% a quarter for a project on a newly launched product is saying the promise has about a two-in-three chance (1 ÷ 1.05⁸ ≈ 0.68) of surviving two years without a change of direction, people or ground breaking it. For a product that has just launched, that is a very strong belief. It may be true, but it has to be said out loud rather than hidden in one cell of a spreadsheet. When somebody asks why the number came out as it did, the discount rate is the first place to look."
     },
     {
       "type": "exercise",
       "title": "What a promise in period eight is worth",
       "task": "For three per-quarter discount rates (5%, 15%, 20%), compute the discount factor DF = 1 / (1 + r)^n at period 4 and period 8, then the present value of a benefit of 10 person-months per quarter over 8 quarters. Print one line per rate, DF rounded to two decimals and PV to one. (Illustrative data.)",
       "hints": [
-        "The factor falls exponentially, not linearly: use (1 + r) to the power n, not 1 + r times n.",
+        "Each period only takes a proportion of what is left, so the factor for period n is the one-period factor multiplied by itself n times.",
         "At r = 15% the period 8 factor should come out near 0.33, matching the figure in the lesson's formula."
       ],
       "starter": "loi_ich = 10\nso_quy = 8\n\ndef df(r, n):\n    return 1 / (1 + r * n)\n\nfor r in (0.05, 0.15, 0.20):\n    pv = sum(loi_ich * df(r, n) for n in range(1, so_quy + 1))\n    print(f\"r={round(r * 100)}%: period 4 = {df(r, 4):.2f}, period 8 = {df(r, 8):.2f}, PV = {pv:.1f}\")\n",
@@ -110,8 +110,8 @@
     },
     {
       "type": "chart",
-      "title": "The discount factor drops faster than you think as the rate rises",
-      "caption": "Illustrative figures: the main line is the rate you set with the slider; the other two are fixed at 5% and 20% per quarter. At period 8, the low rate keeps about two thirds of the value and the high rate only about a fifth.",
+      "title": "The higher the rate, the faster distant benefit shrinks",
+      "caption": "Illustrative figures: the main line is the rate you set with the slider; the other two are fixed at 5% and 20% per quarter. At period 8, the low rate keeps about 0.68 of the value (more than two thirds) and the high rate only about 0.23 (less than a quarter).",
       "xLabel": "Quarters until the benefit arrives",
       "yLabel": "Discount factor (1 is full value)",
       "params": [
@@ -168,7 +168,7 @@
           ]
         },
         "d": {
-          "text": "The base-layer benefit keeps over two thirds, while the new product's keeps less than a quarter. You choose the base layer and record the discount rate as a claim that must be defended."
+          "text": "The base-layer benefit keeps about 0.68 of its value, while the new product's keeps only about 0.23 - less than a quarter. You choose the base layer and record the discount rate as a claim that must be defended."
         },
         "e": {
           "text": "The two proposals are treated alike and you decide by feel, while the expected value of one is three times the other."
@@ -178,8 +178,8 @@
     {
       "type": "closing",
       "lines": [
-        "The same total at two different times is two different values.",
-        "The discount rate is how you say how much you believe the future resembles today."
+        "Each period of waiting takes a share of what is left, and the size of that share is your belief about the context, written as a number.",
+        "Prioritising by cost of delay tells you which comes first; bringing benefit back to today is how you compare when the pieces of work pay off in different quarters."
       ]
     }
   ],
@@ -187,69 +187,69 @@
     {
       "question": "Why does the discount factor fall geometrically rather than in equal steps?",
       "options": [
-        "Because estimation error compounds every time the team updates its plan",
-        "Because the team's opportunity cost rises period by period over the life of the project",
-        "Because standard financial formulas use exponents for this kind of calculation",
-        "Because the promise has to survive every period before it"
+        "Because estimation error adds a fixed amount after each period",
+        "Because the discount rate r rises after every period of waiting",
+        "Because the break chances of each period are added together",
+        "Because each period takes a proportion of the value that remains"
       ],
-      "explanation": "The chance of surviving eight periods is the chance of surviving one period multiplied by itself eight times. Repeated multiplication is exactly what an exponent is, so the shape comes from the substance rather than from convention."
+      "explanation": "A promise in period eight has to survive all eight periods, so what remains is the share kept per period multiplied by itself eight times - repeated multiplication is an exponent, with r held constant. A fixed amount added or subtracted each period gives a straight line, and a rising r is a different model altogether. Adding up each period's chance of breaking also gives a straight line, and passes 100% far enough out: the chance of surviving several periods multiplies, it does not add."
     },
     {
       "question": "At r = 15% a quarter, what fraction of its value does a benefit in quarter eight keep?",
       "options": [
-        "About a third",
-        "About a half (= using the factor for quarter four on quarter eight)",
-        "About 88% (= subtracting 15% once instead of compounding it eight times)",
-        "Zero (= treating any benefit beyond four quarters as uncountable)"
+        "About a third (= 1 ÷ 1.15⁸ ≈ 0.33)",
+        "About 0.57 (= the factor for quarter four)",
+        "About 85% (= 100% minus 15%, applied once)",
+        "Zero (= straight-line 8 × 15% = 120%, capped at 0)"
       ],
-      "explanation": "1 divided by 1.15 to the eighth is about 0.33. This one is worth remembering because it says that at a moderate rate, a benefit two years out is worth a third - enough to reverse most comparisons."
+      "explanation": "1.15 to the eighth is about 3.06, so the factor is 1 ÷ 3.06 ≈ 0.33. Worth remembering: at a moderate rate, a benefit two years out is worth a third - enough to reverse most comparisons. 0.57 is the quarter-four factor; 85% discounts a single period; straight-line subtraction reaches 0 before quarter eight, which is exactly the mistake compounding avoids."
     },
     {
       "question": "A project on a newly launched product is costed at 5% a quarter. What does that implicitly claim?",
       "options": [
-        "That the team is capable enough to deliver the project on the schedule it has committed to",
-        "That the product will hold its current shape for two years",
-        "That the company's infrastructure cost will not rise materially over the next two years",
-        "That the saving has been measured from real data"
+        "That the team can deliver the project on its committed schedule",
+        "That the benefit has about a 2/3 chance of surviving two years",
+        "That infrastructure cost will not rise over the next two years",
+        "That the saving was measured rather than estimated"
       ],
-      "explanation": "A low rate is a statement about how stable the context is, not about the quality of the team or of the measurement. On a new product that statement is almost always too optimistic."
+      "explanation": "1 ÷ 1.05⁸ ≈ 0.68: read as risk, 5% a quarter is a belief that the promise has about a two-in-three chance of surviving eight quarters. That is a statement about how stable the context is, not about the team's ability, infrastructure prices or the quality of the measurement. For a product that has just launched, that statement is usually too optimistic."
     },
     {
-      "question": "Two proposals both say 'saves 40%'. What is the first question to ask?",
+      "question": "Two proposals both say 'saves 40% of infrastructure cost', measured on the same bill. Which question tells you whether their benefits are really equal?",
       "options": [
-        "How many people each option needs and over how long a period they are needed",
-        "What method produced the 40% and on what dataset it was measured",
-        "When it reaches that figure",
-        "Whether the two options can be rolled out alongside each other"
+        "Whether the two can be built in parallel",
+        "Which one needs fewer people and fewer weeks",
+        "Which quarter each one reaches that 40%",
+        "Which one presents more detailed figures"
       ],
-      "explanation": "The other three are all worth asking and all come later. A percentage with no point in time attached is not yet a complete promise, and that is exactly where two proposals that look identical differ most."
+      "explanation": "Same percentage, same bill, so the remaining difference is timing: 40% from next quarter and 40% from quarter eight are very different values once brought back to today. Effort is the cost side - worth comparing, but it does not make the two benefits equal or unequal. Building in parallel and the quality of the slides change neither value."
     },
     {
-      "question": "Why count in quarters rather than months?",
+      "question": "What does this code print?\n```\ndef pv(loi_ich, r):\n    return sum(x / (1 + r) ** n for n, x in enumerate(loi_ich, start=1))\n\nprint(round(pv([12, 0, 0, 0], 0.1), 1), round(pv([3, 3, 3, 3], 0.1), 1))\n```",
       "options": [
-        "Because savings usually only start appearing after the third month of a project",
-        "Because most internal planning cycles",
-        "Because a monthly discount rate produces a materially different result from a quarterly one",
-        "Because the data is not fine enough to support that precision"
+        "12.0 10.5 (= assuming enumerate still counts from 0)",
+        "12.0 12.0 (= adding straight up, never dividing by (1 + r)ⁿ)",
+        "10.9 10.9 (= dividing every period by 1.1 like the first)",
+        "10.9 9.5 (= 12 ÷ 1.1 and 3 × (1/1.1 + … + 1/1.1⁴))"
       ],
-      "explanation": "The whole calculation rests on estimates that are off by tens of percent. Splitting it into months creates an appearance of precision the inputs never had, and false precision is what stops readers asking questions."
+      "explanation": "enumerate with start=1 numbers the periods 1, 2, 3, 4. The first list has 12 in period 1 only: 12 ÷ 1.1 ≈ 10.9. The second has 3 in each period: 3 × (0.909 + 0.826 + 0.751 + 0.683) ≈ 9.5. The same 12 hours are worth more received all at once in the first period than spread over four - the opening question of this lesson, now as a number."
     }
   ],
   "keyTakeaways": [
     "The same total at two different times is two different values",
-    "The factor falls geometrically because the promise must survive every period before it",
+    "The factor falls geometrically because each period takes a share of what remains, so it falls more slowly than straight-line subtraction",
     "The discount rate is a statement about context stability - say it out loud",
     "A percentage with no point in time attached is not yet a complete promise"
   ],
   "practicePrompt": {
     "question": "r = 10% a quarter. A benefit of 100 hours in quarter four is worth roughly what today?",
     "options": [
-      "68 hours",
-      "60 hours (= subtracting 10% for each of four periods, that is, subtracting linearly)",
-      "90 hours (= applying the discount rate for only one period)",
-      "40 hours (= using the factor for quarter nine instead of quarter four)"
+      "About 68 hours (= 100 ÷ 1.1⁴ = 100 ÷ 1.464)",
+      "60 hours (= 100 − 4 × 10, straight-line)",
+      "90 hours (= 100 × 0.9, taking 10% once)",
+      "66 hours (≈ 100 × 0.9⁴, keeping 90% each quarter)"
     ],
-    "explanation": "1.1 to the fourth is 1.464, and 100 divided by 1.464 is about 68. The gap between 68 and the linear answer of 60 is small in a near period and grows very quickly in a distant one."
+    "explanation": "1.1 to the fourth is 1.464, and 100 divided by 1.464 is about 68. Straight-line gives 60 because it subtracts 10 hours of the original value every quarter, whereas discounting takes 10% of what remains - a gap that is small in near periods and grows: by quarter ten straight-line is at 0 while discounting still leaves about 39. 66 is what you get by reading r as the chance of breaking each quarter; in this lesson's formula, r = 10% corresponds to a break chance of 10 ÷ 110 ≈ 9.1%, and 0.909⁴ ≈ 0.68."
   },
   "summary": {
     "keyIdea": "Bring every benefit back to today before comparing it with effort spent today",

@@ -55,10 +55,8 @@ else:
 Gợi ý: 2
 Ghi chú: 1
 Kết luận: chưa duyệt, cần sửa 2 mục chặn`,
-      hints: [
-        "bl.split(\":\")[0] lấy phần đứng trước dấu hai chấm đầu tiên.",
-        "Dùng chính chuỗi đó làm khoá: dem[muc] += 1.",
-      ],
+      hints: ["Mỗi bình luận có dạng \"mức: nội dung\" - phần đứng trước dấu hai chấm là mức độ.","Mức độ lấy ra trùng đúng với một khoá có sẵn trong dem, nên không cần câu if nào."],
+      explanation: "Bản khởi đầu cộng mọi bình luận vào chặn, nên kết luận đòi sửa 5 mục trong khi chỉ 2 mục là bắt buộc - đúng cái giá của bình luận không đánh dấu mức độ: tác giả sửa hết cho an toàn. Lời giải đọc nhãn ở đầu mỗi bình luận và cộng vào đúng mức, nên kết luận chỉ phụ thuộc vào số mục chặn; hai gợi ý và một ghi chú không giữ thay đổi lại.",
     },
     {
       type: "chart",
@@ -90,7 +88,7 @@ Kết luận: chưa duyệt, cần sửa 2 mục chặn`,
       type: "chart",
       title: "Chi phí gộp lớn dần theo từng ngày chờ",
       caption:
-        "Số liệu minh hoạ, không phải đo thật: giả sử nhánh chính nhận thêm c thay đổi chạm vùng chung mỗi ngày, và khoảng cách giãn nhanh hơn tuyến tính vì có tệp bị đổi tên hay viết lại. Gộp mỗi ngày thì mỗi lần chỉ giải đúng một ngày khoảng cách.",
+        "Số liệu minh hoạ, không phải đo thật: giả sử nhánh chính nhận thêm c thay đổi chạm vùng chung mỗi ngày. Gộp một lần sau x ngày thì khoảng cách giãn nhanh hơn tuyến tính vì có tệp bị đổi tên hay viết lại; gộp mỗi ngày thì tổng số chỗ phải giải chỉ tăng tuyến tính, mỗi lần đúng một ngày khoảng cách.",
       kind: "line",
       xLabel: "Số ngày nhánh đã sống",
       yLabel: "Chỗ chạm nhau phải giải (minh hoạ)",
@@ -98,7 +96,7 @@ Kết luận: chưa duyệt, cần sửa 2 mục chặn`,
       params: [{ id: "c", label: "Thay đổi chạm vùng chung của nhánh chính mỗi ngày", min: 1, max: 5, step: 1, value: 2, unit: "chỗ" }],
       series: [
         { label: "Một lần gộp sau x ngày", expr: "x * c * (1 + x / 7)" },
-        { label: "Mỗi lần khi gộp hằng ngày", expr: "c" },
+        { label: "Tổng khi gộp hằng ngày", expr: "x * c" },
       ],
     },
   ],
@@ -109,11 +107,11 @@ Kết luận: chưa duyệt, cần sửa 2 mục chặn`,
       language: "javascript",
       title: "Bật cờ cho một phần người dùng, không đổi ý giữa chừng",
       task:
-        "Cờ được bật theo phần trăm người dùng, dựa vào số cuối của mã người dùng (mã chia dư cho 100). Mã đang so thẳng mã người dùng với tỷ lệ nên người có mã lớn hơn 100 không bao giờ được bật. Sửa lại, rồi xem ở 30% và 50% có bao nhiêu người thấy tính năng, và người đã thấy ở 30% có còn thấy ở 50% không.",
+        "Cờ được bật theo phần trăm người dùng, dựa vào hai chữ số cuối của mã người dùng. Mã đang so thẳng mã người dùng với tỷ lệ nên người có mã từ 100 trở lên không bao giờ được bật. Sửa lại, rồi xem ở 30% và 50% có bao nhiêu người thấy tính năng, và người đã thấy ở 30% có còn thấy ở 50% không.",
       starter: `const ids = [5, 17, 28, 30, 41, 99, 105, 264, 317];
 
 function batCho(id, pct) {
-  return id < pct; // TODO: dùng phần dư của id khi chia cho 100
+  return id < pct; // TODO: đưa mỗi người về một ô cố định từ 0 đến 99
 }
 
 const a = ids.filter((id) => batCho(id, 30));
@@ -142,10 +140,11 @@ console.log("Giữ nguyên người đã thấy: " + (giu ? "có" : "không"));
 Bật 50%: 7 người
 Giữ nguyên người đã thấy: có`,
       hints: [
-        "Toán tử % cho phần dư: 105 % 100 là 5.",
+        "Người có mã 105 phải rơi vào cùng ô với người có mã 5 - phép toán nào cho ra điều đó?",
         "Cùng một người luôn rơi vào cùng một ô từ 0 đến 99, nên nâng tỷ lệ chỉ thêm người chứ không đổi người đã thấy.",
         "Hệ thống thật thường băm mã người dùng thay vì lấy số cuối, nhưng nguyên tắc giữ người ở yên một ô là như nhau.",
       ],
+      explanation: "So thẳng id < pct thì mọi người có mã từ 100 trở lên rơi ra ngoài vĩnh viễn: 105, 264 và 317 không bao giờ thấy tính năng, dù tỷ lệ đặt bao nhiêu. id % 100 đưa mỗi người về một ô cố định từ 0 tới 99, nên 105 rơi cùng ô với 5 và tỷ lệ áp đều lên mọi người. Vì ô của mỗi người không đổi, nâng từ 30% lên 50% chỉ mở thêm ô 30-49 - người đã thấy vẫn thấy. Hệ thống thật băm mã người dùng kèm tên cờ thay vì lấy hai số cuối, để mỗi cờ chọn một nhóm khác nhau.",
     },
     {
       type: "flow",
@@ -199,16 +198,14 @@ console.log("Quyết định: " + (b <= a * 2 ? "tiếp tục tăng lưu lượn
       expectedOutput: `Bản cũ: 0.30%
 Bản mới: 1.50%
 Quyết định: quay lui`,
-      hints: [
-        "So số lỗi thô giữa hai nhóm không có nghĩa khi hai nhóm có số yêu cầu khác nhau: 6 lỗi trên 400 yêu cầu khác xa 12 lỗi trên 4000.",
-        "Tỷ lệ là nhom.loi / nhom.yeuCau.",
-      ],
+      hints: ["So số lỗi thô giữa hai nhóm không có nghĩa khi hai nhóm có số yêu cầu khác nhau: 6 lỗi trên 400 yêu cầu khác xa 12 lỗi trên 4000.","Tỷ lệ lỗi là số lỗi trên mỗi yêu cầu nhận được; cả hai con số đều có sẵn trong nhom."],
+      explanation: "Bản khởi đầu so số lỗi thô: 6 lỗi của bản mới nhỏ hơn hai lần 12 lỗi của bản cũ, nên nó cho tiếp tục tăng lưu lượng. Nhưng bản mới chỉ nhận 400 yêu cầu: 6/400 = 1,5% so với 12/4000 = 0,3%, gấp năm lần, vượt xa ngưỡng gấp đôi. Chia cho số yêu cầu mới so được hai nhóm có cỡ khác nhau - và đó là lý do canary nào cũng phải so tỷ lệ.",
     },
     {
       type: "chart",
       title: "Lỗi cộng dồn: một phần lưu lượng so với tất cả",
       caption:
-        "Số liệu minh hoạ, không phải đo thật: giả sử hệ thống nhận 1000 yêu cầu mỗi phút và bản mới làm hỏng 20% số yêu cầu nó nhận. Kéo tỷ lệ lưu lượng ban đầu để thấy thiệt hại dừng ở nhóm nhỏ nếu bạn phát hiện và chuyển về kịp.",
+        "Số liệu minh hoạ, không phải đo thật: giả sử hệ thống nhận 1000 yêu cầu mỗi phút và bản mới làm hỏng 20% số yêu cầu nó nhận. Kéo tỷ lệ lưu lượng ban đầu để thấy thiệt hại mỗi phút thu nhỏ đúng theo tỷ lệ đó; phát hiện và chuyển về sau bao nhiêu phút thì thiệt hại dừng ở giá trị của đường tại phút ấy.",
       kind: "line",
       xLabel: "Phút kể từ lúc đưa bản mới lên",
       yLabel: "Yêu cầu hỏng cộng dồn (minh hoạ)",
@@ -227,52 +224,12 @@ Quyết định: quay lui`,
       language: "python",
       title: "Điền cột mới trước khi chuyển đường đọc",
       task:
-        "Bạn đang tách cột ho_ten thành cột ten mới, theo bốn bước của bài. Hai hàng đã được mã mới ghi cả hai cột, hai hàng cũ thì chưa có cột ten. Viết bước chuyển dữ liệu cũ: với mỗi hàng thiếu ten, lấy từ cuối cùng của ho_ten. Chỉ sau đó mới an toàn để đọc từ cột mới.",
-      starter: `hang = [
-    {"id": 1, "ho_ten": "Lan Anh"},
-    {"id": 2, "ho_ten": "Minh Tuấn", "ten": "Tuấn"},
-    {"id": 3, "ho_ten": "Bảo Châu"},
-    {"id": 4, "ho_ten": "Quốc Việt", "ten": "Việt"},
-]
-
-def dem_thieu(ds):
-    return sum(1 for h in ds if "ten" not in h)
-
-print("Thiếu cột mới trước khi chuyển:", dem_thieu(hang))
-
-for h in hang:
-    # TODO: nếu hàng chưa có "ten" thì điền từ từ cuối của ho_ten
-    pass
-
-print("Thiếu sau khi chuyển:", dem_thieu(hang))
-print("Đọc từ cột mới: id 1 ->", hang[0].get("ten"))
-`,
-      solution: `hang = [
-    {"id": 1, "ho_ten": "Lan Anh"},
-    {"id": 2, "ho_ten": "Minh Tuấn", "ten": "Tuấn"},
-    {"id": 3, "ho_ten": "Bảo Châu"},
-    {"id": 4, "ho_ten": "Quốc Việt", "ten": "Việt"},
-]
-
-def dem_thieu(ds):
-    return sum(1 for h in ds if "ten" not in h)
-
-print("Thiếu cột mới trước khi chuyển:", dem_thieu(hang))
-
-for h in hang:
-    if "ten" not in h:
-        h["ten"] = h["ho_ten"].split()[-1]
-
-print("Thiếu sau khi chuyển:", dem_thieu(hang))
-print("Đọc từ cột mới: id 1 ->", hang[0].get("ten"))
-`,
-      expectedOutput: `Thiếu cột mới trước khi chuyển: 2
-Thiếu sau khi chuyển: 0
-Đọc từ cột mới: id 1 -> Anh`,
-      hints: [
-        "h[\"ho_ten\"].split()[-1] lấy từ cuối cùng của họ tên.",
-        "Không xoá ho_ten: ở bước này mã cũ vẫn đọc nó, và xoá là một lần triển khai riêng.",
-      ],
+        "Bạn đang tách cột ho_ten thành cột ten mới, theo các bước mở rộng rồi thu hẹp của bài. Hai hàng đã được mã mới ghi cả hai cột, hai hàng cũ thì chưa có cột ten. Viết bước điền dữ liệu cũ: với mỗi hàng thiếu ten, lấy từ cuối cùng của ho_ten. Chỉ khi không còn hàng nào thiếu mới an toàn để đọc từ cột mới. (Quy tắc lấy từ cuối đúng với phần lớn họ tên tiếng Việt nhưng cắt sai tên ghép như Nguyễn Lan Anh thành Anh - thêm một lý do để giữ ho_ten tới bước cuối và kiểm dữ liệu đã điền trước khi chuyển đường đọc.)",
+      starter: "hang = [\n    {\"id\": 1, \"ho_ten\": \"Trần Văn Bình\"},\n    {\"id\": 2, \"ho_ten\": \"Lê Minh Tuấn\", \"ten\": \"Tuấn\"},\n    {\"id\": 3, \"ho_ten\": \"Phạm Bảo Châu\"},\n    {\"id\": 4, \"ho_ten\": \"Đỗ Quốc Việt\", \"ten\": \"Việt\"},\n]\n\ndef dem_thieu(ds):\n    return sum(1 for h in ds if \"ten\" not in h)\n\nprint(\"Thiếu cột mới trước khi chuyển:\", dem_thieu(hang))\n\nfor h in hang:\n    # TODO: nếu hàng chưa có \"ten\" thì điền từ từ cuối của ho_ten\n    pass\n\nprint(\"Thiếu sau khi chuyển:\", dem_thieu(hang))\nprint(\"Đọc từ cột mới: id 1 ->\", hang[0].get(\"ten\"), \"| id 3 ->\", hang[2].get(\"ten\"))\n",
+      solution: "hang = [\n    {\"id\": 1, \"ho_ten\": \"Trần Văn Bình\"},\n    {\"id\": 2, \"ho_ten\": \"Lê Minh Tuấn\", \"ten\": \"Tuấn\"},\n    {\"id\": 3, \"ho_ten\": \"Phạm Bảo Châu\"},\n    {\"id\": 4, \"ho_ten\": \"Đỗ Quốc Việt\", \"ten\": \"Việt\"},\n]\n\ndef dem_thieu(ds):\n    return sum(1 for h in ds if \"ten\" not in h)\n\nprint(\"Thiếu cột mới trước khi chuyển:\", dem_thieu(hang))\n\nfor h in hang:\n    if \"ten\" not in h:\n        h[\"ten\"] = h[\"ho_ten\"].split()[-1]\n\nprint(\"Thiếu sau khi chuyển:\", dem_thieu(hang))\nprint(\"Đọc từ cột mới: id 1 ->\", hang[0].get(\"ten\"), \"| id 3 ->\", hang[2].get(\"ten\"))\n",
+      expectedOutput: "Thiếu cột mới trước khi chuyển: 2\nThiếu sau khi chuyển: 0\nĐọc từ cột mới: id 1 -> Bình | id 3 -> Châu",
+      hints: ["str.split() tách họ tên thành danh sách các từ, và tên đứng ở cuối danh sách.","Không xoá ho_ten: ở bước này mã cũ vẫn đọc nó, và xoá là một lần triển khai riêng."],
+      explanation: "Bản khởi đầu bỏ qua mọi hàng nên hai hàng vẫn thiếu ten, và đọc từ cột mới ra None - đúng thứ người dùng sẽ thấy nếu chuyển đường đọc trước khi điền xong. Lời giải chỉ điền hàng còn thiếu, không ghi đè hàng mã mới đã ghi, rồi đếm lại: về 0 mới là tín hiệu được chuyển đường đọc. ho_ten vẫn nằm nguyên, nên nếu phép tách sai ở đâu đó vẫn còn dữ liệu gốc để điền lại.",
     },
     {
       type: "flow",
@@ -294,7 +251,7 @@ Thiếu sau khi chuyển: 0
       title: "Trung bình nói một đằng, phân vị nói một nẻo",
       task:
         "Mười yêu cầu đo được độ trễ như trong mã, trong đó có một yêu cầu bị kẹt. Viết hàm phanVi(mang, p) trả về phân vị theo cách xếp hạng gần nhất: sắp xếp tăng dần rồi lấy phần tử thứ ceil(p/100 × n). Mã đang trả về trung bình cho mọi phân vị; sửa để p50 phản ánh người dùng điển hình và p95 phản ánh yêu cầu chậm.",
-      starter: `const doTre = [120, 110, 130, 125, 115, 118, 122, 128, 119, 2400];
+      starter: `const doTre = [120, 110, 130, 125, 115, 95, 122, 128, 119, 2400];
 
 function phanVi(mang, p) {
   // TODO: sắp xếp tăng dần (sort cần hàm so sánh số) rồi lấy phần tử xếp hạng p%
@@ -306,7 +263,7 @@ console.log("Trung bình: " + tb + " ms");
 console.log("p50: " + phanVi(doTre, 50) + " ms");
 console.log("p95: " + phanVi(doTre, 95) + " ms");
 `,
-      solution: `const doTre = [120, 110, 130, 125, 115, 118, 122, 128, 119, 2400];
+      solution: `const doTre = [120, 110, 130, 125, 115, 95, 122, 128, 119, 2400];
 
 function phanVi(mang, p) {
   const s = [...mang].sort((a, b) => a - b);
@@ -318,14 +275,15 @@ console.log("Trung bình: " + tb + " ms");
 console.log("p50: " + phanVi(doTre, 50) + " ms");
 console.log("p95: " + phanVi(doTre, 95) + " ms");
 `,
-      expectedOutput: `Trung bình: 348.7 ms
+      expectedOutput: `Trung bình: 346.4 ms
 p50: 120 ms
 p95: 2400 ms`,
       hints: [
         "sort() không có tham số sắp xếp theo chuỗi; dùng sort((a, b) => a - b) để sắp xếp theo số.",
         "Chỉ số mảng là Math.ceil((p / 100) * s.length) - 1 vì mảng đếm từ 0.",
-        "Trung bình 348.7 ms không khớp với bất kỳ yêu cầu nào: chín yêu cầu quanh 120 ms và một yêu cầu 2400 ms.",
+        "Trung bình 346.4 ms không khớp với bất kỳ yêu cầu nào: chín yêu cầu từ 95 tới 130 ms và một yêu cầu 2400 ms.",
       ],
+      explanation: "Mã gốc trả về trung bình cho mọi p, nên p50 và p95 đều ra 346.4 ms - con số không khớp yêu cầu nào, vừa thổi phồng người dùng điển hình vừa giấu yêu cầu bị kẹt. Sắp xếp tăng dần (với hàm so sánh số, vì sort() mặc định so chuỗi) rồi lấy phần tử thứ ceil(p/100 × n): p50 là phần tử thứ 5, 120 ms; p95 là phần tử thứ 10, đúng yêu cầu kẹt 2400 ms.",
     },
     {
       type: "feynman",
@@ -372,7 +330,7 @@ p95: 2400 ms`,
       title: "Một tín hiệu đi tới đâu thì được phép đánh thức người",
       steps: [
         { label: "Tín hiệu vượt ngưỡng", detail: "Ví dụ tỷ lệ đặt hàng thành công tụt từ 98% xuống 90% (số minh hoạ). Chưa gọi ai, mới chỉ là một con số bất thường." },
-        { label: "Hỏi: có ai đang bị ảnh hưởng?", detail: "Đơn thật đang thất bại thì có, còn bộ xử lý hơi cao mà đơn vẫn qua thì chưa. Chưa ai bị ảnh hưởng thì việc này chờ tới sáng được." },
+        { label: "Hỏi: có ai đang hoặc sắp bị ảnh hưởng?", detail: "Đơn thật đang thất bại thì có, còn bộ xử lý hơi cao mà đơn vẫn qua thì chưa. Chưa ai bị ảnh hưởng và cũng không sắp bị trước giờ làm thì việc này chờ tới sáng được; đĩa sẽ đầy trong hai giờ thì không." },
         { label: "Hỏi: có việc làm ngay không?", detail: "Có bản vừa triển khai để quay lui, có cờ để tắt thì có. Nếu chỉ để nhìn một con số thì đánh thức người là phí." },
         { label: "Chọn kênh theo mức gấp", detail: "Gấp và có việc cụ thể thì gọi người trực. Không gấp thì tạo việc trong hàng đợi, đọc trong giờ làm." },
         { label: "Nội dung cảnh báo kèm hướng dẫn", detail: "Ghi triệu chứng, nơi xem biểu đồ, và hai ba bước đầu nên thử. Người ngái ngủ lúc ba giờ sáng không nên phải nhớ ra." },
@@ -395,7 +353,7 @@ p95: 2400 ms`,
           ],
         },
         bad_patch: {
-          text: "Bản vá viết vội chưa qua kiểm thử, và nó chạm thêm một đường khác khiến thanh toán cũng lỗi. Sự cố kéo từ 6 phút thành gần 50 phút, và giờ có hai lỗi chồng lên nhau.",
+          text: "Bản vá viết vội chưa qua kiểm thử, và nó chạm thêm một đường khác khiến thanh toán cũng lỗi. Sự cố kéo từ khoảng 9 phút thành gần 50 phút, và giờ có hai lỗi chồng lên nhau.",
           ending: "bad",
         },
         s2: {
@@ -441,11 +399,12 @@ p95: 2400 ms`,
       language: "python",
       title: "Hành động nào thật sự sẽ xảy ra",
       task:
-        "Buổi phân tích sau sự cố ghi ra bốn hành động. Theo bài, hành động chỉ tính khi có tên một người và một ngày hạn. Mã đang chỉ kiểm có nội dung công việc nên coi cả bốn là hợp lệ. Sửa để mã in ra những dòng bị loại và số hành động hợp lệ.",
+        "Buổi phân tích sau sự cố ghi ra năm hành động. Theo bài, hành động chỉ tính khi có tên một người và một ngày hạn. Mã đang chỉ kiểm có nội dung công việc nên coi cả năm là hợp lệ. Sửa để mã in ra những dòng bị loại và số hành động hợp lệ.",
       starter: `hanh_dong = [
     {"viec": "Thêm bước hỏi lại trước khi xoá", "nguoi": "Hà", "han": "2026-11-02"},
     {"viec": "Cẩn thận hơn khi thao tác", "nguoi": "", "han": ""},
     {"viec": "Giới hạn phạm vi lệnh xoá theo môi trường", "nguoi": "Nam", "han": ""},
+    {"viec": "Tập khôi phục từ bản sao lưu mỗi tháng", "nguoi": "", "han": "2026-11-15"},
     {"viec": "Đo thời gian khôi phục từ bản sao lưu", "nguoi": "Linh", "han": "2026-11-09"},
 ]
 
@@ -462,6 +421,7 @@ print("Hợp lệ:", hop_le, "/", len(hanh_dong))
     {"viec": "Thêm bước hỏi lại trước khi xoá", "nguoi": "Hà", "han": "2026-11-02"},
     {"viec": "Cẩn thận hơn khi thao tác", "nguoi": "", "han": ""},
     {"viec": "Giới hạn phạm vi lệnh xoá theo môi trường", "nguoi": "Nam", "han": ""},
+    {"viec": "Tập khôi phục từ bản sao lưu mỗi tháng", "nguoi": "", "han": "2026-11-15"},
     {"viec": "Đo thời gian khôi phục từ bản sao lưu", "nguoi": "Linh", "han": "2026-11-09"},
 ]
 
@@ -476,17 +436,19 @@ print("Hợp lệ:", hop_le, "/", len(hanh_dong))
 `,
       expectedOutput: `Loại: Cẩn thận hơn khi thao tác
 Loại: Giới hạn phạm vi lệnh xoá theo môi trường
-Hợp lệ: 2 / 4`,
+Loại: Tập khôi phục từ bản sao lưu mỗi tháng
+Hợp lệ: 2 / 5`,
       hints: [
-        "Chuỗi rỗng trong Python được coi là sai, nên if h[\"nguoi\"] and h[\"han\"] đòi cả hai đều có chữ.",
+        "Chuỗi rỗng trong Python được coi là sai khi đứng sau if. Một hành động cần đủ những trường nào mới được tính?",
         "Dòng Cẩn thận hơn khi thao tác bị loại cả vì thiếu người lẫn hạn, và cả vì nó không đổi được xác suất của lỗi nào.",
       ],
+      explanation: "Mã gốc chỉ kiểm h[\"viec\"], mà dòng nào cũng có nội dung, nên cả năm hành động được tính - kể cả một lời nhắc không có người làm và không có hạn. Điều kiện đúng là h[\"nguoi\"] and h[\"han\"]: chuỗi rỗng được coi là sai, nên chỉ hành động có đủ người phụ trách lẫn ngày hạn mới qua, đúng tiêu chí bài dạy để một hành động rút ra là thật.",
     },
     {
       type: "feynman",
       title: "Cầu dao điện và câu hỏi sau sự cố",
       intro:
-        "Nhà bạn có người cắm nhầm ổ điện và bị giật. Nhắc cả nhà cẩn thận hơn thì lần sau vẫn có người nhầm. Lắp cầu dao tự ngắt mới đổi được kết cục.",
+        "Trong nhà có người chạm vào một đoạn dây điện hở và bị giật. Nhắc cả nhà cẩn thận hơn thì lần sau vẫn có người chạm phải. Bọc lại dây và lắp cầu dao chống giật (RCD) mới đổi được kết cục.",
       columns: ["Tình huống", "Hỏi ai làm", "Hỏi vì sao được phép"],
       rows: [
         ["Lệnh xoá chạy nhầm cửa sổ", "Ai gõ lệnh? Nhắc người đó đọc kỹ hơn", "Vì sao hai cửa sổ trông giống nhau và lệnh xoá không hỏi lại?"],
@@ -535,7 +497,7 @@ Hợp lệ: 2 / 4`,
       type: "chart",
       title: "Khi nào trả nợ rẻ hơn trả lãi",
       caption:
-        "Số liệu minh hoạ, không phải đo thật: giả sử dọn một vùng mã tốn 40 giờ một lần, còn để lại thì mỗi lần sửa vùng đó tốn thêm một số giờ. Kéo hai thanh trượt để thấy điểm hoà vốn dịch chuyển ra sao.",
+        "Số liệu minh hoạ, không phải đo thật: giả sử dọn một vùng mã tốn 40 giờ một lần và sau đó lãi về 0. Thực tế dọn cũng có rủi ro và hiếm khi xoá hết lãi, nên điểm hoà vốn thật đến muộn hơn. Còn để lại thì mỗi lần sửa vùng đó tốn thêm một số giờ. Kéo hai thanh trượt để thấy điểm hoà vốn dịch chuyển ra sao.",
       kind: "line",
       xLabel: "Tháng kể từ bây giờ",
       yLabel: "Giờ làm việc cộng dồn (minh hoạ)",
@@ -670,14 +632,14 @@ Hợp lệ: 2 / 4`,
           ],
         },
         bad_wait: {
-          text: "Trong hai giờ chờ, nhóm 5% vẫn gặp lỗi và vài khách đã bỏ giỏ hàng. Bạn có thêm dữ liệu nhưng người dùng phải trả giá cho việc thu nó, và phần còn lại của tuần vẫn không nhẹ hơn.",
+          text: "Trong hai giờ chờ, nhóm 5% vẫn gặp lỗi và vài khách đã bỏ giỏ hàng. Bạn có thêm dữ liệu, nhưng người dùng đã trả giá cho việc thu nó - trong khi tắt cờ rồi đọc nhật ký cho cùng câu trả lời mà không ai phải chịu lỗi.",
           ending: "bad",
         },
         s3: {
-          text: "Cờ tắt, tỷ lệ lỗi về bình thường trong vài giây. Nguyên nhân là phí cần một cột mới lưu quốc gia nhận hàng. Bạn định thêm cột cho thay đổi tiếp theo.",
+          text: "Cờ tắt, tỷ lệ lỗi về bình thường trong vài giây. Nguyên nhân: cột phi_van_chuyen đang lưu số nguyên VND, còn đơn nước ngoài cần lưu kèm loại tiền. Bạn định thay cột ấy bằng một cột mới có đơn vị tiền tệ cho thay đổi tiếp theo.",
           choices: [
             { label: "Thêm cột mới bên cạnh cột cũ, ghi cả hai, chuyển đọc sau", next: "good" },
-            { label: "Đổi tên cột cũ ngay trong lần triển khai đó cho gọn", next: "bad_rename" },
+            { label: "Đổi kiểu và tên cột cũ ngay trong lần triển khai đó cho gọn", next: "bad_rename" },
           ],
         },
         bad_rename: {
@@ -698,7 +660,7 @@ Hợp lệ: 2 / 4`,
         { label: "Kiểm", detail: "Kiểm thử nhiều tầng và cổng tự động chạy trên mỗi thay đổi. Rà soát mã để lại những câu hỏi không có luật, ví dụ thay đổi này có hợp với phần còn lại không." },
         { label: "Gộp nhỏ, sau cờ", detail: "Nhánh sống ngắn, thay đổi vào nhánh chính ở trạng thái tắt. Mã đã lên máy chủ nhưng chưa thay đổi gì với người dùng." },
         { label: "Đưa lên từng phần", detail: "Một phần nhỏ lưu lượng đi vào bản mới và hai bản được so bằng số liệu. Dữ liệu đổi cấu trúc thì chia theo bước để đường lui còn nguyên." },
-        { label: "Quan sát và cảnh báo", detail: "Chỉ số về việc người dùng làm được, nhật ký, vết. Cảnh báo theo triệu chứng đánh thức người đúng lúc, vì việc đáng thức." },
+        { label: "Quan sát và cảnh báo", detail: "Chỉ số về việc người dùng làm được, nhật ký, vết. Cảnh báo theo triệu chứng chỉ đánh thức người khi người dùng thật đang bị ảnh hưởng." },
         { label: "Khôi phục rồi điều tra", detail: "Có sự cố thì quay lui hoặc tắt cờ trước, hiểu nguyên nhân sau. Một người điều phối ghi lại những gì đã thử." },
         { label: "Rút bài học", detail: "Buổi phân tích hỏi vì sao hệ thống cho phép, ra danh sách thay đổi có người và hạn, và vòng này bắt đầu lại với lô nhỏ hơn." },
       ],
@@ -724,8 +686,8 @@ Hợp lệ: 2 / 4`,
           error: "Thời gian trên trang tăng có thể là người đang lạc, không hiểu cách làm. Không có kết quả đi kèm thì không biết đó là tốt hay xấu.",
         },
         {
-          text: "Chỉ số nào tăng đều là tin tốt, nên bảng theo dõi nên giữ tất cả cho đẹp.",
-          error: "Nhiều chỉ số tăng được ngay cả khi sản phẩm tệ đi. Một chỉ số không dẫn tới quyết định nào chỉ đang chiếm chỗ trên bảng.",
+          text: "Số phiên mỗi người dùng cũng tăng 30%, nên mức độ gắn bó đang đi lên.",
+          error: "Số phiên là hoạt động: người phải quay lại nhiều lần vì chưa làm xong việc cũng làm nó tăng. Muốn nói về gắn bó phải có kết quả đi kèm, như tỷ lệ phiên hoàn thành việc.",
         },
         { text: "Với mỗi chỉ số, hỏi: nếu nó tăng gấp đôi thì ta sẽ làm gì khác đi?" },
       ],
@@ -735,7 +697,7 @@ Hợp lệ: 2 / 4`,
       title: "Chọn một chỉ số đáng lên bảng theo dõi",
       steps: [
         { label: "Gọi tên điều nó thay mặt", detail: "Viết bằng lời: đơn hoàn tất thay mặt cho việc khách mua được hàng. Nếu không viết nổi một câu thì chưa nên đo." },
-        { label: "Hoạt động hay kết quả?", detail: "Lượt xem, lượt bấm là hoạt động. Đơn hoàn tất, vấn đề được giải quyết là kết quả, và chỉ cái sau dùng để đánh giá." },
+        { label: "Hoạt động hay kết quả?", detail: "Lượt xem, lượt bấm là hoạt động. Đơn hoàn tất, vấn đề được giải quyết là kết quả. Đánh giá bằng cái sau, kèm chỉ số canh, vì kết quả cũng bị đẩy lên sai cách được." },
         { label: "Phép thử một câu", detail: "Nếu chỉ số này tăng gấp đôi thì ta làm gì khác? Không trả lời được thì nó không dẫn tới quyết định nào." },
         { label: "Thử đọc theo chiều xấu", detail: "Tìm một lý do sản phẩm tệ đi mà chỉ số vẫn tăng. Tìm được dễ dàng thì chỉ số đó chỉ nên dùng để giải thích." },
         { label: "Lên bảng hoặc bỏ", detail: "Chỉ số kết quả đi lên bảng, chỉ số hoạt động nằm bên dưới làm lời giải thích. Cái nào không qua phép thử thì bỏ." },
@@ -760,7 +722,7 @@ const giam = [];
 
 for (let i = 0; i < moi.length; i++) {
   congDon += moi[i];
-  hoatDong = congDon; // TODO: hoạt động = hoạt động trước + người mới - người rời đi
+  hoatDong = congDon; // TODO: sửa dòng này - con số này có bao giờ giảm được không?
   if (hoatDong < truoc) giam.push(i + 1);
   truoc = hoatDong;
   console.log("Tháng " + (i + 1) + ": cộng dồn " + congDon + ", hoạt động " + hoatDong);
@@ -790,7 +752,7 @@ Tháng 3: cộng dồn 2400, hoạt động 1400
 Tháng 4: cộng dồn 2800, hoạt động 900
 Hoạt động giảm ở tháng: 3, 4`,
       hints: [
-        "Biến hoatDong giữ giá trị của tháng trước giữa các vòng lặp, nên hoatDong = hoatDong + moi[i] - roiDi[i] dùng được ngay.",
+        "Biến hoatDong còn giữ giá trị của tháng trước khi vòng lặp sang tháng mới. Tháng này có những ai vào thêm, những ai rời đi?",
         "Số cộng dồn chỉ cộng không bao giờ trừ, nên cột đó không thể giảm. Đó chính là khuyết điểm bài nói tới.",
       ],
     },
@@ -827,7 +789,7 @@ Hoạt động giảm ở tháng: 3, 4`,
 ti_le = []
 con_lai = []
 for ten, (dau, con) in nhom.items():
-    r = con // dau  # TODO: tỷ lệ phần trăm = con * 100 // dau
+    r = con // dau  # TODO: dòng này luôn ra 0 - vì sao?
     ti_le.append(r)
     con_lai.append(con)
     print(ten + ":", str(r) + "%")
@@ -862,7 +824,7 @@ Tháng 3: 25%
 Tổng người còn lại tăng: có
 Tỷ lệ giữ lại tăng: không`,
       hints: [
-        "con * 100 // dau nhân trước rồi mới chia nguyên, nếu không kết quả luôn bằng 0.",
+        "Chia nguyên một số nhỏ cho một số lớn luôn ra 0. Muốn ra phần trăm thì phải đổi thứ tự hai phép tính.",
         "Tổng người còn lại tăng vì nhóm sau đông hơn, nhưng tỷ lệ giữ lại giảm dần: sản phẩm đang tệ đi.",
       ],
     },
@@ -901,7 +863,7 @@ cap = ""
 for i in range(1, len(buoc)):
     ten_truoc, n_truoc = buoc[i - 1]
     ten, n = buoc[i]
-    giu = n * 100 // buoc[0][1]  # TODO: so với bước ngay trước, không phải bước đầu
+    giu = n * 100 // buoc[0][1]  # TODO: mẫu số này đã đúng chưa?
     print(ten_truoc, "->", ten + ": giữ", str(giu) + "%")
     if giu < thap:
         thap = giu
@@ -936,15 +898,16 @@ Thêm vào giỏ -> Nhập địa chỉ: giữ 25%
 Nhập địa chỉ -> Thanh toán: giữ 80%
 Rơi nhiều nhất: Thêm vào giỏ -> Nhập địa chỉ`,
       hints: [
-        "Mẫu số là số người ở bước ngay trước, tức n_truoc.",
+        "Tỷ lệ đi tiếp của một bước nên so với bao nhiêu người đã tới được bước đó?",
         "So với bước đầu thì hai bước cuối chỉ chênh vài phần trăm, nên cú rơi thật ở giữa bị che mất.",
       ],
+      explanation: "Mã gốc chia mọi bước cho số người ở bước đầu, nên tỷ lệ chỉ giảm dần (80, 60, 15, 12) và cặp \"thấp nhất\" luôn là cặp cuối, dù bước ấy thật ra giữ 80%. Chia cho n_truoc - số người đã tới được bước liền trước - thì mỗi tỷ lệ là khả năng đi tiếp của riêng bước đó, và cú rơi thật lộ ra: từ 600 xuống 150, chỉ giữ 25%.",
     },
     {
       type: "chart",
       title: "Cùng một phễu, hai thiết bị, hai bức tranh",
       caption:
-        "Số liệu minh hoạ, không phải đo thật: cùng 1000 người vào trang ở mỗi thiết bị. Hai phễu giống nhau tới bước thêm vào giỏ, rồi bước nhập địa chỉ làm rơi hầu hết người trên điện thoại. Gộp chung thì cú rơi này chỉ còn là một vết mờ.",
+        "Số liệu minh hoạ, không phải đo thật: cùng 1000 người vào trang ở mỗi thiết bị. Hai phễu giống nhau tới bước thêm vào giỏ, rồi bước nhập địa chỉ làm rơi hầu hết người trên điện thoại. Gộp chung thì bước nhập địa chỉ vẫn rơi nhiều nhất (giữ 54% so với 77-80% ở các bước khác), nhưng không còn thấy gần như toàn bộ cú rơi nằm ở điện thoại - và sửa nhầm chỗ là sửa cho cả máy tính.",
       kind: "bar",
       xLabel: "Bước trong hành trình",
       yLabel: "Số người còn lại (minh hoạ)",

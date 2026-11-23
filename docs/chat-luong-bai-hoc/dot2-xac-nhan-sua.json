@@ -1,0 +1,224 @@
+{
+ "fix_status": [
+  {
+   "slug": "kieu-du-lieu-la-gi",
+   "item": "conceptTable Số nguyên: wraparound stated as universal",
+   "status": "fixed",
+   "current_quote": "Ở nhiều ngôn ngữ (C, Java) phạm vi hữu hạn, và cộng vượt giới hạn có thể quay vòng; int của Python thì không giới hạn - bài sau nói kỹ."
+  },
+  {
+   "slug": "so-thuc-va-sai-so",
+   "item": "comparison.left: 'chữ số thứ mười sáu' contradicts callout",
+   "status": "fixed",
+   "current_quote": "Sai số nằm ở chữ số có nghĩa thứ mười bảy. (callout: Sai số của 0,1 + 0,2 nằm ở chữ số có nghĩa thứ mười bảy)"
+  },
+  {
+   "slug": "van-ban-unicode-va-ma-hoa",
+   "item": "scenario cat-byte choice 2: '50 byte' from nowhere",
+   "status": "fixed",
+   "current_quote": "Giữ giới hạn 20 byte, bắt khách viết tên không dấu"
+  },
+  {
+   "slug": "bien-tham-chieu-va-ban-sao",
+   "item": "opening explanation: overgeneral 'chỉ ... struct của Go hay C#'",
+   "status": "fixed",
+   "current_quote": "còn ở những kiểu giá trị - như struct của Go hay C# - phép gán chép nội dung."
+  },
+  {
+   "slug": "bien-tham-chieu-va-ban-sao",
+   "item": "scenario dung-chung good choice: 'Mặc định là rỗng'",
+   "status": "fixed",
+   "current_quote": "Mặc định là None, rồi tạo danh sách mới bên trong thân hàm"
+  },
+  {
+   "slug": "luoc-do-du-lieu-la-hop-dong",
+   "item": "sections[2]: INSERT ... VALUES listed as positional reader",
+   "status": "fixed",
+   "current_quote": "Bên đọc theo VỊ TRÍ - đọc CSV theo số thứ tự cột, hay SELECT * rồi lấy giá trị bằng chỉ số cột như row[3] ... Lệnh INSERT INTO bang VALUES (...) không liệt kê tên cột là bên ghi theo vị trí"
+  },
+  {
+   "slug": "dinh-dang-trao-doi-du-lieu",
+   "item": "conceptTable Nhị phân: 'MessagePack, BSON chỉ gọn hơn JSON'",
+   "status": "fixed",
+   "current_quote": "Loại không có lược đồ (MessagePack, BSON) không kiểm kiểu theo lược đồ nhưng có thêm vài kiểu JSON thiếu, như số nguyên, nhị phân, ngày giờ; còn gọn hơn JSON hay không thì tuỳ dữ liệu."
+  },
+  {
+   "slug": "dinh-dang-trao-doi-du-lieu",
+   "item": "closing line 2: 'cả ba định dạng đều không mang nổi: thời gian'",
+   "status": "fixed",
+   "current_quote": "Bài sau vào thứ mà CSV và JSON đều không mang nổi: thời gian và múi giờ"
+  },
+  {
+   "slug": "dinh-dang-trao-doi-du-lieu",
+   "item": "conceptTable Nhị phân def (duplicate report of item 1)",
+   "status": "fixed",
+   "current_quote": "Loại đi kèm lược đồ (Protobuf, Avro, Parquet) giữ kiểu chặt chẽ, kể cả mốc thời gian. Loại không có lược đồ (MessagePack, BSON) ... còn gọn hơn JSON hay không thì tuỳ dữ liệu."
+  },
+  {
+   "slug": "bang-quan-he-va-khoa-ngoai",
+   "item": "sections[4] 'Phải bật mới có': 'luôn kiểm khoá ngoại' overstated",
+   "status": "fixed",
+   "current_quote": "PostgreSQL và MySQL InnoDB kiểm khoá ngoại đã khai theo mặc định - dù vẫn tắt được, như SET foreign_key_checks = 0 của MySQL mà các tệp sao lưu của mysqldump dùng khi nạp lại."
+  },
+  {
+   "slug": "chat-luong-du-lieu",
+   "item": "quiz[1].explanation refutes a non-existent option",
+   "status": "fixed",
+   "current_quote": "Lệnh dọn không cần nguồn ngừng ghi hay khoá cả bảng, và dọn hay sửa nguồn tốn lâu hơn thì tuỳ trường hợp."
+  },
+  {
+   "slug": "sao-luu-va-khoi-phuc",
+   "item": "conceptTable RPO: 'sao lưu hằng đêm là đủ'",
+   "status": "fixed",
+   "current_quote": "Với RPO một ngày thì sao lưu hằng đêm gần đủ - trường hợp xấu nhất là một ngày cộng thời gian chạy bản sao lưu"
+  },
+  {
+   "slug": "on-tap-nen-tang-du-lieu",
+   "item": "sections[2]: 'chúng im lặng. Không cái nào ném ngoại lệ' contradicts null lesson",
+   "status": "fixed",
+   "current_quote": "Điểm chung là chúng không báo lỗi ở chỗ sinh ra. Tràn số (ở ngôn ngữ để int32 quay vòng) và sai số thực cho ra một giá trị trông hợp lý. Rỗng thì có sập - NullPointerException, TypeError - nhưng sập ở chỗ dùng"
+  },
+  {
+   "slug": "ghi-ngay-hay-ghi-theo-lo-va-do-tre-du-lieu",
+   "item": "quiz[1] code missing datetime import",
+   "status": "fixed",
+   "current_quote": "from datetime import datetime, timedelta (first line of the fence; running it prints 13:00, the keyed answer)"
+  },
+  {
+   "slug": "dia-chi-ip-va-ten-mien",
+   "item": "scenario cho: Friday-afternoon TTL drop + 24 h wait landed on 'Sáng thứ Bảy'",
+   "status": "fixed",
+   "current_quote": "Chiều thứ Bảy, đã qua đủ 24 giờ: mọi nơi đã làm mới bản ghi với giá trị ngắn."
+  },
+  {
+   "slug": "tcp-va-udp",
+   "item": "sections[2]: '150 ms nếu máy chủ ở nửa kia địa cầu' below physical minimum",
+   "status": "fixed",
+   "current_quote": "Cái giá là một vòng đi về trước byte dữ liệu đầu tiên - thường 150–300 ms khi máy chủ ở châu lục xa, như từ Việt Nam sang châu Âu hay Mỹ, vì ánh sáng trong cáp quang chỉ đi được chừng 200.000 km mỗi giây."
+  },
+  {
+   "slug": "ma-trang-thai-phan-hoi",
+   "item": "exercise.task rule made 408 -> 'sửa'",
+   "status": "fixed",
+   "current_quote": "Các mã khác: nhóm 2 \"xong\", nhóm 3 \"đi theo\", nhóm 4 còn lại (trừ 429, 408) \"sửa\", nhóm 5 \"chờ rồi thử lại\"."
+  },
+  {
+   "slug": "ma-hoa-duong-truyen",
+   "item": "opening explanation / openingOptions[2]: owner claim true only for DV",
+   "status": "fixed",
+   "current_quote": "Chứng chỉ phổ biến nhất - loại xác thực tên miền (DV), như của Let's Encrypt - chỉ chứng minh một điều ... Chỉ loại OV/EV mới kiểm thêm tổ chức đứng sau; distractor now: \"Chủ trang là doanh nghiệp có đăng ký, vì CA nào cũng xác minh điều đó\""
+  },
+  {
+   "slug": "hang-doi-va-xu-ly-bat-dong-bo",
+   "item": "scenario thu-lai: 'thư được gửi bù theo thứ tự'",
+   "status": "fixed",
+   "current_quote": "khi dịch vụ email sống lại, thư được gửi bù dần (không nhất thiết đúng thứ tự gửi)."
+  },
+  {
+   "slug": "do-luong-va-phan-vi",
+   "item": "opening explanation + diagram + sections[2]: exactly 1% slow is invisible to p95/p99",
+   "status": "fixed",
+   "current_quote": "chọn phân vị đủ cao: khi chậm đúng 1%, p99 vẫn là 50 mili giây, phải tới p99,9 mới thấy 15 giây. / diagram: \"Phân vị đủ cao (p99,9 khi 1% chậm) giữ lại phần đuôi\" / sections[2]: \"p99 vẫn là 50, y như trung vị ... p99,9 (phần tử thứ 999) là 15 giây\""
+  },
+  {
+   "slug": "do-luong-va-phan-vi",
+   "item": "quiz[1].explanation: 145 'gần gấp đôi' median 55",
+   "status": "fixed",
+   "current_quote": "145 là trung bình, bị một mẫu 1000 kéo lên hơn 2,5 lần trung vị 55"
+  }
+ ],
+ "new_problems": [
+  {
+   "slug": "on-tap-nen-tang-du-lieu",
+   "where": "quiz[1].explanation and sections[4] paragraph (Tầng hai)",
+   "quote": "ngoại lệ là bên đọc theo vị trí cột (SELECT *, INSERT không liệt kê cột) / trừ với bên đọc theo vị trí cột, như SELECT * gán vào bộ theo thứ tự hay INSERT không liệt kê cột",
+   "why": "Re-introduces the reader/writer muddle that the luoc-do-du-lieu-la-hop-dong fix just corrected: that lesson now teaches INSERT without a column list is 'bên ghi theo vị trí', while the review of the same stage calls it a positional reader. Not a mis-key (the keyed option is still right), but the review contradicts the lesson it reviews.",
+   "severity": "minor"
+  },
+  {
+   "slug": "bien-tham-chieu-va-ban-sao",
+   "where": "scenario node copy-nong (bad ending for choice 'Giữ mặc định, gọi copy() khi trả về giỏ hàng')",
+   "quote": "copy() chỉ chép ra một bản lúc trả về, còn danh sách mặc định gốc vẫn được append qua mọi lần gọi. Giỏ thứ năm mở ra đã có sẵn đồ của bốn khách trước",
+   "why": "In the setup the customer adds items to the cart the function returns ('Khách A thêm một chiếc áo'). If tao_gio_hang returns san_pham.copy(), every caller gets a fresh copy of the still-empty default and the bug described does not recur; the ending only follows if the function itself appends into the default, which the scenario never says. A learner who understood shallow copy can defend this choice and is sent to a bad ending. (Pre-existing, not from the correction pass.)",
+   "severity": "minor"
+  },
+  {
+   "slug": "sao-luu-va-khoi-phuc",
+   "where": "scenario node bao",
+   "quote": "Sếp thấy rõ: mất tối đa một ngày dữ liệu, ngừng khoảng nửa ngày.",
+   "why": "The corrected conceptTable now says the nightly worst case is 'một ngày cộng thời gian chạy bản sao lưu', and quiz[3] keys 1 day 0:10. The scenario still states the old 'tối đa một ngày' figure the fix retired.",
+   "severity": "minor"
+  },
+  {
+   "slug": "van-ban-unicode-va-ma-hoa",
+   "where": "scenario node cat-byte, good choice",
+   "quote": "Tăng cột đủ cho nhiều byte và giới hạn hiển thị theo ký tự người đọc",
+   "why": "Residual of the fixed item: the setup says the 20-byte limit is a print box ('cắt họ tên còn 20 byte cho vừa ô in'), not a column; the correction fixed the bad choice's wording but the good choice still talks about a column.",
+   "severity": "minor"
+  },
+  {
+   "slug": "giao-dich-va-tinh-toan-ven",
+   "where": "quiz[0] fenced code",
+   "quote": "try:\n    db.execute(\"UPDATE tk SET so_du = so_du + 500 WHERE ten = 'B'\") ... except sqlite3.IntegrityError:",
+   "why": "Snippet asks 'Đoạn mã này in ra gì?' but uses db and sqlite3 with no import or connection; the setup (table, CHECK, A=70/B=80, autocommit) is only in prose. Run as shown it raises NameError - same class of defect as the ghi-ngay import fix. With the prose setup supplied (sqlite3, isolation_level=None) the keyed output \"lỗi\" then [('A', 70), ('B', 580)] is correct (verified).",
+   "severity": "minor"
+  },
+  {
+   "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+   "where": "quiz[0] fenced code",
+   "quote": "ma = hashlib.sha256(sdt.encode()).hexdigest()",
+   "why": "sdt is never defined in the fence (NameError if run). The question asks 'Vấn đề là gì?' rather than for output, so the key is unaffected; listed only because the fence is not complete code.",
+   "severity": "minor"
+  },
+  {
+   "slug": "luoc-do-du-lieu-la-hop-dong",
+   "where": "scenario: node bat-dau vs node xoa-som",
+   "quote": "báo cáo hàng tháng của đội khác ... / Báo cáo cuối quý vẫn gọi sdt",
+   "why": "The same reader is monthly in the setup and quarterly in the ending.",
+   "severity": "minor"
+  },
+  {
+   "slug": "so-nguyen-va-tran-so",
+   "where": "scenario: choice vs node dat-tran",
+   "quote": "Đặt trần đếm ở 2 tỷ và bỏ qua các lượt xem sau đó / Bộ đếm đứng im ở 2.147.483.647. Người sáng tạo nội dung thấy video đạt triệu lượt mà bảng không tăng nữa",
+   "why": "Choice says the cap is 2 tỷ, ending says it froze at 2.147.483.647; 'đạt triệu lượt' for a video past two billion reads wrong (presumably 'thêm hàng triệu lượt').",
+   "severity": "minor"
+  },
+  {
+   "slug": "gioi-han-toc-do-goi",
+   "where": "quiz[4].options[3] (distractor)",
+   "quote": "Người gọi dồn gấp đôi hạn mức quanh ranh giới hai phút",
+   "why": "Question asks what rate limiting does NOT solve. The lesson's own body teaches that the naive fixed-window rate limiter does not solve exactly this ('trong hai giây, họ gửi gấp đôi mức cho phép'); only the token bucket does. A learner who understood the lesson can defend this distractor; the explanation silently narrows 'giới hạn tốc độ' to 'xô token'.",
+   "severity": "minor"
+  },
+  {
+   "slug": "dau-vao-khong-dang-tin",
+   "where": "quiz[4].options[1] (distractor)",
+   "quote": "Ở tầng gần cơ sở dữ liệu nhất để chắc chắn không bỏ sót đường nào",
+   "why": "Two lessons earlier xac-thuc-va-uy-quyen teaches, with the same rationale, 'Kiểm quyền đặt ở tầng gần dữ liệu nhất, để mọi đường gọi ... đều đi qua cùng một cửa'. The question is about input validation (different concern), but the distractor reuses the neighbouring lesson's correct rule almost verbatim, so it reads as defensible.",
+   "severity": "minor"
+  },
+  {
+   "slug": "http-yeu-cau-va-phan-hoi",
+   "where": "sections[3] paragraph",
+   "quote": "vì hạ tầng đọc phương thức để quyết định có được lưu đệm hay thử lại hay không - hai bài nữa sẽ nói kỹ",
+   "why": "Lesson order is http (44) → ma-trang-thai (45) → api-la-hop-dong (46) → tai-nguyen-va-phuong-thuc (47). The safe/idempotent/cache material is in tai-nguyen-va-phuong-thuc, three lessons later, not two.",
+   "severity": "minor"
+  },
+  {
+   "slug": "api-la-hop-dong",
+   "where": "closing.lines[0] vs sections[6] paragraph",
+   "quote": "nên mọi thay đổi bắt đầu bằng việc đo xem ai còn đang đọc.",
+   "why": "The body says the opposite is measurable only by caller, not by reader: 'Bạn không đo được ai đọc trường nào ... Thứ đo được là ai còn gọi'. The closing line reintroduces 'who is still reading' as the thing to measure.",
+   "severity": "minor"
+  },
+  {
+   "slug": "on-tap-mang-va-dich-vu",
+   "where": "quiz[2].explanation (and sections[6] comparison 'đo bằng phân vị p95, p99')",
+   "quote": "nếu một phần trăm lời gọi mất mười lăm giây thì trung bình chỉ lên khoảng 200 mili giây ... Phân vị không làm con số nhỏ đi hay dễ đạt hơn ... nó chỉ không cho phần đuôi trốn",
+   "why": "Uses the exact 1%-at-15 s example that the corrected do-luong-va-phan-vi now says p95/p99 do NOT reveal ('khi chậm đúng 1%, p99 vẫn là 50 mili giây'), while the review lesson recommends p95/p99. Not wrong in general, but it re-states the implication the do-luong fix removed.",
+   "severity": "minor"
+  }
+ ],
+ "note": "13 new_problems (all minor) fixed by the coordinator on 2026-11-08 after verification; not re-verified by a third reader."
+}

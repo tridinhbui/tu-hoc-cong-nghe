@@ -303,7 +303,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 24,
       "fromTitle": "Văn bản: chuỗi này dài bao nhiêu ký tự?",
-      "text": "Byte, đơn vị mã và ký tự người đọc là ba đơn vị đo khác nhau của văn bản.",
+      "text": "Byte, điểm mã, đơn vị mã và ký tự người đọc là bốn cách đo khác nhau của cùng một chuỗi.",
       "distractors": [
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu.",
         "CSV mất thông tin kiểu và không mô tả được dữ liệu lồng nhau."
@@ -387,7 +387,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 30,
       "fromTitle": "Thời gian: mốc tuyệt đối và cách con người đọc nó",
-      "text": "Lưu mốc tuyệt đối theo giờ chuẩn quốc tế, đổi sang giờ địa phương khi hiển thị.",
+      "text": "Lưu mốc tuyệt đối theo UTC, đổi sang giờ địa phương khi hiển thị.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu."
@@ -416,7 +416,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 24,
       "fromTitle": "Văn bản: chuỗi này dài bao nhiêu ký tự?",
-      "text": "Byte, đơn vị mã và ký tự người đọc là ba đơn vị đo khác nhau của văn bản.",
+      "text": "Byte, điểm mã, đơn vị mã và ký tự người đọc là bốn cách đo khác nhau của cùng một chuỗi.",
       "distractors": [
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu.",
         "CSV mất thông tin kiểu và không mô tả được dữ liệu lồng nhau."
@@ -430,7 +430,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
       "distractors": [
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
@@ -447,10 +447,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 33,
       "fromTitle": "Chuẩn hoá: mỗi sự thật chỉ nên nằm ở một chỗ",
-      "text": "Chuẩn hoá đưa mỗi sự thật về một chỗ duy nhất, các bảng khác trỏ tới bằng định danh.",
+      "text": "Dữ liệu lặp không tốn đĩa mà tốn sự nhất quán: mỗi lần sửa phải chạm đủ mọi bản chép.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
@@ -470,7 +470,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
@@ -498,7 +498,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 36,
       "fromTitle": "Chất lượng dữ liệu: đo trước khi tin vào con số",
-      "text": "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ.",
+      "text": "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
         "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng."
@@ -518,16 +518,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 37,
       "fromTitle": "Nhật ký: dữ liệu về chính hệ thống của bạn",
-      "text": "Mã định danh yêu cầu là thứ nối các dòng nhật ký rời rạc thành một chuỗi.",
+      "text": "Mã yêu cầu (request ID) được cấp ở cửa vào và truyền theo header qua mọi dịch vụ, nên lọc theo nó là dựng lại được hành trình.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
       "fromDay": 30,
       "fromTitle": "Thời gian: mốc tuyệt đối và cách con người đọc nó",
-      "text": "Lưu mốc tuyệt đối theo giờ chuẩn quốc tế, đổi sang giờ địa phương khi hiển thị.",
+      "text": "Lưu mốc tuyệt đối theo UTC, đổi sang giờ địa phương khi hiển thị.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu."
@@ -538,10 +538,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 38,
       "fromTitle": "Sao lưu: bản chưa khôi phục thử thì chưa phải bản sao lưu",
-      "text": "Bản sao lưu chưa khôi phục thử chỉ là một giả định, không phải sự bảo đảm.",
+      "text": "RPO và RTO là mục tiêu chốt trước: mất tối đa bao nhiêu dữ liệu, ngừng tối đa bao lâu; lịch sao lưu được chọn để đạt chúng.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
@@ -558,9 +558,9 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 39,
       "fromTitle": "Dữ liệu cá nhân: thứ không thu thập thì không làm rò rỉ được",
-      "text": "Thu thập tối thiểu: không lưu trường nào mà nghiệp vụ không thật sự cần.",
+      "text": "Thu thập tối thiểu: không lưu trường nào mà nghiệp vụ không thật sự cần, và lưu ở dạng ít chi tiết nhất đủ dùng.",
       "distractors": [
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ.",
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị.",
         "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng."
       ]
     },
@@ -570,7 +570,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
       "distractors": [
         "Kiểu tham chiếu lưu địa chỉ; phép gán sao chép địa chỉ chứ không sao chép dữ liệu.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -578,19 +578,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 40,
       "fromTitle": "Ôn tập: từ một dãy bit tới một hệ thống đáng tin",
-      "text": "Kiểu dữ liệu quyết định cả giá trị lẫn phép toán hợp lệ trên một vùng bit.",
+      "text": "Kiểu dữ liệu quyết định cách đọc một vùng bit và phép toán nào hợp lệ trên nó.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
       "fromDay": 33,
       "fromTitle": "Chuẩn hoá: mỗi sự thật chỉ nên nằm ở một chỗ",
-      "text": "Chuẩn hoá đưa mỗi sự thật về một chỗ duy nhất, các bảng khác trỏ tới bằng định danh.",
+      "text": "Dữ liệu lặp không tốn đĩa mà tốn sự nhất quán: mỗi lần sửa phải chạm đủ mọi bản chép.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -601,7 +601,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Dữ liệu đi thành gói rời, mỗi gói tự tìm đường qua các thiết bị trung gian.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     },
     {
@@ -610,7 +610,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -618,10 +618,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 42,
       "fromTitle": "Địa chỉ và tên miền: bước đầu tiên của mọi lần gọi mạng",
-      "text": "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi.",
+      "text": "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -629,16 +629,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 43,
       "fromTitle": "Bảo đảm hay nhanh: hai cách gửi dữ liệu",
-      "text": "Cách bảo đảm giữ đúng thứ tự và gửi lại gói mất, đổi lại có độ trễ và nghẽn dòng.",
+      "text": "TCP bắt tay, đánh số từng byte, xác nhận và gửi lại, nên giao đủ và đúng thứ tự - đổi lại là thời gian chờ.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     },
     {
       "fromDay": 36,
       "fromTitle": "Chất lượng dữ liệu: đo trước khi tin vào con số",
-      "text": "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ.",
+      "text": "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
         "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng."
@@ -649,19 +649,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 44,
       "fromTitle": "Yêu cầu và phản hồi: hình dạng của một lần gọi",
-      "text": "Một yêu cầu gồm phương thức, địa chỉ, tiêu đề và nội dung; phản hồi cũng có cấu trúc tương tự.",
+      "text": "Một yêu cầu HTTP/1.1 là văn bản: dòng yêu cầu, tiêu đề, một dòng trống, rồi nội dung.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     },
     {
       "fromDay": 37,
       "fromTitle": "Nhật ký: dữ liệu về chính hệ thống của bạn",
-      "text": "Mã định danh yêu cầu là thứ nối các dòng nhật ký rời rạc thành một chuỗi.",
+      "text": "Mã yêu cầu (request ID) được cấp ở cửa vào và truyền theo header qua mọi dịch vụ, nên lọc theo nó là dựng lại được hành trình.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -669,7 +669,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 45,
       "fromTitle": "Mã trạng thái: lỗi của ai, và có nên thử lại không",
-      "text": "Nhóm lỗi người gọi nghĩa là sửa yêu cầu rồi hãy gọi lại.",
+      "text": "Nhóm 4: người gọi phải đổi yêu cầu - trừ 429 và 408, hai mã nói 'chờ rồi gọi lại'.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng."
@@ -678,10 +678,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 38,
       "fromTitle": "Sao lưu: bản chưa khôi phục thử thì chưa phải bản sao lưu",
-      "text": "Bản sao lưu chưa khôi phục thử chỉ là một giả định, không phải sự bảo đảm.",
+      "text": "RPO và RTO là mục tiêu chốt trước: mất tối đa bao nhiêu dữ liệu, ngừng tối đa bao lâu; lịch sao lưu được chọn để đạt chúng.",
       "distractors": [
         "Khoá ngoại bảo đảm cột tham chiếu luôn trỏ tới một dòng có thật.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -692,15 +692,15 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
       "distractors": [
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     },
     {
       "fromDay": 39,
       "fromTitle": "Dữ liệu cá nhân: thứ không thu thập thì không làm rò rỉ được",
-      "text": "Thu thập tối thiểu: không lưu trường nào mà nghiệp vụ không thật sự cần.",
+      "text": "Thu thập tối thiểu: không lưu trường nào mà nghiệp vụ không thật sự cần, và lưu ở dạng ít chi tiết nhất đủ dùng.",
       "distractors": [
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ.",
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị.",
         "Không có chỉ mục thì thời gian truy vấn tăng tỷ lệ với số dòng của bảng."
       ]
     }
@@ -718,10 +718,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 40,
       "fromTitle": "Ôn tập: từ một dãy bit tới một hệ thống đáng tin",
-      "text": "Kiểu dữ liệu quyết định cả giá trị lẫn phép toán hợp lệ trên một vùng bit.",
+      "text": "Kiểu dữ liệu quyết định cách đọc một vùng bit và phép toán nào hợp lệ trên nó.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -729,7 +729,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 48,
       "fromTitle": "Bạn là ai và bạn được phép làm gì",
-      "text": "Xác thực trả lời bạn là ai; uỷ quyền trả lời bạn được làm gì với thứ này.",
+      "text": "Xác thực trả lời bạn là ai (thất bại thì 401); uỷ quyền trả lời bạn được làm gì với thứ này (thất bại thì 403).",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng."
@@ -741,7 +741,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Dữ liệu đi thành gói rời, mỗi gói tự tìm đường qua các thiết bị trung gian.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -758,10 +758,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 42,
       "fromTitle": "Địa chỉ và tên miền: bước đầu tiên của mọi lần gọi mạng",
-      "text": "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi.",
+      "text": "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Dữ liệu hỏng không báo lỗi, nên phải kiểm tra chủ động và định kỳ."
+        "Bốn phép đo bắt phần lớn lỗi: thiếu, trùng, ngoài khoảng, và phân bố lạ của giá trị."
       ]
     }
   ],
@@ -778,10 +778,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 43,
       "fromTitle": "Bảo đảm hay nhanh: hai cách gửi dữ liệu",
-      "text": "Cách bảo đảm giữ đúng thứ tự và gửi lại gói mất, đổi lại có độ trễ và nghẽn dòng.",
+      "text": "TCP bắt tay, đánh số từng byte, xác nhận và gửi lại, nên giao đủ và đúng thứ tự - đổi lại là thời gian chờ.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     }
   ],
@@ -798,10 +798,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 44,
       "fromTitle": "Yêu cầu và phản hồi: hình dạng của một lần gọi",
-      "text": "Một yêu cầu gồm phương thức, địa chỉ, tiêu đề và nội dung; phản hồi cũng có cấu trúc tương tự.",
+      "text": "Một yêu cầu HTTP/1.1 là văn bản: dòng yêu cầu, tiêu đề, một dòng trống, rồi nội dung.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     }
   ],
@@ -818,7 +818,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 45,
       "fromTitle": "Mã trạng thái: lỗi của ai, và có nên thử lại không",
-      "text": "Nhóm lỗi người gọi nghĩa là sửa yêu cầu rồi hãy gọi lại.",
+      "text": "Nhóm 4: người gọi phải đổi yêu cầu - trừ 429 và 408, hai mã nói 'chờ rồi gọi lại'.",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng."
@@ -841,7 +841,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
       "distractors": [
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng.",
-        "Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi."
+        "Bộ định tuyến chỉ hiểu địa chỉ IP; tên miền là lớp gián tiếp để đổi máy phía sau mà không đổi tên."
       ]
     }
   ],
@@ -878,7 +878,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 48,
       "fromTitle": "Bạn là ai và bạn được phép làm gì",
-      "text": "Xác thực trả lời bạn là ai; uỷ quyền trả lời bạn được làm gì với thứ này.",
+      "text": "Xác thực trả lời bạn là ai (thất bại thì 401); uỷ quyền trả lời bạn được làm gì với thứ này (thất bại thì 403).",
       "distractors": [
         "Hợp đồng là hành vi quan sát được, không chỉ là tài liệu đã viết.",
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng."
@@ -909,7 +909,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 57,
       "fromTitle": "Phiên bản: sống chung với nhiều thế hệ máy khách",
-      "text": "Chỉ ra phiên bản mới khi thay đổi phá vỡ tương thích, vì mỗi phiên bản là chi phí bảo trì.",
+      "text": "Chỉ ra phiên bản mới khi thay đổi phá vỡ tương thích; thêm trường mới không phá máy khách biết bỏ qua trường lạ.",
       "distractors": [
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng.",
         "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào."
@@ -929,9 +929,9 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 58,
       "fromTitle": "Đo lường: vì sao giá trị trung bình nói dối",
-      "text": "Trung bình che mất phần đuôi, nên đọc theo phân vị 95 và 99.",
+      "text": "Trung bình che mất phần đuôi; phân vị p chỉ thấy phần đuôi chiếm hơn (100 − p)% số lần gọi.",
       "distractors": [
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã.",
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi.",
         "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào."
       ]
     },
@@ -952,7 +952,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     },
     {
@@ -989,7 +989,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 61,
       "fromTitle": "Dựng mã: từ văn bản tới thứ máy chạy được",
-      "text": "Bước dựng biến mã nguồn thành sản phẩm chạy được, và nó phụ thuộc vào môi trường.",
+      "text": "Bước dựng (build) đọc mã nguồn cùng mọi thứ trên máy chạy nó; cái gì không khai báo thì mỗi máy tự điền.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1009,7 +1009,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 62,
       "fromTitle": "Phụ thuộc: mã bạn không viết nhưng vẫn phải chịu trách nhiệm",
-      "text": "Phần lớn mã chạy trong sản phẩm của bạn là mã bạn không viết.",
+      "text": "Khoảng phiên bản (semver range) để registry chọn hộ bạn lúc cài; tệp khoá (lockfile) ghi lại lựa chọn đó.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1029,7 +1029,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 63,
       "fromTitle": "Số phiên bản: một lời hứa, không phải một cái nhãn",
-      "text": "Số phiên bản mô tả rủi ro cho người nhận, không mô tả công sức của người phát hành.",
+      "text": "SemVer: MAJOR khi phá vỡ tương thích, MINOR khi thêm, PATCH khi sửa lỗi; tăng một phần thì các phần bên phải về 0.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1049,7 +1049,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 64,
       "fromTitle": "Cấu hình: thứ khác nhau giữa các môi trường",
-      "text": "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã.",
+      "text": "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1058,7 +1058,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 57,
       "fromTitle": "Phiên bản: sống chung với nhiều thế hệ máy khách",
-      "text": "Chỉ ra phiên bản mới khi thay đổi phá vỡ tương thích, vì mỗi phiên bản là chi phí bảo trì.",
+      "text": "Chỉ ra phiên bản mới khi thay đổi phá vỡ tương thích; thêm trường mới không phá máy khách biết bỏ qua trường lạ.",
       "distractors": [
         "Bộ nhớ đệm tồn tại ở nhiều tầng cùng lúc, và mỗi tầng có vòng đời riêng.",
         "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào."
@@ -1072,15 +1072,15 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
       "distractors": [
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     },
     {
       "fromDay": 58,
       "fromTitle": "Đo lường: vì sao giá trị trung bình nói dối",
-      "text": "Trung bình che mất phần đuôi, nên đọc theo phân vị 95 và 99.",
+      "text": "Trung bình che mất phần đuôi; phân vị p chỉ thấy phần đuôi chiếm hơn (100 − p)% số lần gọi.",
       "distractors": [
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã.",
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi.",
         "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào."
       ]
     }
@@ -1092,7 +1092,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     },
     {
@@ -1101,7 +1101,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Mọi kiểm tra ở phía máy khách chỉ để cải thiện trải nghiệm, không phải hàng rào.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     }
   ],
@@ -1109,7 +1109,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 67,
       "fromTitle": "Tích hợp liên tục: máy chạy kiểm thử thay cho lời hứa",
-      "text": "Cổng tự động biến quy ước thành thứ không phụ thuộc trí nhớ hay áp lực.",
+      "text": "Tích hợp liên tục (CI) là gộp thay đổi nhỏ thường xuyên, và để máy kiểm tra mỗi thay đổi trước khi gộp.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1129,7 +1129,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 68,
       "fromTitle": "Độ phủ: con số dễ đạt và dễ hiểu sai",
-      "text": "Độ phủ đo dòng được chạy qua, không đo điều được khẳng định.",
+      "text": "Độ phủ đếm dòng được chạy qua; lệnh assert nằm ngoài tầm nhìn của nó.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1138,7 +1138,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 61,
       "fromTitle": "Dựng mã: từ văn bản tới thứ máy chạy được",
-      "text": "Bước dựng biến mã nguồn thành sản phẩm chạy được, và nó phụ thuộc vào môi trường.",
+      "text": "Bước dựng (build) đọc mã nguồn cùng mọi thứ trên máy chạy nó; cái gì không khai báo thì mỗi máy tự điền.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1158,7 +1158,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 62,
       "fromTitle": "Phụ thuộc: mã bạn không viết nhưng vẫn phải chịu trách nhiệm",
-      "text": "Phần lớn mã chạy trong sản phẩm của bạn là mã bạn không viết.",
+      "text": "Khoảng phiên bản (semver range) để registry chọn hộ bạn lúc cài; tệp khoá (lockfile) ghi lại lựa chọn đó.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1178,7 +1178,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 63,
       "fromTitle": "Số phiên bản: một lời hứa, không phải một cái nhãn",
-      "text": "Số phiên bản mô tả rủi ro cho người nhận, không mô tả công sức của người phát hành.",
+      "text": "SemVer: MAJOR khi phá vỡ tương thích, MINOR khi thêm, PATCH khi sửa lỗi; tăng một phần thì các phần bên phải về 0.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1189,7 +1189,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 71,
       "fromTitle": "Cờ tính năng: tách lúc triển khai khỏi lúc phát hành",
-      "text": "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra.",
+      "text": "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1198,7 +1198,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 64,
       "fromTitle": "Cấu hình: thứ khác nhau giữa các môi trường",
-      "text": "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã.",
+      "text": "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1209,10 +1209,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 72,
       "fromTitle": "Triển khai: thay máy đang chạy mà không ai nhận ra",
-      "text": "Triển khai từng phần biến lỗi toàn phần thành lỗi cục bộ trong thời gian ngắn.",
+      "text": "Không gián đoạn nghĩa là máy mới báo sẵn sàng trước, máy cũ làm nốt yêu cầu dở rồi mới tắt.",
       "distractors": [
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay."
       ]
     },
     {
@@ -1221,7 +1221,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
       "distractors": [
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     }
   ],
@@ -1229,10 +1229,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 73,
       "fromTitle": "Đổi cấu trúc dữ liệu: phần không quay lui được",
-      "text": "Thay đổi cấu trúc dữ liệu phải tương thích với cả bản mã cũ lẫn bản mới.",
+      "text": "Mỗi trạng thái của lược đồ phải dùng được cho cả bản mã cũ lẫn bản mới, vì hai bản cùng chạy.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra."
       ]
     },
     {
@@ -1241,7 +1241,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
-        "Cấu hình là thứ khác nhau giữa các môi trường; mọi thứ khác thuộc về mã."
+        "Cấu hình là thứ khác nhau giữa các môi trường; quy tắc nghiệp vụ thuộc về mã dù có thể đổi."
       ]
     }
   ],
@@ -1249,16 +1249,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 74,
       "fromTitle": "Quan sát được: biết hệ thống đang làm gì lúc này",
-      "text": "Chỉ số phát hiện bất thường, nhật ký giải thích một trường hợp, vết chỉ ra thời gian đi đâu.",
+      "text": "Chỉ số phát hiện, vết khoanh vùng, nhật ký giải thích - và mỗi loại rẻ ở đúng chỗ loại kia đắt.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra."
       ]
     },
     {
       "fromDay": 67,
       "fromTitle": "Tích hợp liên tục: máy chạy kiểm thử thay cho lời hứa",
-      "text": "Cổng tự động biến quy ước thành thứ không phụ thuộc trí nhớ hay áp lực.",
+      "text": "Tích hợp liên tục (CI) là gộp thay đổi nhỏ thường xuyên, và để máy kiểm tra mỗi thay đổi trước khi gộp.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1269,16 +1269,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 75,
       "fromTitle": "Cảnh báo: đánh thức người đúng, vì việc đáng thức",
-      "text": "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
+      "text": "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
       "distractors": [
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra.",
-        "Thay đổi cấu trúc dữ liệu phải tương thích với cả bản mã cũ lẫn bản mới."
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra.",
+        "Mỗi trạng thái của lược đồ phải dùng được cho cả bản mã cũ lẫn bản mới, vì hai bản cùng chạy."
       ]
     },
     {
       "fromDay": 68,
       "fromTitle": "Độ phủ: con số dễ đạt và dễ hiểu sai",
-      "text": "Độ phủ đo dòng được chạy qua, không đo điều được khẳng định.",
+      "text": "Độ phủ đếm dòng được chạy qua; lệnh assert nằm ngoài tầm nhìn của nó.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1289,10 +1289,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 76,
       "fromTitle": "Sự cố: khôi phục trước, hiểu nguyên nhân sau",
-      "text": "Khôi phục và điều tra là hai việc tách biệt; chỉ việc đầu là gấp.",
+      "text": "Khôi phục và điều tra là hai việc; chỉ việc đầu là gấp, và nó không cần biết nguyên nhân.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
@@ -1311,8 +1311,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Sau sự cố: tìm nguyên nhân, không tìm người",
       "text": "Con người mắc lỗi là hằng số; thứ thay đổi được là hệ thống quanh họ.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
@@ -1329,16 +1329,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 78,
       "fromTitle": "Nợ kỹ thuật: khoản vay có lãi, không phải rác",
-      "text": "Nợ kỹ thuật là lựa chọn có ý thức kèm kế hoạch trả, không phải mọi đoạn mã xấu.",
+      "text": "Nợ kỹ thuật là mọi lối tắt làm thay đổi sau tốn hơn; vay có ý thức và ghi sổ là cách dùng nó như công cụ.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 71,
       "fromTitle": "Cờ tính năng: tách lúc triển khai khỏi lúc phát hành",
-      "text": "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra.",
+      "text": "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra.",
       "distractors": [
         "Bí mật đã vào kho mã thì coi như đã lộ, kể cả với kho riêng tư.",
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng."
@@ -1351,17 +1351,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Tài liệu: viết cho người sáu tháng sau, thường là chính bạn",
       "text": "Mã và kiểm thử nói cái gì và như thế nào; chỉ tài liệu nói vì sao.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 72,
       "fromTitle": "Triển khai: thay máy đang chạy mà không ai nhận ra",
-      "text": "Triển khai từng phần biến lỗi toàn phần thành lỗi cục bộ trong thời gian ngắn.",
+      "text": "Không gián đoạn nghĩa là máy mới báo sẵn sàng trước, máy cũ làm nốt yêu cầu dở rồi mới tắt.",
       "distractors": [
         "Bài kiểm thử càng nhỏ càng nhanh và càng chỉ rõ chỗ hỏng.",
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay."
       ]
     }
   ],
@@ -1369,19 +1369,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 80,
       "fromTitle": "Ôn tập: đường đi từ một dòng mã tới người dùng",
-      "text": "Bước dựng phải lặp lại được, nếu không thì mọi kết luận từ kiểm thử đều yếu.",
+      "text": "Bước dựng phải lặp lại được, nếu không thì mọi kết luận từ kiểm thử nói về một bản khác bản đang chạy.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 73,
       "fromTitle": "Đổi cấu trúc dữ liệu: phần không quay lui được",
-      "text": "Thay đổi cấu trúc dữ liệu phải tương thích với cả bản mã cũ lẫn bản mới.",
+      "text": "Mỗi trạng thái của lược đồ phải dùng được cho cả bản mã cũ lẫn bản mới, vì hai bản cùng chạy.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra."
       ]
     }
   ],
@@ -1391,17 +1391,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Đo cái gì: chỉ số nói lên điều bạn cần biết",
       "text": "Một chỉ số chỉ có nghĩa khi bạn nói rõ nó thay mặt cho điều gì.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 74,
       "fromTitle": "Quan sát được: biết hệ thống đang làm gì lúc này",
-      "text": "Chỉ số phát hiện bất thường, nhật ký giải thích một trường hợp, vết chỉ ra thời gian đi đâu.",
+      "text": "Chỉ số phát hiện, vết khoanh vùng, nhật ký giải thích - và mỗi loại rẻ ở đúng chỗ loại kia đắt.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra."
       ]
     }
   ],
@@ -1409,19 +1409,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 82,
       "fromTitle": "Chỉ số phù phiếm: con số chỉ biết tăng",
-      "text": "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề.",
+      "text": "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
         "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi."
       ]
     },
     {
       "fromDay": 75,
       "fromTitle": "Cảnh báo: đánh thức người đúng, vì việc đáng thức",
-      "text": "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
+      "text": "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
       "distractors": [
-        "Triển khai là kỹ thuật; phát hành là quyết định kinh doanh - cờ tách hai việc ra.",
-        "Thay đổi cấu trúc dữ liệu phải tương thích với cả bản mã cũ lẫn bản mới."
+        "Triển khai (deploy) là việc kỹ thuật; phát hành (release) là quyết định sản phẩm - cờ tách hai việc ra.",
+        "Mỗi trạng thái của lược đồ phải dùng được cho cả bản mã cũ lẫn bản mới, vì hai bản cùng chạy."
       ]
     }
   ],
@@ -1431,17 +1431,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Nhóm theo thời điểm: tách chất lượng khỏi quy mô",
       "text": "Nhóm theo thời điểm bắt đầu tách chất lượng sản phẩm khỏi quy mô, và đường cong giữ chân của từng nhóm là thứ đáng đọc.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 76,
       "fromTitle": "Sự cố: khôi phục trước, hiểu nguyên nhân sau",
-      "text": "Khôi phục và điều tra là hai việc tách biệt; chỉ việc đầu là gấp.",
+      "text": "Khôi phục và điều tra là hai việc; chỉ việc đầu là gấp, và nó không cần biết nguyên nhân.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1451,8 +1451,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Phễu: tìm chỗ người dùng rơi ra",
       "text": "Chia hành trình thành bước để biến một con số tổng thành một danh sách việc.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
@@ -1460,8 +1460,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Sau sự cố: tìm nguyên nhân, không tìm người",
       "text": "Con người mắc lỗi là hằng số; thứ thay đổi được là hệ thống quanh họ.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1471,17 +1471,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Thử nghiệm A/B: so với chính mình, cùng thời điểm",
       "text": "Chia ngẫu nhiên và chạy song song là thứ tách tác động của thay đổi khỏi nhiễu bên ngoài.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 78,
       "fromTitle": "Nợ kỹ thuật: khoản vay có lãi, không phải rác",
-      "text": "Nợ kỹ thuật là lựa chọn có ý thức kèm kế hoạch trả, không phải mọi đoạn mã xấu.",
+      "text": "Nợ kỹ thuật là mọi lối tắt làm thay đổi sau tốn hơn; vay có ý thức và ghi sổ là cách dùng nó như công cụ.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1491,8 +1491,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Cỡ mẫu: vì sao thử nghiệm cần lâu hơn bạn tưởng",
       "text": "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
@@ -1500,8 +1500,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Tài liệu: viết cho người sáu tháng sau, thường là chính bạn",
       "text": "Mã và kiểm thử nói cái gì và như thế nào; chỉ tài liệu nói vì sao.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1511,17 +1511,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Đi cùng nhau không có nghĩa là gây ra nhau",
       "text": "Hai đại lượng đi cùng nhau có thể do nhân quả ngược chiều hoặc do nguyên nhân thứ ba.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     },
     {
       "fromDay": 80,
       "fromTitle": "Ôn tập: đường đi từ một dòng mã tới người dùng",
-      "text": "Bước dựng phải lặp lại được, nếu không thì mọi kết luận từ kiểm thử đều yếu.",
+      "text": "Bước dựng phải lặp lại được, nếu không thì mọi kết luận từ kiểm thử nói về một bản khác bản đang chạy.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1529,10 +1529,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 88,
       "fromTitle": "Một chỉ số dẫn dắt: thứ cả đội cùng nhìn",
-      "text": "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+      "text": "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
       "distractors": [
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
@@ -1540,8 +1540,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Đo cái gì: chỉ số nói lên điều bạn cần biết",
       "text": "Một chỉ số chỉ có nghĩa khi bạn nói rõ nó thay mặt cho điều gì.",
       "distractors": [
-        "Cảnh báo phải gắn với triệu chứng người dùng cảm nhận, không với chỉ số tài nguyên.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Chỉ đánh thức người khi có người đang hoặc sắp bị ảnh hưởng và có việc làm được ngay.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1549,18 +1549,18 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 89,
       "fromTitle": "Định nghĩa chỉ số: con số đổi vì cách tính đổi",
-      "text": "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được.",
+      "text": "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được (single source of truth).",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
       "fromDay": 82,
       "fromTitle": "Chỉ số phù phiếm: con số chỉ biết tăng",
-      "text": "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề.",
+      "text": "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
         "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi."
       ]
     }
@@ -1569,10 +1569,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 90,
       "fromTitle": "Nói chuyện với người dùng: thứ số liệu không nói được",
-      "text": "Số liệu trả lời cái gì và ở đâu; phản hồi định tính trả lời vì sao.",
+      "text": "Số liệu trả lời cái gì và ở đâu; phỏng vấn người dùng (user interview) và xem lại phiên (session replay) trả lời vì sao.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
@@ -1580,8 +1580,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Nhóm theo thời điểm: tách chất lượng khỏi quy mô",
       "text": "Nhóm theo thời điểm bắt đầu tách chất lượng sản phẩm khỏi quy mô, và đường cong giữ chân của từng nhóm là thứ đáng đọc.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1589,10 +1589,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 91,
       "fromTitle": "Ước lượng: vì sao nó luôn thấp hơn thực tế",
-      "text": "Sai lệch của ước lượng không đối xứng: nó lệch về phía lâu hơn.",
+      "text": "Sai lệch của ước lượng không đối xứng: xong sớm chỉ bớt được ít, gặp chuyện thì mất nhiều.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
@@ -1600,8 +1600,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Phễu: tìm chỗ người dùng rơi ra",
       "text": "Chia hành trình thành bước để biến một con số tổng thành một danh sách việc.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1609,9 +1609,9 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 92,
       "fromTitle": "Chia nhỏ: giao từng phần thay vì giao một lần",
-      "text": "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+      "text": "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
         "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi."
       ]
     },
@@ -1620,8 +1620,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Thử nghiệm A/B: so với chính mình, cùng thời điểm",
       "text": "Chia ngẫu nhiên và chạy song song là thứ tách tác động của thay đổi khỏi nhiễu bên ngoài.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1629,10 +1629,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 93,
       "fromTitle": "Phạm vi, thời gian, chất lượng: chọn thứ để nhường",
-      "text": "Cắt phạm vi là lựa chọn có hậu quả rõ ràng và ai cũng nhìn thấy.",
+      "text": "Cắt phạm vi là lựa chọn có hậu quả rõ ràng, có người duyệt, và đảo ngược được ở đợt sau.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
@@ -1640,8 +1640,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Cỡ mẫu: vì sao thử nghiệm cần lâu hơn bạn tưởng",
       "text": "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1649,10 +1649,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 94,
       "fromTitle": "Ưu tiên: danh sách luôn dài hơn thời gian",
-      "text": "Chi phí trì hoãn phân biệt được những việc mà lợi ích đơn thuần không phân biệt nổi.",
+      "text": "Chi phí trì hoãn (Cost of Delay) phân biệt được những việc mà lợi ích đơn thuần không phân biệt nổi.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     },
     {
@@ -1660,8 +1660,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Đi cùng nhau không có nghĩa là gây ra nhau",
       "text": "Hai đại lượng đi cùng nhau có thể do nhân quả ngược chiều hoặc do nguyên nhân thứ ba.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn."
       ]
     }
   ],
@@ -1669,19 +1669,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 95,
       "fromTitle": "Nói không: mỗi lời đồng ý là một lời từ chối với việc khác",
-      "text": "Nhận thêm mà không bỏ bớt chỉ là hoãn lời từ chối, không phải tránh được nó.",
+      "text": "Cái giá của một lời đồng ý là giá trị của việc nó đẩy ra, không phải số giờ nó tốn.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được (single source of truth)."
       ]
     },
     {
       "fromDay": 88,
       "fromTitle": "Một chỉ số dẫn dắt: thứ cả đội cùng nhìn",
-      "text": "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+      "text": "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
       "distractors": [
-        "Chỉ số cộng dồn chỉ tăng nên không phát hiện được vấn đề.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Chỉ số phù phiếm (vanity metric) trông đẹp nhưng không dẫn tới quyết định; dạng hay gặp nhất là số cộng dồn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1689,19 +1689,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 96,
       "fromTitle": "Kiểm chứng trước khi xây: mua thông tin với giá rẻ",
-      "text": "Hành vi đã xảy ra là bằng chứng mạnh hơn nhiều so với ý kiến khi được hỏi.",
+      "text": "Kiểm chứng đáng làm khi xây đắt và khả năng mình sai cao; việc nhỏ, dễ gỡ hoặc gần như chắc chắn cần thì cứ làm.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     },
     {
       "fromDay": 89,
       "fromTitle": "Định nghĩa chỉ số: con số đổi vì cách tính đổi",
-      "text": "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được.",
+      "text": "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được (single source of truth).",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1711,17 +1711,17 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Thất bại phổ biến nhất: làm rất tốt một thứ không ai cần",
       "text": "Chất lượng kỹ thuật không bảo vệ được khỏi việc xây nhầm thứ.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     },
     {
       "fromDay": 90,
       "fromTitle": "Nói chuyện với người dùng: thứ số liệu không nói được",
-      "text": "Số liệu trả lời cái gì và ở đâu; phản hồi định tính trả lời vì sao.",
+      "text": "Số liệu trả lời cái gì và ở đâu; phỏng vấn người dùng (user interview) và xem lại phiên (session replay) trả lời vì sao.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1729,19 +1729,19 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 98,
       "fromTitle": "Giải thích đánh đổi cho người không viết mã",
-      "text": "Diễn đạt đánh đổi kỹ thuật bằng thời gian, rủi ro hoặc tiền để nó so sánh được.",
+      "text": "Đặt đánh đổi kỹ thuật vào thời gian, rủi ro hoặc tiền để nó nằm được trên cùng bàn cân với các phương án khác.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     },
     {
       "fromDay": 91,
       "fromTitle": "Ước lượng: vì sao nó luôn thấp hơn thực tế",
-      "text": "Sai lệch của ước lượng không đối xứng: nó lệch về phía lâu hơn.",
+      "text": "Sai lệch của ước lượng không đối xứng: xong sớm chỉ bớt được ít, gặp chuyện thì mất nhiều.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1749,7 +1749,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 99,
       "fromTitle": "Dự án: đi trọn một vòng từ ý tưởng tới con số",
-      "text": "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả.",
+      "text": "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không.",
       "distractors": [
         "Chi phí phối hợp tăng theo bình phương số người, năng lực chỉ tăng tuyến tính.",
         "Hợp đồng chỉ có giá trị khi được kiểm tự động ở cả hai phía."
@@ -1758,9 +1758,9 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 92,
       "fromTitle": "Chia nhỏ: giao từng phần thay vì giao một lần",
-      "text": "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+      "text": "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
         "Cỡ mẫu cần thiết tăng theo bình phương khi hiệu ứng nhỏ đi."
       ]
     }
@@ -1772,16 +1772,16 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Chỉ số chỉ có nghĩa khi nói rõ nó thay mặt cho điều gì, và nó phải giảm được.",
       "distractors": [
         "Chuẩn hoá ở ranh giới thì lợi nhiều mất ít; chuẩn hoá bên trong thì ngược lại.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     },
     {
       "fromDay": 93,
       "fromTitle": "Phạm vi, thời gian, chất lượng: chọn thứ để nhường",
-      "text": "Cắt phạm vi là lựa chọn có hậu quả rõ ràng và ai cũng nhìn thấy.",
+      "text": "Cắt phạm vi là lựa chọn có hậu quả rõ ràng, có người duyệt, và đảo ngược được ở đợt sau.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1798,10 +1798,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 94,
       "fromTitle": "Ưu tiên: danh sách luôn dài hơn thời gian",
-      "text": "Chi phí trì hoãn phân biệt được những việc mà lợi ích đơn thuần không phân biệt nổi.",
+      "text": "Chi phí trì hoãn (Cost of Delay) phân biệt được những việc mà lợi ích đơn thuần không phân biệt nổi.",
       "distractors": [
-        "Một chỉ số dẫn dắt để phân xử, các chỉ số khác thành ràng buộc không được xấu đi.",
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
+        "Một chỉ số dẫn dắt (North Star metric) để phân xử; các chỉ số khác làm ràng buộc (guardrail) không được thủng sàn.",
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn."
       ]
     }
   ],
@@ -1818,10 +1818,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 95,
       "fromTitle": "Nói không: mỗi lời đồng ý là một lời từ chối với việc khác",
-      "text": "Nhận thêm mà không bỏ bớt chỉ là hoãn lời từ chối, không phải tránh được nó.",
+      "text": "Cái giá của một lời đồng ý là giá trị của việc nó đẩy ra, không phải số giờ nó tốn.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Mỗi chỉ số cần một định nghĩa viết ra, ở một chỗ duy nhất ai cũng tra được (single source of truth)."
       ]
     }
   ],
@@ -1838,10 +1838,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 96,
       "fromTitle": "Kiểm chứng trước khi xây: mua thông tin với giá rẻ",
-      "text": "Hành vi đã xảy ra là bằng chứng mạnh hơn nhiều so với ý kiến khi được hỏi.",
+      "text": "Kiểm chứng đáng làm khi xây đắt và khả năng mình sai cao; việc nhỏ, dễ gỡ hoặc gần như chắc chắn cần thì cứ làm.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     }
   ],
@@ -1860,8 +1860,8 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "fromTitle": "Thất bại phổ biến nhất: làm rất tốt một thứ không ai cần",
       "text": "Chất lượng kỹ thuật không bảo vệ được khỏi việc xây nhầm thứ.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     }
   ],
@@ -1878,10 +1878,10 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 98,
       "fromTitle": "Giải thích đánh đổi cho người không viết mã",
-      "text": "Diễn đạt đánh đổi kỹ thuật bằng thời gian, rủi ro hoặc tiền để nó so sánh được.",
+      "text": "Đặt đánh đổi kỹ thuật vào thời gian, rủi ro hoặc tiền để nó nằm được trên cùng bàn cân với các phương án khác.",
       "distractors": [
-        "Cắt dọc: mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Cắt dọc (vertical slice): mỗi phần đi từ giao diện tới dữ liệu và làm được một việc trọn vẹn.",
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     }
   ],
@@ -1898,7 +1898,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
     {
       "fromDay": 99,
       "fromTitle": "Dự án: đi trọn một vòng từ ý tưởng tới con số",
-      "text": "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả.",
+      "text": "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không.",
       "distractors": [
         "Chi phí phối hợp tăng theo bình phương số người, năng lực chỉ tăng tuyến tính.",
         "Hợp đồng chỉ có giá trị khi được kiểm tự động ở cả hai phía."
@@ -1921,7 +1921,7 @@ export const RECALL_SCHEDULE: Record<number, RecallItem[]> = {
       "text": "Chỉ số chỉ có nghĩa khi nói rõ nó thay mặt cho điều gì, và nó phải giảm được.",
       "distractors": [
         "Chuẩn hoá ở ranh giới thì lợi nhiều mất ít; chuẩn hoá bên trong thì ngược lại.",
-        "Viết vấn đề và chỉ số thành công trước khi có dữ liệu, để không chọn chỉ số theo kết quả."
+        "Viết vấn đề, chỉ số và ngưỡng đáng làm trước khi có dữ liệu, để số liệu được phép nói không."
       ]
     }
   ],

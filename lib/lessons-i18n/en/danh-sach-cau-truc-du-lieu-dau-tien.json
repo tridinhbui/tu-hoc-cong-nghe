@@ -124,9 +124,9 @@
       "text": "This irritates a lot of beginners, but there is a reason for it: an index is an offset from the list's starting position in memory. The first element is exactly zero slots from the start, so it carries index zero. The consequence to remember forever is that the last element of a five-element list sits at index four."
     },
     {
-      "type": "callout",
-      "label": "Back to the loops lesson",
-      "text": "This is precisely the root of the off-by-one error. Where you can, use the syntax that iterates elements directly rather than managing an index yourself - the whole family of bugs disappears, and the code reads more easily too."
+      "type": "code",
+      "code": "scores = [7, 9, 4, 8, 6]\nprint(scores[0])     # first element: zero slots from the start\nprint(scores[4])     # the last of 5 elements sits at index 4\nprint(scores[-1])    # counting from the end: -1 is the last element\nprint(len(scores))   # 5 elements, but there is no scores[5]",
+      "caption": "Press Run, then change scores[4] to scores[5] and run again: Python stops with an IndexError because index 5 does not exist. This is the root of the off-by-one error from the loops lesson. When you do not need the position, iterate directly with for s in scores and the whole family of bugs disappears."
     },
     {
       "type": "heading",

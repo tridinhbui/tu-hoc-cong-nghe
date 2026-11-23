@@ -188,7 +188,7 @@ export const P06_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         },
         {
           label: "Gọi bằng curl -i",
-          detail: "Bạn thấy nguyên dòng trạng thái và phần đầu phản hồi, không có mã của bạn xen vào. Chỉ còn hai nghi phạm nếu lỗi: khoá và địa chỉ.",
+          detail: "Bạn thấy nguyên dòng trạng thái và phần đầu phản hồi, không có mã của bạn xen vào. Nếu lỗi, chỉ còn ba nghi phạm và mã trạng thái chỉ thẳng vào một: 401 là khoá, 404 là địa chỉ, 5xx là dịch vụ.",
         },
         {
           label: "Ghi lại đúng tham số vừa chạy được",

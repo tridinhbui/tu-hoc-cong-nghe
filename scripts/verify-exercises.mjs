@@ -34,7 +34,15 @@ async function runJs(code) {
   const out = [];
   const write = (...args) =>
     out.push(args.map((v) => (typeof v === "string" ? v : v === undefined ? "undefined" : JSON.stringify(v) ?? String(v))).join(" "));
-  const sandbox = { console: { log: write, info: write, warn: write, error: write, debug: write } };
+  // AbortSignal/AbortController là global của Web Worker mà public/runners/js-runner.js
+  // chạy trong đó; vm context mới thì không có. Thiếu chúng, một bài tập dùng
+  // `fetch(url, { signal: AbortSignal.timeout(...) })` đúng như mã thật sẽ đỏ ở CI
+  // trong khi chạy được trong trình duyệt.
+  const sandbox = {
+    console: { log: write, info: write, warn: write, error: write, debug: write },
+    AbortSignal,
+    AbortController,
+  };
   try {
     const fn = vm.runInNewContext(`(async function(){\n${code}\n})`, sandbox, { timeout: 2000 });
     await fn();

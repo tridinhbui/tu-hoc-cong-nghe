@@ -524,52 +524,87 @@ print("Dừng: hết số bước tối đa, báo lại người dùng")
       type: "exercise",
       language: "python",
       title: "Mang kết quả công cụ về cho mô hình",
-      task: "Đây là vòng lặp của agent thời tiết. Mô hình giả lập chỉ trả lời được khi lịch sử đã có kết quả công cụ. Mã khởi đầu chạy công cụ nhưng không đưa kết quả vào lịch sử, nên mô hình cứ yêu cầu lại. Hãy thêm kết quả vào lich_su để agent có câu trả lời cuối.",
-      starter: `def mo_hinh(lich_su):
-    if len(lich_su) == 1:
-        return {"cong_cu": "tra_thoi_tiet", "dau_vao": "Đà Lạt"}
-    return {"tra_loi": "Mai Đà Lạt có mưa chiều, nhớ mang áo mưa."}
+      task: "Đây là vòng lặp của agent thời tiết, và mô hình giả lập kiểm lịch sử đúng như API thật: mỗi kết quả công cụ phải đi sau lượt trợ lý đã yêu cầu nó và mang đúng id của lượt đó. Mã khởi đầu chạy công cụ nhưng không ghi gì vào tin_nhan, nên mô hình cứ yêu cầu lại Đà Lạt. Thêm vào tin_nhan cả lượt yêu cầu lẫn kết quả để agent tra xong hai thành phố và trả lời.",
+      starter: `def mo_hinh(tin_nhan):
+    # Mô hình giả lập, cư xử như API thật: mỗi kết quả công cụ phải đi sau
+    # đúng lượt trợ lý đã yêu cầu nó, và mang đúng id của lượt đó.
+    da_yeu_cau, ket_qua = {}, {}
+    for tn in tin_nhan:
+        if tn["vai"] == "tro_ly" and "goi_cong_cu" in tn:
+            da_yeu_cau[tn["goi_cong_cu"]["id"]] = tn["goi_cong_cu"]["dau_vao"]
+        if tn["vai"] == "cong_cu":
+            if tn.get("id") not in da_yeu_cau:
+                return {"loi": "kết quả công cụ không khớp lượt yêu cầu nào"}
+            ket_qua[da_yeu_cau[tn["id"]]] = tn["noi_dung"]
+    for tp in ["Đà Lạt", "Sa Pa"]:
+        if tp not in ket_qua:
+            return {"goi_cong_cu": {"id": "goi_" + str(len(da_yeu_cau) + 1), "dau_vao": tp}}
+    return {"tra_loi": "Đà Lạt " + ket_qua["Đà Lạt"] + ", Sa Pa " + ket_qua["Sa Pa"] + "."}
 
 
-def tra_thoi_tiet(thanh_pho):
-    return "mưa chiều"
+def tra_thoi_tiet(tp):
+    return {"Đà Lạt": "mưa chiều", "Sa Pa": "sương mù sáng"}[tp]
 
 
-lich_su = ["Mai Đà Lạt có mưa không?"]
-
-for buoc in range(3):
-    y_kien = mo_hinh(lich_su)
-    if "tra_loi" in y_kien:
-        print("Trả lời:", y_kien["tra_loi"])
+tin_nhan = [{"vai": "nguoi_dung", "noi_dung": "Mai Đà Lạt và Sa Pa thời tiết sao?"}]
+for buoc in range(5):
+    y = mo_hinh(tin_nhan)
+    if "loi" in y:
+        print("Lỗi API:", y["loi"])
         break
-    ket_qua = tra_thoi_tiet(y_kien["dau_vao"])
-    print("Công cụ trả về:", ket_qua)
-`,
-      solution: `def mo_hinh(lich_su):
-    if len(lich_su) == 1:
-        return {"cong_cu": "tra_thoi_tiet", "dau_vao": "Đà Lạt"}
-    return {"tra_loi": "Mai Đà Lạt có mưa chiều, nhớ mang áo mưa."}
-
-
-def tra_thoi_tiet(thanh_pho):
-    return "mưa chiều"
-
-
-lich_su = ["Mai Đà Lạt có mưa không?"]
-
-for buoc in range(3):
-    y_kien = mo_hinh(lich_su)
-    if "tra_loi" in y_kien:
-        print("Trả lời:", y_kien["tra_loi"])
+    if "tra_loi" in y:
+        print("Trả lời:", y["tra_loi"])
         break
-    ket_qua = tra_thoi_tiet(y_kien["dau_vao"])
-    print("Công cụ trả về:", ket_qua)
-    lich_su.append(ket_qua)
+    goi = y["goi_cong_cu"]
+    kq = tra_thoi_tiet(goi["dau_vao"])
+    print("Gọi", goi["id"], goi["dau_vao"], "->", kq)
+    # Thiếu: mô hình chưa thấy gì về lượt gọi vừa rồi.
+else:
+    print("Hết 5 bước mà chưa có câu trả lời")
 `,
-      expectedOutput: "Công cụ trả về: mưa chiều\nTrả lời: Mai Đà Lạt có mưa chiều, nhớ mang áo mưa.",
+      solution: `def mo_hinh(tin_nhan):
+    # Mô hình giả lập, cư xử như API thật: mỗi kết quả công cụ phải đi sau
+    # đúng lượt trợ lý đã yêu cầu nó, và mang đúng id của lượt đó.
+    da_yeu_cau, ket_qua = {}, {}
+    for tn in tin_nhan:
+        if tn["vai"] == "tro_ly" and "goi_cong_cu" in tn:
+            da_yeu_cau[tn["goi_cong_cu"]["id"]] = tn["goi_cong_cu"]["dau_vao"]
+        if tn["vai"] == "cong_cu":
+            if tn.get("id") not in da_yeu_cau:
+                return {"loi": "kết quả công cụ không khớp lượt yêu cầu nào"}
+            ket_qua[da_yeu_cau[tn["id"]]] = tn["noi_dung"]
+    for tp in ["Đà Lạt", "Sa Pa"]:
+        if tp not in ket_qua:
+            return {"goi_cong_cu": {"id": "goi_" + str(len(da_yeu_cau) + 1), "dau_vao": tp}}
+    return {"tra_loi": "Đà Lạt " + ket_qua["Đà Lạt"] + ", Sa Pa " + ket_qua["Sa Pa"] + "."}
+
+
+def tra_thoi_tiet(tp):
+    return {"Đà Lạt": "mưa chiều", "Sa Pa": "sương mù sáng"}[tp]
+
+
+tin_nhan = [{"vai": "nguoi_dung", "noi_dung": "Mai Đà Lạt và Sa Pa thời tiết sao?"}]
+for buoc in range(5):
+    y = mo_hinh(tin_nhan)
+    if "loi" in y:
+        print("Lỗi API:", y["loi"])
+        break
+    if "tra_loi" in y:
+        print("Trả lời:", y["tra_loi"])
+        break
+    goi = y["goi_cong_cu"]
+    kq = tra_thoi_tiet(goi["dau_vao"])
+    print("Gọi", goi["id"], goi["dau_vao"], "->", kq)
+    tin_nhan.append({"vai": "tro_ly", "goi_cong_cu": goi})
+    tin_nhan.append({"vai": "cong_cu", "id": goi["id"], "noi_dung": kq})
+else:
+    print("Hết 5 bước mà chưa có câu trả lời")
+`,
+      expectedOutput: "Gọi goi_1 Đà Lạt -> mưa chiều\nGọi goi_2 Sa Pa -> sương mù sáng\nTrả lời: Đà Lạt mưa chiều, Sa Pa sương mù sáng.",
       hints: [
-        "Mô hình chỉ nhìn thấy lich_su. Chạy công cụ xong mà không thêm gì vào đó thì với mô hình chưa có gì xảy ra.",
-        "Thêm một phần tử vào danh sách bằng lich_su.append(...).",
+        "Mô hình chỉ nhìn thấy tin_nhan. Chạy công cụ xong mà không ghi gì vào đó thì với mô hình chưa có gì xảy ra.",
+        "Chỉ thêm kết quả là chưa đủ: API thật từ chối một kết quả công cụ không đi sau lượt trợ lý đã yêu cầu nó. Thêm {\"vai\": \"tro_ly\", \"goi_cong_cu\": goi} trước.",
+        "Kết quả mang id của lượt yêu cầu: {\"vai\": \"cong_cu\", \"id\": goi[\"id\"], \"noi_dung\": kq}. Có hai lượt gọi, nên id không đoán trước được.",
       ],
     },
   ],

@@ -1,0 +1,41 @@
+id,slug,track,difficulty,blocks,proseWords,listWords,paragraphs,paragraphBlocks,headings,maxListRun,codeBlocks,exercises,codeShowsOutput,hasMistakeSection,hasComplexity,practice,visual,quizCount,codeQuestions,quizExplMedian,repeatedSentences,types
+61,tu-ma-nguon-toi-thu-chay-duoc,professional,Trung bình,10,144,52,1,1,1,1,0,1,,false,false,2,1,5,0,175,0,lead|heading|paragraph|conceptTable|callout|list|exercise|flow|scenario|closing
+62,phu-thuoc-va-ghim-phien-ban,professional,Trung bình,10,145,47,1,1,1,1,0,1,,false,false,2,1,5,0,183,0,lead|heading|paragraph|comparison|callout|list|exercise|chart|scenario|closing
+63,so-phien-ban-la-mot-loi-hua,professional,Dễ,10,84,61,0,0,2,1,0,1,,false,false,2,1,5,0,162,0,lead|heading|conceptTable|heading|list|callout|exercise|feynman|sim|closing
+64,cau-hinh-va-moi-truong,professional,Trung bình,10,158,60,1,1,1,2,0,0,,false,false,2,1,5,0,166,0,lead|heading|paragraph|callout|comparison|list|aiLab|flow|sim|closing
+65,bi-mat-va-khoa-truy-cap,professional,Trung bình,10,85,64,0,0,2,1,0,0,,false,false,2,1,5,0,192,0,lead|heading|list|callout|heading|comparison|scenario|feynman|sim|closing
+67,tich-hop-lien-tuc,professional,Trung bình,10,153,55,1,1,1,2,0,1,,false,false,2,1,5,0,185,0,lead|heading|paragraph|callout|comparison|list|exercise|flow|scenario|closing
+68,do-phu-kiem-thu,professional,Trung bình,9,156,58,1,1,1,1,0,0,,false,false,1,1,5,0,155,0,lead|heading|paragraph|comparison|callout|list|aiLab|feynman|closing
+69,ra-soat-ma,professional,Trung bình,11,147,48,1,1,2,1,0,1,,false,false,2,1,5,0,185,0,lead|heading|comparison|heading|paragraph|callout|list|exercise|chart|scenario|closing
+70,nhanh-va-gop-ma,professional,Trung bình,9,153,46,1,1,1,2,0,0,,false,false,1,1,5,0,183,0,lead|heading|paragraph|callout|comparison|list|sim|chart|closing
+71,co-tinh-nang,professional,Trung bình,10,158,54,1,1,1,1,0,1,,false,false,2,1,5,0,152,0,lead|heading|paragraph|comparison|callout|list|exercise|flow|scenario|closing
+72,trien-khai-khong-gian-doan,professional,Khó,10,149,46,1,1,2,1,0,1,,false,false,2,1,5,0,171,0,lead|heading|paragraph|callout|heading|list|exercise|chart|scenario|closing
+73,di-tru-du-lieu-khi-trien-khai,professional,Khó,10,70,60,0,0,2,1,0,1,,false,false,2,1,5,0,154,0,lead|heading|comparison|heading|list|callout|exercise|flow|scenario|closing
+74,quan-sat-he-thong-dang-chay,professional,Trung bình,10,164,0,1,1,2,1,0,1,,false,false,2,1,5,0,171,0,lead|heading|conceptTable|heading|paragraph|callout|exercise|feynman|scenario|closing
+75,canh-bao-va-truc-he-thong,professional,Trung bình,10,69,81,0,0,2,1,0,0,,false,false,1,1,5,0,161,0,lead|heading|list|heading|comparison|callout|list|aiLab|flow|closing
+76,xu-ly-su-co,professional,Khó,10,82,55,0,0,2,1,0,0,,false,false,2,1,5,0,168,0,lead|heading|comparison|callout|heading|list|scenario|chart|sim|closing
+77,hau-su-co-khong-do-loi,professional,Trung bình,10,146,49,1,1,1,1,0,1,,false,false,2,1,5,0,156,0,lead|heading|paragraph|comparison|callout|list|exercise|feynman|scenario|closing
+78,no-ky-thuat,professional,Trung bình,9,161,50,1,1,1,1,0,0,,false,false,1,1,5,0,169,0,lead|heading|paragraph|comparison|callout|list|scenario|chart|closing
+79,tai-lieu-va-ban-giao-hieu-biet,professional,Trung bình,9,158,0,1,1,2,1,0,0,,false,false,1,1,5,0,154,0,lead|heading|conceptTable|heading|paragraph|callout|aiLab|flow|closing
+80,on-tap-tu-ma-nguon-toi-nguoi-dung,professional,Trung bình,9,85,82,0,0,2,1,0,0,,false,false,1,1,5,0,179,0,lead|heading|list|heading|comparison|callout|scenario|flow|closing
+81,do-cai-gi-o-san-pham,professional,Trung bình,9,150,57,1,1,1,1,0,0,,false,false,1,1,5,0,165,0,lead|heading|paragraph|comparison|callout|list|aiLab|flow|closing
+82,chi-so-phu-phiem,professional,Trung bình,9,140,0,1,1,1,1,0,1,,false,false,2,1,5,0,174,0,lead|heading|paragraph|conceptTable|callout|exercise|chart|scenario|closing
+83,phan-tich-theo-nhom-cohort,professional,Khó,10,150,48,1,1,1,2,0,1,,false,false,2,1,5,0,149,0,lead|heading|paragraph|callout|comparison|list|exercise|feynman|scenario|closing
+84,pheu-va-cho-roi,professional,Trung bình,10,160,58,1,1,1,2,0,1,,false,false,2,1,5,0,150,0,lead|heading|paragraph|callout|comparison|list|exercise|chart|scenario|closing
+85,thu-nghiem-a-b,professional,Khó,10,146,51,1,1,2,1,0,1,,false,false,2,1,5,0,169,0,lead|heading|paragraph|callout|heading|list|exercise|flow|scenario|closing
+86,co-mau-va-y-nghia-thong-ke,professional,Khó,8,166,0,1,1,1,1,0,0,,false,false,1,1,5,0,151,0,lead|heading|paragraph|callout|comparison|scenario|chart|closing
+87,di-cung-nhau-va-gay-ra-nhau,professional,Khó,9,153,0,1,1,2,1,0,0,,false,false,1,1,5,0,162,0,lead|heading|conceptTable|heading|paragraph|callout|aiLab|feynman|closing
+88,chi-so-dan-dat,professional,Trung bình,9,152,0,1,1,1,1,0,1,,false,false,2,1,5,0,171,0,lead|heading|paragraph|comparison|callout|exercise|flow|scenario|closing
+89,dinh-nghia-chi-so-va-su-troi-dat,professional,Trung bình,9,158,54,1,1,1,1,0,1,,false,false,2,1,5,0,158,0,lead|heading|paragraph|callout|list|exercise|flow|sim|closing
+90,phan-hoi-dinh-tinh,professional,Trung bình,9,150,0,1,1,2,1,0,0,,false,false,1,1,5,0,150,0,lead|heading|comparison|heading|paragraph|callout|scenario|feynman|closing
+91,uoc-luong-va-vi-sao-no-sai,professional,Trung bình,9,158,76,1,1,1,1,0,1,,false,false,2,1,5,0,179,0,lead|heading|paragraph|callout|list|exercise|chart|scenario|closing
+92,chia-nho-va-giao-tung-phan,professional,Trung bình,9,150,0,1,1,2,1,0,0,,false,false,1,1,5,0,147,0,lead|heading|comparison|heading|paragraph|callout|scenario|chart|closing
+93,pham-vi-va-danh-doi,professional,Trung bình,10,147,0,1,1,2,1,0,1,,false,false,2,1,5,0,159,0,lead|heading|conceptTable|heading|paragraph|callout|exercise|feynman|scenario|closing
+94,uu-tien-va-chi-phi-tri-hoan,professional,Trung bình,9,139,0,1,1,1,1,0,1,,false,false,2,1,5,0,172,0,lead|heading|paragraph|comparison|callout|exercise|flow|scenario|closing
+95,noi-khong-va-chi-phi-co-hoi,professional,Trung bình,8,150,0,1,1,1,1,0,0,,false,false,1,1,5,0,154,0,lead|heading|paragraph|callout|comparison|scenario|flow|closing
+96,kiem-chung-truoc-khi-xay,professional,Trung bình,10,82,59,0,0,2,1,0,1,,false,false,2,1,5,0,169,0,lead|heading|conceptTable|heading|list|callout|exercise|flow|scenario|closing
+97,xay-thu-khong-ai-can,professional,Trung bình,8,173,0,1,1,1,1,0,0,,false,false,1,1,5,0,171,0,lead|heading|paragraph|callout|comparison|scenario|feynman|closing
+98,lam-viec-voi-nguoi-khong-phai-ky-su,professional,Trung bình,8,176,0,1,1,1,1,0,0,,false,false,1,1,5,0,173,0,lead|heading|paragraph|conceptTable|callout|scenario|flow|closing
+99,du-an-tu-y-tuong-toi-do-luong,professional,Khó,10,161,63,1,1,2,1,0,0,,false,false,1,1,5,0,157,0,lead|heading|list|heading|paragraph|callout|comparison|aiLab|flow|closing
+100,on-tap-do-luong-va-chon-viec,professional,Trung bình,10,92,165,0,0,2,2,0,0,,false,false,1,1,5,0,164,0,lead|heading|list|heading|list|comparison|callout|scenario|flow|closing
+1047,on-tap-quy-loi-ich-tuong-lai-ve-hien-tai,bonus,Trung bình,12,165,56,1,1,2,1,0,1,,false,false,2,1,5,0,190,0,lead|heading|list|paragraph|formula|heading|comparison|callout|exercise|chart|scenario|closing

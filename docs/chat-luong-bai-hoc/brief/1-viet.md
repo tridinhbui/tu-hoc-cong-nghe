@@ -154,11 +154,22 @@ to do instead:
    the same sentence must not appear twice; a later field adds an angle.
    realWorldExample should be a real, specific case (named product/incident/
    public report you are sure of), not a restatement of a block.
+   Two things read `keyTakeaways` verbatim, so a rewrite has side effects the
+   coordinator must close: `lib/recall-schedule.ts` quotes takeaways word for
+   word as recall cards (re-sync by (slug, index) after each batch;
+   `recall-i18n.test.ts` goes red below 90% matched), and
+   `lib/widget-topics.ts` checks title/subtitle/whyItMatters/keyTakeaways for
+   topic keywords (`widget-topic-match.test.ts`). Keep a topic word in.
 5. **Code inside a quiz question MUST be fenced**:
    "Đoạn mã này in ra gì?\n```\n<code>\n```\n<optional prose after>" — in TS
    source written with literal `\n` escapes. Everything that belongs to the
    program goes inside the fence (blank lines inside are fine). Outside the
    fence, newlines are lost. A test fails on unfenced multi-line questions.
+   The fenced code must **run as pasted**: imports, the table it queries, the
+   variables it reads. Run it and check the keyed option against the real
+   output. Batch 2 shipped two questions (an sqlite table, a `sdt` variable)
+   that only described their setup in prose; only the verifier who ran them
+   noticed.
 6. **Exercises must test what the lesson teaches.** Check that a naive wrong
    solution (the misconception the lesson warns about) FAILS. A hint must not
    be the full solution. If two answers tie, the grader must not reject one.

@@ -10,7 +10,7 @@ export const Q06_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       tool: "sql",
       mission: "distinct-city",
       title: "Liệt kê giá trị khác nhau của một cột",
-      task: "Một trong bốn phép kiểm trên bảng mới nhận là nhìn xem cột có những giá trị nào, mỗi giá trị đúng một lần, để thấy ngay chỗ viết lệch hoặc lạ. Trong bảng khách hàng của trình mô phỏng, viết truy vấn lấy cột thành phố với DISTINCT để mỗi thành phố chỉ hiện một dòng, dù có nhiều khách ở đó.",
+      task: "Trước khi đo phân bố, nhìn xem cột có những giá trị nào, mỗi giá trị đúng một lần, để thấy ngay chỗ viết lệch hoặc lạ. Trong bảng khách hàng của trình mô phỏng, viết truy vấn lấy cột thành phố với DISTINCT để mỗi thành phố chỉ hiện một dòng, dù có nhiều khách ở đó. Muốn thấy giá trị nào chiếm tỷ lệ bất thường, bước tiếp theo là GROUP BY kèm COUNT(*).",
     },
   ],
   "ngay-thang-luu-dang-chu-doi-ngay-sang-ngay-that": [

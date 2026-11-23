@@ -1,0 +1,2719 @@
+[
+ {
+  "slug": "kieu-du-lieu-la-gi",
+  "id": 21,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 75.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[3] callout",
+    "quote": "Ba phần tư số lỗi mà người mới gặp trong tháng đầu là lỗi kiểu",
+    "why_wrong": "Số liệu bịa, không nguồn, nêu như sự thật",
+    "fix": "Bỏ con số; nói 'rất nhiều lỗi ở tuần đầu là lỗi kiểu'"
+   },
+   {
+    "where": "sections[11] feynman row 2",
+    "quote": "\"A\" + \"A\" = \"AA\", nối chứ không cộng",
+    "why_wrong": "Với kiểu ký tự thật (C, Java) 'A'+'A' ra số 130; chỉ nối khi ký tự là chuỗi (Python/JS)",
+    "fix": "Ghi rõ đây là chuỗi một ký tự, hoặc nêu cả trường hợp char → 130"
+   },
+   {
+    "where": "sections[6] conceptTable string",
+    "quote": "độ dài tính theo ký tự chứ không theo byte",
+    "why_wrong": "Không đúng ở 'mọi ngôn ngữ': Go len() đếm byte, JS .length đếm đơn vị UTF-16",
+    "fix": "Nói 'tuỳ ngôn ngữ, có nơi đếm byte'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q2 phương án 'Kiểu tĩnh chạy nhanh hơn vì bỏ qua bước kiểm tra kiểu'",
+    "note": "Nhiễu đúng một phần: kiểu tĩnh thường nhanh hơn chính vì không kiểm kiểu lúc chạy"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Q6 về so sánh ngày dạng chuỗi; Q1 về '\"5\" * \"2\"'",
+    "note": "Hai khái niệm chỉ có trong quiz, thân bài không dạy (thân bài chỉ nói dấu +)"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters: 'một trường số bị đọc như chuỗi, một phép cộng thành phép nối, một giá trị rỗng lọt qua' lặp gần nguyên ở callout [3]",
+    "note": "Lặp ý giữa hai trường"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "[8] comparison → [9] list liền nhau; list về chuyển kiểu ở ranh giới nằm dưới heading 'Kiểm tra lúc dịch hay lúc chạy'",
+    "note": "Hai khối liệt kê liền, list lạc heading"
+   },
+   {
+    "criterion": "T3",
+    "evidence": "Không có khối code runnable trong thân bài; mọi ví dụ mã dồn vào exercise",
+    "note": "Người đọc không thấy đầu ra minh hoạ trước khi làm bài"
+   }
+  ],
+  "strengths": "Trực giác bit→kiểu→phép toán rõ, bài tập fail-trước và scenario chuyển kiểu ở ranh giới gắn thực tế.",
+  "voice": "Câu ngắn, tự nhiên, thuật ngữ Anh có trong bảng; lặp ý whyItMatters/callout và một số liệu bịa làm giảm độ tin."
+ },
+ {
+  "slug": "gia-tri-rong-va-cai-bay-null",
+  "id": 25,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[10] scenario",
+    "quote": "Bạn muốn gửi thông báo cho mọi khách chưa dùng email công ty ... thêm OR email IS NULL ... Danh sách gửi tăng lên 550 khách",
+    "why_wrong": "150 khách không có email thì không gửi email được; nhánh 'tốt' vô nghĩa, nhánh xấu 'khách đã xoá email vẫn nhận được thư' cũng mâu thuẫn",
+    "fix": "Đổi kênh (SMS/in-app) hoặc đổi mục tiêu thành đếm/báo cáo"
+   },
+   {
+    "where": "whyItMatters",
+    "quote": "Phần lớn sự cố sập ứng dụng ngoài đời có nguyên nhân cuối cùng là một chỗ nào đó nhận rỗng",
+    "why_wrong": "Khẳng định thống kê không nguồn, phóng đại",
+    "fix": "'Một nguồn sập rất phổ biến là...'"
+   },
+   {
+    "where": "Q4 explanation",
+    "quote": "Giá trị rỗng làm phép tính dừng lại và buộc bạn xử lý",
+    "why_wrong": "Sai với SQL (NULL lan truyền lặng lẽ, AVG bỏ qua NULL) - chính bài dạy SQL",
+    "fix": "Giới hạn: 'trong mã ứng dụng, None + 1 báo lỗi'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q0 phương án 'Số không, vì nó gọn hơn và tránh cho ta phải kiểm tra rỗng ở khắp nơi'",
+    "note": "Không trả lời câu hỏi 'khác ở điểm cốt lõi nào' - chép từ câu mở đầu, loại ngay"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Logic ba trạng thái SQL chỉ có một dòng list: 'điều kiện phủ định không bắt được các dòng rỗng'",
+    "note": "Được hỏi ở Q3, practicePrompt, scenario nhưng cơ chế không được giải thích trong thân bài"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ: NullPointerException, nullable, three-valued logic, sentinel value ('giá trị canh gác' xuất hiện ở Q4 mà không dạy)",
+    "note": "Callout 'Hướng đi mới' không nêu ví dụ ngôn ngữ nào (Kotlin, TypeScript strict, Rust Option)"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Heading 'Rỗng nghĩa là gì' là nhãn; [6] comparison → [7] list liền nhau, chỉ 2 heading",
+    "note": "Mạch lập luận mỏng"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "closing 'Rỗng là sự vắng mặt, không phải một giá trị' ≈ summary.keyIdea 'Rỗng là sự vắng mặt của giá trị, không phải một giá trị đặc biệt'",
+    "note": "Lặp gần nguyên câu"
+   }
+  ],
+  "strengths": "Phân biệt rỗng/không/chuỗi trống rõ, bài tập `if d` với điểm 0 là đúng cái bẫy thật.",
+  "voice": "Câu gọn, dễ đọc nhưng 'bịa ra' lặp ở năm chỗ và thiếu thuật ngữ Anh cốt lõi."
+ },
+ {
+  "slug": "dinh-dang-trao-doi-du-lieu",
+  "id": 29,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 67.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "Q4 explanation",
+    "quote": "Chuỗi ISO có múi giờ thì ... thứ tự chữ của nó trùng thứ tự thời gian",
+    "why_wrong": "Sai khi hai mốc có offset khác nhau: '2026-01-01T10:00+07:00' xếp sau '05:00Z' dù sớm hơn",
+    "fix": "Nói 'nếu cùng quy về UTC (đuôi Z)'"
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "khoảng một phần năm bài báo di truyền học có dữ liệu bị hỏng",
+    "why_wrong": "Nghiên cứu 2016 đo ~20% bài có kèm danh sách gene dạng Excel, không phải mọi bài di truyền học",
+    "fix": "'...trong số bài có kèm tệp Excel danh sách gene'"
+   },
+   {
+    "where": "conceptTable Nhị phân",
+    "quote": "Gọn nhất, nhanh nhất, giữ được kiểu chặt chẽ ... lược đồ đi kèm",
+    "why_wrong": "Không đúng mọi định dạng nhị phân (MessagePack, BSON không có lược đồ)",
+    "fix": "Nêu tên: Protobuf/Avro có lược đồ, MessagePack thì không"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "Thân bài chỉ có một paragraph ([4]); heading đầu đi thẳng vào conceptTable",
+    "note": "Cơ chế đoán kiểu chỉ nêu, không đi từng bước; không nói tới escape/quote trong CSV"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q4 phương án 'Dùng số ngày kể từ một mốc gốc' - gần với Unix timestamp, một cách an toàn phổ biến",
+    "note": "Nhiễu bảo vệ được"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "ISO 8601 + múi giờ (Q4, practicePrompt) không được dạy trong thân bài",
+    "note": "Chỉ callout nói 'ngày tháng theo quy ước nào'"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters 'có kiểu, có cấu trúc, có ràng buộc' ≈ lead 'có kiểu, có ràng buộc, có quan hệ'; subtitle ≈ closing",
+    "note": "Lặp ý giữa trường"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Bài tập ghép thêm lỗi cộng dồn `tong` không liên quan tới định dạng; không có câu quiz đọc mã",
+    "note": "Một nửa đầu ra đạt được bằng sửa không liên quan kỹ năng"
+   }
+  ],
+  "strengths": "Ví dụ mất số 0 đầu, 3E5 và tên gene là những lỗi thật, bài tập 007 đúng trọng tâm.",
+  "voice": "Giọng tự nhiên, nhưng thân bài mỏng và thiếu tên định dạng nhị phân thật (Protobuf, Parquet)."
+ },
+ {
+  "slug": "chuan-hoa-va-du-lieu-lap",
+  "id": 33,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "whyItMatters / openingQuestion",
+    "quote": "Khách đổi địa chỉ, bạn sửa ở bảng khách hàng, nhưng địa chỉ còn nằm trong từng đơn hàng cũ ... không ai biết câu nào đúng",
+    "why_wrong": "Mâu thuẫn với chính bài: realWorldExample, list [5] và feynman nói địa chỉ giao trên đơn cũ là ảnh chụp phải giữ nguyên",
+    "fix": "Đổi ví dụ mở bài sang thứ thật sự trùng (tên khách trên phiếu bảo hành)"
+   },
+   {
+    "where": "Q2",
+    "quote": "Khi nào lặp dữ liệu là lựa chọn đúng? → 'Khi cần ghi lại sự thật tại một thời điểm'",
+    "why_wrong": "Bài khẳng định ảnh chụp lịch sử 'không phải lặp dữ liệu'; còn trường hợp lặp hợp lệ (đọc nhanh, takeaway 3) thì không có trong phương án",
+    "fix": "Hỏi về làm phẳng có kiểm soát, hoặc đổi câu hỏi thành 'trông giống lặp mà không phải'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q2 phương án 'Khi dữ liệu ít thay đổi nên khả năng lệch nhau là rất thấp'",
+    "note": "Đúng là một tiêu chí denormalize thật - nhiễu bảo vệ được"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Không nhắc dạng chuẩn (1NF/2NF/3NF), khoá ngoại, cách tách bảng từng bước",
+    "note": "Chỉ nêu nguyên tắc 'mỗi sự thật một chỗ'"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ normalization, denormalization, update anomaly, single source of truth",
+    "note": "Tiêu đề 'Chuẩn hoá' không kèm từ gốc"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "callout [6] và feynman.intro gần nguyên văn: 'có bao giờ khác nhau mà cả hai vẫn đúng'",
+    "note": "Lặp ý"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Bài tập chỉ là tra dict; starter không có tên chép bị lệch nên không cho thấy cái hại của lặp",
+    "note": "Kỹ năng chuẩn hoá không được kiểm"
+   }
+  ],
+  "strengths": "Câu hỏi phân biệt 'hai giá trị có thể khác mà cả hai đúng' là công cụ thực dụng và scenario hoá đơn tốt.",
+  "voice": "Văn tự nhiên nhưng ví dụ mở bài tự mâu thuẫn với ngoại lệ bài dạy, thiếu thuật ngữ Anh."
+ },
+ {
+  "slug": "nhat-ky-va-dau-vet-he-thong",
+  "id": 37,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "flow step 3",
+    "quote": "chỉ xếp đúng khi mốc thời gian là tuyệt đối và cùng múi giờ",
+    "why_wrong": "Còn cần đồng hồ các máy đồng bộ (clock skew); cùng múi giờ chưa đủ",
+    "fix": "Thêm 'và đồng hồ các máy được đồng bộ (NTP)'"
+   },
+   {
+    "where": "Q2 explanation",
+    "quote": "Mã định danh người dùng thì ghi được, vì nó không tiết lộ nội dung nào",
+    "why_wrong": "Quá tuyệt đối: user ID vẫn là dữ liệu cá nhân dạng bí danh theo GDPR",
+    "fix": "'thường được phép ghi, nhưng vẫn là dữ liệu cá nhân'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "Mức nhật ký (INFO/ERROR, 'mức chi tiết nhất') dùng ở bài tập, Q3, practicePrompt nhưng không được dạy",
+    "note": "Tiền đề chưa dạy"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ: structured logging, request/correlation ID, trace, log level",
+    "note": "Tiêu đề có 'dấu vết' nhưng không nói trace là gì"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Thân bài không có paragraph nào: lead → list → comparison → callout",
+    "note": "Không nói mã yêu cầu được truyền qua dịch vụ thế nào (header)"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'lưu lâu hơn, sao chép nhiều nơi hơn và cho nhiều người đọc hơn' xuất hiện ở callout [5], flow bước 5, Q2 E",
+    "note": "Lặp ý; ý 'thiết kế trước' lặp ở subtitle, whyItMatters, lead, summary, realWorld, Q4"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q3 phương án 'Vì ghi nhật ký nhiều làm máy chủ chậm hẳn' đúng một phần; không có câu đọc mã",
+    "note": "Nhiễu bảo vệ được"
+   }
+  ],
+  "strengths": "Flow lần theo một đơn lỗi lúc hai giờ sáng cho thấy đúng cơ chế mã yêu cầu, bài tập gom theo req có ý nghĩa.",
+  "voice": "Câu ngắn, rõ; nhưng toàn khối liệt kê và thiếu thuật ngữ Anh của nghề."
+ },
+ {
+  "slug": "phan-bo-chi-phi-tra-truoc",
+  "id": 1051,
+  "scores": {
+   "T1": 1,
+   "T2": 3,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 53.75,
+  "critical_error": true,
+  "technical_errors": [
+   {
+    "where": "list [5], flow bước 5, scenario so_phan_con_lai, application.secondary",
+    "quote": "Quyết định gia hạn: chỉ phần còn lại chưa phân bổ mới đáng đưa vào so sánh",
+    "why_wrong": "Ngụy biện chi phí chìm: phần chưa phân bổ cũng đã trả và không hoàn (node doi_hoan nói vậy). Quyết định đổi/gia hạn chỉ so chi phí tương lai (giá B, giá cam kết mới), không so số dư chưa phân bổ",
+    "fix": "Nói: mọi khoản đã trả là chi phí chìm; chỉ so tiền sẽ còn phải chi ở mỗi lựa chọn"
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "ký cam kết ba năm để được giảm bốn mươi phần trăm ... chỉ còn 50 triệu phân bổ thay vì 100 triệu trả theo giờ",
+    "why_wrong": "50 so với 100 là giảm 50%, không phải 40% (giảm 40% thì giá theo giờ ~83 triệu)",
+    "fix": "Đổi thành 'giảm một nửa' hoặc '83 triệu trả theo giờ'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Bài không có whyItMatters; thân bài không có paragraph nào",
+    "note": "Trường bắt buộc thiếu; toàn list"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "list [2] → callout → heading → list [5] → heading 'Ba chỗ dễ nhầm' → list [7]",
+    "note": "Chuỗi khối liệt kê, heading dạng nhãn"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ: amortization, prepaid, committed use / reserved instance / savings plan",
+    "note": "Bài FinOps nhưng chỉ có 'request' tiếng Anh"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu quiz đọc mã; dòng 'Tổng phân bổ: 120' của starter đã đúng sẵn",
+    "note": "Một phần đầu ra không phụ thuộc kỹ năng"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Phân bổ theo mức dùng cần biết trước tổng lượng dùng cả kỳ - bài tập cho sẵn mà không nói giới hạn này",
+    "note": "Giới hạn mô hình không được nêu"
+   }
+  ],
+  "strengths": "Tách bạch 'chi phí thuộc kỳ nào' và 'tiền ra khi nào' rõ, flow 120 triệu và các nhiễu số mang phép tính đúng.",
+  "voice": "Câu gãy gọn nhưng gần như toàn danh sách, thiếu whyItMatters và thuật ngữ FinOps gốc."
+ },
+ {
+  "slug": "tcp-va-udp",
+  "id": 43,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 65.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "comparison [2]",
+    "quote": "Phát hiện gói thiếu, yêu cầu gửi lại",
+    "why_wrong": "TCP không 'yêu cầu gửi lại' trực tiếp: bên nhận ACK, bên gửi tự gửi lại khi hết thời gian chờ hoặc nhận ACK trùng; số thứ tự/ACK không được nhắc",
+    "fix": "Nêu số thứ tự, ACK và timeout"
+   },
+   {
+    "where": "Q4",
+    "quote": "Bản ghi nhật ký, vì chúng chỉ dùng để tra cứu",
+    "why_wrong": "syslog qua UDP là cách dùng thật và phổ biến; nhiễu bảo vệ được",
+    "fix": "Thay bằng ví dụ khác"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Thân bài không gọi tên TCP/UDP lần nào (chỉ trong task bài tập); 'cách bảo đảm'/'cách nhanh' xuyên suốt",
+    "note": "Bài tên tcp-va-udp; thiếu handshake, ACK, head-of-line blocking, QUIC"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Không giải thích bắt tay ba bước, số thứ tự, cửa sổ",
+    "note": "Cơ chế chỉ nêu, không đi từng bước"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Nghẽn dòng vì một gói được nói ở explanation, realWorldExample, callout [5], Q1 E, Q2 E, keyTakeaways",
+    "note": "Lặp ý nặng; 'tới muộn nửa giây' lặp ở paragraph, application, feynman"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu quiz đọc mã dù có bài tập JS",
+    "note": "Thiếu câu dự đoán đầu ra"
+   },
+   {
+    "criterion": "T3",
+    "evidence": "realWorldExample 'Nghẽn vì một gói' không phải ví dụ phần mềm thật (WebRTC, DNS, game)",
+    "note": "Ví dụ trừu tượng"
+   }
+  ],
+  "strengths": "Bài tập JS mô phỏng giao gói theo thứ tự (max tiền tố) dạy đúng chi phí ẩn của TCP và fail-trước rõ.",
+  "voice": "Câu tự nhiên nhưng né thuật ngữ TCP/UDP khiến bài khó nối với tài liệu thật."
+ },
+ {
+  "slug": "tai-nguyen-va-phuong-thuc",
+  "id": 47,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 53.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "practicePrompt explanation",
+    "quote": "Lưu đệm chỉ an toàn khi việc lặp lại một thao tác không đổi kết quả cuối cùng của hệ thống ... ghi thì mỗi lần lặp là một thay đổi thật",
+    "why_wrong": "Lẫn 'safe' với 'idempotent': PUT/DELETE lặp lại không đổi kết quả nhưng không được cache; điều kiện cache là không đổi trạng thái",
+    "fix": "'Chỉ phương thức an toàn (không đổi trạng thái) mới được cache; idempotent là điều kiện để thử lại'"
+   },
+   {
+    "where": "paragraph [4]",
+    "quote": "cơ chế thử lại tự động ... Thao tác đọc được coi là an toàn nên chúng lưu lại...; thao tác ghi thì không",
+    "why_wrong": "Thử lại tự động cũng áp dụng cho PUT/DELETE (idempotent); gộp cache và retry vào một tiêu chí là sai",
+    "fix": "Tách hai tiêu chí safe và idempotent"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T3",
+    "evidence": "Thân bài không có một đường dẫn ví dụ nào; GET/POST/PATCH/DELETE chỉ xuất hiện ở sim và feynman (thu gọn)",
+    "note": "Ví dụ cụ thể không nằm trong phần người đọc thấy"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ REST, HTTP method, idempotent, safe method",
+    "note": "'Phương thức' không kèm từ gốc"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Chỉ một paragraph; PUT vs PATCH vs POST không được phân biệt dù sim dùng PATCH",
+    "note": "Cơ chế mỏng"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q0, Q3, Q4 là câu định nghĩa/lợi ích; không có câu chẩn đoán đường dẫn cụ thể",
+    "note": "Quiz thiên về 'là gì'"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'đoán được đường dẫn mà không mở tài liệu' lặp ở whyItMatters, explanation, diagram, takeaways, Q3, feynman, closing",
+    "note": "Lặp ý nặng"
+   }
+  ],
+  "strengths": "Ý 'địa chỉ là danh từ, phương thức là động từ' và lý do hạ tầng quan tâm được nói gọn, sim PATCH thực hành đúng chỗ.",
+  "voice": "Giọng mạch lạc nhưng trừu tượng, né từ HTTP/REST và lặp một ý ở bảy trường."
+ },
+ {
+  "slug": "bo-nho-dem-va-lam-moi",
+  "id": 51,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 77.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "explanation vs openingOptions[3]",
+    "quote": "Dữ liệu có thể được giữ tạm ở ... cả bản sao chỉ đọc của cơ sở dữ liệu",
+    "why_wrong": "Chính explanation coi bản sao đọc là một nguồn dữ liệu cũ, nên phương án nhiễu 'bản ghi mới chưa xuất hiện ở bản sao' cũng đúng",
+    "fix": "Bỏ bản sao chỉ đọc khỏi explanation hoặc đổi nhiễu"
+   },
+   {
+    "where": "conceptTable Tầng ứng dụng",
+    "quote": "Bộ nhớ đệm dùng chung giữa các máy chủ",
+    "why_wrong": "Cache tầng ứng dụng có thể nằm trong tiến trình, không dùng chung; khi đó xoá chủ động khó nhất chứ không dễ nhất",
+    "fix": "Tách in-process cache và cache dùng chung (Redis)"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q0 phương án 'Đồng bộ bộ nhớ đệm giữa các máy chủ' chính là một mặt của bài toán làm mới",
+    "note": "Nhiễu đúng một phần"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'thời gian sống' trong thân bài không kèm TTL; trúng/trượt không kèm hit/miss; thiếu 'cache invalidation', 'stale'",
+    "note": "Thuật ngữ Anh chỉ có trong conceptTable"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Heading 'Đệm ở đâu' → conceptTable, 'Hai cách làm mới' → comparison; thân bài không có paragraph",
+    "note": "Nhãn nhiều hơn lập luận"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu quiz đọc mã dù bài tập TTL rất hợp để hỏi dự đoán",
+    "note": "Thiếu câu dự đoán đầu ra"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'dữ liệu cũ bao lâu vẫn chấp nhận được' lặp ở callout, practicePrompt E, Q3 E; 'đổi tính mới lấy tốc độ' ở summary và closing",
+    "note": "Lặp ý"
+   }
+  ],
+  "strengths": "Bài tập TTL đếm trúng/trượt/bản cũ cho thấy đúng đánh đổi, chart bình quân gia quyền và scenario hai lớp phòng thủ rất thực tế.",
+  "voice": "Câu gọn, có lập luận; thuật ngữ Anh thưa và ý lặp giữa callout và giải thích quiz."
+ },
+ {
+  "slug": "hang-doi-va-xu-ly-bat-dong-bo",
+  "id": 55,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 77.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "Q3 keyed",
+    "quote": "Chiều dài hàng đợi là chỉ số nói lên ... Chênh lệch giữa tốc độ đưa việc vào và tốc độ xử lý",
+    "why_wrong": "Chiều dài là hiệu tích luỹ; tốc độ tăng của nó mới là chênh lệch hai tốc độ (practicePrompt nói đúng 'tích lại theo thời gian')",
+    "fix": "'Phần việc tích luỹ do đầu vào vượt đầu ra'"
+   },
+   {
+    "where": "flow bước 5",
+    "quote": "Bên xử lý thứ hai kiểm tra mã thao tác, thấy email đã gửi và bỏ qua",
+    "why_wrong": "Bước 4 nói worker chết trước khi báo xong mà không nói nó đã ghi 'đã gửi'; nếu chết giữa gửi và ghi thì email vẫn gửi hai lần",
+    "fix": "Thêm bước ghi mã thao tác và nói giới hạn với tác dụng phụ bên ngoài"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q4 phương án 'Vì bên gửi không cần biết có bên xử lý nào đang chạy hay không'",
+    "note": "Đây chính là sự tách rời làm hàng đợi bền - nhiễu bảo vệ được"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ: message queue, at-least-once, idempotent, dead-letter queue, ack, consumer/worker",
+    "note": "'Hàng đợi lỗi' không kèm DLQ"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters 'trói hai hệ thống vào cùng một nhịp' ≈ lead 'hai hệ thống phải cùng khoẻ tại cùng một thời điểm'",
+    "note": "Lặp ý"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Heading 'Câu hỏi phân loại', 'Những gì phải theo dõi' là nhãn",
+    "note": "Heading không thành chuỗi lập luận"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu quiz đọc mã dù có bài tập hàng đợi",
+    "note": "Thiếu câu dự đoán đầu ra"
+   }
+  ],
+  "strengths": "Tiêu chí 'người dùng có cần kết quả ngay' sắc, bài tập đỉnh hàng đợi và flow giao lại thông điệp cho thấy đúng cơ chế.",
+  "voice": "Văn tự nhiên, có ví dụ đặt hàng thật; thiếu thuật ngữ Anh của hàng đợi."
+ },
+ {
+  "slug": "dau-vao-khong-dang-tin",
+  "id": 59,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "callout [4]",
+    "quote": "Loại lỗ hổng nguy hiểm nhất đều cùng một hình dạng: dữ liệu người dùng bị trộn vào một chuỗi",
+    "why_wrong": "Khái quát quá: kiểm soát truy cập hỏng (IDOR) đứng đầu OWASP và không có hình dạng đó - chính whyItMatters nhắc 'mã người dùng của người khác'",
+    "fix": "'Nhóm lỗ hổng chèn (injection) đều cùng một hình dạng'"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Không gọi tên SQL injection, XSS, parameterized query/prepared statement, allowlist/denylist, mass assignment, IDOR",
+    "note": "Bài bảo mật thiếu toàn bộ thuật ngữ nghề"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Cơ chế injection không có ví dụ chuỗi hay mã; chỉ một callout",
+    "note": "Nêu, không giải thích từng bước"
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Chỉ một heading trong thân bài; comparison/callout/list dưới heading 'Giao diện không phải hàng rào' không liên quan",
+    "note": "Mạch rời"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "closing 'Dữ liệu từ bên ngoài chưa được chứng minh là gì cả, cho tới khi chính bạn kiểm nó' ≈ summary.keyIdea; ví dụ số lượng âm lặp ở realWorld, scenario, application",
+    "note": "Lặp gần nguyên câu"
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q3 phương án 'Chỉ một câu chung chung cho mọi loại lỗi' là thực hành đúng ở đăng nhập; không có câu đọc mã",
+    "note": "Nhiễu đúng một phần"
+   }
+  ],
+  "strengths": "Bài tập danh sách cho phép chặn la_admin là ví dụ mass assignment thật, flow ranh giới tin cậy rõ từng bước.",
+  "voice": "Câu mạnh, rõ, nhưng né hoàn toàn thuật ngữ bảo mật tiếng Anh và lặp ý kết."
+ },
+ {
+  "slug": "doc-do-phu-kiem-thu-theo-ty-trong",
+  "id": 1691,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 1,
+   "T6": 2
+  },
+  "total": 56.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "Q1 và Q4 explanation",
+    "quote": "Ba lựa chọn kia cũng bị bỏ qua và đều là khuyết điểm phụ / Ba lựa chọn kia đều xảy ra",
+    "why_wrong": "Lời giải thừa nhận các phương án nhiễu đều đúng; câu hỏi không có đáp án duy nhất",
+    "fix": "Viết lại nhiễu thành sai lầm thật"
+   },
+   {
+    "where": "practicePrompt explanation",
+    "quote": "hoặc mã mới không phủ gì cả mà tổng dòng không đổi",
+    "why_wrong": "Nếu tổng dòng không đổi thì không có mã mới thuần; lập luận mâu thuẫn",
+    "fix": "'mã mới không phủ, bù bằng xoá mã cũ cũng không phủ'"
+   },
+   {
+    "where": "Thuật ngữ 'tỷ trọng'",
+    "quote": "Toàn bộ theo tỷ trọng (bài tập) vs 'Tỷ trọng cho phép so hai phần khác quy mô' (thân bài)",
+    "why_wrong": "Thân bài dùng 'tỷ trọng' cho phần trăm, bài tập dùng cho trung bình có trọng số - hai khái niệm khác nhau",
+    "fix": "Gọi phần trăm là 'tỷ lệ', còn 'gộp theo trọng số' cho bài tập"
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Starter đã in đúng 'Chưa phủ nhiều nhất: thanh-toan' (modules[0][0])",
+    "note": "Nửa bài tập đạt mà không cần kỹ năng"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters và lead giống nguyên văn",
+    "note": "Lặp nguyên câu"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "keyTakeaways viết hoa 'PHẦN CHƯA PHỦ NẰM Ở ĐÂU', 'MỚI THÊM', 'XU HƯỚNG'; nhiễu chèn 'rốt cuộc' vô nghĩa",
+    "note": "Giọng gượng, dấu hiệu đệm độ dài"
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Line vs branch coverage không được dạy dù Q1 nhắc nhánh; ý Goodhart chỉ có ở closing nhưng bị hỏi ở Q4",
+    "note": "Kiểm cái chưa dạy"
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Thiếu thuật ngữ: line/branch coverage, diff/patch coverage, Goodhart",
+    "note": "Không kèm từ gốc"
+   }
+  ],
+  "strengths": "Ví dụ trung bình phần trăm và gộp theo trọng số kèm biểu đồ dòng chưa phủ cho thấy đúng chỗ con số đánh lừa.",
+  "voice": "Ngắn, có ý, nhưng whyItMatters chép lead, viết hoa nhấn mạnh và nhiễu đệm chữ làm văn gượng."
+ },
+ {
+  "slug": "so-nguyen-va-tran-so",
+  "id": 22,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 66.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "practicePrompt.explanation",
+    "quote": "vì hiệu hai số không bao giờ vượt trần khi cả hai cùng nằm trong dải",
+    "why_wrong": "False: a = -2^31, b = 2^31 - 1 are both in range but b - a = 2^32 - 1 overflows. The midpoint trick is only safe when a <= b and both have the same sign (e.g. non-negative indices).",
+    "fix": "Say 'khi a ≤ b và cả hai không âm (như chỉ số mảng)'."
+   },
+   {
+    "where": "scenario node giu-nguyen",
+    "quote": "Một dịch vụ khác lưu dấu thời gian dạng mili giây ở kiểu 32 bit cũ. Ngày nó tràn",
+    "why_wrong": "A millisecond timestamp (~1.7×10^12 today) has exceeded 2^31 since January 1970, so there is no future 'ngày nó tràn'; the ending also does not follow from the choice (keeping (a+b)/2 on a 64-bit view counter).",
+    "fix": "Make the bad ending a consequence of the choice, or use seconds in int32 (the 2038 problem)."
+   },
+   {
+    "where": "sections[8] comparison + exercise",
+    "quote": "Phần thập phân bị bỏ đi chứ không làm tròn",
+    "why_wrong": "Called truncation, but the lesson's own Python uses //, which floors (-7 // 2 == -4) while C/Java truncate toward zero (-3). The difference for negative numbers is not mentioned.",
+    "fix": "Add one line saying Python // rounds down, C/Java truncate toward 0, and the two differ for negative numbers."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q3 correct \"3\" (1 char) vs 49–56-char distractors; Q0 correct \"2.147.483.647\" (13) vs 55–58",
+    "note": "Correct answer is the uniquely shortest option by a wide margin twice; breaks rule 6 and gives away the answer."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "no quiz question reads code",
+    "note": "The lesson has a Python exercise but no predict-output or find-the-bug question."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Q2: \"Kiểu số nguyên không dấu khác kiểu có dấu ở điểm nào?\"",
+    "note": "Unsigned types are never taught in the body (conceptTable lists only signed types); first appear in the quiz and takeaways."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "list under heading \"Chia số nguyên cắt cụt\": \"Khi tính trung bình hai số lớn, viết a + (b - a) / 2\"",
+    "note": "64-bit advice and the midpoint trick sit under an integer-division heading, are never explained in the body, and the list sits right after a comparison with no paragraph between them."
+   },
+   {
+    "criterion": "T1/T6",
+    "evidence": "\"phần lớn ngôn ngữ không báo gì cả\"; no 'integer overflow' / 'two's complement'",
+    "note": "Doesn't say that signed overflow is undefined behaviour in C, that Rust panics in debug builds, or that Swift traps. The English terms are missing, and 'vòng tròn hữu hạn' is repeated in lead, explanation, closing and summary."
+   }
+  ],
+  "strengths": "Clock intuition, a working wrap-around exercise and a parametric chart that shows exactly where the counter flips sign.",
+  "voice": "Natural and concise, but the 'vòng tròn hữu hạn' idea is restated in four fields and the core English terms (integer overflow, two's complement) never appear."
+ },
+ {
+  "slug": "bien-tham-chieu-va-ban-sao",
+  "id": 26,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 66.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[5] callout; quiz Q2 explanation",
+    "quote": "Ở nhiều ngôn ngữ, nó chỉ được tạo một lần",
+    "why_wrong": "Evaluate-once default arguments are essentially a Python quirk; JavaScript, Ruby, C++ and Kotlin evaluate default expressions on every call, so `function f(a = [])` is safe.",
+    "fix": "Say 'Trong Python, giá trị mặc định được tính một lần lúc def'."
+   },
+   {
+    "where": "explanation; sections[2] comparison",
+    "quote": "Kiểu giá trị thì ngược lại: phép gán sao chép chính nội dung",
+    "why_wrong": "Taught as a universal model, but the lesson's language (Python) has no value types: every assignment copies a reference, and ints only seem independent because they are immutable. Nothing marks this as a simplification.",
+    "fix": "Add that in Python every name is a reference, and that immutability is what makes sharing ints and strs harmless."
+   },
+   {
+    "where": "scenario node copy-nong",
+    "quote": "Danh sách ngoài tách ra được, nhưng mỗi sản phẩm bên trong là một từ điển vẫn là tham chiếu cũ",
+    "why_wrong": "If each call returns copy() of an empty default list, the two carts share no inner items, so the stated mechanism cannot happen. The real remaining bug would be appends to the shared default.",
+    "fix": "Rewrite the bad ending around the default list still accumulating, or drop the choice."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q0 correct \"Địa chỉ trỏ tới dữ liệu\" (23) vs 53–60; Q1 correct (57) vs 31–40",
+    "note": "Correct answer is the uniquely shortest option in Q0, Q2 and Q4 and the uniquely longest in Q1, so length gives it away."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "no code-reading question",
+    "note": "There is a Python exercise and a flow made of code lines, but no 'what does this print' question."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"Bản sao nông\", \"bản sao sâu\", \"tham chiếu\" with no English",
+    "note": "shallow copy / deep copy / reference / mutable default argument are never given in English."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "callout \"Cái bẫy hay gặp nhất\" (mutable default) under heading \"Bản sao nông chỉ tách được lớp ngoài\"",
+    "note": "A separate mechanism is placed under the shallow-copy heading; the lesson has only two headings for three ideas."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Q1 E: \"Bản sao sâu đi hết mọi lớp, an toàn hơn nhưng tốn kém hơn nhiều\"",
+    "note": "No `is`/`id()` to show identity, no guidance on when a shallow copy is enough, and the cost of deepcopy appears only in a quiz explanation."
+   }
+  ],
+  "strengths": "The two-bug exercise (shallow copy + mutable default) fails first, then passes, and the step-by-step flow makes the shared inner list visible.",
+  "voice": "Clear sign-post metaphor, but the English terms are missing and 'no error is raised' is repeated across whyItMatters, RWE and Q4."
+ },
+ {
+  "slug": "thoi-gian-va-mui-gio",
+  "id": 30,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 2,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 60.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz Q3 explanation",
+    "quote": "Ngày là một khoảng dài hai mươi tư giờ",
+    "why_wrong": "Contradicts the lesson's own DST callout: days around a DST change are 23 or 25 hours long.",
+    "fix": "Say 'thường dài 24 giờ (23 hoặc 25 vào ngày đổi giờ)'."
+   },
+   {
+    "where": "sections[4] paragraph",
+    "quote": "nhưng nằm ở ngày ba mươi mốt theo giờ chuẩn quốc tế",
+    "why_wrong": "The day before the 1st is the 28th, 29th, 30th or 31st depending on the month; stated as always the 31st.",
+    "fix": "Say 'ngày cuối tháng trước'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T3",
+    "evidence": "no code or SQL block; RWE company \"Đổi giờ mùa\"",
+    "note": "A 'Khó' lesson about storing time never shows a conversion (zoneinfo, AT TIME ZONE) or its output; the real-world example is not a real system."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"giờ chuẩn quốc tế\" throughout",
+    "note": "UTC, timezone, DST, Unix timestamp/epoch, IANA zone names (Asia/Ho_Chi_Minh) and ISO 8601 are never named."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Q4: \"Dấu thời gian dạng số đếm giây kể từ một mốc gốc có ưu điểm gì?\"",
+    "note": "Epoch timestamps are never taught in the body; the future-appointment rule tested in Q2 appears only as a list bullet."
+   },
+   {
+    "criterion": "T2/T4",
+    "evidence": "body = comparison, paragraph, callout, list, then scenario before flow",
+    "note": "Only two headings, no step-by-step mechanism for offset vs zone rules; the flow that explains the mechanism comes after the scenario that depends on it."
+   },
+   {
+    "criterion": "T5/voice",
+    "evidence": "Q1 correct (64) vs 37–42, Q4 (60) vs 42–44; \"mất thông tin không lấy lại được\" in subtitle, explanation, closing",
+    "note": "Correct answers are the uniquely longest twice and uniquely shortest once (Q3); the core idea is repeated across five fields."
+   }
+  ],
+  "strengths": "The 03:30 Hanoi = 20:30 UTC flow and the report-cutoff scenario make the day-as-an-interval point concrete.",
+  "voice": "Readable, but it says 'giờ chuẩn quốc tế' instead of UTC everywhere and repeats 'absolute instant vs human reading' in nearly every field."
+ },
+ {
+  "slug": "chi-muc-va-toc-do-truy-van",
+  "id": 34,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "realWorldExample",
+    "quote": "Tìm một từ trong cuốn sách không mục lục thì phải lật từng trang. Có mục lục thì tra một lần rồi mở đúng trang",
+    "why_wrong": "A table of contents (mục lục) lists chapters; finding a word needs the back-of-book index (bảng tra cứu / index), which is the actual analogue of a database index.",
+    "fix": "Use 'bảng tra cứu (index) ở cuối sách'."
+   },
+   {
+    "where": "quiz Q1 explanation",
+    "quote": "thêm chỉ mục cho mọi cột là cách chắc chắn làm hệ thống chậm hơn",
+    "why_wrong": "Overclaim: on a read-heavy table with rare writes, extra indexes do not make the system slower overall.",
+    "fix": "Say 'làm mọi lần ghi chậm đi mà phần lớn chỉ mục không được dùng'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2/T6",
+    "evidence": "\"Chỉ mục là một cấu trúc phụ được sắp xếp sẵn\"",
+    "note": "The index structure (B-tree, row pointer, log n) is never explained. 'index', 'full table scan', 'query plan/EXPLAIN' and 'composite index' are not given in English in the body."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Q2 leftmost-prefix and practicePrompt function-wrapped column",
+    "note": "Both are taught only as one-line list bullets (\"đặt cột hay dùng để lọc bằng lên trước\", \"Tránh bọc cột trong hàm\"), never explained, yet are tested."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "EXPLAIN QUERY PLAN appears only in the sim",
+    "note": "The sim renders in the collapsed section because the exercise is the first practice block, so the main body never shows a real SCAN vs SEARCH plan."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q1 correct (62) vs 36–40; Q4 correct (54) vs 35–37; no code-reading question",
+    "note": "Correct answer is the uniquely longest option by a wide margin twice. Q2 distractor \"Cột đầu tiên phải là cột có ít giá trị trùng nhau nhất\" is partly true selectivity advice."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "comparison [5] followed directly by list [6]",
+    "note": "Two listing blocks with no paragraph between them; the four rules in the list are stated without reasons."
+   }
+  ],
+  "strengths": "The binary-search exercise (730001 vs 17 steps) and the selectivity crossover chart give real intuition for why an index helps and when it is skipped.",
+  "voice": "Tight and natural, but 'index' never appears in English and the second half is bullet rules without reasons."
+ },
+ {
+  "slug": "sao-luu-va-khoi-phuc",
+  "id": 38,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[6] comparison; scenario node bao",
+    "quote": "Một bản chạy song song, luôn bám sát dữ liệu chính",
+    "why_wrong": "A hot replica copies an accidental DELETE or corruption within seconds, so it does not protect against the lesson's own RWE (xoá nhầm). Yet the good ending adds one as the fix. That limit is never stated, and point-in-time recovery is not mentioned.",
+    "fix": "Add: 'bản sao nóng chép cả lỗi; muốn quay lại trước lúc xoá nhầm cần sao lưu theo thời điểm (PITR)'."
+   },
+   {
+    "where": "sections[2] conceptTable",
+    "quote": "\"Khoảng thời gian giữa hai lần sao lưu\" / \"Thời gian từ lúc sự cố tới lúc chạy lại được\"",
+    "why_wrong": "This defines the measured interval, not the objective. RPO/RTO are the maximum acceptable data loss and downtime, and the backup interval is chosen to meet them.",
+    "fix": "Define them as targets: 'mất tối đa chấp nhận được' / 'ngừng tối đa chấp nhận được'."
+   },
+   {
+    "where": "keyTakeaways[3]",
+    "quote": "Chu kỳ giữ bản sao phải dài hơn thời gian trung bình để phát hiện lỗi",
+    "why_wrong": "If retention only exceeds the average, every error that is found later than average is unrecoverable; it must cover the long tail.",
+    "fix": "Say 'dài hơn thời gian phát hiện lỗi chậm nhất mà bạn chấp nhận'."
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "Xoá nhầm và bản sao lưu ba tuần ... chỉ giữ ba ngày ... Một câu lệnh xoá thiếu điều kiện lọc ... chỉ ảnh hưởng một phần dữ liệu cũ",
+    "why_wrong": "The title says three weeks of backups, the body says three days; and a DELETE missing its WHERE would delete every row, not 'một phần dữ liệu cũ'.",
+    "fix": "Make the title and body agree and describe a filter that is too broad, not missing."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "body = conceptTable, list, callout, comparison",
+    "note": "No 3-2-1 rule, no full vs incremental backups, no PITR/WAL, no immutable/offline copies against ransomware; mostly assertions in lists."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "no backup/restore command or tool shown",
+    "note": "pg_dump/restore or a snapshot command with timing output would make the 'bấm giờ' advice concrete; the RWE is a hypothetical."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "\"chỉ là một niềm tin\" / \"chỉ là một giả định\" / \"biến giả định thành sự thật\"",
+    "note": "The 'untested backup is a belief' line is repeated in title, explanation, diagram, closing, takeaways and summary."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "comparison \"Bản sao lạnh / Bản sao nóng\" and callout \"Sao lưu không thay được giao dịch\" under heading \"Ba cách một bản sao lưu trở nên vô dụng\"",
+    "note": "Blocks don't match their heading; the callout says \"giao dịch ở bài trước\" but the previous lesson (37) is about logs."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"recovery point objective\" given, but no backup/restore/snapshot/replica/RPO/RTO acronyms",
+    "note": "The industry shorthand learners will meet (RPO/RTO, 3-2-1, PITR) is absent."
+   }
+  ],
+  "strengths": "The multi-step 'Sếp hỏi: mình đã an toàn chưa?' scenario walks through co-location, untested restores and who owns the RPO/RTO decision.",
+  "voice": "Direct and readable, but the central slogan is repeated in six fields and the hot-replica advice is left unqualified."
+ },
+ {
+  "slug": "ghi-ngay-hay-ghi-theo-lo-va-do-tre-du-lieu",
+  "id": 1244,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 55.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz Q0 explanation",
+    "quote": "Ba lựa chọn kia đều là lợi ích thật đi kèm",
+    "why_wrong": "Among them is \"Ít gây tải đột biến cho hệ thống vì công việc được phân bố đều hơn\". Batching concentrates work into periodic bursts, the opposite. The explanation calls a false statement a real benefit and turns the question into a 'which is most main' guess.",
+    "fix": "Make that distractor clearly wrong and stop calling all three true."
+   },
+   {
+    "where": "sections[2] comparison; keyTakeaways[1]",
+    "quote": "Rẻ hơn hàng chục lần, vì phần chi phí cố định của mỗi lượt ghi được chia đều cho cả lô",
+    "why_wrong": "Stated as a general fact, but it is only the ratio of the lesson's own illustrative model (41 ms vs ~1.8 ms per record). The real ratio depends on the fixed/variable split.",
+    "fix": "Say 'có thể rẻ hơn hàng chục lần khi chi phí cố định lớn'."
+   },
+   {
+    "where": "quiz Q1 option [2]",
+    "quote": "cần cập nhật thông tin này thường xuyên xuyên",
+    "why_wrong": "Duplicated word (typo), which also pads the option to 85 characters.",
+    "fix": "Remove the duplicate 'xuyên'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "voice",
+    "evidence": "whyItMatters = lead: \"Phần lớn tranh cãi về việc hai bảng số không khớp nhau đều tan biến khi hai bên nhận ra...\"",
+    "note": "Same sentence verbatim in two fields, again in subtitle, diagram, takeaways[0], summary.keyIdea; RWE repeats closing line 2."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q3 E: \"Ba lựa chọn kia đều là chi phí và đều chấp nhận được\"; Q4 E concedes the shared-source option also works",
+    "note": "Three questions rest on partly-true distractors; there is no code-reading question for the Python exercise."
+   },
+   {
+    "criterion": "T2/T4",
+    "evidence": "headings \"Hai đường\", \"Khi dùng cả hai\"",
+    "note": "Label headings over a thin body. No mechanism for batch pipelines (ETL schedule, late data, watermark), and write-batching cost is mixed up with report staleness. The closing does not lead into the next lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"HIỆN TẠI\", \"QUYẾT ĐỊNH\", \"SỐ LIỆU TÍNH TỚI THỜI ĐIỂM NÀO\"",
+    "note": "All-caps emphasis throughout; batch, streaming, real-time, data freshness, source of truth and ETL are never named in English."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "exercise fix is `-(-n // lo)`; RWE company \"Ghi rõ tính tới thời điểm nào\"",
+    "note": "The exercise tests ceiling division rather than batching judgement, and the RWE is a slogan, not a real system."
+   }
+  ],
+  "strengths": "The decision criterion ('is a decision made on the latest value?') and the balance-check scenario are concrete and useful.",
+  "voice": "Shouty caps and the same 'two definitions of now' sentence repeated in five or six fields make it read like a slogan sheet."
+ },
+ {
+  "slug": "http-yeu-cau-va-phan-hoi",
+  "id": 44,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "explanation (opening)",
+    "quote": "và nó đi kèm khi người dùng bấm sang trang khác",
+    "why_wrong": "Since browsers moved to the Referrer-Policy default strict-origin-when-cross-origin, the full path and query are not sent to other origins by default; stated unqualified.",
+    "fix": "Say 'có thể đi kèm qua tiêu đề Referer, tuỳ chính sách'."
+   },
+   {
+    "where": "explanation; quiz Q2 explanation",
+    "quote": "Cả địa chỉ lẫn tiêu đề đều được mã hoá như nhau khi kết nối an toàn",
+    "why_wrong": "With HTTPS the path and query are encrypted, but the host name is still visible through DNS and SNI.",
+    "fix": "Say 'đường dẫn và tham số được mã hoá; tên miền vẫn lộ qua DNS/SNI'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "Q2 \"Vì sao không đặt bí mật vào phần địa chỉ của yêu cầu?\" = opening question",
+    "note": "Same question and same distractor (\"không được mã hoá\") twice. Q0, Q1 and Q3 are definitional. Q0 correct (41) is uniquely shortest vs 52–55, and Q3 correct (75) is uniquely longest vs 58–62."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "body says \"Giao thức\" / \"bộ cân bằng tải\"",
+    "note": "HTTP is never named in the prose; stateless, load balancer, cookie/session are not given in English."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "no raw request shown",
+    "note": "A literal `POST /orders HTTP/1.1` with headers and body (and the matching response) would show the four parts; the lesson describes them only."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading [9] \"Tự gửi yêu cầu và đọc mã lỗi\" followed only by the machine block",
+    "note": "The sim is the first practice block, so the machine renders collapsed and this heading is left with nothing under it in the main flow."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "\"địa chỉ bị ghi lại\" in OPENQ, explanation, conceptTable, list, flow, Q2, takeaways, summary; \"phần lớn chỉ dẫn về bộ nhớ đệm và lỗi nằm ở tiêu đề\" in both callout and flow",
+    "note": "One idea restated about eight times; one sentence duplicated almost verbatim."
+   }
+  ],
+  "strengths": "The stateless-plus-load-balancer flow (machine 7, then machine 12) explains why every request must carry its own identity.",
+  "voice": "Clear letter metaphor, but HTTP itself is never named and the 'no secrets in the URL' point is hammered repeatedly."
+ },
+ {
+  "slug": "xac-thuc-va-uy-quyen",
+  "id": 48,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 75.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[2] conceptTable; summary.formula",
+    "quote": "Diễn ra một lần, kết quả là một mã ... / Xác thực một lần, uỷ quyền ở từng thao tác",
+    "why_wrong": "Contradicts the lesson's own flow ('Cổng một: xác thực' on every request, 401 for an expired token). Login happens once, but the token is authenticated on every call.",
+    "fix": "Say 'đăng nhập một lần; mã được kiểm ở mọi lần gọi'."
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "Dạng lỗ hổng bị báo cáo nhiều nhất trong các chương trình tìm lỗi bảo mật",
+    "why_wrong": "Unsupported. By report count, XSS has historically led bug-bounty platforms. The defensible source is OWASP Top 10, where Broken Access Control is A01.",
+    "fix": "Cite OWASP Top 10 A01 instead."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "Q2: \"Vì sao mã danh tính nên có thời hạn ngắn?\"",
+    "note": "Token lifetime and revocation are not taught in the body; they appear only in takeaways and the quiz."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "no IDOR / BOLA / Broken Access Control / OWASP / token",
+    "note": "Only authentication/authorization are given in English; the standard name for the bug the lesson is about is missing."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "no code block",
+    "note": "A three-line ownership check (`if order.user_id != user.id: return 403`) with its output would anchor the main point; the aiLab and flow stay descriptive."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "whyItMatters, lead, explanation and RWE all retell \"đổi một con số trên đường dẫn\"; UI-not-a-barrier in callout, aiLab, Q3, practicePrompt, takeaways",
+    "note": "Same two ideas repeated across many fields."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q0 distractor \"Xác thực diễn ra một lần mỗi ngày còn uỷ quyền diễn ra mỗi giờ\"; Q2 \"Vì mã dài hạn không mã hoá được\" (31)",
+    "note": "Q0 is a definition question with a filler distractor; Q4 correct (53) is the uniquely shortest option."
+   }
+  ],
+  "strengths": "Clean two-gate flow with 401 vs 403 vs 404, plus a spot-the-error AI review that targets the exact misconceptions.",
+  "voice": "Propositional headings and natural sentences; let down by repetition and the missing IDOR/BOLA vocabulary."
+ },
+ {
+  "slug": "gioi-han-toc-do-goi",
+  "id": 52,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[5] list; flow step 5",
+    "quote": "Chỉ thử lại với lỗi phía máy chủ; lỗi phía người gọi thì gọi lại bao nhiêu cũng vậy.",
+    "why_wrong": "429 Too Many Requests is a 4xx (client-side) status and is exactly the one that should be retried after Retry-After (408 too). The lesson's own exercise and sim retry a 429, so the rule contradicts the lesson.",
+    "fix": "Say 'Không thử lại lỗi 4xx, trừ 408 và 429; thử lại 5xx và lỗi mạng'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "no limiter algorithm anywhere",
+    "note": "Token bucket, fixed vs sliding window, per-key counters and where the limiter sits (gateway) are absent; the lesson explains why, not how."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"Giãn cách tăng dần\", \"độ lệch ngẫu nhiên\", \"cơn thử lại đồng loạt\"",
+    "note": "exponential backoff, jitter and thundering herd are never named; 429 and Retry-After appear only in the flow and the collapsed sim."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q0 correct (43), Q1 (48), Q4 (47) are each the uniquely shortest option; Q0 repeats the opening question",
+    "note": "Reverse length tell in three of five questions; no code-reading question despite the JS exercise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "task gives \"min(1000 * 2^i, 8000)\"; 1000·2^3 = 8000",
+    "note": "The formula is handed over, and the cap never binds, so omitting min() still passes."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q4 distractor \"Sự lan rộng của một cơn thử lại đồng loạt giữa các máy khách\"",
+    "note": "Partly true by the lesson's own RWE (\"Giới hạn tốc độ cộng với giãn cách ngẫu nhiên là thứ cắt vòng xoáy đó\")."
+   }
+  ],
+  "strengths": "The per-key flow (50 calls/s against a 10/s quota, rejected before the database) and the retry-schedule exercise are concrete and correct.",
+  "voice": "Crisp and readable, but the English vocabulary learners will search for (backoff, jitter, token bucket) is missing."
+ },
+ {
+  "slug": "su-kien-va-webhook",
+  "id": 56,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 2,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 73.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz Q4 explanation",
+    "quote": "Với khối lượng lớn cần tức thời thì nó lại là lựa chọn tệ nhất",
+    "why_wrong": "Overclaim: high-volume consumers commonly pull (Kafka consumers, SQS long polling), because pulling lets the receiver batch and control backpressure.",
+    "fix": "Say 'Hỏi theo chu kỳ dài thì trễ; hỏi liên tục ở khối lượng lớn cần long polling hoặc hàng đợi'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "sections: heading → comparison, heading → list → callout, then exercise",
+    "note": "The body has no paragraph block at all; it is a chain of listing blocks under the label heading \"Hỏi hay báo\"."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"webhook\" appears only in the collapsed feynman block and the scenario",
+    "note": "polling, webhook, HMAC, idempotency, at-least-once and dead-letter queue are not named in the main body."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "list: \"Ký sự kiện, để bên nhận xác minh được nó thật sự đến từ bạn.\"",
+    "note": "How signing works (shared secret, recompute HMAC, constant-time compare, timestamp against replay) is only implied by the exercise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q2 distractor \"Vì sự kiện có thể bị các thiết bị trung gian sửa đổi trên đường đi\"; Q0 correct (70) vs three 60s",
+    "note": "An HMAC also guarantees integrity, so the Q2 distractor is partly correct; Q0's correct answer is the obvious longest; no code-reading question for the HMAC exercise."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "\"gửi lại, ký, và một đường đối soát\" in explanation, diagram, closing, summary, takeaways",
+    "note": "The same three-part duty list is restated in nearly every field."
+   }
+  ],
+  "strengths": "The HMAC + dedup exercise and the payment-webhook scenario (forged event, duplicate delivery) are realistic and directly usable.",
+  "voice": "Natural Vietnamese, but the body is all lists, and the key English terms are hidden in collapsed blocks."
+ },
+ {
+  "slug": "on-tap-mang-va-dich-vu",
+  "id": 60,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 70.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "subtitle; sections[0] lead",
+    "quote": "Hai mươi bài vừa rồi",
+    "why_wrong": "The stage is lessons 41–59, which is 19 lessons (lesson 40 is the previous stage's review).",
+    "fix": "Say 'Mười chín bài vừa rồi', or 'Các bài vừa rồi'."
+   },
+   {
+    "where": "sections[6] comparison",
+    "quote": "độ trễ do khoảng cách quyết định, không do băng thông",
+    "why_wrong": "Distance sets the floor (propagation), but queuing and processing add latency, and for large payloads transfer time depends on bandwidth.",
+    "fix": "Say 'độ trễ tối thiểu do khoảng cách quyết định'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "lists: \"bộ nhớ đệm ở bước đó giữ giá trị cũ lâu hơn bạn tưởng\"",
+    "note": "The recap restates conclusions without re-deriving any mechanism (TTL is not even named); the synthesis lives only in the opening explanation."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "no DNS, TCP/UDP, timeout, idempotency key, circuit breaker, graceful degradation, p95/p99",
+    "note": "A review lesson is the place to consolidate the English vocabulary, and none of it appears."
+   },
+   {
+    "criterion": "voice",
+    "evidence": "callout \"Năm câu hỏi mang theo\" = RWE = application.message",
+    "note": "The same five questions appear three times; 'mạng không đáng tin' is repeated in OPENQ, explanation, closing and summary."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "flow \"Đường đi của một lời gọi\" at sections[9], after the scenario",
+    "note": "The flow that traces the request (the lesson's spine) comes last; the three stage sections are bare lists separated only by headings."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Q0 correct (63) vs 50–60; Q4 distractor \"Vì dữ liệu có thể bị thiết bị trung gian sửa trên đường\"",
+    "note": "The Q4 distractor is partly true when TLS is absent; otherwise the synthesis questions are good."
+   }
+  ],
+  "strengths": "The opening explanation ties timeouts, idempotency, breakers and queues back to 'packets can be lost', and the SMS-OTP scenario applies four of them in sequence.",
+  "voice": "Good spoken-colleague tone, but it is a list-heavy recap with no English vocabulary and with the five questions repeated three times."
+ },
+ {
+  "slug": "ket-qua-review-doc-truoc-ca-phan-ma",
+  "id": 1692,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 58.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "exercise hints[2]",
+    "quote": "Hai lượt chờ 26 và 30 giờ kéo trung bình lên khoảng 17 giờ",
+    "why_wrong": "The data has three long waits (26, 30 and 48). 48 is the largest, and the mean 118/7 ≈ 16.9 depends on all three.",
+    "fix": "Say 'Ba lượt chờ 26, 30 và 48 giờ ...'."
+   },
+   {
+    "where": "sections[5] paragraph; RWE; application.secondary",
+    "quote": "Chuyển kết luận thành CHÚ THÍCH cạnh mã là cách duy nhất giữ nó",
+    "why_wrong": "False: commit messages, git blame → PR link and ADRs also preserve review conclusions.",
+    "fix": "Say 'cách chắc nhất để người đọc mã gặp nó'."
+   },
+   {
+    "where": "explanation (opening)",
+    "quote": "Ba lựa chọn kia đều rút ra được và đều là thông tin về con người",
+    "why_wrong": "Option \"Những lỗi đã từng được phát hiện và sửa trong quá trình rà soát\" is about code, not people, and is also something review history shows that the code doesn't, so it is a defensible answer.",
+    "fix": "Rewrite that distractor or the explanation."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "voice",
+    "evidence": "whyItMatters = lead: \"Lịch sử rà soát là nguồn thông tin về chất lượng mà mọi đội đều đang tạo ra và gần như không đội nào đọc lại.\"",
+    "note": "Verbatim duplicate, again in summary.keyIdea; 'cách duy nhất ... sáu tháng sau' appears in the paragraph, RWE, flow and application; CAPS emphasis throughout."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"rà soát\", \"bản thay đổi\", \"gộp\"",
+    "note": "code review, pull request, merge and time-to-first-review are never given in English, though the standard explicitly lists 'pull request' as a term to keep."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "practicePrompt E: \"Lựa chọn thứ hai tốn thời gian...\"; Q2 E: \"Lựa chọn “Vì chú thích nằm…” đúng một phần\"",
+    "note": "Refers to an option by position, and concedes a partly-true distractor; no code-reading question for the Python exercise."
+   },
+   {
+    "criterion": "T1/T2",
+    "evidence": "list: \"nguyên nhân phổ biến nhất là YÊU CẦU CHƯA RÕ\"; \"THỜI GIAN CHỜ ... khó làm đẹp giả tạo\"",
+    "note": "Asserted without evidence; time-to-first-review is easily gamed by quick token comments. The body is thin (one callout, a two-line comparison, one paragraph, one list)."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "closing: \"nó nối lại với hai bài trước bằng cùng một ý\"",
+    "note": "Generic: it names neither the idea nor the earlier lessons. The exercise flags ≥4 revision rounds as \"đáng đọc lại nhất\" while Q3 says many rounds \"Chưa nói gì cả\"."
+   }
+  ],
+  "strengths": "The shipping-fee scenario (a deleted 'redundant' island check comes back as a bug) shows concretely why review history and in-code comments matter.",
+  "voice": "Slogan-like: the same sentences reappear across five fields, with all-caps emphasis and no English terms for code review / pull request."
+ },
+ {
+  "slug": "so-thuc-va-sai-so",
+  "id": 23,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 62.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "explanation (opening)",
+    "quote": "tổng lệch khỏi 0,3 một lượng khoảng một phần mười tỷ tỷ",
+    "why_wrong": "Một phần mười tỷ tỷ là 1e-19. Đo thật: 0.1 + 0.2 - 0.3 = 5,55e-17 (so với 0,3 thật là 4,4e-17), tức lớn hơn khoảng 500 lần.",
+    "fix": "\"một lượng cỡ 5 × 10^-17 (khoảng năm phần trăm triệu tỷ)\""
+   },
+   {
+    "where": "practicePrompt.explanation",
+    "quote": "Làm tròn lúc hiển thị chỉ giấu triệu chứng, và sai số vẫn nằm trong dữ liệu đã lưu",
+    "why_wrong": "Phương án nhiễu nói làm tròn \"trước khi lưu\", không phải lúc hiển thị; lời giải bác một phương án không có trong câu hỏi. Làm tròn trước khi lưu thật ra cho ra 60.0, nên lý do sai cần là: sai số vẫn tích trong mỗi phép cộng và lặp lại ở mọi chỗ tính khác.",
+    "fix": "Viết lại câu đầu cho khớp phương án: làm tròn trước khi lưu chỉ sửa một con số tổng, mọi phép tính khác trên số thực vẫn mang sai số."
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "Hệ thống đo thời gian bằng bội số của 0,1 giây, lưu dưới dạng số thực",
+    "why_wrong": "Patriot lưu 0,1 trong một thanh ghi 24 bit dấu phẩy tĩnh (fixed-point), không phải số thực dấu phẩy động. Cùng gốc (0,1 không chẵn trong nhị phân) nhưng không phải kiểu bài đang dạy.",
+    "fix": "\"lưu 0,1 bằng 24 bit nhị phân bị cắt cụt\""
+   },
+   {
+    "where": "quiz[2] option",
+    "quote": "Khi hai số chênh nhau nhiều lần",
+    "why_wrong": "Cộng hai số chênh lệch lớn mất chữ số (1e16 + 1 == 1e16) là một chỗ nguy hiểm thật của số thực, nên người hiểu bài bảo vệ được phương án nhiễu này. Thân bài còn nêu phép trừ hai số gần bằng nhau là chỗ nguy hiểm, mà phương án đúng không nhắc tới.",
+    "fix": "Thay bằng một sai lầm thật nhưng sai, ví dụ \"Khi số được ép sang chuỗi để lưu\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "comparison → list liền nhau, không có paragraph nối",
+    "note": "Vi phạm luật hình dạng 1; cơ chế từng bước nằm trong flow ĐẶT SAU exercise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu quiz đọc mã/dự đoán đầu ra dù bài có exercise Python",
+    "note": "Câu tự nhiên nhất \"0.1 + 0.2 in ra gì?\" không có."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "starter/solution: tong_xu = gia_xu * 3",
+    "note": "Exercise ghép hai việc không liên quan; vế tiền xu qua được bằng cách gõ thẳng 5997, và không có giải thích vì sao starter sai."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "\"Cẩn thận với phép trừ hai số gần bằng nhau - đó là chỗ sai số tương đối phóng to nhất.\"",
+    "note": "Khẳng định đúng nhưng chỉ nêu, không giải thích; kiểu Decimal trong keyTakeaways không có ở thân bài."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"giá 19,99 đồng\" / \"số xu\"",
+    "note": "Đồng không có xu trên thực tế; ví dụ tiền nghe dịch từ đô la. Ý \"tiền dùng số nguyên\" lặp ở list, flow, scenario, quiz, practicePrompt, keyTakeaways."
+   }
+  ],
+  "strengths": "Phép so sánh 1/3 trong hệ mười làm trực giác rất rõ, và flow lần đúng từng bước cắt bit rồi làm tròn.",
+  "voice": "Câu ngắn, tự nhiên, whyItMatters có giọng riêng; nhưng ý về tiền và so sánh bằng ngưỡng lặp ở năm sáu trường."
+ },
+ {
+  "slug": "du-lieu-bat-bien",
+  "id": 27,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 67.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "list / quiz[2].explanation",
+    "quote": "Không còn tranh chấp giữa các luồng ... và bạn không cần khoá",
+    "why_wrong": "Bất biến loại bỏ data race trên giá trị, nhưng việc cập nhật tham chiếu dùng chung tới \"phiên bản mới nhất\" vẫn cần đồng bộ. Nói tuyệt đối mà không báo trước giới hạn.",
+    "fix": "\"Không còn tranh chấp khi đọc; chỗ duy nhất còn cần đồng bộ là nơi đổi tham chiếu sang bản mới.\""
+   },
+   {
+    "where": "list",
+    "quote": "Không còn chuyện bản sao nông làm hỏng bản gốc, vì bản gốc vốn không đổi.",
+    "why_wrong": "Mâu thuẫn với keyTakeaways và quiz 5 của chính bài: với bất biến nông, lớp trong vẫn sửa được, nên bản sao nông vẫn làm hỏng được bản gốc.",
+    "fix": "Thêm \"nếu bất biến tới tận lớp trong\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "quiz[4] \"Bất biến nông có hạn chế gì?\"",
+    "note": "Bất biến nông và bất biến sâu được kiểm tra trong quiz và keyTakeaways nhưng thân bài không có đoạn nào dạy."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "callout \"Hằng không phải bất biến\"",
+    "note": "Không có khối code nào cho thấy const/tuple/frozenset/Object.freeze; khái niệm hằng chỉ được kể bằng lời, không ngôn ngữ cụ thể."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "comparison \"Sửa tại chỗ\" / \"Tạo bản mới\"",
+    "note": "Không giải thích cơ chế tạo bản mới (chia sẻ cấu trúc, chi phí sao chép) hay khi nào nên chọn sửa tại chỗ."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz: \"Dữ liệu bất biến nghĩa là gì?\", \"Khai báo hằng khoá được cái gì?\"",
+    "note": "Hai câu định nghĩa, không câu đọc mã dù có exercise; nhiễu như \"Vì hệ điều hành tự khoá vùng nhớ đó\" yếu."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading \"Bất biến giải quyết luôn ba lỗi ở bài trước\"",
+    "note": "Bài trước dạy sửa tại chỗ, bản sao nông và tham số mặc định; \"tranh chấp giữa các luồng\" không nằm trong bài trước."
+   }
+  ],
+  "strengths": "Exercise trả về bản mới kèm kiểm tra bằng is và scenario sort() tại chỗ rất sát lỗi thật.",
+  "voice": "Giọng rõ và tự nhiên, nhưng ý \"đổi khả năng sửa lấy khả năng biết chắc\" lặp ở lead, feynman và closing, còn \"hằng khoá tên\" lặp năm lần."
+ },
+ {
+  "slug": "dinh-danh-khoa-tu-tang-va-ma-ngau-nhien",
+  "id": 31,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 3,
+   "T6": 2
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[3].explanation",
+    "quote": "nếu không kiểm thì mã ngẫu nhiên chỉ làm việc dò lâu hơn",
+    "why_wrong": "Với mã ngẫu nhiên 122 bit, dò là bất khả thi chứ không chỉ \"lâu hơn\"; rủi ro thật là mã bị lộ qua đường dẫn chia sẻ, ảnh chụp, nhật ký (đúng như scenario nói).",
+    "fix": "\"nếu không kiểm thì ai có được đường dẫn - qua ảnh chụp, thư chuyển tiếp - đều xem được\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Toàn bài không có UUID, auto-increment, primary key, IDOR, UUIDv7/ULID",
+    "note": "Thuật ngữ Anh phổ biến bị bỏ hẳn; \"biến thể có kèm phần dấu thời gian ở đầu\" chính là UUIDv7 nhưng không gọi tên."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "comparison \"tốn chỉ mục hơn\"",
+    "note": "Nêu mà không giải thích (mã ngẫu nhiên chèn rải rác vào B-tree, phá locality); không có cơ chế sinh mã hay xác suất trùng."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading \"Hai lựa chọn, hai đánh đổi\" ngay sau là comparison",
+    "note": "Mở bằng bảng so sánh thuật ngữ trước trực giác; trực giác quán phở nằm trong feynman bị gập ở cuối."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[2] option \"Vì hai khách hàng khác nhau luôn có thể có cùng một số điện thoại\"",
+    "note": "Nhiễu đúng một phần: số điện thoại dùng chung trong gia đình là lý do thật để không làm khoá chính."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters vs closing[0]",
+    "note": "\"Định danh là trường khó đổi nhất ... nằm trong đường dẫn, trong tệp xuất\" xuất hiện gần nguyên văn ở cả hai, và lần nữa ở summary.keyIdea."
+   }
+  ],
+  "strengths": "Scenario tách bạch rõ lỗi rò rỉ thông tin và lỗi thiếu kiểm quyền, kèm phép trừ 1812 - 1043 cụ thể.",
+  "voice": "Câu rõ nhưng mất hẳn thuật ngữ ngành (UUID, primary key), và cùng một câu mở đầu được chép lại ở closing."
+ },
+ {
+  "slug": "giao-dich-va-tinh-toan-ven",
+  "id": 35,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "whyItMatters",
+    "quote": "nhiều thao tác ghi phải cùng đúng: ... tạo tài khoản và gửi thư kích hoạt. Không có giao dịch, ...",
+    "why_wrong": "Coi gửi thư là thao tác mà giao dịch bảo vệ, trái với callout, flow, quiz 2 và keyTakeaways của chính bài (gửi thư không quay lui được, phải nằm ngoài giao dịch).",
+    "fix": "Thay ví dụ bằng \"tạo tài khoản và ghi bản ghi hồ sơ\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "starter: so_du[tu] -= tien trước if den not in so_du",
+    "note": "Đổi chỗ hai dòng (kiểm tra trước khi trừ) cho ra đúng expectedOutput mà không đụng tới chụp/khôi phục, tức kỹ năng giao dịch bị bỏ qua được."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "quiz[2] \"Mức cô lập của giao dịch quyết định điều gì?\"",
+    "note": "Mức cô lập chỉ được nhắc một lần trong flow (\"mức cô lập thông thường\"); thân bài không dạy có những mức nào. ACID, rollback, SELECT ... FOR UPDATE không xuất hiện."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[1] option \"Vì nội dung thư chứa dữ liệu chưa xác nhận\"; practicePrompt option \"ghi đè lên giao dịch của người đặt trước\"",
+    "note": "Hai nhiễu đúng một phần: thư gửi trước commit đúng là chứa dữ liệu chưa xác nhận; lost update đúng là bên sau ghi đè."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "comparison → list liền nhau",
+    "note": "Hai khối liệt kê không có paragraph nối; \"Khoá bi quan / Kiểm tra lạc quan\" không kèm pessimistic/optimistic locking."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "sim update-one-price task: \"Bài nói thao tác ghi nên có điều kiện chặt và nên thử trong giao dịch\"",
+    "note": "Thân bài không nói điều đó; sim về UPDATE quên WHERE lệch chủ đề và nằm trong mục gập."
+   }
+  ],
+  "strengths": "Flow BEGIN → trừ → đứt → không COMMIT → gửi thư sau COMMIT dạy đúng cơ chế bằng số cụ thể.",
+  "voice": "Câu gọn, heading là mệnh đề; ý \"gửi thư sau commit\" lặp ở năm trường."
+ },
+ {
+  "slug": "du-lieu-ca-nhan-va-toi-thieu-hoa",
+  "id": 39,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 70.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "practicePrompt option \"Chưa, vì bản dữ liệu vẫn còn mã định danh nội bộ của từng người dùng\"",
+    "note": "Nhiễu đúng một phần: giữ mã nội bộ khiến bản dữ liệu chỉ là bí danh hoá (pseudonymised), chưa ẩn danh, và người hiểu bài bảo vệ được câu này."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[2] options \"Vì dữ liệu cá nhân cũ thường sai lệch\" (37 ký tự) vs đáp án 63 ký tự",
+    "note": "Đáp án dài nhất rõ rệt, và nhiễu này gần với nguyên tắc chính xác (accuracy) có thật trong luật."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters vs lead",
+    "note": "\"thu thập càng nhiều càng tốt, biết đâu sau này dùng tới ... mỗi trường thêm vào là\" lặp gần nguyên văn ở lead; \"trường không lưu thì không rò rỉ\" lặp ở năm chỗ."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "conceptTable \"Ba câu hỏi\" và feynman với đúng ba hàng Mục đích/Mức tối thiểu/Thời hạn",
+    "note": "Cùng một nội dung xuất hiện hai lần; không có khối nào giải thích kỹ tấn công ghép dữ liệu (linkage)."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "exercise gộp nhóm 5 năm",
+    "note": "Đây là k-anonymity nhưng không gọi tên; bài không nhắc Nghị định 13/2023 hay GDPR dù nói \"phải giải trình\"."
+   }
+  ],
+  "strengths": "Exercise đếm người còn bị chỉ đích danh trước và sau khi gộp nhóm cho thấy rất cụ thể vì sao xoá cột tên là chưa đủ.",
+  "voice": "Rõ và có lập luận, nhưng cùng một câu khẩu hiệu lặp ở nhiều trường và nội dung ba câu hỏi bị nói hai lần."
+ },
+ {
+  "slug": "mang-may-tinh-va-goi-tin",
+  "id": 41,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 70.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "flow step 1-2",
+    "quote": "một khối khoảng 4.500 byte ... cắt khối thành ba gói",
+    "why_wrong": "Với MTU 1.500 byte, mỗi gói TCP chứa tối đa khoảng 1.460 byte dữ liệu; 4.500 byte cần 4 gói, không phải 3 (dù có ghi \"số minh hoạ\").",
+    "fix": "Dùng \"khoảng 4.000 byte\" hoặc \"bốn gói\"."
+   },
+   {
+    "where": "quiz[3] option",
+    "quote": "Đánh dấu mức độ ưu tiên để gói được đi qua các chặng nhanh hơn",
+    "why_wrong": "Tiêu đề IP có trường DSCP để đánh dấu ưu tiên thật, nên nhiễu này đúng một phần.",
+    "fix": "Thay bằng một sai lầm thật nhưng sai, ví dụ \"Ghi lại đường đi để máy nhận trả lời theo đúng đường đó\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Không có từ TCP, UDP, IP, router, traceroute",
+    "note": "\"lệnh dò đường\", \"giao thức đã sẵn bảo đảm thứ tự\", \"cố tình không làm gì\" đều nói vòng quanh TCP/UDP/traceroute mà không gọi tên."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "practicePrompt và quiz[2]",
+    "note": "Gần như cùng một câu hỏi (máy cá nhân chạy tốt, mạng thật hỏng) với cùng nhiễu \"cấu hình yếu hơn\", \"biên dịch khác\"; quiz[0] lặp openingQuestion."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "quiz[4] \"Vì sao mạng được chia thành nhiều tầng?\"",
+    "note": "Thân bài chỉ liệt kê bốn tầng; lý do phân tầng (đổi độc lập) chỉ có trong lời giải quiz."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "conceptTable → list liền nhau",
+    "note": "Hai khối liệt kê không có paragraph nối; heading \"Chuyển mạch gói\" là nhãn."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu đọc mã dù có exercise Python",
+    "note": "Câu như \"đoạn ghép theo thứ tự tới in ra gì?\" sẽ kiểm đúng bài học của exercise."
+   }
+  ],
+  "strengths": "Flow ba gói, một gói bị vứt, gói 3 nằm chờ, cùng exercise dựng lại tin nhắn cho thấy rất rõ ảo giác dòng liền.",
+  "voice": "Câu tự nhiên và hình ảnh bưu điện tốt, nhưng né các thuật ngữ cốt lõi TCP/UDP/IP."
+ },
+ {
+  "slug": "ma-trang-thai-phan-hoi",
+  "id": 45,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "heading + conceptTable",
+    "quote": "Năm nhóm, đọc theo chữ số đầu",
+    "why_wrong": "Bảng ngay dưới chỉ có bốn nhóm (2, 3, 4, 5); nhóm 1xx không có.",
+    "fix": "Thêm nhóm 1 hoặc đổi heading thành \"Bốn nhóm bạn gặp hằng ngày\"."
+   },
+   {
+    "where": "comparison / conceptTable Nhóm 4",
+    "quote": "Thử lại một lỗi nhóm 4 là lãng phí ... Gọi lại y nguyên vẫn hỏng",
+    "why_wrong": "Nói tuyệt đối, mâu thuẫn với exercise của chính bài (429 dù thuộc nhóm 4 vẫn \"chờ rồi thử lại\"); 408 và 409 cũng thử lại được.",
+    "fix": "Thêm ngoại lệ ngay trong thân: \"trừ 429 và 408, hai mã nói 'chờ rồi gọi lại'\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "Thân bài không có khối paragraph nào",
+    "note": "lead → conceptTable → comparison → callout → list: toàn khối liệt kê, không đoạn văn nối."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Từ \"HTTP\" không xuất hiện; không có tên 404 Not Found, 401 Unauthorized, 429 Too Many Requests, Retry-After",
+    "note": "Mã cụ thể chỉ có trong exercise; quiz[2] hỏi \"không tìm thấy\" mà thân bài không nêu 404."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "conceptTable Nhóm 5 \"Yêu cầu ổn, phía phục vụ trục trặc\"",
+    "note": "Không nói 500 có thể do chính yêu cầu kích hoạt lỗi, và không cảnh báo thử lại POST ở 5xx có thể trừ tiền hai lần (bài 53)."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu đọc mã dù exercise có hàm decide",
+    "note": "Câu \"decide(429) trả về gì?\" sẽ kiểm đúng chỗ dễ sai."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters / summary.commonMistake / quiz[1].explanation / closing",
+    "note": "\"làm mù\" tầng giám sát tự động được nói lại bốn lần."
+   }
+  ],
+  "strengths": "Exercise buộc người học xử lý 401/403/429 riêng thay vì chỉ đọc chữ số đầu, rất sát việc thật.",
+  "voice": "Câu ngắn dễ đọc, nhưng bài toàn khối liệt kê và tránh luôn các tên mã chuẩn tiếng Anh."
+ },
+ {
+  "slug": "ma-hoa-duong-truyen",
+  "id": 49,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 58.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "flow step 2",
+    "quote": "Chưa có gì được mã hoá cho tới khi bạn kiểm tờ giấy này.",
+    "why_wrong": "Sai với TLS 1.3 (mặc định hiện nay): khoá được thoả thuận ngay ở ClientHello/ServerHello và chính chứng chỉ được gửi đã mã hoá. Thứ tự chứng chỉ → kiểm → thoả thuận khoá chỉ gần đúng với TLS 1.2.",
+    "fix": "Ghi rõ là mô hình TLS 1.2, hoặc sửa: \"Ở TLS 1.3, khoá được thoả thuận trước và chứng chỉ đi trong kênh đã mã hoá.\""
+   },
+   {
+    "where": "flow step 3",
+    "quote": "Sai một câu, trình duyệt dừng ... Đây là chỗ chặn máy chủ giả.",
+    "why_wrong": "Chứng chỉ là công khai, nên máy giả gửi lại được nguyên chứng chỉ thật. Thứ chặn nó là máy chủ phải chứng minh nắm khoá riêng (ký lên dữ liệu bắt tay), bước này bài không nhắc ở đâu cả.",
+    "fix": "Thêm bước: máy chủ ký bằng khoá riêng ứng với chứng chỉ; máy giả có chứng chỉ nhưng không có khoá riêng."
+   },
+   {
+    "where": "callout",
+    "quote": "Một trang lừa đảo cũng có ổ khoá xanh y hệt ngân hàng thật.",
+    "why_wrong": "Trình duyệt hiện nay không còn ổ khoá xanh (Chrome đã thay biểu tượng ổ khoá từ 2023).",
+    "fix": "\"cũng có biểu tượng ổ khoá y hệt\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Toàn bài không có từ TLS, handshake, CA, Let's Encrypt, forward secrecy, MITM",
+    "note": "Chỉ có HTTPS trong scenario; \"bên cấp phát\", \"chuỗi tin cậy\" không kèm từ gốc."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "flow step 4 \"cùng tạo ra một khoá ... người đứng giữa dù nghe hết cũng không dựng lại được\"",
+    "note": "Khẳng định, không giải thích (Diffie-Hellman); chuỗi tin cậy tới gốc CA chỉ một câu."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[4] \"Vì sao khoá dùng cho mỗi phiên lại được thoả thuận riêng?\"",
+    "note": "Forward secrecy không được dạy ở thân bài; nhiễu \"giảm khối lượng tính toán\" đúng một phần (khoá đối xứng của phiên rẻ hơn mật mã bất đối xứng)."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[0] vs openingQuestion",
+    "note": "Cùng câu hỏi \"chứng chỉ chứng minh điều gì\" với cùng bốn ý phương án."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"chứng chỉ chỉ nói về tên miền\"",
+    "note": "Lặp ở lead, opening explanation, callout, quiz[0], keyTakeaways, summary, closing."
+   }
+  ],
+  "strengths": "Scenario tắt kiểm chứng chỉ \"cho qua cơn\" rồi bị máy lạ nhận cuộc gọi dạy đúng một lỗi vận hành thật.",
+  "voice": "Dễ đọc, nhưng né hẳn các thuật ngữ TLS/CA và lặp một thông điệp tới bảy lần."
+ },
+ {
+  "slug": "goi-hai-lan-va-tinh-bat-bien",
+  "id": 53,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 63.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "title / scenario tra-lai",
+    "quote": "đó chính là tính bất biến của thao tác",
+    "why_wrong": "Tính chất được dạy là idempotency (tính luỹ đẳng). \"Bất biến\" là immutability, đúng nghĩa bài 27 du-lieu-bat-bien dùng, nên hai bài cùng chặng gọi hai khái niệm khác nhau bằng một tên. Từ idempotent/idempotency key không xuất hiện.",
+    "fix": "Dùng \"tính luỹ đẳng (idempotent)\" và \"idempotency key\" ở title, scenario, callout."
+   },
+   {
+    "where": "callout / flow step 1 vs realWorldExample",
+    "quote": "Mã phải ra đời lúc người dùng bấm nút",
+    "why_wrong": "realWorldExample dạy chặn bấm đặt hàng hai lần bằng mã \"gắn vào lần mở biểu mẫu\". Nếu mã sinh lúc bấm nút thì lần bấm thứ hai sinh mã mới và vẫn ra hai đơn.",
+    "fix": "Thống nhất: sinh mã khi mở biểu mẫu/khởi tạo ý định, trước lần bấm đầu tiên."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "flow \"Máy chủ tra mã ... Nếu chưa từng gặp thì xử lý và lưu kết quả cùng mã\"",
+    "note": "Không nói giới hạn: hai lần gửi đồng thời cùng mã vượt qua kiểm tra-rồi-làm (cần ràng buộc unique, lưu mã trong cùng giao dịch), mã hết hạn, cùng mã khác nội dung."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Không có idempotent, Idempotency-Key, GET/PUT/DELETE/POST",
+    "note": "Bài nối tiếp API/HTTP mà không nối tính chất này với phương thức HTTP."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Chỉ có một heading \"Trạng thái không biết\"",
+    "note": "Phần còn lại (conceptTable, callout, exercise, flow) không có heading lập luận; flow giải thích cơ chế nằm sau exercise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Không có câu đọc mã dù có exercise Python",
+    "note": "Ví dụ \"đoạn này in số dư bao nhiêu nếu kiểm tra mã đặt sau khi trừ?\" là câu tự nhiên."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters \"Thiết kế để lặp lại vô hại là cách duy nhất\"",
+    "note": "Câu \"cách duy nhất\" lặp ở opening explanation và closing."
+   }
+  ],
+  "strengths": "Phân tích hai khả năng không phân biệt được sau timeout rất sắc, và exercise đi đúng vào lỗi trừ tiền ba lần.",
+  "voice": "Lập luận rõ và tự nhiên, nhưng gọi sai tên khái niệm cốt lõi và bỏ hẳn thuật ngữ idempotent."
+ },
+ {
+  "slug": "phien-ban-api",
+  "id": 57,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 65.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "lead",
+    "quote": "Bài 46 nói API là hợp đồng",
+    "why_wrong": "46 là id nội bộ của api-la-hop-dong, không phải số thứ tự bài trong chặng mà người học thấy; AGENTS.md cấm trích id nội bộ trong nội dung bài.",
+    "fix": "\"Bài trước về API như một bản hợp đồng đã nói...\""
+   },
+   {
+    "where": "diagram[3]",
+    "quote": "Tắt khi số đó về không, không phải khi tới hạn",
+    "why_wrong": "Mâu thuẫn với list, flow và scenario của chính bài (\"tắt khi gần không, có sẵn cách bật lại\"); đợi đúng 0 thì gần như không bao giờ tắt được.",
+    "fix": "\"Tắt khi số đó về gần không và đã liên hệ hết người còn lại\"."
+   },
+   {
+    "where": "quiz[4].explanation",
+    "quote": "Cố tình làm chậm bản cũ là gây sự cố có chủ đích cho người dùng mà không nói với họ",
+    "why_wrong": "Brownout theo lịch có thông báo trước là cách làm có thật (GitHub, Stripe đã dùng); nhiễu thành ra đúng một phần và lời giải mô tả sai.",
+    "fix": "Đổi nhiễu thành \"Tắt không báo trước rồi xem ai kêu\" hoặc giải thích brownout cần thông báo."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "Bài không dạy phiên bản đặt ở đâu",
+    "note": "Đường dẫn /v1, header, tham số; cách định tuyến hai nhánh hay lớp chuyển đổi đều vắng. Deprecation/Sunset header chỉ có trong sim bị gập."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "list \"Vòng đời một phiên bản\" và flow cùng năm bước",
+    "note": "Ra bản mới → đo → liên hệ → tắt có đường lui được nói hai lần liền; chi phí \"nhánh mã, bộ kiểm thử\" lặp sáu trường."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[0] vs openingQuestion",
+    "note": "Cùng câu hỏi \"khi nào ra phiên bản mới\" với cùng bốn phương án; không có bài tập."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"thay đổi phá vỡ tương thích\"",
+    "note": "Không kèm breaking change, deprecation, sunset trong thân bài."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "opening explanation \"Thêm trường mới ... đều vô hình với người gọi\"",
+    "note": "Thêm trường làm hỏng máy khách kiểm lược đồ chặt; quá đơn giản hoá mà không báo trước."
+   }
+  ],
+  "strengths": "Scenario ngày tắt v1 với 4% lưu lượng đến từ một khách lớn dạy đúng quyết định dựa trên số liệu.",
+  "voice": "Văn rõ, nhưng nội dung mỏng và lặp, list với flow nói cùng một chuỗi bước."
+ },
+ {
+  "slug": "case-tu-chi-so-den-trai-nghiem",
+  "id": 1053,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 68.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "explanation (opening)",
+    "quote": "Phương án bốn cũng đúng và rất hay gặp, nhưng nó là một trường hợp riêng của phương án một.",
+    "why_wrong": "Câu hỏi thừa nhận có hai đáp án đúng. Lập luận \"trường hợp riêng\" cũng sai: trung bình che phần đuôi là lỗi tổng hợp số liệu trên chính đoạn đang đo, không phải đo thiếu đoạn. Gọi phương án theo vị trí thì vỡ ngay khi thứ tự phương án bị xáo.",
+    "fix": "Đổi phương án nhiễu thứ tư thành một sai lầm thật nhưng sai, và bỏ tham chiếu vị trí."
+   },
+   {
+    "where": "comparison left",
+    "quote": "nó chỉ mô tả chặng đầu tiên trong bốn chặng người dùng phải đi qua",
+    "why_wrong": "Flow của chính bài đặt máy chủ xử lý sau \"Người dùng bấm\" và \"Request đi qua mạng\", nên máy chủ không phải chặng đầu tiên.",
+    "fix": "\"chỉ mô tả một chặng ở giữa hành trình\"."
+   },
+   {
+    "where": "quiz[1].explanation",
+    "quote": "Một phần trăm người dùng chờ mười giây biến mất hoàn toàn trong con số trung bình 200ms",
+    "why_wrong": "1% × 10.000ms = 100ms, tức một nửa con số trung bình 200ms; nó bị giấu chứ không \"biến mất hoàn toàn\" khỏi phép tính.",
+    "fix": "\"... nằm lẫn trong con số trung bình 200ms mà không ai nhìn ra\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "Không có RUM, TTFB, LCP/INP, Core Web Vitals",
+    "note": "Thuật ngữ chuẩn của đo phía người dùng vắng mặt; bài cũng không có whyItMatters."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "\"Đo từ trình duyệt cho các màn hình quan trọng nhất\"",
+    "note": "Không nói đo bằng gì (Navigation/Performance API, công cụ RUM), mốc nào; bài nêu nên đo mà không nói đo thế nào."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "Chỉ một heading; comparison → list liền nhau",
+    "note": "Thân bài ngắn, không có chuỗi heading lập luận."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "closing[0] vs quiz[2].explanation",
+    "note": "\"Biểu đồ xanh chỉ nói rằng đoạn bạn đo thì ổn\" lặp gần nguyên văn; \"tin phàn nàn trước\" lặp ở list, quiz và keyTakeaways."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "comparison \"3,4 giây\" vs scenario \"p95 gần 4 giây\"",
+    "note": "Con số phía người dùng không nói là phân vị nào; ví dụ hay nhưng không nhất quán."
+   }
+  ],
+  "strengths": "Flow từ lúc bấm tới lúc thấy được cho thấy chính xác đoạn nào biểu đồ máy chủ không thấy.",
+  "voice": "Ngắn, có giọng, case dễ nhớ; nhưng thiếu thuật ngữ RUM và vài câu khẩu hiệu bị lặp."
+ },
+ {
+  "slug": "van-ban-unicode-va-ma-hoa",
+  "id": 24,
+  "scores": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 46.25,
+  "critical_error": true,
+  "technical_errors": [
+   {
+    "where": "quiz[0] (keyed) + keyTakeaways[1]",
+    "quote": "\"Ba byte\" (correct) vs distractor \"Hai byte...\"; \"ba byte cho chữ tiếng Việt có dấu\"",
+    "why_wrong": "In NFC, à á â ã ê ô ơ ư ă đ are 2 bytes in UTF-8 (U+00E0..U+01B0); only Latin Extended Additional letters (ả ạ ế ộ ữ…) are 3. The lesson's own exercise counts 'Hà Nội' = 9 bytes, i.e. à = 2. A learner who knows this is marked wrong.",
+    "fix": "Key the answer to '2 hoặc 3 byte tuỳ chữ' (dựng sẵn ở Latin-1/Extended-A là 2, ở Latin Extended Additional là 3) and fix the takeaway."
+   },
+   {
+    "where": "sections paragraph under 'UTF-8 dùng số byte thay đổi'",
+    "quote": "\"một chuỗi hai trăm ký tự tiếng Việt chiếm khoảng sáu trăm byte, gấp ba lần\"",
+    "why_wrong": "Real Vietnamese prose averages ~1.35 bytes/char (measured: 169 chars -> 228 bytes) because spaces and unaccented letters are 1 byte and many accented letters are 2. 200 chars ≈ 270-300 bytes, not 600.",
+    "fix": "Say 'khoảng 1,3-1,5 lần, tối đa gấp ba nếu toàn chữ 3 byte'."
+   },
+   {
+    "where": "realWorldExample",
+    "quote": "\"bị cắt mất chữ ở khoảng ký tự thứ chín mươi, vì mỗi chữ có dấu chiếm ba byte\"",
+    "why_wrong": "A 200-byte cut lands around character ~145-150 of typical Vietnamese text, not 90; and not every accented letter is 3 bytes.",
+    "fix": "Use a measured figure or say 'sớm hơn nhiều so với ký tự thứ 200'."
+   },
+   {
+    "where": "scenario node bat-dau",
+    "quote": "\"Cột họ tên ... giới hạn 50 byte. Một khách tên Nguyễn Thị Phương Thảo Nguyên ... phần cuối tên hiện thành ô vuông\"",
+    "why_wrong": "'Nguyễn Thị Phương Thảo Nguyên' is 29 chars / 38 bytes in UTF-8 NFC, so it fits a 50-byte column and would not be cut. The scenario's premise is false; node cat-byte's '50 byte chỉ chứa khoảng 20 ký tự có dấu' compounds it.",
+    "fix": "Use a longer name (or a 30-byte column) and recompute; state that only some letters are 3 bytes."
+   },
+   {
+    "where": "chart data labels",
+    "quote": "\"à (dấu một tầng)\" = 2, \"ộ (hai dấu chồng)\" = 3",
+    "why_wrong": "Byte count depends on which Unicode block the precomposed letter lives in, not on the number of diacritics: ả and ạ have one mark and are 3 bytes; ê has one mark and is 2.",
+    "fix": "Relabel as 'à (có sẵn ở Latin-1)' vs 'ả (Latin Extended Additional)'."
+   },
+   {
+    "where": "conceptTable 'Đơn vị mã' + openingQuestion",
+    "quote": "\"Thứ hàm độ dài chuỗi trả về ở phần lớn ngôn ngữ. Một emoji thường tính thành hai.\"",
+    "why_wrong": "Only UTF-16 languages (JS, Java, C#) return 2. Python, the language of this lesson's own exercise, returns 1 (code points); Go and Rust return 4 (bytes). The code point is never introduced, so the exercise's len(b)=2 is unexplained.",
+    "fix": "Introduce code point vs code unit; say 'JavaScript/Java đếm đơn vị UTF-16, Python đếm điểm mã'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "quiz[0] keyed \"Ba byte\" while the exercise expects 'Hà Nội' = 9 bytes",
+    "note": "The lesson contradicts itself on its central fact."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "No explanation of why UTF-8 needs 1-4 bytes (lead-byte/continuation-byte scheme) and code point never named",
+    "note": "Mechanism is asserted, not shown; grapheme counting is recommended but never demonstrated."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "No quiz question reads or predicts the exercise code; quiz[1] distractors \"Vì cắt theo byte chạy chậm hơn nhiều\", \"Vì byte không giữ được thứ tự ký tự\"",
+    "note": "Bài có mã needs a code-reading question; two distractors are not real misconceptions."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] keys 'ký tự người đọc thấy' as the limit unit",
+    "note": "The body never shows how to count graphemes, so the recommended practice cannot be applied from the lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "chart labels 'dấu một tầng' / 'hai dấu chồng'",
+    "note": "The only visual teaches a wrong rule for why some letters take 3 bytes."
+   }
+  ],
+  "strengths": "The three-units framing (grapheme / code unit / byte) and the NFC exercise with a failing starter are a clear, practical core.",
+  "voice": "Short, concrete sentences with English terms in the conceptTable, but the same 'three bytes per accented letter' claim is repeated in five fields."
+ },
+ {
+  "slug": "luoc-do-du-lieu-la-hop-dong",
+  "id": 28,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 70.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "conceptTable row 'Nới lỏng ràng buộc'",
+    "quote": "\"Thường an toàn. Cho phép giá trị dài hơn hoặc rỗng thì dữ liệu cũ vẫn hợp lệ.\"",
+    "why_wrong": "The table's own test is 'bên đọc cũ có còn chạy được không'. Making a column nullable or longer keeps old data valid for writers but can break readers that assume non-null or a max length. The feynman row half-admits this ('Rà xem ai giả định giới hạn cũ').",
+    "fix": "Say it is safe for the writer side, risky for readers, and show the reader that breaks."
+   },
+   {
+    "where": "quiz[4] explanation",
+    "quote": "\"Việc tăng tốc là của chỉ mục, và hai thứ đó độc lập với nhau.\"",
+    "why_wrong": "PRIMARY KEY/UNIQUE constraints are enforced by creating an index, and constraints feed the planner. They are not independent.",
+    "fix": "Drop 'độc lập', or say 'ràng buộc không nhằm tăng tốc'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "quiz[4] \"Ràng buộc trong lược đồ có vai trò gì?\"",
+    "note": "Constraints are never taught in the body: they appear only as 'nới lỏng ràng buộc' in the conceptTable."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "No schema, DDL or JSON example anywhere in a lesson about schemas",
+    "note": "Expand/contract is described only in prose and a list, never on an actual table definition or migration."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "The only visual is the feynman block, which renders collapsed",
+    "note": "Most readers see no diagram of the change sequence."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"Thêm thì được, đổi và xoá thì phải qua nhiều bước\" (summary.formula), restated in conceptTable, keyTakeaways[1], feynman.oneLiner and closing",
+    "note": "The same idea appears five times without adding a new angle."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[0] distractors \"Vì cơ sở dữ liệu tự báo cho bên đọc\", \"Vì trường cho rỗng không thuộc lược đồ\"",
+    "note": "Short and implausible, so they are eliminated on sight."
+   }
+  ],
+  "strengths": "The multi-step scenario makes each wrong turn fail for a concrete reason (monthly report, forgotten script), which teaches 'đo bằng số liệu chứ không bằng lời hứa'.",
+  "voice": "Natural, colleague-to-colleague Vietnamese, but terms like backward compatibility, breaking change and expand/contract never appear in English."
+ },
+ {
+  "slug": "bang-quan-he-va-khoa-ngoai",
+  "id": 32,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 72.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sim task",
+    "quote": "\"nối customers với orders bằng LEFT JOIN ... Đây cũng là câu truy vấn bạn dùng để săn bản ghi mồ côi\"",
+    "why_wrong": "customers LEFT JOIN orders finds parents with no children. Orphans are children with no parent, which needs orders LEFT JOIN customers WHERE customers.id IS NULL. It is the same technique run in the opposite direction, not the same query.",
+    "fix": "Say 'đảo chiều: orders LEFT JOIN customers ... IS NULL'."
+   },
+   {
+    "where": "quiz[1] explanation",
+    "quote": "\"Phép nối lặng lẽ loại những dòng không tìm được bản ghi tương ứng\"",
+    "why_wrong": "Only an INNER JOIN drops them; the sim teaches LEFT JOIN, which keeps them. Unqualified, the claim contradicts the sim.",
+    "fix": "Write 'phép nối trong (INNER JOIN)'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T3",
+    "evidence": "No CREATE TABLE ... REFERENCES ... ON DELETE example",
+    "note": "The lesson's core syntax is described but never shown; only a DELETE statement appears in the flow."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] on soft delete",
+    "note": "Soft delete is only named in one list item ('Nếu dùng xoá mềm...'). It is never defined in the body, yet a full question tests its meaning and cost."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "\"thêm khoá ngoại chỉ làm chậm\" is raised and dismissed",
+    "note": "The real cost is never explained: the per-write lookup, and the need to index the FK column (Postgres does not do it automatically)."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"khung nhìn\", \"xoá dây chuyền\", \"đặt về rỗng\" with no foreign key / VIEW / ON DELETE CASCADE / SET NULL",
+    "note": "Common English terms are missing at exactly the places a learner will need them in SQL."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[4] distractors \"Vì mã ứng dụng không đọc được quan hệ bảng\", \"Vì ràng buộc ở đó tắt đi được khi cần\"",
+    "note": "These are not real misconceptions."
+   }
+  ],
+  "strengths": "The flow traces one 2 a.m. DELETE step by step through the FK check to the three ON DELETE outcomes, which is the mechanism shown rather than asserted.",
+  "voice": "Clear and concrete ('đúng ở những đường bạn còn nhớ' is a strong closing), with headings that read as an argument."
+ },
+ {
+  "slug": "chat-luong-du-lieu",
+  "id": 36,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 67.5,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "conceptTable vs quiz[3]/application/summary.formula",
+    "quote": "conceptTable: \"Phân bố lạ: Một giá trị chiếm tỷ lệ bất thường\"; quiz[3] correct: \"xem phân bố theo thời gian\"",
+    "why_wrong": "The fourth 'basic check' is defined two different ways (value-frequency spike vs. distribution over creation time), and the quiz keys the version the body does not teach.",
+    "fix": "Pick one definition and use it everywhere."
+   },
+   {
+    "where": "sim task",
+    "quote": "\"Một trong bốn phép kiểm trên bảng mới nhận là nhìn xem cột có những giá trị nào\"",
+    "why_wrong": "DISTINCT is not one of the four checks the lesson defines, and it cannot show frequency, so it does not even detect a 'phân bố lạ' spike.",
+    "fix": "Use GROUP BY city with COUNT(*), or present DISTINCT as a separate quick check."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "The four error kinds are a conceptTable of one-line definitions",
+    "note": "There is no mechanism for detecting near-duplicates (same entity, different spelling), choosing thresholds, or what 'vượt ngưỡng' means."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[4] and practicePrompt both ask 'sudden drop -> suspect the pipeline first'",
+    "note": "Duplicate assessment; the exercise's code is never the subject of a code-reading question."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"Dữ liệu sai không tự báo\" in whyItMatters, lead, summary.keyIdea, keyTakeaways[0], quiz[0] and closing",
+    "note": "The same sentence appears in six places."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "conceptTable subtitle \"Bốn câu truy vấn\" but no SQL query is ever shown",
+    "note": "The lesson promises queries and delivers a Python list-of-dicts exercise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[1] distractors \"Vì không sửa được khi nguồn đang ghi vào\", \"Vì dọn luôn tốn thời gian hơn sửa nguồn\"",
+    "note": "Thin, and one of them is trivially false."
+   }
+  ],
+  "strengths": "The exercise catches real traps (an empty string counted as present, duplicates after dropping blanks, out-of-range ages) and fails before it passes; the 01/01 birth-month chart is a vivid, honest fingerprint.",
+  "voice": "Readable and direct, but heavily repetitive across fields and light on English terms (data profiling, data contract)."
+ },
+ {
+  "slug": "on-tap-nen-tang-du-lieu",
+  "id": 40,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 65.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "summary.formula vs lead/headings/flow",
+    "quote": "\"Kiểu, lược đồ, ràng buộc, giao dịch, phép đo - năm tầng\" vs lead \"một câu hỏi được hỏi ở bốn tầng\"",
+    "why_wrong": "The review's organising frame is four tầng everywhere else, including the headings, diagram and flow; the summary gives a different five-layer list.",
+    "fix": "Make the formula name the same four layers."
+   },
+   {
+    "where": "sections list Tầng một",
+    "quote": "\"Số thực luôn là xấp xỉ\"",
+    "why_wrong": "Many floats are exact (0.5, 0.25, small integers); the precise claim is that most decimal fractions are not representable.",
+    "fix": "'Số thực thường chỉ xấp xỉ được số thập phân'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "Body = heading, list, heading, list, heading, comparison, heading, list, callout - with no paragraph at all",
+    "note": "A chain of list blocks that reads like a table of contents (§2 rule 1, §6)."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "The five questions appear in realWorldExample, application, callout and the scenario",
+    "note": "Same content four times."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[1] repeats lesson 28's opening question almost verbatim; quiz[2] repeats lesson 36's quiz[0]",
+    "note": "Pure recall with no new synthesis question beyond practicePrompt."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Each layer is restated as one-line bullets",
+    "note": "A review could connect the layers causally; only the flow does this."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[5] distractor \"Chúng đều chỉ hoạt động khi bảng có ít hơn một triệu dòng dữ liệu\"",
+    "note": "An absurdity distractor."
+   }
+  ],
+  "strengths": "The flow following one phone number through all four layers, and the design-review scenario, actually synthesise the stage instead of re-listing it.",
+  "voice": "Warm and coherent, but the body is all bullet lists, so it reads as a summary page rather than an explanation."
+ },
+ {
+  "slug": "dia-chi-ip-va-ten-mien",
+  "id": 42,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 3,
+   "T6": 2
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "application",
+    "quote": "\"đọc thời gian sống trong kết quả trả về. Con số đó chính là thời gian tối đa một thay đổi cần để lan tới hết người dùng\"",
+    "why_wrong": "Two problems. A lookup through a recursive resolver shows the remaining (decrementing) TTL, not the configured one. And the lesson's own scenario node 'tat' says some systems hold the old address longer than the declared TTL. It is not a maximum.",
+    "fix": "Say 'query the authoritative server for the configured TTL; that is the expected, not guaranteed, propagation bound'."
+   },
+   {
+    "where": "flow step 'Máy chủ giữ bản ghi gốc'",
+    "quote": "\"Nếu cả chuỗi chưa có, câu hỏi đi tới nơi bạn khai bản ghi\"",
+    "why_wrong": "This skips the recursive resolver walking root -> TLD -> authoritative servers, and implies the client asks the authoritative server directly. The simplification is not flagged.",
+    "fix": "Add the root/TLD step, or say 'máy phân giải đi hỏi lần lượt root, TLD rồi máy chủ có thẩm quyền'."
+   },
+   {
+    "where": "keyTakeaways[0]",
+    "quote": "\"Tên miền phải được đổi thành địa chỉ trước khi bất kỳ gói tin nào được gửi\"",
+    "why_wrong": "The DNS lookup itself is sent as packets; the claim only holds for packets to the destination.",
+    "fix": "'trước khi gửi gói tin nào tới máy đích'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "No 'DNS', 'TTL', 'IP', 'resolver', 'cache' or 'port' anywhere in the body, only 'thời gian sống', 'bộ nhớ đệm', 'máy chủ phân giải'",
+    "note": "A §6 violation: a learner cannot connect this to dig output or any tooling."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "The title and slug promise IP addresses, but the body never says what an IP address is (IPv4/IPv6, public/private)",
+    "note": "practicePrompt and quiz[2] rely on internal vs public addresses, which are taught only in passing."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "The application says \"Chạy lệnh tra tên miền\" but no command or sample output is shown",
+    "note": "dig/nslookup is the natural code block for this lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Lowering the TTL before migration is repeated in explanation, realWorldExample, list, quiz[0] expl, quiz[4] and the scenario",
+    "note": "Six restatements of one tip."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] \"Bước phân giải tên xảy ra vào lúc nào?\"",
+    "note": "Close to definitional, and ambiguous given that the lookup itself sends packets."
+   }
+  ],
+  "strengths": "The caching-chain explanation and the multi-step migration scenario (the trap of lowering the TTL and switching in the same step) teach a real operational lesson well.",
+  "voice": "Good metaphors ('Thời gian sống là lời hứa'), but avoiding every English networking term makes it read like a translation that is cut off from the tooling."
+ },
+ {
+  "slug": "api-la-hop-dong",
+  "id": 46,
+  "scores": {
+   "T1": 1,
+   "T2": 3,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 60.0,
+  "critical_error": true,
+  "technical_errors": [
+   {
+    "where": "scenario node 'them' choice + node 'do'; flow steps 2-3; list item 3",
+    "quote": "\"Số lần phone còn bị đọc, đo trên nhật ký\"; \"thêm một dòng nhật ký mỗi khi trường cũ được đọc\"; \"Nhật ký cho thấy còn một đội gọi vào phone mỗi ngày\"",
+    "why_wrong": "A server returns both fields in every response and cannot observe which JSON field a client reads. Server logs show which endpoints and API keys call, not which response fields they consume. The scenario's only 'good' path depends on a measurement that does not exist for REST response fields; it only works for request params, GraphQL field selection, or an opt-in version/fields parameter.",
+    "fix": "Measure per-version or per-opt-in usage (e.g. a ?fields= or versioned media type, a Deprecation/Sunset header plus contacting key owners), and say plainly that response-field reads are not observable."
+   },
+   {
+    "where": "quiz[1] (keyed)",
+    "quote": "\"Thêm một trường mới vào phần phản hồi trả về\" keyed as safe; explanation \"trường mới không ảnh hưởng gì\"",
+    "why_wrong": "This contradicts the lesson's own thesis that every observable behaviour is contract. Clients with strict deserialisers (e.g. Jackson's FAIL_ON_UNKNOWN_PROPERTIES, default true) or schema validators with additionalProperties:false break on a new field. keyTakeaways hedges with 'thường'; the quiz does not.",
+    "fix": "Key it as 'thường an toàn' and name the strict-client exception in the explanation."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "summary.formula \"Thêm thì được, đổi và xoá thì phải qua nhiều bước.\" is identical to lesson 28's formula",
+    "note": "Copied verbatim from another lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "No English for Hyrum's law, breaking change, deprecation, versioning or endpoint ('đường dẫn')",
+    "note": "These are the industry terms the learner will search for."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] distractor \"Vì tên trường dài giúp giảm dung lượng dữ liệu\"; quiz[4] \"phải được ban lãnh đạo phê duyệt\"",
+    "note": "Implausible distractors."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "lead \"Ở bài 28, lược đồ cơ sở dữ liệu...\"",
+    "note": "Cites an internal lesson id rather than naming the lesson."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Versioning is mentioned once (\"cần phiên bản mới\") and never explained",
+    "note": "Public-API change management stops at a comparison box."
+   }
+  ],
+  "strengths": "The 'contract = observed behaviour' framing with concrete examples (ordering, an always-present optional field, error shape) goes beyond the schema lesson.",
+  "voice": "Fluent and well paced; headings argue, but key industry terms are missing."
+ },
+ {
+  "slug": "do-tre-va-bang-thong",
+  "id": 50,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 71.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "callout 'Sàn vật lý'",
+    "quote": "\"Một vòng đi về xuyên Thái Bình Dương không thể xuống dưới khoảng 150 mili giây\"",
+    "why_wrong": "Tokyo-Los Angeles is about 8,800 km, giving a fibre floor near 88 ms RTT, and observed Japan-US west coast RTTs are about 100 ms. 150 ms is roughly right only for Vietnam-US west coast (realWorldExample), not for 'xuyên Thái Bình Dương' in general.",
+    "fix": "Keep the Vietnam-US figure and show the arithmetic: ~13.000 km × 2 ÷ 200.000 km/s ≈ 130 ms."
+   },
+   {
+    "where": "practicePrompt explanation",
+    "quote": "\"Với một tệp lớn qua một kết nối đã mở, độ trễ chỉ tính một lần ở đầu\"",
+    "why_wrong": "TCP slow start and window limits make single-stream throughput about window ÷ RTT, so latency keeps mattering for big transfers on long paths (bandwidth-delay product). This is stated as fact, without the model's limits.",
+    "fix": "Add 'trong mô hình thô này' and one sentence on window/RTT."
+   },
+   {
+    "where": "keyTakeaways[3] + quiz[2] explanation",
+    "quote": "\"Cách duy nhất giảm độ trễ thật sự là đưa dữ liệu tới gần người dùng hơn\"",
+    "why_wrong": "Queuing delay (bufferbloat), extra handshake round trips (TLS 1.3 / QUIC 0-RTT) and server processing are also latency and can be cut without moving data. The lesson's own list says to reuse connections to avoid a handshake.",
+    "fix": "'Cách duy nhất hạ sàn vật lý là rút ngắn khoảng cách'."
+   },
+   {
+    "where": "openingQuestion explanation",
+    "quote": "\"Ba mươi lần gọi nhẹ ... là ba giây chờ\"",
+    "why_wrong": "This holds only if the calls are sequential. Browsers run calls in parallel (6 connections/host in HTTP/1.1, multiplexing in HTTP/2); the scenario says 'nối tiếp nhau', but the opening and quiz[1] do not.",
+    "fix": "State 'nối tiếp nhau' in the opening and mention parallelism."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "No English 'latency', 'bandwidth', 'RTT', 'CDN' ('mạng phân phối nội dung')",
+    "note": "These are the most common terms in the field, and none is given."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "No question reads or predicts the exercise code",
+    "note": "Bài có mã without a code-reading question."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "Exercise fix is one token: starter has \"# TODO: số vòng đi về nhân với độ trễ\" and hint 1 gives \"rtts * latency_ms\"",
+    "note": "Passing does not require understanding."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'Băng thông không cứu được' is restated in whyItMatters, explanation, diagram, keyTakeaways[1], summary.commonMistake, comparison and scenario",
+    "note": "Repetition across fields."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Parallel requests, HTTP/2 multiplexing and handshake RTTs are absent",
+    "note": "'Gộp lại' is the only remedy taught for many calls."
+   }
+  ],
+  "strengths": "The time ≈ RTT × latency + size ÷ bandwidth model is applied consistently: the exercise output (6064/664/6013 vs 6700/6700/1580 ms) and the interactive chart make both regimes visible.",
+  "voice": "Crisp and quotable ('Băng thông mua được bằng tiền; độ trễ thì phải mua bằng khoảng cách'), but avoids every English term."
+ },
+ {
+  "slug": "loi-tung-phan-va-ngat-mach",
+  "id": 54,
+  "scores": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 3,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 61.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "comparison 'Dịch vụ chết' + quiz[4] (keyed) + opening explanation",
+    "quote": "\"Trả lỗi kết nối trong vài mili giây\"; quiz[4] correct \"Vì nó trả lỗi ngay\"",
+    "why_wrong": "Only true when the host is up and the port is closed (RST / connection refused) or a load balancer answers 503. A crashed host, a network partition or a firewall that drops packets gives no reply, and the caller waits for the connect timeout, which is often tens of seconds by default. The keyed quiz answer rests on this oversimplification.",
+    "fix": "'Dịch vụ chết mà máy vẫn sống thì bị từ chối ngay; máy chết hẳn thì cũng treo tới hết connect timeout - một lý do nữa phải đặt thời hạn chờ'."
+   },
+   {
+    "where": "quiz[1] explanation",
+    "quote": "\"Sau một khoảng, mạch mở thử vài lời gọi\"",
+    "why_wrong": "In circuit-breaker terms 'open' means calls are blocked; trial calls happen in the half-open state. Saying 'mạch mở' for the trial phase reverses the standard vocabulary.",
+    "fix": "'chuyển sang trạng thái nửa mở (half-open) và cho thử vài lời gọi'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T2",
+    "evidence": "Circuit breaker is one list bullet; closed/open/half-open states and thresholds are never explained",
+    "note": "The core mechanism named in the title is asserted, not taught."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "No code or exercise in a lesson about timeouts and circuit breakers",
+    "note": "A timeout or a small breaker in Python/JS is the natural practice; the scenario is the only practice."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "quiz[1] 'hoạt động thế nào', quiz[2] 'để làm gì', quiz[3] 'nghĩa là gì'",
+    "note": "Mostly definitional."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "No English 'circuit breaker', 'timeout', 'bulkhead', 'graceful degradation', 'fallback'",
+    "note": "These are standard terms used in libraries and docs."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Retry storms appear only in scenario node bad_retry; backoff and jitter are never mentioned",
+    "note": "A major cascade cause is left to a branch most readers may not take."
+   }
+  ],
+  "strengths": "The 'slow is worse than dead' framing plus the chart of in-flight calls = rate × latency against thread-pool size shows the exhaustion mechanism quantitatively.",
+  "voice": "Clear and vivid ('chỉ có sự hoảng loạn'), with headings that argue, but the body is thin: comparison, list, callout."
+ },
+ {
+  "slug": "do-luong-va-phan-vi",
+  "id": 58,
+  "scores": {
+   "T1": 2,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 2,
+   "T6": 3
+  },
+  "total": 71.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "exercise task",
+    "quote": "\"Dùng phương pháp thứ hạng gần nhất: phân vị p là phần tử ở vị trí int(len * p) - 1\"",
+    "why_wrong": "Nearest-rank uses ceil(p·n) - 1 (0-based). int() floors, which coincides only when p·n is an integer (as with n=100). For n=10, p=0.99 it returns the 9th value instead of the 10th, and float products like n*0.29 can floor one below.",
+    "fix": "Use math.ceil(len * p) - 1, or drop the 'nearest-rank' label."
+   },
+   {
+    "where": "realWorldExample + quiz[2] (keyed)",
+    "quote": "\"Phần đuôi chậm hiếm khi ngẫu nhiên\"",
+    "why_wrong": "Tail latency is often driven by random or systemic causes unrelated to account size: GC pauses, queueing, noisy neighbours, cold caches. 'Thường rơi vào khách lớn nhất' is one known pattern, presented as the rule.",
+    "fix": "'Phần đuôi thường không ngẫu nhiên - một nguyên nhân hay gặp là tài khoản nhiều dữ liệu'."
+   },
+   {
+    "where": "chart series 'Phân vị 99'",
+    "quote": "\"round((x - 0.5) * 2)\" -> jumps to s at exactly x = 1%",
+    "why_wrong": "With exactly 1% slow calls, the nearest-rank p99 is still the fast value; it reaches s only once the slow share exceeds 1%.",
+    "fix": "Shift the step to just above 1%, or note the boundary."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "quiz[3] on the four signals (traffic, errors, latency, saturation)",
+    "note": "Taught only in keyTakeaways, never in the body."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "No code-reading question; exercise hint gives \"p99 nằm ở chỉ số 98: int(100 * 0.99) - 1\"",
+    "note": "The exercise is fill-in with the answer in the hint."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "No mention that percentiles cannot be averaged across hosts or time windows, or of histograms",
+    "note": "This is the mechanism behind the scenario's 'trung bình theo từng giờ' trap, and it is left implicit."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "'Khách lớn nhất là nhóm chậm nhất' repeated in explanation, realWorldExample, keyTakeaways[1], conceptTable p99, quiz[2] and scenario",
+    "note": "Repeated across six fields."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "scenario 'phan-vi': \"Phân vị 99 là 15 giây: cứ một trăm lời gọi thì một lời gọi chờ rất lâu\"",
+    "note": "This sits exactly on the 1% boundary, where p99 is ambiguous; the exercise sensibly used 2%."
+   }
+  ],
+  "strengths": "The worked arithmetic (99% at 50 ms + 1% at 15 s ≈ 200 ms mean; 10,000 slow calls a day) plus a failing-first exercise and an interactive mean-vs-p99 chart make the core point concrete.",
+  "voice": "Direct, well paced and with p95/p99/median in English; some claims are stated more absolutely than the evidence allows."
+ },
+ {
+  "slug": "doc-chu-thich-va-tai-lieu-trong-ma",
+  "id": 1690,
+  "scores": {
+   "T1": 3,
+   "T2": 2,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2
+  },
+  "total": 56.25,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "scenario node s3",
+    "quote": "\"Mã cho thấy ba giây là phân vị 99 của thời gian đối tác phục hồi sau khi quá tải, đo từ năm ngoái\"",
+    "why_wrong": "The lesson's thesis is that 'vì sao' cannot be read from code. The provenance of a magic number (a p99 measured last year) is exactly what code cannot show; it would come from history, review discussion or a comment. The scenario's good path contradicts the lesson.",
+    "fix": "'Lịch sử commit và cuộc rà soát cho thấy ...'."
+   },
+   {
+    "where": "scenario node bad_delete vs s1",
+    "quote": "s1: \"kèm chú thích 'chờ để tránh quá tải'\"; bad_delete: \"chỉ không ai ghi lại\"",
+    "why_wrong": "The scenario first shows a comment giving the reason, then says nobody wrote it down.",
+    "fix": "Make the s1 comment missing, or say 'ghi lý do nhưng không ghi nguồn con số'."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "lead is word-for-word identical to whyItMatters",
+    "note": "'Phần lớn thời gian đọc một kho mã lạ bị tiêu vào việc dựng lại những quyết định...' appears twice (§2 rule 3)."
+   },
+   {
+    "criterion": "T3",
+    "evidence": "Not one code snippet in a lesson about reading code comments",
+    "note": "There is no example of a 'what' comment vs a 'why' comment, a magic number or a tried-and-dropped note."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "The closing introduces new content (external docs vs comments) instead of closing",
+    "note": "quiz[4] tests that criterion, which appears nowhere else in the body."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "quiz[1] option \"Vì lý là do khá thường xuyên ngắn hơn nên tương đối ít có chỗ để trở nên không chính xác\"",
+    "note": "Typo ('lý là do') and padding words ('khá thường xuyên', 'rốt cuộc', 'tương đối') added to balance length make the Vietnamese unnatural; quiz[3] and quiz[4] options are padded the same way."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Body = comparison, callout, list with no paragraph; headings \"Cái gì và vì sao\", \"Ba thứ đáng viết\"",
+    "note": "Assertions without mechanism; no mention of git blame, commit messages, docstrings or ADRs."
+   }
+  ],
+  "strengths": "The 'code says what, comments say why' thesis and the advice to record approaches tried and abandoned are genuinely useful, and the scenario shows the cost of deleting a 'magic' wait.",
+  "voice": "Uses all-caps emphasis (CÁI GÌ, VÌ SAO, ĐÃ THỬ VÀ BỎ), lacks English terms (git blame, magic number, docstring), and pads quiz options unnaturally."
+ }
+]

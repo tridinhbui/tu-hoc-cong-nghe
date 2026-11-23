@@ -73,7 +73,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         json: {
-          text: "Trong JSON, \"0012345\" là một chuỗi có nháy, nên không phần mềm nào dám coi nó là số. Cái giá là tệp lớn hơn và ít người mở được bằng bảng tính, và nhóm chấp nhận điều đó cho cột mã.",
+          text: "Trong JSON, \"0012345\" là một chuỗi có nháy, nên trình đọc JSON giữ nó là chuỗi. Cái giá là tệp lớn hơn và ít người mở được bằng bảng tính, và nhóm chấp nhận điều đó cho cột mã.",
           ending: "good",
         },
         "loi-nhac": {
@@ -273,12 +273,12 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         "gop-goi": {
           text: "Bạn gộp ba mươi lời gọi thành năm. Thời gian tải còn khoảng hai giây. Chi nhánh vẫn còn hai thứ có thể làm tiếp, bạn chọn gì?",
           choices: [
-            { label: "Đặt bản sao tĩnh của tài nguyên ở máy chủ gần chi nhánh", next: "ban-sao" },
+            { label: "Đặt bản sao của dịch vụ và dữ liệu nó đọc ở máy chủ gần chi nhánh", next: "ban-sao" },
             { label: "Dừng lại, vì gói băng thông chắc chắn là thủ phạm còn lại", next: "dung" },
           ],
         },
         "ban-sao": {
-          text: "Mỗi vòng đi về giờ ngắn hơn vì khoảng cách đã ngắn đi. Hai đòn bẩy này cùng nhắm vào độ trễ, đúng chỗ nút thắt của trang này, và thời gian tải xuống dưới một giây.",
+          text: "Năm lời gọi còn lại giờ đi về tới máy gần chi nhánh, nên mỗi vòng ngắn hơn hẳn. Hai đòn bẩy này cùng nhắm vào độ trễ, đúng chỗ nút thắt của trang này, và thời gian tải xuống dưới một giây.",
           ending: "good",
         },
         dung: {
@@ -308,7 +308,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "nhac-khach": {
-          text: "Tải lại trang cũng chỉ lấy lại bản trong bộ nhớ đệm. Khách đặt hàng theo giá cũ, và bạn phải xử lý khiếu nại về giá hiển thị khác giá tính tiền.",
+          text: "Tải lại trang cũng chỉ lấy lại bản mà CDN đang giữ. Khách đặt hàng theo giá cũ, và bạn phải xử lý khiếu nại về giá hiển thị khác giá tính tiền.",
           ending: "bad",
         },
         "lam-moi": {
@@ -360,7 +360,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "tra-lai": {
-          text: "Dù lần đầu có tới hay không, khách chỉ bị trừ đúng một lần và nhận một kết quả. Gửi lại bao nhiêu lần cũng an toàn, đó chính là tính bất biến của thao tác.",
+          text: "Dù lần đầu có tới hay không, khách chỉ bị trừ đúng một lần và nhận một kết quả. Gửi lại bao nhiêu lần cũng an toàn, đó chính là tính luỹ đẳng (idempotency) của thao tác.",
           ending: "good",
         },
         "tu-choi": {
@@ -401,7 +401,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "thu-lai": {
-          text: "Hàng đợi hấp thụ đợt sập: khi dịch vụ email sống lại, thư được gửi bù theo thứ tự. Thư lỗi hẳn nằm riêng để người xem xét, và không ai bị bỏ sót lặng lẽ.",
+          text: "Hàng đợi hấp thụ đợt sập: khi dịch vụ email sống lại, thư được gửi bù dần (không nhất thiết đúng thứ tự gửi). Thư lỗi hẳn nằm riêng để người xem xét, và không ai bị bỏ sót lặng lẽ.",
           ending: "good",
         },
         "bo-thu": {
@@ -468,7 +468,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "do-khach": {
-          text: "Số liệu chỉ nói về mức giữa, không nói về những người xui xẻo. Khiếu nại tăng dần, và bạn mất vài khách lớn vốn chính là những người hay gặp lời gọi chậm nhất.",
+          text: "Số liệu chỉ nói về mức giữa, không nói về những người xui xẻo. Khiếu nại tăng dần, và bạn mất vài khách lớn - những tài khoản nhiều dữ liệu, hay rơi vào phần đuôi chậm nhất.",
           ending: "bad",
         },
         "trung-binh-gio": {
@@ -476,7 +476,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "phan-vi": {
-          text: "Phân vị 99 là 15 giây: cứ một trăm lời gọi thì một lời gọi chờ rất lâu. Bạn cần quyết định dùng số liệu nào để canh chừng từ nay.",
+          text: "Phân vị 99 là 15 giây: cứ một trăm lời gọi thì ít nhất một lời gọi chờ từng ấy hoặc lâu hơn. Bạn cần quyết định dùng số liệu nào để canh chừng từ nay.",
           choices: [
             { label: "Đặt cảnh báo trên phân vị 99, giữ trung bình làm tham khảo", next: "canh-bao" },
             { label: "Đặt cảnh báo trên giá trị chậm nhất từng ghi nhận", next: "cham-nhat" },
@@ -606,7 +606,7 @@ export const R02_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         ghim: {
-          text: "Bản dựng quay lại giống hôm qua, từng bit. Sau đó bạn lên lịch riêng để nâng thư viện, đọc ghi chú thay đổi, chạy kiểm thử và chỉ nâng khi đã sẵn sàng, thay vì để nó tự đổi dưới chân.",
+          text: "Bản dựng cài lại đúng những phiên bản phụ thuộc như hôm qua và chạy lại được. Sau đó bạn lên lịch riêng để nâng thư viện, đọc ghi chú thay đổi, chạy kiểm thử và chỉ nâng khi đã sẵn sàng, thay vì để nó tự đổi dưới chân.",
           ending: "good",
         },
         "ghim-moi": {

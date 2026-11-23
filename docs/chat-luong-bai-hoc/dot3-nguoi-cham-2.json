@@ -1,0 +1,222 @@
+[
+ {
+  "slug": "di-cung-nhau-va-gay-ra-nhau",
+  "id": 87,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 80.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "Nếu quan hệ thật là ngược lại, việc cắt kênh hỗ trợ không giảm được rời bỏ",
+    "note": "aiLab error note for the support case calls it a reversed relation, while the body/conceptTable files this exact case under 'Nguyên nhân chung' (confounder). Imprecise labelling of the structure the lesson is teaching."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "Cách giải thích được chấp nhận rộng rãi là nguyên nhân chung: người chủ động dùng hormone vốn khoẻ hơn",
+    "note": "WHI/Nurses' facts check out (E+P arm, CHD HR ~1.29), but presenting healthy-user confounding as the single accepted explanation omits the timing-of-initiation hypothesis (WHI women were older). Oversimplification not flagged."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading 'Ba cách giải thích một tương quan' followed directly by conceptTable",
+    "note": "Main body opens on a definition table; the intuition (ice cream / sunburn) sits only in the feynman block, which renders collapsed in 'Học sâu hơn'. Visible body is two headings and one dense three-part paragraph."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "'Họ không đại diện cho những người dùng trả tiền'; 'Vì công cụ đo lường tính cả những lượt dùng thử'",
+    "note": "Q3 and Q5 distractors are not mistakes a learner actually makes; Q3 is a pure definition question."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "summary.formula 'Hỏi: chiều ngược lại có hợp lý không, và có nguyên nhân thứ ba không?' = quiz Q4 correct option; keyTakeaways[1] ≈ quiz Q2 correct option",
+    "note": "Same sentences repeated across summary, keyTakeaways and quiz; closing 'Bài sau nói về việc chọn một chỉ số' is a bare pointer."
+   }
+  ],
+  "strengths": "The seeded simulation (self-selected 32% vs 10% against randomized 22% vs 20%, analytically correct) shows exactly why sample size cannot rescue self-selection.",
+  "voice": "Natural, concise Vietnamese with correlation/causation/confounder/difference-in-differences kept in English; slightly list-led in the visible body."
+ },
+ {
+  "slug": "on-tap-tu-ma-nguon-toi-nguoi-dung",
+  "id": 80,
+  "scores": {
+   "T1": 4,
+   "T2": 3,
+   "T3": 4,
+   "T4": 4,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 90.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "Nhóm nghiên cứu DORA khảo sát hơn hai mươi nghìn người làm phần mềm qua nhiều năm",
+    "note": "Unverified wording: Accelerate reports ~23,000 survey responses (2014-2017), not necessarily unique people. Direction of the finding is correct."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "'Vì nó giảm dung lượng lưu trữ dành cho sản phẩm dựng ra'; 'Giảm tải cho máy chủ trong những giờ cao điểm trong ngày'",
+    "note": "Several distractors in Q1/Q2 are filler rather than real misconceptions; only Q5 requires computation."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "diagram (Dựng/Kiểm/Đưa ra/Vận hành), first paragraph (same four bold parts), flow (7 steps same content)",
+    "note": "The four-phase recap appears three times in visible content, plus again in explanation and keyTakeaways."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "Bạn có thêm dữ liệu nhưng người dùng phải trả giá cho việc thu nó, và phần còn lại của tuần vẫn không nhẹ hơn.",
+    "note": "Awkward closing clause in scenario node bad_wait."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "Bốn đoạn của con đường, mỗi đoạn giữ một trong ba lời hứa",
+    "note": "Heading promises a mapping of four segments to three promises that the paragraph never makes explicit."
+   }
+  ],
+  "strengths": "Batch size as the unifying variable is argued with correct arithmetic (1−0.98^10≈18%, 1−0.98^100≈87%, ~7 bisect rounds) and a stated limit.",
+  "voice": "Reads like a colleague synthesising a stage; headings form an argument, a bit repetitive between diagram, paragraph and flow."
+ },
+ {
+  "slug": "on-tap-do-luong-va-chon-viec",
+  "id": 100,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 80.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "Câu hỏi về cách họ đang xoay xở đưa bạn lên bậc bằng chứng cao nhất",
+    "note": "practicePrompt explanation: asking a question is not itself top-rung evidence. Lesson 96 (kiem-chung-truoc-khi-xay) puts traces of paid cost / actual payment at the top and treats 'hỏi về quá khứ' as a separate step. Mild inconsistency with a neighbouring lesson (rule 5)."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "whyItMatters 'Ba chặng trước dạy cách xây cho tốt. Chặng này dạy cách biết mình đang xây đúng thứ'; lead 'Ba chặng trước dạy cách xây cho tốt; chặng này dạy cách biết mình đang xây đúng thứ'; comparison 'Xây cho đúng' / 'Xây đúng thứ'",
+    "note": "The same idea appears three times nearly verbatim."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "callout 'Vấn đề của ai? Bằng chứng nào...' vs application 'trả lời bốn câu: vấn đề của ai, bằng chứng nào, chỉ số nào...'",
+    "note": "Callout duplicates the application field; flow then restates both body paragraphs a third time."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "'Nó cần được tính toán bằng một công thức khá phức tạp'; 'Vì công cụ phân tích không hỗ trợ so sánh theo thời gian'",
+    "note": "Q1/Q2 distractors are filler; Q4 and Q5 are strong integrative questions with each distractor refuted."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "lead 'đo cho đúng cần một hệ thống ghi sự kiện đúng, còn một hệ thống bền vẫn có thể bền cho một thứ không ai dùng'",
+    "note": "Opening sentence is convoluted. The two four-part paragraphs are dense recap lists in bold-lead form rather than an argument that builds."
+   }
+  ],
+  "strengths": "Q4 and Q5 genuinely join the two halves of the stage (scope cut vs control group; big-customer request vs saying no) and explain why each wrong option is wrong.",
+  "voice": "Mostly natural Vietnamese with cohort/funnel/cost of delay kept in English, but heavily repetitive across whyItMatters, lead, comparison, callout and flow."
+ },
+ {
+  "slug": "di-tru-du-lieu-khi-trien-khai",
+  "id": 73,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 4
+  },
+  "total": 87.5,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "quiz Q3 correct option 'Để không khoá bảng quá lâu và chặn các thao tác khác'; explanation 'làm mọi lệnh ghi khác xếp hàng'",
+    "note": "In PostgreSQL a big UPDATE takes row locks (and a ROW EXCLUSIVE table lock that does not block other DML), so only writes to those rows wait. The lesson's own callout says this correctly ('mọi lệnh ghi khác vào chúng phải chờ'); the quiz overstates it."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "rồi mới xoá dữ liệu theo mô hình cũ - mỗi bước là một lần triển khai riêng, lui được",
+    "note": "Stripe 2017 'Online migrations at scale' facts check out (subscriptions, dual write, reads, writes, remove old data), but calling every step reversible contradicts the lesson's own point that the final delete is the one irreversible step."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "expectedOutput '...id 1 -> Anh' for ho_ten 'Lan Anh'; solution h[\"ho_ten\"].split()[-1]",
+    "note": "Exercise tests a one-line string split, not migration ordering. Hard-coding h[\"ten\"]=\"Anh\" also passes. The expected output enshrines a value the task itself admits is wrong."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "diagram, code comments, flow, scenario, practicePrompt all walk the same expand/contract sequence",
+    "note": "The sequence is told five times over 17 minutes. The flow uses a ho_ten split, the code an sdt rename and the scenario a ten rename, so the example shifts without the text saying so."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "paragraph 'Bất đối xứng... Hai bản mã cùng chạy... Cộng thêm hay phá vỡ...'",
+    "note": "Three mechanisms are packed into one very long paragraph under the first heading. The PG lock-queue callout is equally dense."
+   }
+  ],
+  "strengths": "SQL runs as stated on SQLite 3.50 (0 mismatches, final rows 1|An|0901, 2|Bình|0902, 3|Chi|). The quiz SQL really errors with 'no such column: sdt', and the PG lock-queue / lock_timeout / CONCURRENTLY caveats are accurate.",
+  "voice": "Clear, technical Vietnamese with schema migration, expand/contract, backfill, WAL and replica kept in English. Dense in places."
+ },
+ {
+  "slug": "do-cai-gi-o-san-pham",
+  "id": 81,
+  "scores": {
+   "T1": 4,
+   "T2": 3,
+   "T3": 4,
+   "T4": 4,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 90.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "'Hoạt động tăng là đủ, kết quả chỉ cần xem khi hoạt động bắt đầu giảm'; 'Vì công cụ phân tích không cho phép tạo thêm chỉ số tuỳ chỉnh'",
+    "note": "Q3/Q4 distractors are thin, not real misconceptions. The code-reading Q1 and the guardrail Q5 are strong."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "explanation 'Hai kịch bản ấy cho cùng một con số nhưng đòi hỏi hai hành động ngược nhau'; diagram 'Cùng con số, hai hành động ngược nhau'; aiLab 'Cùng một con số, hai cách đọc cho hành động ngược nhau'",
+    "note": "The same line recurs across the explanation, diagram, keyTakeaways and aiLab. The closing's first line restates the 'Một chỉ số chính, vài chỉ số canh' paragraph and the last flow step."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "flow step 'Đơn hoàn tất, vấn đề được giải quyết là kết quả, và chỉ cái sau dùng để đánh giá'",
+    "note": "Slightly absolute next to the body's own point that outcome metrics can be gamed (Goodhart) and need guardrails."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "No 'Sai lầm thường gặp'/'Bẫy' callout in the body",
+    "note": "The common mistake lives only in summary.commonMistake and the aiLab."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "Đây là ý đã gặp ở chặng nền tảng dữ liệu: bit không mang ý nghĩa, kiểu mới mang.",
+    "note": "Cross-stage callback is plausible (professional Chặng 1 'Giá trị: kiểu...') but was not verified in the earlier lesson's text."
+   }
+  ],
+  "strengths": "Code output (340 vs 760 views while success falls 80%→55%, 540 of 760 views from lost sessions) and the quiz snippet (24 50, with each distractor's arithmetic true) make the activity/outcome distinction visible. The HEART/CHI 2010 citation is accurate.",
+  "voice": "Natural, colleague-like Vietnamese with activity/outcome/guardrail/North Star/Goodhart kept in English. Some repetition of the core line across fields."
+ }
+]

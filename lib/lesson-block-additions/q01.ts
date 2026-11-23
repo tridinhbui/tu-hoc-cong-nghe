@@ -53,7 +53,7 @@ export const Q01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       tool: "terminal",
       mission: "env-export",
       title: "Đổi môi trường bằng biến, không sửa mã",
-      task: "Bài tách cấu hình khỏi mã: giá trị nào khác nhau giữa các môi trường thì truyền từ bên ngoài, và biến môi trường là cách truyền phổ biến nhất. Hãy thử trong terminal: export APP_ENV=production và PORT=8080, rồi kiểm tra bằng printenv để thấy phiên làm việc mang đúng cấu hình của môi trường chạy thật.",
+      task: "Bài tách cấu hình khỏi mã: giá trị nào khác nhau giữa các môi trường thì truyền từ bên ngoài, và biến môi trường là cách truyền phổ biến nhất. Trong terminal, export APP_ENV=production và PORT=8080, rồi kiểm tra bằng printenv. APP_ENV ở đây chỉ là nhãn để nhật ký và số đo ghi đúng nơi đang chạy; mã không được rẽ nhánh theo nó.",
     },
   ],
   "bi-mat-va-khoa-truy-cap": [

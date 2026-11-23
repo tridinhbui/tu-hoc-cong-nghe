@@ -5,6 +5,12 @@
 > 9 bài có điểm cả hai lần đi từ 65,4 lên 78,3; chiều sâu (T2) 2,11 → 3,56;
 > 0 lỗi nghiêm trọng còn lại; 7/15 bài đạt ≥ 85. Rào cản lên 85 cho mọi bài là
 > ràng buộc chỉ số khối thực hành (8.3), cần một quyết định kỹ thuật trước Phase 4.
+> Phase 4 đợt 2 (46 bài, Chặng 1–2 chuyên sâu, 65,2 → 90,0, 40/46 đạt ≥ 85) —
+> **mục 10**. Mục 10.3 ghi một lỗi trong mốc hiệu chuẩn của người chấm: chênh
+> lệch trước–sau so được, nhưng điểm tuyệt đối ở mục 8–10 có thể cao hơn thật.
+> Phase 4 đợt 3 (40 bài, Chặng 3–4 chuyên sâu, 60,3 → 86,9, 27/40 đạt ≥ 85,
+> chấm bằng brief đã sửa mốc) — **mục 11**, kèm một lỗi toàn kho chưa sửa:
+> câu mở đầu và câu luyện tập có đáp án đúng ở vị trí đầu trong ~91% số bài.
 
 > Đo ngày 2026-11-07 trên `main` tại `08789eee`, cây làm việc sạch. Mọi con số
 > toàn kho đến từ `node scripts/lesson-quality-metrics.mjs` trên 1.513 tệp
@@ -226,7 +232,7 @@ có nội dung, một đoạn mã có đầu ra, một câu quiz đọc mã, và
 định — tương đương một bài học viết lại một phần ba. Pilot 15 bài là mốc để đo
 con số đó trước khi hứa gì về 1.513.
 
-## 7. Phase 4 chia đợt thế nào (đợt 1 đã làm — mục 9)
+## 7. Phase 4 chia đợt thế nào (đợt 1 — mục 9; Chặng 1–2 — mục 10; Chặng 3–4 — mục 11)
 
 Theo tệp nguồn, một người một tệp (AGENTS.md), ưu tiên theo điểm rubric vùng ×
 số người học chạm tới:
@@ -435,6 +441,245 @@ chấm đôi. Hai bài dưới 85 (82,5): `chi-phi-va-do-tre-llm` và
 | `llm-nhin-tu-phia-api`: bài tập qua được bằng `slice(-6)` | Chấm theo đầu ra không ép được cấu trúc |
 | 3 bài evals: đáp án đúng câu mở đầu là ngắn nhất (4/6 bài trong tệp) | Có từ trước; audit toàn kho vẫn xanh |
 | `pipeline-du-lieu-cho-ai`, `du-an-bot-…`: `realWorldExample` vẫn là ví dụ minh hoạ | Người sửa không biết trường hợp thật nào đủ chắc để dẫn |
+
+## 10. Phase 4, đợt 2 — Chuyên sâu Chặng 1–2 (2026-11-08)
+
+### 10.1 Phạm vi và quy trình
+
+Mục 7 ghi đợt 2 là Chặng 1–6 (≈ 120 bài). Làm theo chi phí đo ở 9.3, đợt này
+**chỉ làm Chặng 1–2: 46 bài** — 43 bài trong `lib/lessons.ts` (kiểu dữ liệu, lược
+đồ, giao dịch, sao lưu, mạng, HTTP, API, hàng đợi, phân vị…) và 3 bài trong
+`lib/reading-statements-lessons.ts`. Chặng 3–6 để lại cho đợt sau. Chưa commit.
+
+Quy trình giống đợt 1 (9.1): baseline cả 46 bài trên bản gốc đã lưu → 6 người
+viết, mỗi người một nhóm bài, viết vào bản vá JSON rồi áp vào `lib/lessons.ts`
+bằng script kiểm `id/slug/track`, số khối, loại khối thực hành và số câu quiz →
+lỗi baseline chuyển cho người viết trong lúc viết → một người áp chỉnh sửa tệp
+additions → chấm lại cả 46 bài bởi người không viết, 5 bài chấm đôi → sửa hẹp →
+2 người thứ ba xác nhận.
+
+### 10.2 Kết quả
+
+| | Baseline | Sau viết lại (chấm lại) |
+|---|--:|--:|
+| Trung bình / trung vị | 65,2 / 65,0 | **90,0 / 91,3** |
+| Đạt ≥ 85 | 0 / 46 | **40 / 46** |
+| Thấp nhất / cao nhất | 46,3 / 77,5 | 73,8 / 97,5 |
+| Lỗi nghiêm trọng | 3 | **0** |
+| Lỗi kỹ thuật nhỏ (người chấm ghi) | 108 | 18 → **0 sau sửa** (đã xác nhận) |
+| T1 / T2 / T3 | 2,48 / 2,46 / 3,04 | 3,50 / 3,80 / 3,89 |
+| T4 / T5 / T6 | 2,78 / 2,13 / 2,57 | **3,35** / 3,54 / **3,28** |
+| Văn xuôi giải thích, trung vị (proxy) | 148 từ | 515 từ |
+| Bài ≤ 1 đoạn giải thích (proxy) | 44 / 46 | 0 / 46 |
+| Bài có khối mã (proxy) | 0 / 46 | 44 / 46 |
+| … trong đó mã cho thấy đầu ra | — | 41 / 44 |
+| Bài có câu quiz đọc mã (proxy) | 1 / 46 | 44 / 46 |
+| Khối mã chạy trong CI (toàn kho) | 637 | 676 |
+
+Ba lỗi nghiêm trọng ở baseline: `van-ban-unicode-va-ma-hoa`, `api-la-hop-dong`,
+`phan-bo-chi-phi-tra-truoc`. Không bài nào điểm sau thấp hơn điểm trước.
+
+Sáu bài dưới 85: `dinh-dang-trao-doi-du-lieu` 73,8 (người 2: 83,8),
+`on-tap-nen-tang-du-lieu` 78,8, `case-tu-chi-so-den-trai-nghiem` 81,3,
+`chi-muc-va-toc-do-truy-van` 82,5, `ghi-ngay-hay-ghi-theo-lo-va-do-tre-du-lieu`
+82,5, `ket-qua-review-doc-truoc-ca-phan-ma` 83,8. Cũng như 9.2, điểm sau là của
+người chấm lại **trước lượt sửa hẹp**; lỗi sửa sau đó không được cộng thành điểm.
+
+**Sai số giữa hai người chấm lớn hơn đợt 1**: 0–10 điểm trên 5 bài chấm đôi
+(`xac-thuc-va-uy-quyen` 97,5/91,3 · `do-luong-va-phan-vi` 85/85 ·
+`dia-chi-ip-va-ten-mien` 93,8/85 · `sao-luu-va-khoi-phuc` 87,5/85 ·
+`dinh-dang-trao-doi-du-lieu` 73,8/83,8). Ba trong năm bài lệch tới mức đổi
+chiều so với ngưỡng 85 nếu lấy điểm người kia. Đọc "40/46" với dung sai đó.
+
+Kiểm sau lượt sửa: `check-section-shape` **0/1.513 bài đổi vị trí khối thực
+hành**; audit vi và en thoát 0; 676 khối mã chạy đúng; `tsc` sạch; 2.115 test
+qua. Xác nhận: **21/21 mục lỗi đã sửa** (18 lỗi của người chấm lại, tách theo vị
+trí). Hai người xác nhận tìm thêm **13 chỗ nhỏ**, không có chỗ nào nghiêm trọng —
+đã sửa, nhưng **13 chỗ này chưa được người thứ tư đọc lại**. Đáng ghi hai cái:
+câu hỏi giao dịch ở `giao-dich-va-tinh-toan-ven` thiếu phần dựng bảng nên người
+học không chạy lại được (đã thêm và chạy ra đúng đáp án khoá); và phương án
+nhiễu "dồn gấp đôi quanh ranh giới phút" ở `gioi-han-toc-do-goi` bảo vệ được
+như đúng, vì giới hạn cửa sổ cố định chính là thứ gây ra cú dồn đó.
+
+Hồ sơ: `docs/chat-luong-bai-hoc/dot2-{baseline,sau,nguoi-cham-2}.json`,
+`dot2-{truoc,sau}.csv`, `dot2-danh-sach-sua.md`, `dot2-xac-nhan-sua.json`.
+
+### 10.3 Một lỗi trong thước đo — đọc mọi điểm tuyệt đối ở mục 8–10 với nó
+
+Brief chấm (cả baseline lẫn chấm lại, ở pilot, đợt 1 và đợt 2) đưa bài hiệu
+chuẩn `bang-bam-hoat-dong-the-nao` với mức T1–T6 là 4 4 4 4 3 4 **kèm câu "khoảng
+90 điểm"**. Theo công thức ở chuẩn mục 1, các mức đó là **97,5**. Hai tín hiệu
+mâu thuẫn; người chấm được dạy rằng một bài gần như toàn mức 4 chỉ "khoảng 90",
+nên có thể đã cho mức 4 rộng tay hơn chuẩn định nghĩa.
+
+- **Chênh lệch trước–sau vẫn so được**: baseline và chấm lại cùng đọc một brief,
+  cùng mốc lệch.
+- **Con số tuyệt đối và ngưỡng 85 thì không chắc bằng**: ước lượng thô, điểm sau
+  có thể cao hơn thật khoảng 5–7 điểm. Không có dữ liệu để chứng minh con số này;
+  muốn biết phải chấm lại một mẫu bằng brief đã sửa.
+- Brief đã sửa (`docs/chat-luong-bai-hoc/brief/2-cham-lai.md`): bỏ "khoảng 90",
+  bảo người chấm neo vào mức từng tiêu chí. Đợt sau dùng bản này, nên **điểm
+  tuyệt đối đợt sau không so thẳng được với mục 8–10**.
+
+### 10.4 Đợt 2 dạy thêm gì
+
+- **Bài nền tảng hưởng lợi nhiều nhất từ khối mã**: 0/46 bài có mã trước, 44/46
+  sau — Chặng 1–2 dạy kiểu dữ liệu, SQL, HTTP mà không cho thấy một dòng mã nào.
+  T5 (bài tập) tăng nhiều nhất: 2,13 → 3,54.
+- **T4/T6 nhích lên nhưng vẫn là trần** (3,35 / 3,28), cùng lý do 8.3 điểm 1.
+- **Câu hỏi có mã phải chạy được nguyên văn**: hai câu thiếu phần dựng dữ liệu
+  (bảng `tk`, biến `sdt`) qua cả viết lẫn chấm lại, chỉ người xác nhận chạy mã mới
+  thấy. Brief người viết nên thêm: mã trong rào phải tự chạy được.
+- Chi phí không đo riêng cho đợt này; quy trình giống đợt 1 nên lấy 9.3 (≈ 140
+  nghìn token/bài) làm ước lượng.
+
+### 10.5 Tồn đọng của đợt 2
+
+| Vấn đề | Ghi chú |
+|---|---|
+| 6 bài dưới 85 (10.2) | Phần lớn trừ ở T4/T6 — cần thêm khối (8.3 điểm 1) |
+| 13 chỗ sửa sau xác nhận chưa được đọc lại | 10.2 |
+| Sai số người chấm 0–10 điểm | Chấm đôi nhiều hơn 5 bài nếu ngưỡng 85 quyết định gì |
+| Lỗi mốc hiệu chuẩn | 10.3; cần chấm lại một mẫu bằng brief đã sửa |
+| Chặng 3–6 chuyên sâu chưa làm | Phần còn lại của đợt 2 theo mục 7 (Chặng 3–4 làm ở mục 11) |
+
+## 11. Phase 4, đợt 3 — Chuyên sâu Chặng 3–4 (2026-11-08)
+
+### 11.1 Phạm vi và quy trình
+
+Chặng 3 "Từ mã nguồn tới người dùng" (bài 61–80, trừ bài 66 đã làm ở pilot) và
+Chặng 4 "Đo lường sản phẩm và chọn việc" (bài 81–100 cùng bài bổ trợ 1047, bài
+P0 ở mục 4): **40 bài**, tất cả trong `lib/lessons.ts`. Chưa commit.
+
+Quy trình như 10.1 — baseline cả 40 bài, 6 người viết, lỗi baseline chuyển cho
+người viết trong lúc viết, một người áp chỉnh sửa tệp additions, chấm lại cả 40
+bài (5 bài chấm đôi), sửa hẹp, 2 người xác nhận — với hai khác biệt:
+
+- **Brief chấm đã sửa mốc hiệu chuẩn** (10.3) và được dùng cho cả baseline lẫn
+  chấm lại. Điểm đợt này vì thế **không so thẳng được với mục 8–10**.
+- Danh sách sửa gồm cả lỗi kỹ thuật lẫn "chỗ chưa chính xác" mà người chấm ghi
+  dưới T1, không chỉ lỗi kỹ thuật.
+
+### 11.2 Kết quả
+
+| | Baseline | Sau viết lại (chấm lại) |
+|---|--:|--:|
+| Trung bình / trung vị | 60,3 / 61,9 | **86,9 / 87,5** |
+| Đạt ≥ 85 | 0 / 40 | **27 / 40** |
+| Thấp nhất / cao nhất | 45,0 / 72,5 | 75,0 / 95,0 |
+| Lỗi nghiêm trọng | 3 | **0** |
+| Lỗi kỹ thuật nhỏ (người chấm ghi) | 26 | 10 → **0 sau sửa** (đã xác nhận) |
+| T1 / T2 / T3 | 2,38 / 2,33 / 2,62 | 3,58 / 3,67 / 3,73 |
+| T4 / T5 / T6 | 2,35 / 2,20 / 2,60 | 3,23 / **3,12** / **3,08** |
+| Văn xuôi giải thích, trung vị (proxy) | 150 từ | 462 từ |
+| Bài ≤ 1 đoạn giải thích (proxy) | 40 / 40 | 0 / 40 |
+| Bài có khối mã (proxy) | 0 / 40 | 31 / 40 |
+| Bài có câu quiz đọc mã (proxy) | 0 / 40 | 34 / 40 |
+| Khối mã chạy trong CI (toàn kho) | 676 | 699 |
+
+Ba lỗi nghiêm trọng ở baseline, cả ba đã sửa và được xác nhận:
+
+- `phan-tich-theo-nhom-cohort` nói ngược chiều so sánh nhóm: nhóm mới, nhìn ở
+  cùng ngày lịch, trông *tốt hơn* chứ không kém hơn, vì chưa kịp rơi rụng.
+- `co-mau-va-y-nghia-thong-ke` nói vài nghìn người mỗi tuần "dù chạy bao lâu"
+  cũng không phát hiện được cải thiện 1%. Thực tế là khoảng 9,4 tuần nếu 1% là
+  một điểm phần trăm, và khoảng 18 năm nếu là 1% tương đối; bài giờ dạy rõ hai
+  nghĩa này.
+- Bài 1047 trộn hai mô hình chiết khấu; giờ chọn một mô hình và mọi con số
+  thống nhất, kể cả bản tiếng Anh.
+
+Không bài nào có điểm sau thấp hơn điểm trước. 13 bài dưới 85, phần lớn ở
+khoảng 80–84: `tai-lieu-va-ban-giao-hieu-biet` 75, `tich-hop-lien-tuc` 75,
+`lam-viec-voi-nguoi-khong-phai-ky-su` 77,5, bốn bài 80, bốn bài 81,25, hai bài
+83,75. Chúng bị trừ chủ yếu ở T4–T6 (ít tiêu đề, ý lặp giữa các trường) và T5
+(bài tập trong tệp additions quá dễ, hình duy nhất là `feynman` nằm trong phần
+thu gọn). Cũng như 9.2 và 10.2, điểm sau là **trước lượt sửa hẹp**.
+
+Sai số giữa hai người chấm là 0–8,75 điểm trên 5 bài chấm đôi
+(`di-cung-nhau` 80/80 · `on-tap-tu-ma-nguon` 83,75/90 · `on-tap-do-luong`
+81,25/80 · `di-tru-du-lieu` 95/87,5 · `do-cai-gi-o-san-pham` 81,25/90). Hai
+bài có điểm của người thứ hai vượt 85.
+
+Kiểm sau lượt sửa:
+
+- `check-section-shape`: **0/1.513 bài đổi vị trí khối thực hành**.
+- Audit vi và en thoát 0; 699 khối mã chạy đúng; `tsc` sạch; 2.115 test qua.
+- Xác nhận: **38/38 mục đã sửa** (13 mục lỗi kỹ thuật và 25 chỗ chưa chính xác,
+  đếm theo từng vị trí trong bài).
+- Hai người xác nhận tìm thêm 8 chỗ nhỏ, không chỗ nào nghiêm trọng, ví dụ hai
+  bảng số cho cùng vùng mã `thanh_toan` trong một bài. Cả 8 đã sửa, nhưng
+  **chưa được người thứ tư đọc lại**.
+
+Hồ sơ nằm trong `docs/chat-luong-bai-hoc/`: `dot3-{baseline,sau,nguoi-cham-2,xac-nhan-sua}.json`,
+`dot3-{truoc,sau}.csv` và `dot3-danh-sach-sua.md`.
+
+### 11.3 Đọc điểm đợt này cạnh đợt 2
+
+Đợt 2 ra 90,0, đợt 3 ra 86,9. Khác biệt này **không** có nghĩa đợt 3 viết kém
+hơn, vì hai đợt khác nhau ở hai chỗ:
+
+- Đợt 3 chấm bằng brief đã bỏ câu "khoảng 90". Mức giảm khớp với ước lượng
+  5–7 điểm ở 10.3, nhưng không chứng minh được nó, vì đây là những bài khác.
+- Chặng 4 là chủ đề sản phẩm và thống kê, ít chỗ cho khối mã chạy được hơn
+  Chặng 1–2: 31/40 bài có mã, so với 44/46 ở đợt 2.
+
+Muốn tách hai yếu tố này phải chấm lại một mẫu bài đợt 1–2 bằng brief mới;
+việc đó chưa làm.
+
+### 11.4 Những gì đợt này bắt được ngoài nội dung bài
+
+- **Thẻ "Nhớ lại" lệch với `keyTakeaways`.** `lib/recall-schedule.ts` chép
+  nguyên văn các `keyTakeaways` để làm thẻ ôn tập, kể cả phương án nhiễu. Viết
+  lại `keyTakeaways` ở cả ba đợt làm 218 chỗ (41 câu) trỏ vào câu đã không còn.
+  Thẻ vẫn hiện, nhưng lặp lại câu cũ và không sang được tiếng Anh. Test
+  `recall-i18n` đỏ ở đợt này: tỷ lệ khớp tụt từ ngưỡng 0,9 xuống 0,84.
+  - Cách sửa: lần ngược từng câu cũ về đúng (bài, vị trí) qua bản gốc đã lưu,
+    rồi thay bằng câu mới ở cùng vị trí. Commit `83cb9a58` từng làm đúng việc
+    này bằng tay.
+  - Tệp ghi "AUTO-GENERATED", nhưng script sinh không có trong repo.
+  - **Mỗi đợt sau phải chạy lại bước đồng bộ này.**
+- **Từ khoá chủ đề widget.** Bài 81 và 90 mất từ khoá mà `widget-topic-match`
+  dùng để kiểm widget có khớp chủ đề không; đã thêm lại vào một `keyTakeaways`.
+- **Một lỗi toàn kho, ngoài phạm vi đợt này, chưa sửa.** Câu hỏi mở đầu và câu
+  luyện tập hiển thị phương án theo đúng thứ tự lưu (`OpeningQuestionBlock`,
+  `LessonPageClient`). `balanceLessonQuizzes` chỉ đảo vị trí quiz, không đảo hai
+  trường này. Trong `lib/lessons-data`:
+  - `correctOption` là 0 ở 1.384/1.513 bài;
+  - `practicePrompt.correct` là 0 ở 1.424/1.513 bài.
+
+  **Cứ chọn phương án đầu tiên là đúng.** Hai câu này không tính điểm, nên
+  không làm sai `avg_quiz_score`, nhưng chúng lấy mất của người học phép thử
+  "mình đã hiểu chưa". Sửa cần đảo vị trí lúc dựng, như quiz, và cùng lúc ánh xạ
+  lại mọi bản dịch tiếng Anh vốn đang theo vị trí — một thay đổi riêng.
+- Brief chấm đợt này yêu cầu chạy mọi câu hỏi có mã đúng như được dán. Nó bắt
+  được một khối mô phỏng dùng `random.binomialvariate` (chỉ có từ Python 3.12)
+  mà CI chạy bằng Python 3.9. Khối giờ chỉ dùng `random.random()`.
+
+### 11.5 Chi phí
+
+Tổng token của các người làm (không tính người điều phối):
+
+| Bước | Token |
+|---|--:|
+| Baseline | 0,78M |
+| Viết | 1,84M |
+| Chấm lại | 1,16M |
+| Sửa | 0,70M |
+| Xác nhận | 0,61M |
+| **Tổng** | **≈ 5,1M**, tức khoảng **127 nghìn mỗi bài** |
+
+Con số này khớp 9.3.
+
+### 11.6 Tồn đọng của đợt 3
+
+| Vấn đề | Ghi chú |
+|---|---|
+| 13 bài dưới 85 | Chủ yếu T4–T6 và T5 — cần thêm khối (8.3 điểm 1) và bài tập khó hơn trong additions |
+| Phương án đúng ở vị trí 0 cho câu mở đầu và câu luyện tập, toàn kho | 11.4; cần đảo vị trí lúc dựng và ánh xạ lại bản dịch |
+| `recall-schedule.ts` không có script sinh | 11.4; đồng bộ bằng tay sau mỗi đợt |
+| 8 chỗ sửa sau xác nhận chưa được đọc lại | 11.2 |
+| Bài tập dễ: `ra-soat-ma` (tách chuỗi), `co-tinh-nang` (dòng "giữ nguyên" đã in "có" từ đầu), `tich-hop-lien-tuc` | Cần thiết kế lại bài tập, không phải sửa hẹp |
+| Chặng 5–6 chuyên sâu chưa làm | Đợt sau |
 
 ## Phụ lục A — từng chặng
 

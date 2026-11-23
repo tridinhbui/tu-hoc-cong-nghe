@@ -258,9 +258,9 @@ print(f"Còn chưa phân bổ sau Q1: {tong - phan_bo[0]}")
             "Phần phân bổ cộng vào chi phí của dịch vụ dùng cam kết, nên chi phí mỗi request của dịch vụ ấy cao lên. So nó với dịch vụ trả theo giờ mà quên điều này là so hai thứ khác loại.",
         },
         {
-          label: "Phần còn lại quyết định gia hạn",
+          label: "Quyết định gia hạn chỉ nhìn tiền sắp chi",
           detail:
-            "Khi cân nhắc gia hạn, chỉ phần chưa phân bổ hết mới đáng đưa vào so sánh. Phần đã phân bổ là quá khứ; coi phần còn lại là tiền còn giữ được là nhầm, vì nó đã ra khỏi tài khoản từ kỳ đầu.",
+            "Phần đã phân bổ lẫn phần chưa phân bổ đều đã ra khỏi tài khoản từ kỳ đầu và không hoàn lại, nên chọn gì chúng cũng không đổi. Khi cân nhắc gia hạn hay chuyển nhà cung cấp, chỉ so tiền mỗi lựa chọn còn bắt bạn chi từ hôm nay: giá cam kết mới, hoặc giá của bên kia cho lượng dùng dự kiến.",
         },
       ],
     },

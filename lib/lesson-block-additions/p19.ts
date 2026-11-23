@@ -55,7 +55,7 @@ Số mã đã xử lý: 2`,
       type: "flow",
       title: "Một lần hết thời gian chờ, nhìn từ cả hai phía",
       steps: [
-        { label: "Sinh mã lúc bấm nút", detail: "Máy khách tạo mã thao tác ngay khi người dùng bấm Thanh toán và giữ nguyên nó cho mọi lần thử lại. Sinh mã mới ở mỗi lần gửi là xoá mất tác dụng của cả cơ chế." },
+        { label: "Sinh mã khi mở biểu mẫu", detail: "Máy khách tạo mã thao tác ngay khi người dùng mở biểu mẫu thanh toán, trước lần bấm đầu tiên, và giữ nguyên nó cho mọi lần gửi lại. Sinh mã lúc bấm nút thì lần bấm thứ hai đã là mã mới; sinh mã mới ở mỗi lần gửi là xoá mất tác dụng của cả cơ chế." },
         { label: "Gửi và chờ", detail: "Yêu cầu đi kèm mã. Từ lúc này máy khách chỉ có hai khả năng ngoài tầm nhìn: yêu cầu chưa tới nơi, hoặc đã xử lý xong và phản hồi mất trên đường về." },
         { label: "Hết thời gian chờ", detail: "Không có phản hồi nên máy khách không thể biết là trường hợp nào. Nó chỉ có một lựa chọn an toàn: gửi lại, vẫn với đúng mã cũ." },
         { label: "Máy chủ tra mã", detail: "Máy chủ thấy mã này. Nếu chưa từng gặp thì xử lý và lưu kết quả cùng mã. Nếu đã gặp thì không đụng vào số dư." },
@@ -155,9 +155,10 @@ print("Còn lại sau 8 giây:", hang_doi)
 Còn lại sau 8 giây: 0`,
       hints: [
         "Sau mỗi giây, trừ đi số việc đã xử lý.",
-        "Bên xử lý không thể xử lý nhiều hơn số việc đang có: dùng min(hang_doi, xu_ly_moi_giay).",
+        "Bên xử lý không thể lấy ra nhiều hơn số việc đang có, và hàng đợi không bao giờ âm.",
         "Đợt tăng đột biến chỉ bốn giây, nhưng hàng đợi cần cả những giây sau đó để rút hết.",
       ],
+      explanation: "Starter không trừ gì nên hàng đợi chỉ dồn lên; trừ đúng min(hàng đợi, sức xử lý) mỗi giây cho thấy đợt dồn 4 giây cần thêm vài giây nữa mới rút hết.",
     },
     {
       type: "flow",
@@ -167,7 +168,7 @@ Còn lại sau 8 giây: 0`,
         { label: "Thông điệp nằm chờ", detail: "Hàng đợi giữ nó cho tới khi có bên xử lý rảnh. Chiều dài hàng đợi và tuổi của thông điệp cũ nhất đang cho biết người dùng phải chờ bao lâu." },
         { label: "Bên xử lý lấy và làm", detail: "Một bên xử lý nhận thông điệp, gọi dịch vụ email. Thông điệp chưa bị xoá, chỉ được đánh dấu là đang được làm." },
         { label: "Chết trước khi xác nhận", detail: "Email đã gửi nhưng bên xử lý chết trước khi báo xong. Hàng đợi không biết điều đó nên sau một lúc nó giao lại thông điệp cho bên khác." },
-        { label: "Chạy lần hai mà không hại", detail: "Bên xử lý thứ hai kiểm tra mã thao tác, thấy email đã gửi và bỏ qua. Việc làm hai lần mà vô hại chính là bài trước. Nếu thất bại quá nhiều lần, thông điệp sang hàng đợi lỗi để có người xem." },
+        { label: "Chạy lần hai mà không hại", detail: "Bên xử lý đầu đã ghi mã thao tác ngay sau khi gửi email, nên bên thứ hai thấy mã đó và bỏ qua. Nếu nó chết giữa lúc gửi và lúc ghi thì email vẫn đi hai lần - khe này chỉ đóng khi dịch vụ email cũng nhận mã chống lặp. Đây là bài toán của bài về gọi hai lần. Nếu thất bại quá nhiều lần, thông điệp sang hàng đợi lỗi để có người xem." },
       ],
     },
   ],
@@ -318,43 +319,19 @@ Bỏ qua: 2`,
       language: "python",
       title: "Trung bình lành, phân vị 99 thì không",
       task:
-        "Có 100 lần gọi: 98 lần nhanh và 2 lần rất chậm. Tính trung bình, phân vị 50 và phân vị 99 của độ trễ (mili giây). Dùng phương pháp thứ hạng gần nhất: phân vị p là phần tử ở vị trí int(len * p) - 1 trong danh sách đã sắp xếp.",
-      starter: `do_tre = [50] * 98 + [4000] * 2
-do_tre.sort()
-
-trung_binh = sum(do_tre) / len(do_tre)
-p50 = trung_binh  # TODO: lấy phần tử ở vị trí int(len * 0.5) - 1
-p99 = trung_binh  # TODO: lấy phần tử ở vị trí int(len * 0.99) - 1
-
-print("Trung bình:", trung_binh)
-print("p50:", p50)
-print("p99:", p99)
-`,
-      solution: `do_tre = [50] * 98 + [4000] * 2
-do_tre.sort()
-
-trung_binh = sum(do_tre) / len(do_tre)
-p50 = do_tre[int(len(do_tre) * 0.5) - 1]
-p99 = do_tre[int(len(do_tre) * 0.99) - 1]
-
-print("Trung bình:", trung_binh)
-print("p50:", p50)
-print("p99:", p99)
-`,
+        "Có 100 lần gọi: 98 lần nhanh và 2 lần rất chậm. Tính trung bình, phân vị 50 và phân vị 99 của độ trễ (mili giây) theo thứ hạng gần nhất: phân vị p là phần tử thứ ceil(n × p / 100) trong danh sách đã sắp xếp, đếm từ 1.",
+      starter: "import math\n\ndo_tre = [50] * 98 + [4000] * 2\ndo_tre.sort()\n\ntrung_binh = sum(do_tre) / len(do_tre)\np50 = trung_binh  # TODO: phân vị 50 theo thứ hạng gần nhất\np99 = trung_binh  # TODO: phân vị 99 theo thứ hạng gần nhất\n\nprint(\"Trung bình:\", trung_binh)\nprint(\"p50:\", p50)\nprint(\"p99:\", p99)\n",
+      solution: "import math\n\ndo_tre = [50] * 98 + [4000] * 2\ndo_tre.sort()\n\ntrung_binh = sum(do_tre) / len(do_tre)\np50 = do_tre[math.ceil(len(do_tre) * 50 / 100) - 1]\np99 = do_tre[math.ceil(len(do_tre) * 99 / 100) - 1]\n\nprint(\"Trung bình:\", trung_binh)\nprint(\"p50:\", p50)\nprint(\"p99:\", p99)\n",
       expectedOutput: `Trung bình: 129.0
 p50: 50
 p99: 4000`,
-      hints: [
-        "Danh sách đã được sắp xếp tăng dần, nên phân vị chỉ là chọn một phần tử theo vị trí.",
-        "Với 100 phần tử, p99 nằm ở chỉ số 98: int(100 * 0.99) - 1.",
-        "Nhìn lại con số trung bình: nó có phản ánh người dùng nào trong hai nhóm không?",
-      ],
+      hints: ["Danh sách đã được sắp xếp tăng dần, nên phân vị chỉ là chọn một phần tử theo vị trí.","Thứ hạng đếm từ 1, còn chỉ số Python đếm từ 0: phần tử thứ k là do_tre[k - 1].","Nhìn lại con số trung bình: nó có phản ánh người dùng nào trong hai nhóm không?"],
     },
     {
       type: "chart",
       title: "Một phần trăm chậm, trung bình vẫn trông lành",
       caption:
-        "Số liệu minh hoạ, không phải đo thật. Phần lớn lời gọi mất 50 mili giây, một tỷ lệ nhỏ rất chậm. Kéo độ trễ của nhóm chậm để thấy trung bình nhích lên rất ít trong khi phân vị 99 vọt thẳng lên.",
+        "Số liệu minh hoạ, không phải đo thật. Phần lớn lời gọi mất 50 mili giây, một tỷ lệ nhỏ rất chậm. Kéo độ trễ của nhóm chậm: trung bình tăng đều theo tỷ lệ chậm mà vẫn dưới một giây, còn phân vị 99 đứng yên ở 50 cho tới khi nhóm chậm vượt 1% rồi vọt bằng độ trễ của nhóm chậm - phân vị p chỉ thấy phần đuôi chiếm hơn (100 − p)%.",
       kind: "line",
       xLabel: "Tỷ lệ lời gọi chậm (%)",
       yLabel: "Độ trễ (mili giây)",
@@ -363,7 +340,7 @@ p99: 4000`,
       series: [
         { label: "Trung bình", expr: "50 * (1 - x / 100) + s * x / 100" },
         { label: "Phân vị 50", expr: "50" },
-        { label: "Phân vị 99", expr: "50 + (s - 50) * min(1, max(0, round((x - 0.5) * 2)))" },
+        { label: "Phân vị 99", expr: "50 + (s - 50) * min(1, max(0, round((x - 1) * 2)))" },
       ],
     },
   ],
@@ -379,7 +356,7 @@ p99: 4000`,
 
 def kiem_tra(d):
     loi = []
-    if not isinstance(d.get("tuoi"), int) or not 0 <= d["tuoi"] <= 120:
+    if not type(d.get("tuoi")) is int or not 0 <= d["tuoi"] <= 120:
         loi.append("tuoi")
     # TODO: vai_tro phải nằm trong VAI_TRO, nếu không thêm "vai_tro" vào loi
     # TODO: mọi khoá khác tuoi và vai_tro: thêm chính tên khoá đó vào loi
@@ -389,6 +366,7 @@ yeu_cau = [
     {"tuoi": 30, "vai_tro": "khach"},
     {"tuoi": 30, "vai_tro": "quan_tri"},
     {"tuoi": "30", "vai_tro": "khach"},
+    {"tuoi": True, "vai_tro": "khach"},
     {"tuoi": 25, "vai_tro": "khach", "la_admin": True},
 ]
 for d in yeu_cau:
@@ -399,7 +377,7 @@ for d in yeu_cau:
 
 def kiem_tra(d):
     loi = []
-    if not isinstance(d.get("tuoi"), int) or not 0 <= d["tuoi"] <= 120:
+    if not type(d.get("tuoi")) is int or not 0 <= d["tuoi"] <= 120:
         loi.append("tuoi")
     if d.get("vai_tro") not in VAI_TRO:
         loi.append("vai_tro")
@@ -412,6 +390,7 @@ yeu_cau = [
     {"tuoi": 30, "vai_tro": "khach"},
     {"tuoi": 30, "vai_tro": "quan_tri"},
     {"tuoi": "30", "vai_tro": "khach"},
+    {"tuoi": True, "vai_tro": "khach"},
     {"tuoi": 25, "vai_tro": "khach", "la_admin": True},
 ]
 for d in yeu_cau:
@@ -420,6 +399,7 @@ for d in yeu_cau:
 `,
       expectedOutput: `hợp lệ
 từ chối: vai_tro
+từ chối: tuoi
 từ chối: tuoi
 từ chối: la_admin`,
       hints: [
@@ -534,6 +514,7 @@ Chưa ghim: numpy`,
         "Dùng `t not in khai_bao` để kiểm tra khoá có trong từ điển hay không.",
         "Giá trị None nghĩa là chưa ghim: bước dựng sẽ tự lấy bản nào mới nhất.",
       ],
+      explanation: "Bản khởi đầu để hai danh sách rỗng nên báo không thiếu gì - giống một máy lập trình viên đã cài sẵn mọi thứ nên không lộ ra lỗ hổng nào. pytz được mã dùng mà tệp khai báo không nhắc tới: máy bạn có nó, máy sạch thì không. numpy có khai báo nhưng chưa ghim, nên mỗi lần dựng có thể lấy một bản khác. Hai lỗi khác nhau vì hai cách sửa khác nhau: một cái phải thêm vào tệp khai báo, một cái phải ghi phiên bản.",
     },
     {
       type: "flow",
@@ -543,7 +524,7 @@ Chưa ghim: numpy`,
         { label: "Dựng với phiên bản đã ghim", detail: "Công cụ, thư viện và cả phụ thuộc của phụ thuộc đều theo tệp khoá. Cùng commit dựng hôm nay hay tuần sau phải ra cùng kết quả." },
         { label: "Đóng gói và gắn mã commit", detail: "Sản phẩm dựng được đánh dấu bằng mã commit sinh ra nó, để luôn truy được thứ đang chạy ngoài kia thuộc mã nào." },
         { label: "Chạy kiểm thử trên đúng sản phẩm đó", detail: "Kiểm thử chạy trên chính cái vừa dựng, không dựng lại. Cái đã qua kiểm thử và cái sẽ chạy là một." },
-        { label: "Đi qua các môi trường", detail: "Cùng một sản phẩm đi qua thử nghiệm, tiền sản xuất rồi sản xuất. Chỉ cấu hình thay đổi giữa các nơi, sản phẩm thì không." },
+        { label: "Đi qua các môi trường", detail: "Cùng một sản phẩm đi qua môi trường thử nghiệm, staging rồi production. Chỉ cấu hình thay đổi giữa các nơi, sản phẩm thì không." },
       ],
     },
   ],
@@ -562,6 +543,8 @@ Chưa ghim: numpy`,
     "http": ["ssl"],
     "json": [],
     "ssl": [],
+    "pytest": ["pluggy"],
+    "pluggy": [],
 }
 
 def duyet(goc):
@@ -579,6 +562,8 @@ print("Tổng cộng:", len(do_thi["app"]))
     "http": ["ssl"],
     "json": [],
     "ssl": [],
+    "pytest": ["pluggy"],
+    "pluggy": [],
 }
 
 def duyet(goc):
@@ -601,6 +586,7 @@ Tổng cộng: 5`,
         "Viết hàm con di(ten) gọi lại chính nó cho từng gói con chưa thấy.",
         "Dòng in cuối phải dùng kết quả của duyet(\"app\"), không phải số phụ thuộc trực tiếp.",
       ],
+      explanation: "Bản khởi đầu in len(do_thi[\"app\"]) hai lần, tức chỉ đếm hai phụ thuộc trực tiếp app tự chọn, nên con số tổng cũng là 2. Duyệt đệ quy đi theo từng cạnh xuống tận gói lá (web → http → ssl), và tập hợp da_thay bảo đảm json - được cả web lẫn log kéo vào - chỉ tính một lần. Kết quả 5 gói so với 2 gói tự chọn là đúng khoảng cách bài nói tới; pytest và pluggy không bị tính vì app không kéo chúng vào.",
     },
     {
       type: "chart",
@@ -720,7 +706,7 @@ for thay_doi in cac_ban:
         { label: "Sản phẩm dựng một lần", detail: "Cùng một gói được mang tới mọi môi trường. Trong gói không có địa chỉ cơ sở dữ liệu hay khoá dịch vụ ngoài." },
         { label: "Môi trường đưa cấu hình vào lúc khởi động", detail: "Ở máy lập trình viên, thử nghiệm và sản xuất, mỗi nơi cung cấp bộ biến riêng: địa chỉ, mức ghi nhật ký, khoá. Thêm một môi trường mới chỉ là thêm một bộ biến." },
         { label: "Kiểm tra cấu hình bắt buộc", detail: "Dịch vụ rà từng biến cần có. Thiếu API_KEY thì dừng ngay và báo rõ tên biến, thay vì chạy tiếp rồi hỏng ở một yêu cầu ngẫu nhiên lúc nửa đêm." },
-        { label: "Chạy cùng một đường mã", detail: "Không có nhánh nếu là môi trường thật thì làm khác. Mọi khác biệt đã nằm trong giá trị cấu hình, nên đường mã nào chạy ở sản xuất cũng đã chạy trong kiểm thử." },
+        { label: "Chạy cùng một đường mã", detail: "Không có nhánh nếu là môi trường thật thì làm khác. Mọi khác biệt đã nằm trong giá trị cấu hình, nên không có đoạn mã nào chỉ chạy ở sản xuất. Giá trị cấu hình khác nhau vẫn có thể dẫn tới hành vi chưa kiểm, nên các giá trị quan trọng cần được kiểm thử ở cả hai mức." },
         { label: "Cấu hình thành tài liệu vận hành", detail: "Danh sách biến, ý nghĩa và ví dụ giá trị được ghi một chỗ. Người trực đêm khi có sự cố biết ngay cần xem biến nào." },
       ],
     },
@@ -888,21 +874,18 @@ print("Cho gộp:", "có" if cho_gop else "không")
 `,
       expectedOutput: `Chặn: tich_hop
 Cho gộp: không`,
-      hints: [
-        "Duyệt qua bat_buoc, không phải qua cả ket_qua: do_phu_goi_y đỏ nhưng không bắt buộc.",
-        "cho_gop chỉ đúng khi danh sách chan rỗng.",
-        "Thứ nằm ngoài cổng sớm muộn cũng bị bỏ qua, nên danh sách bat_buoc cần chứa mọi kiểm tra thật sự quan trọng.",
-      ],
+      hints: ["Duyệt qua bat_buoc, không phải qua cả ket_qua: do_phu_goi_y đỏ nhưng không bắt buộc.","cho_gop chỉ đúng khi danh sách chan rỗng.","Điều kiện gộp là chan rỗng, không phải mọi kết quả trong ket_qua đều xanh: do_phu_goi_y đỏ vẫn được gộp."],
+      explanation: "Bản khởi đầu để chan rỗng và cho_gop luôn True, nên cổng cho gộp dù tich_hop đang đỏ - đúng hình dạng của một workflow chạy mà không có luật bảo vệ nhánh. Lời giải duyệt qua danh sách bắt buộc chứ không qua mọi kết quả: do_phu_goi_y đỏ chỉ là cảnh báo nên không chặn, còn tich_hop đỏ thì chặn. cho_gop suy ra từ chan, nên thêm một kiểm tra bắt buộc mới vào bat_buoc là cổng tự tính đúng mà không phải sửa điều kiện.",
     },
     {
       type: "flow",
       title: "Từ một lần đẩy mã tới ô xanh cho phép gộp",
       steps: [
-        { label: "Đẩy một thay đổi nhỏ", detail: "Lập trình viên đẩy nhánh lên và mở yêu cầu gộp. Cổng nhanh khuyến khích thay đổi nhỏ, nên mỗi lần chỉ có một biến số cần nghi ngờ." },
+        { label: "Đẩy một thay đổi nhỏ", detail: "Lập trình viên đẩy nhánh lên và mở pull request (yêu cầu gộp). Cổng nhanh khuyến khích thay đổi nhỏ, nên mỗi lần chỉ có một biến số cần nghi ngờ." },
         { label: "Máy sạch chạy kiểm tra", detail: "Một môi trường mới tinh biên dịch, chạy lint và kiểm thử. Câu trên máy tôi vẫn chạy được không còn chỗ đứng vì mọi người thấy cùng một kết quả." },
         { label: "Đỏ thì chặn gộp", detail: "Kiểm tra bắt buộc đỏ thì nút gộp bị khoá, không phụ thuộc vào việc hôm nay đội đang vội đến đâu." },
-        { label: "Sửa hoặc gỡ bài đỏ vặt", detail: "Bài đỏ không liên quan tới mã làm người ta ngừng đọc kết quả. Nó phải được sửa hoặc gỡ ngay, không chờ ai tình nguyện." },
-        { label: "Xanh thì gộp, đỏ bất thường thì đo", detail: "Theo dõi tỷ lệ đỏ và thời gian của cổng như một chỉ số. Cổng tăng từ 5 lên 25 phút là lúc người ta bắt đầu dồn việc thành lô lớn." },
+        { label: "Sửa bài đỏ vặt, đừng gỡ khỏi cổng", detail: "Bài đỏ không liên quan tới mã làm người ta ngừng đọc kết quả. Nó phải được sửa ngay - thường là thay phần gọi ra ngoài bằng bản giả (mock) - chứ không gỡ khỏi danh sách bắt buộc, vì thứ nằm ngoài cổng sớm muộn cũng bị bỏ qua." },
+        { label: "Xanh thì gộp; đo cổng như một chỉ số", detail: "Theo dõi tỷ lệ đỏ và thời gian của cổng như một chỉ số. Cổng tăng từ 5 lên 25 phút là lúc người ta bắt đầu dồn việc thành lô lớn." },
       ],
     },
   ],

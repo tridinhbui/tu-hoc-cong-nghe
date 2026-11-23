@@ -683,7 +683,7 @@ export const R15_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "bad-bo-lo": {
-          text: "Ghi ngay cho mọi thứ đắt hơn hàng chục lần, vì chi phí cố định mỗi lượt ghi không còn được chia đều theo lô. Hoá đơn tăng mạnh để phục vụ cả báo cáo không cần số liệu từng giây.",
+          text: "Ghi ngay cho mọi thứ làm mất phần tiết kiệm có được nhờ chia chi phí cố định mỗi lượt ghi cho cả lô - với những bảng nhận nhiều bản ghi nhỏ, chi phí có thể gấp nhiều lần. Hệ thống trả cái giá đó cho cả những báo cáo không cần số liệu từng giây.",
           ending: "bad",
         },
         good: {

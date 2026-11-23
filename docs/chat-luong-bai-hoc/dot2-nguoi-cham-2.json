@@ -1,0 +1,243 @@
+[
+ {
+  "slug": "xac-thuc-va-uy-quyen",
+  "id": 48,
+  "scores": {
+   "T1": 4,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 91.25,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "practicePrompt \"Giao diện đã ẩn nút xoá...\" vs quiz 4 \"Kiểm tra quyền ở phía giao diện có giá trị gì?\"",
+    "note": "The UI-is-not-a-barrier point appears in paragraph, aiLab, practicePrompt, quiz 4 and keyTakeaways; practicePrompt and quiz 4 test the same thing."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "explanation \"Định danh dễ đoán chỉ khiến việc khai thác dễ hơn\"; callout \"Đổi định danh số sang mã ngẫu nhiên cũng không vá được\"; quiz 5",
+    "note": "The guessable-ID point is repeated three times in nearly the same words."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "\"Vì hệ thống buộc phải chuyển định danh về dạng số khi truy vấn\"; \"Vì số lượng đường dẫn quá lớn để kiểm tra hết trong một lần gọi\"; \"Không có giá trị gì nên tốt nhất là bỏ hẳn để mã gọn hơn\"",
+    "note": "Several distractors in quiz 2/4/5 are not mistakes a learner actually makes; easy to eliminate."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "flow \"Hai cổng cho một yêu cầu: đơn 1042 của Bình\" placed after the aiLab",
+    "note": "The flow re-walks the code example after the practice block instead of building toward it; closing link is just \"Bài sau nói về...\"."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "only practice block is aiLab spotError",
+    "note": "No exercise where the learner writes the missing owner check, though the lesson has runnable JS that begs for it."
+   }
+  ],
+  "strengths": "Each gate gets its own status code, runnable code that shows 401/403/401-after-logout, and a correctly cited USPS 2018 BOLA case.",
+  "voice": "Natural, concise Vietnamese with standard English terms (IDOR, BOLA, refresh token) kept; repetition across fields is the main weakness."
+ },
+ {
+  "slug": "do-luong-va-phan-vi",
+  "id": 58,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 85.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "quiz[1].explanation",
+    "quote": "145 là trung bình, bị một mẫu 1000 kéo lên gần gấp đôi trung vị",
+    "why_wrong": "The median of the sample is 55; 145/55 ≈ 2.6, not \"gần gấp đôi\".",
+    "fix": "\"kéo lên gần gấp ba trung vị\" (or \"hơn gấp rưỡi\" stated precisely: 145 so với 55)."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T4",
+    "evidence": "quiz 5 \"Vì sao thời hạn chờ nên đặt dựa trên phân vị cao?\" and practicePrompt on the same thing",
+    "note": "Timeout-setting is only named in the lead/whyItMatters; the body never explains it, yet a quiz question and the practicePrompt both test it (and duplicate each other)."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "starter \"p50 = trung_binh  # TODO: lấy phần tử ở vị trí int(len * 0.5) - 1\"",
+    "note": "The exercise hands over the exact expression in the TODO; it can be passed by copying the comment with no understanding of percentiles."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "single heading \"Trung bình xoá mất phần đuôi\" followed by one paragraph block of five bolded sub-parts",
+    "note": "All of the mechanism (nearest-rank, fan-out, sample size, not averaging percentiles) sits under one heading in one block."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"tài khoản có nhiều dữ liệu, mà đó nhiều khi là khách hàng lớn\" (explanation), quiz 3 explanation, scenario, realWorldExample",
+    "note": "The heavy-account tail idea is repeated in four fields."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "subtitle \"một phần trăm người dùng chờ mười giây\" vs body \"mất 15 giây ở một phần trăm\"",
+    "note": "Minor inconsistency between subtitle and the worked example; also conflates calls with users."
+   }
+  ],
+  "strengths": "Strong depth: nearest-rank defined and coded, small-sample p99 = max, three tools giving three p99s (verified 2400/3585/2115), and why percentiles can't be averaged.",
+  "voice": "Clear and well-paced Vietnamese with good bolded lead-ins, but the core paragraph is long and the heavy-customer point recurs."
+ },
+ {
+  "slug": "dia-chi-ip-va-ten-mien",
+  "id": 42,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 85.0,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[scenario].nodes.bat-dau / cho",
+    "quote": "Chiều thứ Sáu ... \"Hạ thời gian sống xuống vài phút, chờ qua 24 giờ\" → \"Sáng thứ Bảy, mọi nơi đã làm mới bản ghi với giá trị ngắn.\"",
+    "why_wrong": "Lowering a 24 h TTL on Friday afternoon and waiting 24 h lands on Saturday afternoon; on Saturday morning caches filled on Friday evening still hold the 24 h record. The good path contradicts the lesson's own rule (wait at least the old TTL).",
+    "fix": "Make it \"Chiều thứ Bảy\" (or lower the TTL on Thursday afternoon)."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T6",
+    "evidence": "\"sớm hơn ít nhất bằng thời gian sống cũ\" appears in explanation, callout, quiz 1 explanation; quiz 5 and the scenario test the same idea",
+    "note": "Lowering TTL in advance is said about five times."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading \"Một câu trả lời DNS gồm kiểu bản ghi, giá trị và thời gian sống\" followed by the paragraph \"**Địa chỉ đưa tới máy, cổng đưa tới tiến trình.**\"",
+    "note": "Ports and troubleshooting sit under a heading about DNS record anatomy; only two headings for the whole lesson."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "flow \"Từ một cái tên tới một địa chỉ...\" after the scenario",
+    "note": "The flow restates the resolution path already explained in the second paragraph instead of adding detail."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "\"Quy định tốc độ tối đa mà kết nối tới dịch vụ đó được dùng\"; \"Vì địa chỉ được sinh lại mỗi lần hỏi để tránh bị dò tìm từ bên ngoài\"",
+    "note": "Weak distractors that nobody holds as a misconception."
+   },
+   {
+    "criterion": "T1",
+    "evidence": "code block language \"text\" for a \"$ dig ...\" shell session",
+    "note": "Acceptable but a shell transcript would normally be labelled bash; not deducted."
+   }
+  ],
+  "strengths": "The dig-output quiz question with per-record TTLs (CNAME 300 vs A 3600, answer 11:00) is an excellent applied item, and the Facebook 2021 BGP/DNS case is accurate.",
+  "voice": "Plain, engineer-to-engineer Vietnamese with resolver/authoritative/TTL kept in English; overly repetitive on the TTL-lowering advice."
+ },
+ {
+  "slug": "sao-luu-va-khoi-phuc",
+  "id": 38,
+  "scores": {
+   "T1": 3,
+   "T2": 4,
+   "T3": 4,
+   "T4": 3,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 85.0,
+  "critical_error": false,
+  "technical_errors": [],
+  "defects": [
+   {
+    "criterion": "T1",
+    "evidence": "keyTakeaways \"Một bản sao chỉ dùng được khi đã chạy xong, và nó chứa dữ liệu tại lúc bắt đầu chạy.\"",
+    "note": "Stated as universal; true for snapshot-consistent dumps (pg_dump, mysqldump --single-transaction) but not for file-level copies without a snapshot. The simplification's limit is never stated."
+   },
+   {
+    "criterion": "T4",
+    "evidence": "heading \"Ba cách một bản sao lưu chết lặng lẽ\" then a fourth bolded part \"**Sao lưu không thay được giao dịch.**\"",
+    "note": "The fourth item is not a way a backup dies; it breaks the heading's promise."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "\"Vì luật buộc mọi doanh nghiệp giữ mọi bản sao lưu bảy năm\"; quiz 5 options \"Mức nén mà công cụ sao lưu đạt được\"",
+    "note": "Several distractors are easy eliminations rather than real misconceptions."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "\"Thời gian bấm được chính là RTO thật của bạn\" / application \"Con số đó là thời gian ngừng thật sự của bạn\" / quiz 5",
+    "note": "The timed-restore-is-your-real-RTO idea is repeated across paragraph, application, summary and quiz."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "sim \"db-snapshot\" is the second practice block",
+    "note": "It renders collapsed under \"Học sâu hơn\"; most readers will not reach the only hands-on task."
+   }
+  ],
+  "strengths": "Clear RPO/RTO framing with runnable date arithmetic (23:50 and 1 day 0:10 verified), plus replica-vs-PITR and an accurate GitLab 2017 account.",
+  "voice": "Natural, well-argued Vietnamese with good bolded lead-ins; some repetition of the restore-test message."
+ },
+ {
+  "slug": "dinh-dang-trao-doi-du-lieu",
+  "id": 29,
+  "scores": {
+   "T1": 3,
+   "T2": 3,
+   "T3": 4,
+   "T4": 4,
+   "T5": 3,
+   "T6": 3
+  },
+  "total": 83.75,
+  "critical_error": false,
+  "technical_errors": [
+   {
+    "where": "sections[conceptTable].concepts[Nhị phân].def",
+    "quote": "loại không có lược đồ (MessagePack, BSON) chỉ gọn hơn JSON",
+    "why_wrong": "BSON is not reliably smaller than JSON (its own spec notes it can be larger, due to length prefixes and field names), and its main gain is extra types (date, int32/int64, binary, ObjectId), not size. MessagePack also has a timestamp extension. \"Chỉ gọn hơn\" misstates both.",
+    "fix": "\"loại không có lược đồ (MessagePack, BSON) thường gọn hơn JSON và có thêm vài kiểu như ngày hay nhị phân, nhưng không kiểm kiểu theo lược đồ\"."
+   }
+  ],
+  "defects": [
+   {
+    "criterion": "T5",
+    "evidence": "task \"Mã khởi đầu ép cả mã sang số nguyên. Hãy sửa chỗ đó.\"",
+    "note": "The task points at the exact line to change; deleting int() passes without having to understand anything."
+   },
+   {
+    "criterion": "T2",
+    "evidence": "binary formats covered only by one conceptTable row and quiz 3",
+    "note": "Why binary is faster/smaller and when its versioning cost bites is never explained; the binary third of the title is listed rather than taught."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "feynman \"Ba cách gửi hàng, ba thứ có thể mất\" rows repeat the conceptTable",
+    "note": "It restates the table and is hidden under \"Học sâu hơn\"; the shipping analogy is never developed."
+   },
+   {
+    "criterion": "T5",
+    "evidence": "\"Khi hai bên viết bằng hai ngôn ngữ lập trình khác nhau\"; \"Vì nó tự xoá các dòng trùng nhau khi mở tệp\"",
+    "note": "Weak distractors in quiz 3 and quiz 4."
+   },
+   {
+    "criterion": "T6",
+    "evidence": "callout \"chúng tốn đúng một phút để viết ra\"",
+    "note": "Minor filler."
+   }
+  ],
+  "strengths": "Concrete, verified failure modes: CSV everything-as-string, 3E5 to 300000, JSON.parse turning 9007199254740993 into ...992, and the accurately cited Ziemann 2016 / HGNC 2020 gene-renaming case.",
+  "voice": "Clear, natural Vietnamese that builds a real argument (each format loses something) and links to the next lesson by content."
+ }
+]

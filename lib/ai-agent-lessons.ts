@@ -506,7 +506,7 @@ export const AI_AGENT_LESSONS: Lesson[] = [
           "Viết câu lệnh hệ thống: vai trò, mục tiêu, giới hạn, cách trả lời.",
           "Khai báo hai ba công cụ theo bốn phần ở bài trước.",
           "Vòng lặp: gửi lịch sử cho mô hình, đọc kết quả.",
-          "Nếu mô hình yêu cầu công cụ: chạy nó, thêm kết quả vào lịch sử, quay lại bước 3.",
+          "Nếu mô hình yêu cầu công cụ: chạy nó, thêm vào lịch sử cả lượt yêu cầu của mô hình lẫn kết quả (gắn cùng một id), quay lại bước 3.",
           "Nếu mô hình trả lời thường, hoặc hết số bước: dừng và trả lời người dùng.",
         ],
       },

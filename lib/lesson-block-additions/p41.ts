@@ -757,21 +757,21 @@ Dòng lệch: 3`,
       start: "s1",
       nodes: {
         s1: {
-          text: "Bạn vừa nhận một kho mã cũ. Trong hàm gửi yêu cầu có dòng chờ ba giây rồi mới thử lại, kèm chú thích 'chờ để tránh quá tải'. Sếp muốn rút ngắn thời gian phản hồi của hàm này.",
+          text: "Bạn vừa nhận một kho mã cũ. Trong hàm gửi yêu cầu có dòng chờ ba giây rồi mới thử lại, kèm chú thích 'chờ để tránh quá tải', nhưng không nói vì sao là ba giây. Sếp muốn rút ngắn thời gian phản hồi của hàm này.",
           choices: [
             { label: "Xoá dòng chờ vì ba giây trông tuỳ ý", next: "bad_delete" },
             { label: "Tìm xem con số từ đâu ra trước khi đổi", next: "s2" },
           ],
         },
         bad_delete: {
-          text: "Phản hồi nhanh hơn ba giây, đến khi đối tác bên ngoài giới hạn tần suất gọi và khoá tài khoản của công ty trong hai tiếng. Dòng chờ không tuỳ ý: nó là giới hạn phía đối tác, chỉ không ai ghi lại.",
+          text: "Phản hồi nhanh hơn ba giây, đến khi đối tác bên ngoài giới hạn tần suất gọi và khoá tài khoản của công ty trong hai tiếng. Dòng chờ không tuỳ ý: nó là giới hạn phía đối tác, chỉ không ai ghi lại con số đó từ đâu ra.",
           ending: "bad",
         },
         s2: {
           text: "Lịch sử rà soát có một cuộc tranh luận về đúng con số này, và kho mã có hai chú thích cũ nói về 'cách đã thử'. Một chú thích khác, ở hàm gần đó, mô tả hành vi đã đổi từ lâu.",
           choices: [
             { label: "Tin chú thích cũ vì nó khớp với điều bạn đang nghĩ", next: "bad_trust" },
-            { label: "Đọc mã để xác nhận trước, coi chú thích là gợi ý", next: "s3" },
+            { label: "Tra lịch sử dòng đó và đọc mã, coi chú thích là gợi ý", next: "s3" },
           ],
         },
         bad_trust: {
@@ -779,7 +779,7 @@ Dòng lệch: 3`,
           ending: "bad",
         },
         s3: {
-          text: "Mã cho thấy ba giây là phân vị 99 của thời gian đối tác phục hồi sau khi quá tải, đo từ năm ngoái. Bạn biết vì sao nó có mặt và có thể đề xuất một cách khác an toàn.",
+          text: "Lịch sử commit và cuộc tranh luận trong lượt rà soát cho thấy ba giây là phân vị 99 của thời gian đối tác phục hồi sau khi quá tải, đo từ năm ngoái. Bạn biết vì sao nó có mặt và có thể đề xuất một cách khác an toàn.",
           choices: [
             { label: "Giữ ba giây, ghi vì sao ngay cạnh dòng đó rồi mới tối ưu chỗ khác", next: "good" },
             { label: "Chỉ sửa phần của bạn rồi để dòng chờ không có lời giải thích", next: "bad_silent" },
@@ -816,7 +816,7 @@ Dòng lệch: 3`,
       title: "Trung bình phần trăm và tỷ trọng cho hai kết luận khác nhau",
       task:
         "Ba module có số dòng và số dòng được phủ (số liệu minh hoạ). Mã khởi đầu lấy trung bình cộng các phần trăm, coi module nhỏ nặng bằng module lớn. Hãy tính độ phủ tổng theo tỷ trọng (tổng dòng phủ chia tổng dòng, chia nguyên theo 100), và chỉ ra module có nhiều dòng chưa phủ nhất.",
-      starter: `modules = [("thanh-toan", 1000, 800), ("bao-cao-noi-bo", 100, 90), ("dang-nhap", 400, 300)]
+      starter: `modules = [("bao-cao-noi-bo", 100, 90), ("thanh-toan", 1000, 800), ("dang-nhap", 400, 300)]
 
 phan_tram = []
 for ten, tong, phu in modules:
@@ -831,7 +831,7 @@ print(f"Toàn bộ theo tỷ trọng: {tong_phu}%")
 # TODO: module có nhiều dòng chưa phủ nhất
 print("Chưa phủ nhiều nhất:", modules[0][0])
 `,
-      solution: `modules = [("thanh-toan", 1000, 800), ("bao-cao-noi-bo", 100, 90), ("dang-nhap", 400, 300)]
+      solution: `modules = [("bao-cao-noi-bo", 100, 90), ("thanh-toan", 1000, 800), ("dang-nhap", 400, 300)]
 
 for ten, tong, phu in modules:
     pt = 100 * phu // tong
@@ -844,14 +844,14 @@ print(f"Toàn bộ theo tỷ trọng: {100 * tong_phu // tong_dong}%")
 nhieu_nhat = max(modules, key=lambda m: m[1] - m[2])
 print("Chưa phủ nhiều nhất:", nhieu_nhat[0])
 `,
-      expectedOutput: `thanh-toan: 80% (chưa phủ 200 dòng)
-bao-cao-noi-bo: 90% (chưa phủ 10 dòng)
+      expectedOutput: `bao-cao-noi-bo: 90% (chưa phủ 10 dòng)
+thanh-toan: 80% (chưa phủ 200 dòng)
 dang-nhap: 75% (chưa phủ 100 dòng)
 Toàn bộ theo tỷ trọng: 79%
 Chưa phủ nhiều nhất: thanh-toan`,
       hints: [
         "Cộng tổng số dòng và tổng số dòng được phủ qua mọi module, rồi mới chia một lần.",
-        "Trung bình cộng ba phần trăm (80, 90, 75) cho kết quả khác vì module 100 dòng nặng bằng module 1000 dòng.",
+        "Trung bình cộng ba phần trăm (90, 80, 75) cho kết quả khác vì module 100 dòng nặng bằng module 1000 dòng.",
         "Dòng chưa phủ của mỗi module là tong - phu; dùng max với khoá là hiệu đó.",
       ],
     },
@@ -859,7 +859,7 @@ Chưa phủ nhiều nhất: thanh-toan`,
       type: "chart",
       title: "Dòng phủ và chưa phủ của từng module",
       caption:
-        "Số liệu minh hoạ, cùng bộ ba module trong bài tập: cột chưa phủ cho thấy phần trăm giống nhau có thể che hai quy mô rủi ro rất khác nhau.",
+        "Số liệu minh hoạ, cùng bộ ba module trong bài tập: cột chưa phủ cho thấy phần trăm gần nhau có thể che hai quy mô rủi ro rất khác nhau.",
       kind: "bar",
       xLabel: "Module",
       yLabel: "Số dòng",
@@ -906,7 +906,7 @@ Lượt cần đọc lại bình luận: 2, 4`,
       hints: [
         "Sắp xếp danh sách trước, rồi lấy phần tử ở giữa với 7 phần tử thì chỉ số là len // 2.",
         "enumerate(vong, start=1) cho cả số thứ tự và số vòng.",
-        "Hai lượt chờ 26 và 30 giờ kéo trung bình lên khoảng 17 giờ, trong khi đa số lượt chỉ chờ vài giờ.",
+        "Ba lượt chờ 26, 30 và 48 giờ kéo trung bình lên khoảng 17 giờ (118 / 7), trong khi đa số lượt chỉ chờ vài giờ.",
       ],
     },
     {
@@ -916,7 +916,7 @@ Lượt cần đọc lại bình luận: 2, 4`,
         { label: "Có chỗ tranh cãi trong lượt rà soát", detail: "Hai người không đồng ý về một cách làm vì có đánh đổi thật: tốc độ với độ đơn giản, hoặc chính xác với chi phí." },
         { label: "Đọc cách cuộc tranh luận kết thúc", detail: "Kết bằng số đo thì kết luận đáng tin, kết vì hết thời gian thì đó vẫn là câu hỏi mở. Hai kiểu kết này đáng đọc hơn nội dung từng bình luận." },
         { label: "Gộp bản thay đổi", detail: "Từ lúc này, cuộc thảo luận ra khỏi tầm nhìn của người đọc mã. Người đọc sáu tháng sau không biết có một cuộc thảo luận để đi tìm." },
-        { label: "Chuyển kết luận thành chú thích", detail: "Ghi vì sao chọn cách này, cách nào đã bị bỏ và con số nào đã đo, ngay cạnh mã. Đây là cách duy nhất giữ thông tin sống lâu hơn bản thay đổi." },
+        { label: "Chuyển kết luận thành chú thích", detail: "Ghi vì sao chọn cách này, cách nào đã bị bỏ và con số nào đã đo, ngay cạnh mã. Đây là cách chắc nhất để người đọc mã gặp lại thông tin đó sau khi bản thay đổi đã gộp." },
       ],
     },
   ],

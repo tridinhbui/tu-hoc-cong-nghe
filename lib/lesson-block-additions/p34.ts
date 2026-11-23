@@ -8,31 +8,11 @@ export const P34_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       language: "python",
       title: "Tính chi phí ghi ngay và ghi theo lô",
       task:
-        "Mỗi lượt ghi tốn 40 ms cố định (mở kết nối, xác nhận) cộng 1 ms cho mỗi bản ghi. Số liệu chỉ để minh hoạ. Có 130 bản ghi cần ghi. Hàm dưới đây tính số lượt và tổng thời gian cho từng cỡ lô, nhưng 130 bản ghi chia lô 50 thì vẫn cần lượt thứ ba cho 30 bản ghi còn dư. Sửa cách đếm lượt để chương trình in đúng.",
-      starter: `n = 130
-co_dinh = 40
-moi_ban = 1
-
-for lo in [1, 10, 50]:
-    luot = n // lo
-    tong = luot * co_dinh + n * moi_ban
-    print(f"lô {lo}: {luot} lượt, {tong} ms")
-`,
-      solution: `n = 130
-co_dinh = 40
-moi_ban = 1
-
-for lo in [1, 10, 50]:
-    luot = -(-n // lo)
-    tong = luot * co_dinh + n * moi_ban
-    print(f"lô {lo}: {luot} lượt, {tong} ms")
-`,
+        "Mỗi lượt ghi tốn 40 ms cố định (mở kết nối, xác nhận) - tính cho mỗi lượt, không phải cho mỗi bản ghi - cộng 1 ms cho mỗi bản ghi. Số liệu chỉ để minh hoạ. Có 130 bản ghi cần ghi. Chương trình in số lượt và tổng thời gian cho từng cỡ lô, nhưng đang tính phần cố định như thể mỗi bản ghi là một lượt riêng, nên cỡ lô nào cũng ra cùng một con số. Sửa dòng tính tổng.",
+      starter: "n = 130\nco_dinh = 40\nmoi_ban = 1\n\nfor lo in [1, 10, 50]:\n    luot = -(-n // lo)  # làm tròn lên: lô cuối chưa đầy vẫn là một lượt\n    tong = n * co_dinh + n * moi_ban\n    print(f\"lô {lo}: {luot} lượt, {tong} ms\")\n",
+      solution: "n = 130\nco_dinh = 40\nmoi_ban = 1\n\nfor lo in [1, 10, 50]:\n    luot = -(-n // lo)  # làm tròn lên: lô cuối chưa đầy vẫn là một lượt\n    tong = luot * co_dinh + n * moi_ban\n    print(f\"lô {lo}: {luot} lượt, {tong} ms\")\n",
       expectedOutput: "lô 1: 130 lượt, 5330 ms\nlô 10: 13 lượt, 650 ms\nlô 50: 3 lượt, 250 ms",
-      hints: [
-        "Phép // làm tròn xuống, nên lô cuối chưa đủ đầy bị bỏ sót.",
-        "Làm tròn lên: -(-n // lo), hoặc dùng math.ceil(n / lo).",
-        "Chi phí cố định nhân với số lượt, chứ không nhân với số bản ghi. Đó là chỗ ghi theo lô tiết kiệm được.",
-      ],
+      hints: ["Chi phí cố định tính cho mỗi lượt ghi, không cho mỗi bản ghi.","Ghi theo lô tiết kiệm được đúng phần cố định đó: càng ít lượt, phần cố định càng nhỏ."],
     },
     {
       type: "chart",

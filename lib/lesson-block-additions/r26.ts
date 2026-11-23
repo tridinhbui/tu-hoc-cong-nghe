@@ -755,7 +755,7 @@ export const R26_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ]
         },
         "d": {
-          "text": "Lợi ích ở lớp nền vẫn còn hơn hai phần ba, còn ở sản phẩm mới chỉ còn gần một phần tư. Bạn chọn lớp nền và ghi rõ mức chiết khấu như một tuyên bố cần được bảo vệ.",
+          "text": "Lợi ích ở lớp nền còn khoảng 0,68 giá trị, còn ở sản phẩm mới chỉ còn khoảng 0,23 - chưa tới một phần tư. Bạn chọn lớp nền và ghi rõ mức chiết khấu như một tuyên bố cần được bảo vệ.",
           "ending": "good"
         },
         "e": {

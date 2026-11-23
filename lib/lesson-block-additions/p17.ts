@@ -48,7 +48,7 @@ Dãy bit 01000001 đọc như số: 65
       columns: ["Khai báo kiểu", "Máy đọc ra", "Phép + hai lần"],
       rows: [
         ["Số nguyên không dấu", "65, cùng dãy bit 01000001", "65 + 65 = 130, cộng thật"],
-        ["Ký tự theo bảng mã ASCII", "Chữ A, cùng dãy bit 01000001", "\"A\" + \"A\" = \"AA\", nối chứ không cộng"],
+        ["Ký tự theo bảng mã ASCII", "Chữ A, cùng dãy bit 01000001", "\"A\" + \"A\" = \"AA\" khi A là chuỗi (Python, JavaScript); với kiểu char của C hay Java thì ra số 130"],
         ["Chuỗi \"65\" gồm hai ký tự '6' và '5'", "Hai byte khác hẳn, không còn là dãy trên", "\"65\" + \"65\" = \"6565\", lặng lẽ và không báo lỗi"],
       ],
       oneLiner: "Bit không tự nói mình là gì; kiểu là lời khai, và lời khai quyết định cả giá trị lẫn phép toán.",
@@ -94,7 +94,7 @@ print(da_lam * 100 // tong)
       type: "chart",
       title: "Bộ đếm quay vòng: đồng hồ số nguyên",
       caption:
-        "Minh hoạ: một bộ đếm có b bit (có dấu) tăng đều theo trục ngang. Đường xanh là giá trị máy đọc ra, đường còn lại là trần của kiểu. Kéo b xuống để thấy bộ đếm chạm trần sớm hơn và nhảy về số âm. Đây là phép tính lý thuyết, không phải số đo từ một chương trình cụ thể.",
+        "Minh hoạ: một bộ đếm có b bit (có dấu) tăng đều theo trục ngang. Đường \"Giá trị máy đọc ra\" là thứ máy lưu, đường \"Trần của kiểu\" là trần. Kéo b xuống để thấy bộ đếm chạm trần sớm hơn và nhảy về số âm. Đây là phép tính lý thuyết, không phải số đo từ một chương trình cụ thể.",
       kind: "line",
       xLabel: "Giá trị toán học của bộ đếm",
       yLabel: "Giá trị máy lưu",
@@ -111,8 +111,8 @@ print(da_lam * 100 // tong)
     {
       type: "exercise",
       language: "python",
-      title: "So sánh số thực bằng ngưỡng, giữ tiền bằng số xu",
-      task: "Cộng 0,1 mười lần rồi hỏi có bằng 1,0 không: phép == trả về sai. Hãy sửa dòng thứ hai để hỏi \"đủ gần chưa\" (hiệu tuyệt đối nhỏ hơn 1e-9). Sau đó tính tiền ba món giá 19,99 đồng bằng số nguyên xu để tránh sai số, rồi đổi sang đồng khi in.",
+      title: "So sánh số thực bằng ngưỡng, giữ tiền bằng số cent",
+      task: "Cộng 0,1 mười lần rồi hỏi có bằng 1,0 không: phép == trả về sai. Hãy sửa dòng thứ hai để hỏi \"đủ gần chưa\" (hiệu tuyệt đối nhỏ hơn 1e-9). Sau đó tính tiền ba món giá 19,99 đô la bằng số nguyên cent để tránh sai số, rồi đổi sang đô la khi in.",
       starter: `tong = 0
 for _ in range(10):
     tong += 0.1
@@ -140,8 +140,9 @@ Bằng 1.0 theo ngưỡng: True
 Ba món: 59.97`,
       hints: [
         "abs(a - b) < ngưỡng hỏi hai số có gần nhau không, thay vì có giống hệt từng bit không.",
-        "Tiền lưu bằng số nguyên của đơn vị nhỏ nhất: 3 món là gia_xu * 3 xu, chỉ chia 100 khi hiển thị.",
+        "Tiền lưu bằng số nguyên của đơn vị nhỏ nhất: 3 món là gia_xu * 3 cent, chỉ chia 100 khi hiển thị.",
       ],
+      explanation: "== hỏi hai dãy bit có giống hệt không, và tổng mười lần 0.1 lệch khỏi 1.0 ở chữ số cuối; abs(...) < 1e-9 hỏi đủ gần chưa. Tiền thì tránh hẳn sai số: 1999 cent nhân 3 là phép nhân số nguyên, chính xác tuyệt đối, chỉ đổi sang đô la lúc in.",
     },
     {
       type: "flow",
@@ -152,7 +153,7 @@ Ba món: 59.97`,
         { label: "Phép cộng làm trên giá trị đã cắt", detail: "Hai sai số rất nhỏ cộng lại, rồi kết quả lại bị làm tròn về 53 bit một lần nữa." },
         { label: "Kết quả in ra", detail: "Python in 0.30000000000000004: rất gần 0,3 nhưng không đúng là giá trị mà ký hiệu 0.3 được lưu." },
         { label: "So sánh bằng", detail: "0.1 + 0.2 == 0.3 cho sai, vì hai vế là hai dãy bit khác nhau, dù chỉ khác ở những chữ số cuối cùng." },
-        { label: "Cách hỏi đúng", detail: "abs(a - b) < 1e-9 hỏi 'đủ gần chưa'. Với tiền thì tránh hẳn: lưu số xu bằng số nguyên và chỉ chia khi hiển thị." },
+        { label: "Cách hỏi đúng", detail: "abs(a - b) < 1e-9 hỏi 'đủ gần chưa'. Với tiền thì tránh hẳn: lưu số cent bằng số nguyên và chỉ chia khi hiển thị." },
       ],
     },
   ],
@@ -200,14 +201,14 @@ Số byte của Hà Nội: 9`,
       type: "chart",
       title: "Mỗi ký tự chiếm bao nhiêu byte trong UTF-8",
       caption:
-        "Số byte theo quy tắc mã hoá UTF-8 cho từng loại ký tự. Chuỗi hai trăm ký tự tiếng Việt vì thế chiếm vào khoảng gấp hai đến gấp ba con số hai trăm khi lưu xuống đĩa, tuỳ tỉ lệ chữ có dấu.",
+        "Số byte UTF-8 phụ thuộc vào vùng Unicode chứa chữ, không phụ thuộc số dấu: ê là 2 byte, ả là 3. Câu tiếng Việt thực tế trung bình khoảng 1,3 byte mỗi ký tự vì còn dấu cách và chữ không dấu.",
       kind: "bar",
       xLabel: "Loại ký tự",
       yLabel: "Số byte",
       data: [
         { label: "a (Latin không dấu)", values: [1] },
-        { label: "à (dấu một tầng)", values: [2] },
-        { label: "ộ (hai dấu chồng)", values: [3] },
+        { label: "à (có sẵn ở Latin-1)", values: [2] },
+        { label: "ộ (vùng Latin Extended Additional)", values: [3] },
         { label: "Emoji", values: [4] },
       ],
       seriesLabels: ["Số byte UTF-8"],
@@ -407,7 +408,7 @@ Cùng một vật: False`,
           ],
         },
         "xoa-som": {
-          text: "Cột mới đầy không có nghĩa bên đọc đã chuyển. Báo cáo cuối quý vẫn gọi sdt, nên tới ngày chạy nó báo lỗi giữa lúc lãnh đạo chờ số.",
+          text: "Cột mới đầy không có nghĩa bên đọc đã chuyển. Báo cáo hằng tháng vẫn gọi sdt, nên tới ngày chạy nó báo lỗi giữa lúc lãnh đạo chờ số.",
           ending: "bad",
         },
         "xoa-loi-hua": {
@@ -441,43 +442,12 @@ Cùng một vật: False`,
       type: "exercise",
       language: "python",
       title: "Mã 007 không phải số 7",
-      task: "Đọc một tệp CSV nhỏ. Mã sản phẩm 007 là định danh, không phải số, nên phải giữ ở dạng chuỗi; còn số lượng và giá thì phải đổi sang số để tính thành tiền. Mã khởi đầu ép mã sang số nguyên và không cộng dồn tổng. Hãy sửa cả hai.",
-      starter: `import csv, io
-
-du_lieu = """ma,so_luong,gia
-007,3,15.5
-012,2,4.0
-"""
-
-tong = 0
-for dong in csv.DictReader(io.StringIO(du_lieu)):
-    ma = int(dong["ma"])
-    thanh_tien = int(dong["so_luong"]) * float(dong["gia"])
-    print(f"Mã {ma}: {thanh_tien}")
-print("Tổng:", tong)
-`,
-      solution: `import csv, io
-
-du_lieu = """ma,so_luong,gia
-007,3,15.5
-012,2,4.0
-"""
-
-tong = 0
-for dong in csv.DictReader(io.StringIO(du_lieu)):
-    ma = dong["ma"]
-    thanh_tien = int(dong["so_luong"]) * float(dong["gia"])
-    tong += thanh_tien
-    print(f"Mã {ma}: {thanh_tien}")
-print("Tổng:", tong)
-`,
-      expectedOutput: `Mã 007: 46.5
-Mã 012: 8.0
-Tổng: 54.5`,
-      hints: [
-        "CSV đưa mọi ô về dạng chữ. Mã giữ nguyên chữ, còn số lượng và giá mới cần đổi kiểu.",
-        "Cộng thanh_tien vào tong ngay trong vòng lặp.",
-      ],
+      task: "Đọc một tệp CSV nhỏ rồi tính thành tiền. Mã khởi đầu đổi kiểu từng ô bằng cách đoán theo hình dạng giá trị, đúng như phần mềm bảng tính làm, nên các mã sản phẩm in ra sai. Hãy sửa để mã sản phẩm in ra đúng như trong tệp, còn số lượng và giá vẫn được tính thành số.",
+      starter: "import csv, io\n\ndu_lieu = \"\"\"ma,so_luong,gia\n007,3,15.5\n012,2,4.0\n3E5,1,9.0\n\"\"\"\n\ndef doan_kieu(o):\n    # Đoán kiểu theo hình dạng chuỗi, như phần mềm bảng tính\n    for doi in (int, float):\n        try:\n            return doi(o)\n        except ValueError:\n            pass\n    return o\n\ntong = 0\nfor dong in csv.DictReader(io.StringIO(du_lieu)):\n    dong = {cot: doan_kieu(gt) for cot, gt in dong.items()}\n    thanh_tien = dong[\"so_luong\"] * dong[\"gia\"]\n    tong += thanh_tien\n    print(f\"Mã {dong['ma']}: {thanh_tien}\")\nprint(\"Tổng:\", tong)\n",
+      solution: "import csv, io\n\ndu_lieu = \"\"\"ma,so_luong,gia\n007,3,15.5\n012,2,4.0\n3E5,1,9.0\n\"\"\"\n\n# Khai kiểu cho từng cột thay vì đoán theo hình dạng giá trị\nKIEU = {\"ma\": str, \"so_luong\": int, \"gia\": float}\n\ntong = 0\nfor dong in csv.DictReader(io.StringIO(du_lieu)):\n    dong = {cot: KIEU[cot](gt) for cot, gt in dong.items()}\n    thanh_tien = dong[\"so_luong\"] * dong[\"gia\"]\n    tong += thanh_tien\n    print(f\"Mã {dong['ma']}: {thanh_tien}\")\nprint(\"Tổng:\", tong)\n",
+      expectedOutput: "Mã 007: 46.5\nMã 012: 8.0\nMã 3E5: 9.0\nTổng: 63.5",
+      hints: ["Mọi ô CSV là chuỗi; câu hỏi là ai quyết định ô nào thành số - hình dạng giá trị, hay tên cột?","Thử vá doan_kieu để chừa mã có số 0 đầu rồi chạy lại: mã 3E5 vẫn hỏng."],
+      explanation: "doan_kieu làm đúng việc phần mềm bảng tính làm: thử đổi mỗi ô sang số theo hình dạng chuỗi. Nó đúng với so_luong và gia nhưng biến 007 thành 7 và 3E5 thành 300000.0 - vá riêng trường hợp số 0 đầu vẫn hỏng ở 3E5. Khai kiểu theo cột, tức một lược đồ nhỏ, bỏ hẳn việc đoán.",
     },
     {
       type: "feynman",
@@ -488,9 +458,9 @@ Tổng: 54.5`,
       rows: [
         ["CSV", "Giá trị từng ô dạng chữ, mở bằng bảng tính là xem được", "Kiểu: 007 có thể thành 7, và không có dữ liệu lồng nhau"],
         ["JSON", "Cấu trúc lồng, phân biệt số, chuỗi, luận lý và rỗng", "Không có kiểu ngày, hai bên phải thống nhất cách viết ngày"],
-        ["Nhị phân", "Kiểu chặt chẽ, gọn và nhanh, lược đồ đi kèm", "Không mở bằng mắt, cần đúng công cụ và đúng phiên bản"],
+        ["Nhị phân", "Gọn, đọc nhanh; loại có lược đồ (Protobuf, Avro) giữ kiểu chặt chẽ", "Không mở bằng mắt; loại có lược đồ cần đúng phiên bản lược đồ ở cả hai bên"],
       ],
-      oneLiner: "Chọn định dạng là chọn xem bên nhận phải đoán gì, và với CSV thì họ đoán gần hết.",
+      oneLiner: "Với CSV bên nhận đoán gần hết, với JSON còn phải đoán ngày, với nhị phân có lược đồ thì gần như không phải đoán - miễn là có đúng lược đồ.",
     },
   ],
 
@@ -613,7 +583,7 @@ Tổng: 54.5`,
       tool: "sql",
       mission: "left-join-null",
       title: "Săn những khách không có đơn nào",
-      task: "Trong bảng customers và orders, hãy liệt kê tên các khách chưa có đơn hàng nào: nối customers với orders bằng LEFT JOIN rồi giữ những dòng mà phía orders trống. Đây cũng là câu truy vấn bạn dùng để săn bản ghi mồ côi khi một bảng con lệch khỏi bảng cha.",
+      task: "Trong bảng customers và orders, hãy liệt kê tên các khách chưa có đơn hàng nào: nối customers với orders bằng LEFT JOIN rồi giữ những dòng mà phía orders trống. Đảo chiều cùng kỹ thuật này - orders LEFT JOIN customers rồi giữ dòng mà customers.id IS NULL - là cách săn đơn mồ côi trỏ tới khách không còn tồn tại.",
     },
     {
       type: "flow",
@@ -622,7 +592,7 @@ Tổng: 54.5`,
         { label: "DELETE FROM khach_hang WHERE id = 7", detail: "Lệnh gõ tay lúc hai giờ sáng để dọn một tài khoản thử nghiệm. Nó không đi qua mã ứng dụng, nên mọi bước kiểm tra trong mã không có mặt." },
         { label: "Cơ sở dữ liệu tra bảng don_hang", detail: "Cột khach_id trong don_hang được khai là khoá ngoại trỏ về khach_hang. Nó tìm xem còn dòng nào có khach_id = 7." },
         { label: "Còn ba đơn trỏ vào khách này", detail: "Nếu xoá, ba đơn sẽ trỏ vào một khách không tồn tại. Báo cáo nối hai bảng sẽ lặng lẽ bỏ ba đơn ấy và doanh thu tụt đi mà không có lỗi." },
-        { label: "Hành động đã chọn lúc tạo bảng", detail: "Mặc định từ chối: lệnh xoá bị chặn với thông báo nêu tên ràng buộc. Xoá dây chuyền thì ba đơn bay theo. Đặt về rỗng thì đơn còn nhưng mất người mua." },
+        { label: "Hành động đã chọn lúc tạo bảng", detail: "Mặc định từ chối: lệnh xoá bị chặn (PostgreSQL nêu cả tên ràng buộc; SQLite chỉ báo FOREIGN KEY constraint failed). Xoá dây chuyền thì ba đơn bay theo. Đặt về rỗng thì đơn còn nhưng mất người mua." },
         { label: "Người xoá buộc phải nghĩ", detail: "Bị chặn khiến họ phải quyết định: huỷ đơn trước, chuyển đơn sang tài khoản khác, hay đánh dấu khách là đã xoá mềm." },
       ],
     },
@@ -677,7 +647,7 @@ Tổng Lan Anh: 170`,
       type: "feynman",
       title: "Hai giá trị này là một sự thật hay hai?",
       intro:
-        "Trước khi gộp hay tách dữ liệu, hỏi một câu: hai giá trị này có lúc nào khác nhau mà cả hai vẫn đúng không? Nếu có thì chúng là hai sự thật và phải lưu riêng. Nếu không thì đó là lặp dữ liệu.",
+        "Câu hỏi phân biệt ở trên, áp vào những cặp giá trị hay gặp nhất:",
       columns: ["Hai giá trị", "Có thể khác mà cả hai đều đúng?", "Nên lưu"],
       rows: [
         ["Giá trên hoá đơn và giá hiện tại của sản phẩm", "Có, giá đổi sau ngày bán", "Lưu riêng giá tại lúc bán"],
@@ -742,6 +712,7 @@ Dùng chỉ mục: 17 bước`,
         "Mỗi lần so sánh với phần tử giữa, bạn loại bỏ một nửa phạm vi còn lại.",
         "Tăng biến đếm ở đầu mỗi vòng while, trước khi so sánh.",
       ],
+      explanation: "Quét toàn bảng phải đi qua 730.001 dòng mới gặp id cần tìm. Danh sách đã sắp xếp cho phép mỗi lần so sánh loại một nửa phạm vi còn lại, nên chỉ cần 17 lần (tối đa khoảng 20, vì 2^20 ≈ một triệu). Chỉ mục B-tree dùng cùng ý tưởng nhưng chia mỗi trang thành hàng trăm nhánh thay vì hai, nên cây chỉ cao vài tầng.",
     },
     {
       type: "chart",
@@ -765,60 +736,11 @@ Dùng chỉ mục: 17 bước`,
       type: "exercise",
       language: "python",
       title: "Chuyển tiền hoặc không có gì xảy ra",
-      task: "Hàm chuyen trừ tiền bên gửi trước rồi mới kiểm tra tài khoản nhận, nên khi nhận nhầm tài khoản C, 30 đồng đã bốc hơi. Hãy bọc lời gọi trong một giao dịch tự làm: chụp lại trạng thái trước khi bắt đầu, và nếu có lỗi thì khôi phục lại bản chụp.",
-      starter: `so_du = {"A": 100, "B": 50}
-
-def chuyen(tu, den, tien):
-    so_du[tu] -= tien
-    if den not in so_du:
-        raise KeyError(den)
-    so_du[den] += tien
-
-def giao_dich(tu, den, tien):
-    chuyen(tu, den, tien)
-
-try:
-    giao_dich("A", "C", 30)
-except KeyError:
-    print("Lỗi: không có tài khoản C")
-print(so_du)
-
-giao_dich("A", "B", 30)
-print(so_du)
-`,
-      solution: `so_du = {"A": 100, "B": 50}
-
-def chuyen(tu, den, tien):
-    so_du[tu] -= tien
-    if den not in so_du:
-        raise KeyError(den)
-    so_du[den] += tien
-
-def giao_dich(tu, den, tien):
-    truoc = dict(so_du)
-    try:
-        chuyen(tu, den, tien)
-    except Exception:
-        so_du.clear()
-        so_du.update(truoc)
-        raise
-
-try:
-    giao_dich("A", "C", 30)
-except KeyError:
-    print("Lỗi: không có tài khoản C")
-print(so_du)
-
-giao_dich("A", "B", 30)
-print(so_du)
-`,
-      expectedOutput: `Lỗi: không có tài khoản C
-{'A': 100, 'B': 50}
-{'A': 70, 'B': 80}`,
-      hints: [
-        "Chụp bản sao so_du bằng dict(so_du) trước khi gọi chuyen.",
-        "Khi bắt được lỗi, trả trạng thái về bản chụp rồi ném lỗi lên tiếp (raise) để người gọi vẫn biết có lỗi.",
-      ],
+      task: "Hàm chuyen cộng tiền cho bên nhận, trừ bên gửi, rồi mới kiểm số dư - nên khi kiểm báo lỗi thì tiền đã đổi chỗ. Hãy sửa giao_dich để nó chụp trạng thái trước, và khôi phục khi chuyen ném lỗi; không sửa hàm chuyen.",
+      starter: "so_du = {\"A\": 100, \"B\": 50}\n\ndef kiem_tra():\n    for ten, tien in so_du.items():\n        if tien < 0:\n            raise ValueError(ten)\n\ndef chuyen(tu, den, tien):\n    so_du[den] += tien\n    so_du[tu] -= tien\n    kiem_tra()\n\ndef giao_dich(tu, den, tien):\n    chuyen(tu, den, tien)\n\nfor tien in (500, 30):\n    try:\n        giao_dich(\"A\", \"B\", tien)\n    except ValueError:\n        print(\"Lỗi: A không đủ\", tien)\n    print(so_du)\n",
+      solution: "so_du = {\"A\": 100, \"B\": 50}\n\ndef kiem_tra():\n    for ten, tien in so_du.items():\n        if tien < 0:\n            raise ValueError(ten)\n\ndef chuyen(tu, den, tien):\n    so_du[den] += tien\n    so_du[tu] -= tien\n    kiem_tra()\n\ndef giao_dich(tu, den, tien):\n    truoc = dict(so_du)\n    try:\n        chuyen(tu, den, tien)\n    except Exception:\n        so_du.clear()\n        so_du.update(truoc)\n        raise\n\nfor tien in (500, 30):\n    try:\n        giao_dich(\"A\", \"B\", tien)\n    except ValueError:\n        print(\"Lỗi: A không đủ\", tien)\n    print(so_du)\n",
+      expectedOutput: "Lỗi: A không đủ 500\n{'A': 100, 'B': 50}\n{'A': 70, 'B': 80}",
+      hints: ["Chép so_du ra một bản trước khi gọi chuyen; khi có lỗi, đưa so_du về đúng bản đó rồi ném lỗi tiếp.","Gán lại so_du = ... bên trong hàm sẽ tạo biến cục bộ mới; hãy sửa chính từ điển so_du (clear rồi update)."],
     },
     {
       type: "flow",

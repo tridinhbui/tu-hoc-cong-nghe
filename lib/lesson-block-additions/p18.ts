@@ -79,7 +79,7 @@ for req in lines_by:
         {
           label: "Xếp theo thời gian",
           detail:
-            "Các dòng đến từ ba máy, nên chỉ xếp đúng khi mốc thời gian là tuyệt đối và cùng múi giờ. Chuỗi hiện ra: web nhận đơn, dịch vụ thanh toán gọi cổng ngân hàng, rồi im lặng.",
+            "Các dòng đến từ ba máy, nên chỉ xếp đúng khi mốc thời gian là tuyệt đối (UTC) và đồng hồ các máy được đồng bộ qua NTP. Chuỗi hiện ra: web nhận đơn, dịch vụ thanh toán gọi cổng ngân hàng, rồi im lặng.",
         },
         {
           label: "Đọc ngữ cảnh",
@@ -140,7 +140,7 @@ for req in lines_by:
           ending: "bad",
         },
         bao: {
-          text: "Sếp thấy rõ: mất tối đa một ngày dữ liệu, ngừng khoảng nửa ngày. Cả hai thấy chưa đủ cho bảng thanh toán nên quyết định thêm bản sao nóng cho riêng bảng đó. Hai con số đã trở thành quyết định có tên người chịu.",
+          text: "Sếp thấy rõ: mất tối đa một ngày dữ liệu cộng thời gian chạy bản sao lưu, ngừng khoảng nửa ngày. Cả hai thấy chưa đủ cho bảng thanh toán nên quyết định thêm bản sao nóng cho riêng bảng đó, kèm lưu nhật ký giao dịch liên tục để khôi phục được tới trước một lần xoá nhầm, vì bản sao nóng chép cả lỗi. Hai con số đã trở thành quyết định có tên người chịu.",
           ending: "good",
         },
       },
@@ -288,7 +288,7 @@ print("Gộp theo 5 năm sinh:", unique_count(people, key_band), "người bị 
           ending: "bad",
         },
         cuoi: {
-          text: "Biên bản đã ghi lại cả múi giờ lẫn kiểu mã khách. Còn hai câu cuối trong năm câu: dữ liệu giữ bao lâu, và ai đang đọc bảng này?",
+          text: "Câu bạn chọn đã có câu trả lời trong biên bản, và điểm còn lại (múi giờ hoặc mã khách) được giao người trả lời trước buổi sau. Còn hai câu cuối trong năm câu: dữ liệu giữ bao lâu, và ai đang đọc bảng này?",
           choices: [
             { label: "Đặt hạn xoá tự động và liệt kê ai đọc bảng", next: "tot" },
             { label: "Để dành bàn sau khi hệ thống chạy thật", next: "tre" },
@@ -388,7 +388,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         {
           label: "Ứng dụng đưa dữ liệu xuống",
           detail:
-            "Mã của bạn gửi một khối khoảng 4.500 byte (số minh hoạ) và nghĩ rằng nó đi nguyên khối. Từ đây trở xuống, ứng dụng không còn nhìn thấy chuyện gì xảy ra nữa.",
+            "Mã của bạn gửi một khối khoảng 4.000 byte (số minh hoạ) và nghĩ rằng nó đi nguyên khối. Từ đây trở xuống, ứng dụng không còn nhìn thấy chuyện gì xảy ra nữa.",
         },
         {
           label: "Cắt và đánh số",
@@ -408,7 +408,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         {
           label: "Đầu nhận thấy khuyết",
           detail:
-            "Gói 1 và gói 3 đã tới nhưng thiếu gói 2. Gói 3 nằm chờ, ứng dụng chưa thấy gì, và tầng giao vận yêu cầu gửi lại gói 2. Từ góc nhìn của ứng dụng, đó là một lần khựng.",
+            "Gói 1 và gói 3 đã tới nhưng thiếu gói 2. Gói 3 nằm chờ, ứng dụng chưa thấy gì, và đầu nhận cứ xác nhận lặp lại rằng nó vẫn chờ gói 2; thấy vậy, hoặc hết thời gian chờ, đầu gửi gửi lại gói 2. Từ góc nhìn của ứng dụng, đó là một lần khựng.",
         },
         {
           label: "Ghép lại",
@@ -442,7 +442,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
           ending: "bad",
         },
         cho: {
-          text: "Sáng thứ Bảy, mọi nơi đã làm mới bản ghi với giá trị ngắn. Bạn đổi bản ghi sang địa chỉ mới. Máy chủ cũ thì sao?",
+          text: "Chiều thứ Bảy, đã qua đủ 24 giờ: mọi nơi đã làm mới bản ghi với giá trị ngắn. Bạn đổi bản ghi sang địa chỉ mới. Máy chủ cũ thì sao?",
           choices: [
             { label: "Tắt máy cũ ngay khi bản ghi đã đổi", next: "tat" },
             { label: "Để máy cũ chạy thêm, theo dõi lưu lượng còn vào", next: "giu" },
@@ -480,7 +480,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         {
           label: "Máy chủ giữ bản ghi gốc",
           detail:
-            "Nếu cả chuỗi chưa có, câu hỏi đi tới nơi bạn khai bản ghi. Nó trả lời một địa chỉ (ví dụ 192.0.2.10, một địa chỉ ví dụ) kèm thời gian sống, tức là lời hứa rằng địa chỉ này không đổi trong khoảng đó.",
+            "Nếu cả chuỗi chưa có, máy phân giải đi hỏi lần lượt máy chủ gốc, máy chủ của đuôi tên miền (.vn), rồi máy chủ có thẩm quyền - nơi bạn khai bản ghi. Nó trả lời một địa chỉ (ví dụ 192.0.2.10, một địa chỉ ví dụ) kèm thời gian sống, tức là lời hứa rằng địa chỉ này không đổi trong khoảng đó.",
         },
         {
           label: "Lưu ngược về mọi tầng",
@@ -608,7 +608,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
       type: "exercise",
       language: "javascript",
       title: "Mã nào thì làm gì",
-      task: "Hàm decide nhận mã trạng thái và trả về việc máy gọi nên làm. Đọc theo chữ số đầu chưa đủ: 401 (chưa chứng minh được là ai) phải trả về \"đăng nhập lại\", 403 (đã biết là ai nhưng không đủ quyền) trả về \"xin quyền\", và 429 (gọi quá nhiều) dù thuộc nhóm 4 vẫn trả về \"chờ rồi thử lại\". Các mã khác: nhóm 2 \"xong\", nhóm 3 \"đi theo\", nhóm 4 còn lại \"sửa\", nhóm 5 \"chờ rồi thử lại\".",
+      task: "Hàm decide nhận mã trạng thái và trả về việc máy gọi nên làm. Đọc theo chữ số đầu chưa đủ: 401 (chưa chứng minh được là ai) phải trả về \"đăng nhập lại\", 403 (đã biết là ai nhưng không đủ quyền) trả về \"xin quyền\", và 429 (gọi quá nhiều), 408 (hết thời gian chờ yêu cầu) dù thuộc nhóm 4 vẫn trả về \"chờ rồi thử lại\". Các mã khác: nhóm 2 \"xong\", nhóm 3 \"đi theo\", nhóm 4 còn lại (trừ 429, 408) \"sửa\", nhóm 5 \"chờ rồi thử lại\".",
       starter: [
         "function decide(code) {",
         "  const group = Math.floor(code / 100);",
@@ -618,7 +618,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         "  return \"chờ rồi thử lại\";",
         "}",
         "",
-        "for (const code of [200, 301, 400, 401, 403, 404, 429, 500, 503]) {",
+        "for (const code of [200, 301, 400, 401, 403, 404, 408, 429, 500, 503]) {",
         "  console.log(code + \": \" + decide(code));",
         "}",
       ].join("\n"),
@@ -626,7 +626,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         "function decide(code) {",
         "  if (code === 401) return \"đăng nhập lại\";",
         "  if (code === 403) return \"xin quyền\";",
-        "  if (code === 429) return \"chờ rồi thử lại\";",
+        "  if (code === 429 || code === 408) return \"chờ rồi thử lại\";",
         "  const group = Math.floor(code / 100);",
         "  if (group === 2) return \"xong\";",
         "  if (group === 3) return \"đi theo\";",
@@ -634,16 +634,17 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         "  return \"chờ rồi thử lại\";",
         "}",
         "",
-        "for (const code of [200, 301, 400, 401, 403, 404, 429, 500, 503]) {",
+        "for (const code of [200, 301, 400, 401, 403, 404, 408, 429, 500, 503]) {",
         "  console.log(code + \": \" + decide(code));",
         "}",
       ].join("\n"),
       expectedOutput:
-        "200: xong\n301: đi theo\n400: sửa\n401: đăng nhập lại\n403: xin quyền\n404: sửa\n429: chờ rồi thử lại\n500: chờ rồi thử lại\n503: chờ rồi thử lại",
+        "200: xong\n301: đi theo\n400: sửa\n401: đăng nhập lại\n403: xin quyền\n404: sửa\n408: chờ rồi thử lại\n429: chờ rồi thử lại\n500: chờ rồi thử lại\n503: chờ rồi thử lại",
       hints: [
         "Xử lý các mã đặc biệt trước, rồi mới rơi xuống quy tắc theo chữ số đầu.",
         "Đăng nhập lại 401 có ích, còn 403 thì đăng nhập lại bao nhiêu lần cũng vậy. Gộp hai mã này là làm hỏng cả hai.",
       ],
+      explanation: "Bản khởi đầu chỉ đọc chữ số đầu, nên 401 và 403 đều thành \"sửa\", và 408, 429 cũng thành \"sửa\" - máy gọi bỏ cuộc ở hai lỗi chỉ cần chờ. Lời giải xử lý các mã đặc biệt trước rồi mới rơi xuống quy tắc theo nhóm: 401 thì đăng nhập lại có ích, 403 thì không, còn với 408 và 429 thứ cần đổi là thời điểm chứ không phải nội dung.",
     },
     {
       type: "feynman",
@@ -697,7 +698,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         them: {
           text: "Cả hai trường cùng được trả, không đội nào hỏng. Vài tuần sau bạn muốn bỏ phone. Căn cứ nào để bạn bỏ?",
           choices: [
-            { label: "Số lần phone còn bị đọc, đo trên nhật ký, đã về không", next: "do" },
+            { label: "Mọi khoá API còn gọi đã xác nhận chuyển sang phones", next: "do" },
             { label: "Thời hạn ba tháng đã thông báo đã tới", next: "han" },
           ],
         },
@@ -706,7 +707,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
           ending: "bad",
         },
         do: {
-          text: "Nhật ký cho thấy còn một đội gọi vào phone mỗi ngày. Bạn tìm ra họ, giúp họ chuyển sang phones, rồi chỉ bỏ phone khi số lượt đọc về không. Không ai bị bất ngờ.",
+          text: "Nhật ký cho thấy còn bảy khoá API gọi vào đường dẫn này. Máy chủ không thấy ai đọc trường nào, nên bạn liên hệ chủ từng khoá; một đội chưa chuyển, bạn giúp họ chuyển, rồi chỉ bỏ phone khi mọi khoá đã xác nhận. Không ai bị bất ngờ.",
           ending: "good",
         },
       },
@@ -723,17 +724,17 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         {
           label: "Trả song song",
           detail:
-            "Giữ cả hai trường đủ lâu để đội nào cũng có cơ hội đổi: tính bằng quý chứ không bằng ngày. Trong lúc đó thêm một dòng nhật ký mỗi khi trường cũ được đọc nếu hệ thống cho phép đo.",
+            "Giữ cả hai trường đủ lâu để đội nào cũng có cơ hội đổi: tính bằng quý chứ không bằng ngày. Trong lúc đó ghi rõ trong tài liệu và ghi chú phát hành rằng phone sắp bị bỏ.",
         },
         {
-          label: "Đo người còn đọc trường cũ",
+          label: "Đo ai còn gọi",
           detail:
-            "Hỏi số liệu: tuần qua có bao nhiêu lượt gọi còn dựa vào phone, từ khoá API nào. Một khoá còn gọi là một đội cần liên hệ, và bạn tìm ra họ bằng khoá chứ không bằng đoán.",
+            "Máy chủ trả cả hai trường cho mọi người gọi nên không thấy ai đọc trường nào. Thứ đo được là khoá API nào còn gọi đường dẫn này. Mỗi khoá là một đội cần xác nhận đã chuyển sang phones - bạn tìm ra họ bằng khoá chứ không bằng đoán.",
         },
         {
           label: "Ngừng trả khi về không",
           detail:
-            "Chỉ khi con số đo được là không, hoặc đội cuối cùng đã xác nhận chuyển xong, bạn mới bỏ phone khỏi phản hồi. Nếu đột ngột có lượt đọc mới, đó là dấu hiệu để dừng lại và tìm hiểu.",
+            "Chỉ khi mọi khoá còn gọi đã xác nhận chuyển xong, bạn mới bỏ phone khỏi phản hồi. Một khoá mới xuất hiện mà chưa ai liên hệ là dấu hiệu để dừng lại và tìm hiểu.",
         },
       ],
     },
@@ -891,17 +892,17 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
         {
           label: "Máy chủ đưa chứng chỉ",
           detail:
-            "Máy chủ gửi chứng chỉ, một tờ giấy chứng nhận do một bên cấp phát ký, khẳng định khoá này thuộc về tên miền đó. Chưa có gì được mã hoá cho tới khi bạn kiểm tờ giấy này.",
+            "Máy chủ gửi chứng chỉ, một tờ giấy chứng nhận do một bên cấp phát ký, khẳng định khoá này thuộc về tên miền đó. Ở TLS 1.3, hai bên đã thoả thuận khoá phiên ngay trong lời chào nên chứng chỉ đi trong kênh đã mã hoá; nhưng chưa dữ liệu nào của ứng dụng được gửi cho tới khi kiểm xong tờ giấy này.",
         },
         {
           label: "Trình duyệt kiểm chứng chỉ",
           detail:
-            "Ba câu hỏi: tên miền trên giấy có khớp tên bạn định gọi không, giấy còn hạn không, và chữ ký có dẫn về một bên cấp phát mà máy bạn tin không. Sai một câu, trình duyệt dừng và hiện cảnh báo dữ dội. Đây là chỗ chặn máy chủ giả.",
+            "Ba câu hỏi: tên miền trên giấy có khớp tên bạn định gọi không, giấy còn hạn không, và chữ ký có dẫn về một bên cấp phát mà máy bạn tin không. Sai một câu, trình duyệt dừng và hiện cảnh báo dữ dội. Máy chủ còn phải ký lên cuộc bắt tay bằng khoá riêng ứng với chứng chỉ; chứng chỉ là thứ công khai, nên chính chữ ký ấy mới chặn được máy giả cầm bản chép.",
         },
         {
-          label: "Thoả thuận khoá phiên",
+          label: "Khoá phiên bắt đầu được dùng",
           detail:
-            "Hai bên cùng tạo ra một khoá dùng riêng cho phiên này mà người đứng giữa dù nghe hết cũng không dựng lại được. Từ đây mọi thứ đi qua đều được mã hoá và có kiểm tra toàn vẹn.",
+            "Khoá phiên đã được hai bên tính ra từ hai nửa khoá tạm trao nhau trong lời chào (Diffie-Hellman), mà người nghe hết cũng không dựng lại được. Danh tính đã kiểm xong, nên từ đây dữ liệu của ứng dụng đi qua, được mã hoá và kiểm tra toàn vẹn.",
         },
         {
           label: "Dữ liệu đi qua",
@@ -918,7 +919,7 @@ print(f"Dựng được tới gói {upto - 1}: {text}")`,
       type: "exercise",
       language: "python",
       title: "Tối ưu đúng chỗ: độ trễ hay băng thông",
-      task: "Thời gian tải xấp xỉ số vòng đi về nhân độ trễ, cộng dung lượng chia băng thông. Hãy viết hàm time_ms (độ trễ tính bằng ms, băng thông tính bằng Mbps, dung lượng bằng MB; nhớ 1 byte là 8 bit) rồi so ba cách cho hai tình huống: 40 lời gọi nhẹ tổng 0,4 MB, và một tệp 40 MB cần 2 vòng đi về.",
+      task: "Thời gian tải xấp xỉ số vòng đi về nhân độ trễ, cộng dung lượng chia băng thông. Hàm time_ms đang quên nhân độ trễ với số vòng đi về: sửa nó (độ trễ tính bằng ms, băng thông tính bằng Mbps, dung lượng bằng MB; nhớ 1 byte là 8 bit) rồi so ba cách cho hai tình huống: 40 lời gọi nhẹ tổng 0,4 MB, và một tệp 40 MB cần 2 vòng đi về.",
       starter: `def time_ms(rtts, size_mb, latency_ms, mbps):
     # TODO: số vòng đi về nhân với độ trễ, cộng thời gian truyền
     return latency_ms + size_mb * 8 / mbps * 1000
@@ -1051,11 +1052,12 @@ for ttl in (10, 4):
       type: "exercise",
       language: "javascript",
       title: "Lịch thử lại: giãn cách tăng dần và nghe chỉ dẫn",
-      task: "Một máy khách thử tối đa 5 lần và cả 5 lần đều thất bại. Sau lần thất bại thứ i (đếm từ 0), thời gian chờ là min(1000 * 2^i, 8000) ms, trừ khi phản hồi có retryAfter thì phải chờ đúng bằng giá trị đó. Sau lần thất bại thứ 5 thì bỏ cuộc. In từng dòng theo mẫu 'lần 1 thất bại: chờ 1000 ms'.",
+      task: "Một máy khách thử tối đa 6 lần và cả 6 lần đều thất bại. Sau lần thất bại thứ i (đếm từ 0), thời gian chờ là min(1000 * 2^i, 8000) ms, trừ khi phản hồi có retryAfter thì phải chờ đúng bằng giá trị đó. Sau lần thất bại thứ 6 thì bỏ cuộc. In từng dòng theo mẫu 'lần 1 thất bại: chờ 1000 ms'.",
       starter: [
         "const responses = [",
         "  { status: 503 },",
         "  { status: 429, retryAfter: 5000 },",
+        "  { status: 503 },",
         "  { status: 503 },",
         "  { status: 503 },",
         "  { status: 503 },",
@@ -1076,6 +1078,7 @@ for ttl in (10, 4):
         "  { status: 503 },",
         "  { status: 503 },",
         "  { status: 503 },",
+        "  { status: 503 },",
         "];",
         "",
         "for (let i = 0; i < responses.length; i++) {",
@@ -1086,7 +1089,7 @@ for ttl in (10, 4):
         "}",
       ].join("\n"),
       expectedOutput:
-        "lần 1 thất bại: chờ 1000 ms\nlần 2 thất bại: chờ 5000 ms\nlần 3 thất bại: chờ 4000 ms\nlần 4 thất bại: chờ 8000 ms\nlần 5 thất bại: bỏ cuộc",
+        "lần 1 thất bại: chờ 1000 ms\nlần 2 thất bại: chờ 5000 ms\nlần 3 thất bại: chờ 4000 ms\nlần 4 thất bại: chờ 8000 ms\nlần 5 thất bại: chờ 8000 ms\nlần 6 thất bại: bỏ cuộc",
       hints: [
         "Dùng toán tử ?? để lấy retryAfter nếu có, nếu không thì rơi xuống công thức giãn cách.",
         "Ở hệ thống thật hãy cộng thêm một độ lệch ngẫu nhiên vào thời gian chờ để hàng nghìn máy khách không cùng quay lại một lúc. Bài này bỏ nó đi để kết quả cố định.",
@@ -1119,7 +1122,7 @@ for ttl in (10, 4):
         {
           label: "Máy khách thử lại có kỷ luật",
           detail:
-            "Sau khi sửa, máy khách đọc chỉ dẫn, chờ giãn cách tăng dần cộng một độ lệch ngẫu nhiên, có số lần tối đa và chỉ thử lại với lỗi phía máy chủ. Nó không còn là nguồn của vòng lặp lỗi nữa.",
+            "Sau khi sửa, máy khách đọc chỉ dẫn, chờ giãn cách tăng dần cộng một độ lệch ngẫu nhiên, có số lần tối đa và chỉ thử lại lỗi tạm thời (5xx, 429, 408, hết thời gian chờ). Nó không còn là nguồn của vòng lặp lỗi nữa.",
         },
       ],
     },

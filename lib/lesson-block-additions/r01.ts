@@ -427,18 +427,18 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "doi-64": {
-          text: "Cột 64 bit chứa được hơn chín tỷ tỷ giá trị. Còn một chỗ khác trong mã tính lượt xem trung bình giữa hai mốc thời gian bằng (a + b) / 2. Bạn xử lý thế nào?",
+          text: "Bạn đổi cột sang BIGINT. Nhưng hàm cộng dồn lượt xem theo ngày trong mã Java vẫn dùng biến int. Bạn xử lý thế nào?",
           choices: [
-            { label: "Viết a + (b - a) / 2 và thêm kiểm thử với giá trị sát trần", next: "sua-trung-binh" },
-            { label: "Giữ nguyên, vì kiểu 64 bit thì không bao giờ tràn", next: "giu-nguyen" },
+            { label: "Đổi luôn các biến đó sang long và thêm kiểm thử với giá trị sát trần int32", next: "sua-trung-binh" },
+            { label: "Giữ nguyên, vì cột đã là 64 bit thì dữ liệu không thể tràn nữa", next: "giu-nguyen" },
           ],
         },
         "sua-trung-binh": {
-          text: "Bài kiểm thử đặt hai số gần trần 64 bit và đảm bảo kết quả không quay vòng. Lỗi tràn bị chặn trước khi tới người dùng, và bạn có thêm một ca biên trong bộ kiểm thử.",
+          text: "Kiểm thử đặt lượt xem ở 2.147.483.647 rồi cộng thêm, và kết quả đi tiếp đúng. Lỗi tràn bị chặn ở cả cột lẫn mã, và bộ kiểm thử có thêm một ca biên.",
           ending: "good",
         },
         "giu-nguyen": {
-          text: "Một dịch vụ khác lưu dấu thời gian dạng mili giây ở kiểu 32 bit cũ. Ngày nó tràn, trung bình ra giá trị âm, đồ thị chạy ngược và không ai hiểu vì sao.",
+          text: "Cột chứa được giá trị lớn, nhưng hàm cộng dồn vẫn cộng trên biến int, nên tổng vượt hai tỷ lại quay vòng thành số âm ngay trong mã trước khi kịp ghi xuống. Trang thống kê vẫn hiện số âm, giờ còn khó hiểu hơn vì kiểu cột trông hoàn toàn đúng.",
           ending: "bad",
         },
         "an-so-am": {
@@ -446,7 +446,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "bad",
         },
         "dat-tran": {
-          text: "Bộ đếm đứng im ở 2.147.483.647. Người sáng tạo nội dung thấy video đạt triệu lượt mà bảng không tăng nữa, và gửi khiếu nại tới bộ phận hỗ trợ.",
+          text: "Bộ đếm đứng im ở hai tỷ. Video vẫn được xem tiếp, nhưng người sáng tạo nội dung thấy con số không nhích thêm lượt nào suốt nhiều ngày, và gửi khiếu nại tới bộ phận hỗ trợ.",
           ending: "bad",
         },
       },
@@ -456,30 +456,30 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
   "so-thuc-va-sai-so": [
     {
       type: "scenario",
-      title: "Hoá đơn lệch một đồng lẻ",
+      title: "Doanh thu lệch vài đồng cuối tháng",
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Hệ thống thanh toán tính tiền bằng số thực. Cuối ngày, tổng các hoá đơn lệch 0,01 so với tổng trong sổ kế toán. Mỗi hoá đơn đơn lẻ đều trông đúng. Bạn nghi điều gì trước?",
+          text: "Hệ thống thanh toán tính tiền bằng số thực: mỗi hoá đơn nhân đơn giá với số lượng, trừ chiết khấu phần trăm rồi cộng thuế, và lưu nguyên kết quả chưa làm tròn. Cuối tháng, tổng doanh thu lệch vài đồng so với tổng các hoá đơn trong sổ kế toán, dù từng hoá đơn in ra đều trông đúng. Bạn nghi điều gì trước?",
           choices: [
-            { label: "Sai số số thực tích luỹ qua hàng nghìn phép cộng", next: "sai-so" },
+            { label: "Tiền tính bằng số thực và không được làm tròn về đồng trên từng hoá đơn", next: "sai-so" },
             { label: "Nhân viên nhập tay sai một hoá đơn", next: "nhap-tay" },
             { label: "Sổ kế toán sai nên cứ theo hệ thống của mình", next: "theo-he-thong" },
           ],
         },
         "sai-so": {
-          text: "Bạn thử 0,1 + 0,2 trong ngôn ngữ của mình và thấy kết quả 0,30000000000000004. Bạn sẽ thay đổi cách lưu tiền ra sao?",
+          text: "Bạn thử 0,1 + 0,2 và thấy 0,30000000000000004, rồi thấy mỗi hoá đơn còn lưu cả phần lẻ sau thuế như 21,989 trong khi sổ kế toán ghi 21,99. Bạn sẽ thay đổi cách lưu tiền ra sao?",
           choices: [
             { label: "Lưu tiền bằng số nguyên đơn vị nhỏ nhất, chỉ chia khi hiển thị", next: "so-nguyen" },
-            { label: "Làm tròn hai chữ số sau mỗi phép cộng để sai số không tích lại", next: "lam-tron" },
+            { label: "Giữ số thực, chỉ làm tròn khi in hoá đơn ra cho khách", next: "lam-tron" },
           ],
         },
         "so-nguyen": {
-          text: "Mọi khoản tiền lưu bằng đồng, cộng hoàn toàn chính xác. Chỉ ở màn hình hiển thị mới chia. Bạn cũng sửa phép so sánh bằng thành so hiệu với một ngưỡng nhỏ ở các chỗ còn dùng số thực. Cuối ngày hai sổ khớp tuyệt đối.",
+          text: "Mọi khoản tiền lưu bằng số nguyên đồng. Chiết khấu và thuế được làm tròn về đồng ngay trên từng hoá đơn, theo quy tắc đã thống nhất với kế toán, rồi mới cộng - phép cộng số nguyên thì chính xác tuyệt đối. Cuối tháng hai sổ khớp nhau.",
           ending: "good",
         },
         "lam-tron": {
-          text: "Cuối ngày giảm lệch còn vài lần, nhưng làm tròn sau mỗi bước tạo sai số mới theo chiều khác. Kế toán vẫn thấy chênh lệch nhỏ vào cuối tháng và không biết nên tin sổ nào.",
+          text: "Hoá đơn in ra trông đúng, nhưng tổng doanh thu vẫn cộng trên các giá trị chưa làm tròn, nên nó vẫn khác tổng các con số in trên hoá đơn vài đồng mỗi tháng. Kế toán vẫn không biết nên tin sổ nào.",
           ending: "bad",
         },
         "nhap-tay": {
@@ -501,7 +501,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Cột họ tên trong cơ sở dữ liệu giới hạn 50 byte. Một khách tên Nguyễn Thị Phương Thảo Nguyên nhập thành công, nhưng khi in thẻ thành viên, phần cuối tên hiện thành ô vuông. Nguyên nhân khả dĩ nhất là gì?",
+          text: "Hệ thống in thẻ thành viên cắt họ tên còn 20 byte cho vừa ô in. Khách tên Nguyễn Thị Phương Thảo Nguyên nhận thẻ in \"Nguyễn Thị Phư\" kèm một ô vuông ở cuối. Nguyên nhân khả dĩ nhất là gì?",
           choices: [
             { label: "Chuỗi bị cắt theo byte, nhát cắt rơi vào giữa một ký tự nhiều byte", next: "cat-byte" },
             { label: "Phông chữ của máy in thiếu chữ cái tiếng Việt", next: "phong-chu" },
@@ -509,14 +509,14 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "cat-byte": {
-          text: "Chữ Việt có dấu chiếm ba byte, nên 50 byte chỉ chứa được khoảng 20 ký tự có dấu. Bạn xử lý thế nào?",
+          text: "Chữ Việt có dấu chiếm hai hoặc ba byte: ư và ơ mỗi chữ hai byte, nên byte thứ 20 rơi vào giữa chữ ơ. Bạn xử lý thế nào?",
           choices: [
-            { label: "Tăng cột đủ cho nhiều byte và giới hạn hiển thị theo ký tự người đọc", next: "doi-gioi-han" },
-            { label: "Giữ cột 50 byte, bắt khách viết tên không dấu", next: "bat-khong-dau" },
+            { label: "Cắt theo ranh giới ký tự sao cho vừa 20 byte, không dừng giữa chữ", next: "doi-gioi-han" },
+            { label: "Giữ giới hạn 20 byte, bắt khách viết tên không dấu", next: "bat-khong-dau" },
           ],
         },
         "doi-gioi-han": {
-          text: "Giới hạn lưu trữ được tính theo byte, còn giới hạn nhập tên hiển thị theo ký tự. Bạn cũng khai báo UTF-8 ở cột, kết nối và tiêu đề HTTP. Tên dài tiếng Việt lưu trọn vẹn và in đúng.",
+          text: "Bạn lấy nhiều ký tự nhất mà tổng byte không quá 20, nên thẻ in \"Nguyễn Thị Phư\" sạch, không còn ô vuông. Bạn ghi thêm đề xuất tính ô in theo số ký tự chứ không theo byte, để tên dài tiếng Việt không bị cụt sớm hơn tên không dấu.",
           ending: "good",
         },
         "bat-khong-dau": {
@@ -542,7 +542,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Bạn muốn gửi thông báo cho mọi khách chưa dùng email công ty. Câu lệnh SQL: WHERE email NOT LIKE '%@congty.vn'. Kết quả trả về 400 dòng, nhưng bạn biết còn khoảng 150 khách khác hoàn toàn chưa có email. Chuyện gì xảy ra?",
+          text: "Bạn cần đếm số khách chưa dùng email công ty để báo cáo. Câu lệnh SQL: WHERE email NOT LIKE '%@congty.vn' trả về 400 dòng, nhưng bạn biết còn khoảng 150 khách chưa có email. Chuyện gì xảy ra?",
           choices: [
             { label: "Với giá trị rỗng, điều kiện phủ định không đúng cũng không sai nên dòng bị loại", next: "ro-nhiem" },
             { label: "Cơ sở dữ liệu bị lỗi chỉ mục nên bỏ sót dòng", next: "chi-muc" },
@@ -557,11 +557,11 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ],
         },
         "bao-ro-nghia": {
-          text: "Danh sách gửi tăng lên 550 khách, đúng như mong đợi. Bạn ghi chú trong tài liệu rằng rỗng nghĩa là chưa cung cấp, khác với chuỗi trống nghĩa là đã xoá, và nhóm sau này khỏi đoán.",
+          text: "Báo cáo giờ ra 550 khách, đúng như mong đợi. Bạn ghi chú trong tài liệu rằng rỗng nghĩa là chưa cung cấp email, khác với chuỗi trống nghĩa là khách đã chủ động xoá, và nhóm sau khỏi phải đoán.",
           ending: "good",
         },
         "chuoi-trong": {
-          text: "Lọc chạy được, nhưng giờ không ai phân biệt được khách chưa từng điền email với khách đã chủ động xoá email để không nhận thư. Khách đã từ chối nhận thông báo vẫn nhận được thư.",
+          text: "Báo cáo chạy được, nhưng giờ không ai phân biệt được khách chưa từng điền email với khách đã chủ động xoá email. Đội chăm sóc gọi điện xin email cả những người đã từ chối cung cấp.",
           ending: "bad",
         },
         "chi-muc": {
@@ -583,7 +583,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       start: "bat-dau",
       nodes: {
         "bat-dau": {
-          text: "Hàm tao_gio_hang(san_pham=[]) có giá trị mặc định là một danh sách trống. Khách A thêm một chiếc áo. Khách B mở giỏ mới và thấy ngay chiếc áo đó. Bạn nghi điều gì?",
+          text: "Hàm tao_gio_hang(mon, gio=[]) gọi gio.append(mon) rồi trả gio về; khách mở giỏ mới thì không truyền gio. Khách A mở giỏ với một chiếc áo. Khách B mở giỏ với một đôi giày và thấy cả chiếc áo. Bạn nghi điều gì?",
           choices: [
             { label: "Danh sách mặc định chỉ được tạo một lần và mọi lần gọi dùng chung", next: "dung-chung" },
             { label: "Máy chủ nhầm phiên đăng nhập của hai khách", next: "nham-phien" },
@@ -593,7 +593,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
         "dung-chung": {
           text: "Bạn xác nhận hai giỏ hàng cùng trỏ vào một danh sách. Bạn sửa hàm thế nào?",
           choices: [
-            { label: "Mặc định là rỗng, rồi tạo danh sách mới bên trong thân hàm", next: "tao-trong-ham" },
+            { label: "Mặc định là None, rồi tạo danh sách mới bên trong thân hàm", next: "tao-trong-ham" },
             { label: "Giữ mặc định, gọi copy() khi trả về giỏ hàng", next: "copy-nong" },
           ],
         },
@@ -602,7 +602,7 @@ export const R01_ADDITIONS: Record<string, LessonSectionBlock[]> = {
           ending: "good",
         },
         "copy-nong": {
-          text: "Danh sách ngoài tách ra được, nhưng mỗi sản phẩm bên trong là một từ điển vẫn là tham chiếu cũ. Khách B đổi số lượng áo và số lượng trong giỏ của A đổi theo. Bản sao nông chỉ tách lớp ngoài.",
+          text: "copy() chỉ chép ra một bản lúc trả về, còn danh sách mặc định gốc vẫn bị append qua mọi lần gọi. Khách thứ năm nhận giỏ có sẵn đồ của bốn khách trước - bạn chép triệu chứng, còn nguồn lây vẫn nguyên chỗ cũ.",
           ending: "bad",
         },
         "nham-phien": {

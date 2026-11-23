@@ -796,15 +796,15 @@ export const P30_ADDITIONS: Record<string, LessonSectionBlock[]> = {
       expectedOutput:
         "r=5%: kỳ 4 = 0.82, kỳ 8 = 0.68, PV = 64.6\nr=15%: kỳ 4 = 0.57, kỳ 8 = 0.33, PV = 44.9\nr=20%: kỳ 4 = 0.48, kỳ 8 = 0.23, PV = 38.4",
       hints: [
-        "Hệ số giảm theo cấp số nhân, không giảm đều: dùng (1 + r) mũ n, không dùng 1 + r nhân n.",
+        "Mỗi kỳ chỉ lấy đi một tỷ lệ của phần còn lại, nên hệ số của kỳ n là hệ số một kỳ nhân với chính nó n lần.",
         "Ở r = 15% hệ số kỳ 8 phải ra khoảng 0,33, khớp với con số trong công thức của bài.",
       ],
     },
     {
       type: "chart",
-      title: "Hệ số quy đổi tụt nhanh hơn bạn nghĩ khi mức chiết khấu tăng",
+      title: "Mức chiết khấu càng cao, lợi ích ở kỳ xa càng teo nhanh",
       caption:
-        "Số liệu minh hoạ: đường chính là mức bạn kéo thanh trượt, hai đường còn lại cố định ở 5% và 20% mỗi quý. Ở kỳ 8, mức thấp còn khoảng hai phần ba giá trị, mức cao chỉ còn khoảng một phần năm.",
+        "Số liệu minh hoạ: đường chính là mức bạn kéo thanh trượt, hai đường còn lại cố định ở 5% và 20% mỗi quý. Ở kỳ 8, mức thấp còn khoảng 0,68 giá trị (hơn hai phần ba), mức cao chỉ còn khoảng 0,23 (chưa tới một phần tư).",
       kind: "line",
       xLabel: "Số quý tới lúc nhận lợi ích",
       yLabel: "Hệ số quy đổi (1 là nguyên giá trị)",

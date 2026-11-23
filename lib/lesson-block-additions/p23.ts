@@ -131,7 +131,7 @@ for ben, so in sorted(luu_luong.items(), key=lambda kv: kv[1], reverse=True):
         {
           text: "Mã của mô-đun này đã quá lớn, nên cần một ranh giới mạng để dễ quản lý.",
           error:
-            "Kích thước mã giải quyết được bằng ranh giới trong cùng tiến trình. Ranh giới mạng chỉ đáng trả khi có đội riêng cần phát hành theo nhịp khác.",
+            "Kích thước mã giải quyết được bằng ranh giới trong cùng tiến trình. Ranh giới mạng đáng trả khi có đội riêng cần phát hành theo nhịp khác, hoặc khi chính tiến trình là vấn đề (tài nguyên, tuân thủ, runtime) - kích thước mã không thuộc loại nào.",
         },
         {
           text: "Sau khi tách, lời gọi giữa hai bên sẽ nhanh và đáng tin như một lời gọi hàm.",
