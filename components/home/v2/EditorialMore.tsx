@@ -1,17 +1,16 @@
 "use client";
 
-import LandingChat from "@/components/home/v2/LandingChat";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import { useI18n } from "@/lib/i18n/context";
 import { Scramble, useInViewOnce } from "@/components/ui/effects";
-import { Magnetic, Reveal, usePointerVars } from "@/components/ui/motion";
-import { ID, INK, Mono, PAPER, RULE, SheetHead } from "@/components/home/v2/kit";
+import { Magnetic, Reveal } from "@/components/ui/motion";
+import { INK, Mono, PAPER, RULE, SheetHead } from "@/components/home/v2/kit";
 
 /*
- * Các tờ bổ sung của trang chủ: lộ trình bốn bước, sáu cam kết, câu hỏi hay
- * gặp, và thẻ mời bắt đầu. Cùng ngôn ngữ biên tập với kit.tsx - đường kẻ,
+ * Các tờ bổ sung của trang chủ: lộ trình bốn bước, câu hỏi hay gặp, và thẻ
+ * mời bắt đầu. Cùng ngôn ngữ biên tập với kit.tsx - đường kẻ,
  * không bo góc, không bóng - và cùng luật chuyển động của components/ui/motion:
  * chỉ transform/opacity, giá trị động đi qua CSS variable, đứng yên khi
  * prefers-reduced-motion.
@@ -132,8 +131,6 @@ export function EditorialJourney({ n }: { n: number }) {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-20">
         <Reveal className="min-w-0 lg:sticky lg:top-24 lg:col-span-5 lg:self-start">
           <SheetHead n={n} kicker={v.journeyKicker} title={v.journeyTitle} loading={v.loadJourney} />
-          <p className="mt-5 max-w-md text-[15px] leading-7 opacity-80">{v.journeySub}</p>
-          <LandingChat className="mt-6 max-w-md" question={v.chatJourneyQ} answer={v.chatJourneyA} />
         </Reveal>
 
         <ol ref={spineRef} className="relative min-w-0 lg:col-span-7">
@@ -153,55 +150,6 @@ export function EditorialJourney({ n }: { n: number }) {
   );
 }
 
-/* ───────────────────────── SÁU CAM KẾT ───────────────────────── */
-
-function PromiseCard({ figure, title, desc, index }: { figure: string; title: string; desc: string; index: number }) {
-  const ref = useRef<HTMLLIElement>(null);
-  usePointerVars(ref);
-  return (
-    <Reveal as="li" delay={(index % 3) * 90} y={22} className="min-w-0">
-      {/* Mỗi thẻ có một vệt sáng xanh đi theo con trỏ (--mx/--my do usePointerVars ghi). */}
-      <div
-        ref={ref as unknown as React.RefObject<HTMLDivElement>}
-        className={`group relative h-full overflow-hidden ${PAPER} p-6 transition-colors duration-300 hover:bg-[#0d0e11] hover:text-[#eeebe3] dark:hover:bg-[#eeebe3] dark:hover:text-[#0d0e11] sm:p-7`}
-      >
-        <span
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-data-[hover='1']:opacity-100"
-          style={{ background: "radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(41 97 184 / 0.35), transparent 70%)" }}
-        />
-        <div className="relative">
-          <div className="flex items-start justify-between gap-3">
-            <p className="font-mono text-5xl font-black leading-none tracking-[-0.05em] text-accent sm:text-6xl">
-              <Scramble text={figure} duration={800} />
-            </p>
-            <Mono className="opacity-40">{ID.featureId(index + 1)}</Mono>
-          </div>
-          <h3 className="mt-5 text-lg font-black tracking-tight">{title}</h3>
-          <p className="mt-2 text-[14px] leading-6 opacity-75">{desc}</p>
-        </div>
-      </div>
-    </Reveal>
-  );
-}
-
-export function EditorialPromises({ n }: { n: number }) {
-  const { t } = useI18n();
-  const v = t.home.v2;
-  return (
-    <section data-dbg="section#promises" className={`border-b-2 ${RULE} ${PAPER} ${INK}`}>
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-        <SheetHead n={n} kicker={v.promisesKicker} title={v.promisesTitle} loading={v.loadPromises} className="max-w-4xl" />
-        <ul className={`mt-10 grid gap-px border-2 ${RULE} bg-[#0d0e11] dark:bg-[#eeebe3] sm:grid-cols-2 lg:grid-cols-3`}>
-          {v.promisesItems.map((p, i) => (
-            <PromiseCard key={p.title} index={i} {...p} />
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 /* ───────────────────────── CÂU HỎI HAY GẶP ───────────────────────── */
 
 export function EditorialFaq({ n }: { n: number }) {
@@ -214,7 +162,6 @@ export function EditorialFaq({ n }: { n: number }) {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:py-20">
         <Reveal className="min-w-0 lg:col-span-4">
           <SheetHead n={n} kicker={v.faqKicker} title={v.faqTitle} loading={v.loadFaq} />
-          <LandingChat className="mt-6" question={v.chatFaqQ} answer={v.chatFaqA} />
           <p className="mt-6 text-[14px] font-semibold opacity-70">{v.faqStillAsking}</p>
           <a
             href="https://www.facebook.com/groups/4402614233328401"

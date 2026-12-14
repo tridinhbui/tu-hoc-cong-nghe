@@ -19,7 +19,6 @@ import {
 import {
   ScrollProgress,
   EditorialJourney,
-  EditorialPromises,
   EditorialFaq,
   EditorialFinalCta,
 } from "@/components/home/v2/EditorialMore";
@@ -189,17 +188,21 @@ export default function HomePage() {
         <EditorialNeeds />
         {/* Thứ tự đọc: người thật đang học (cộng đồng) -> bạn làm được gì
             (Needs) -> bốn thế giới -> đi thế nào (lộ trình) -> vì sao nhớ lâu
-            (Method) -> được gì (cam kết) -> phần thưởng (Kingdom) -> giải đáp
-            -> bấm đâu để bắt đầu. Số tờ chạy 1-7 theo đúng thứ tự này.
+            (Method) -> phần thưởng (Kingdom) -> giải đáp -> bấm đâu để bắt
+            đầu. Số tờ chạy 1-6 theo đúng thứ tự này.
+            Tờ "Cam kết" (sáu thẻ: miễn phí, 10-15 phút, quiz, chạy code, ôn
+            tập, XP) đã bỏ ở đợt cắt chữ 2026-12: cả sáu ý đã có ở dải marquee
+            ngay dưới hero và ở bốn bước lộ trình. Bong bóng chat "Cơ Cơ" ở
+            Lộ trình / Phương pháp / Hỏi nhanh cũng bỏ vì mỗi câu trả lời chỉ
+            nhắc lại đoạn văn đứng ngay cạnh nó.
             Tờ "Báo cáo" (số liệu thị trường Malaysia, ManpowerGroup) vẫn ở
             ngoài trang: nó thuyết phục nhà đầu tư, không giúp ai thử một bài.
             Tờ THCN_OS trùng ý với Method nên cũng chưa đặt lại. */}
         <EditorialWorlds n={2} />
         <EditorialJourney n={3} />
         <EditorialMethod n={4} />
-        <EditorialPromises n={5} />
-        <EditorialKingdom n={6} />
-        <EditorialFaq n={7} />
+        <EditorialKingdom n={5} />
+        <EditorialFaq n={6} />
         <EditorialFinalCta previewHref={FIRST_LESSON_HREF} />
         <EditorialFooter />
       </div>

@@ -65,7 +65,6 @@ export function EditorialNeeds() {
     return () => window.clearTimeout(id);
   }, []);
   const f = t.learningFlows;
-  const g = t.revampGoals;
 
   return (
     <section id={NEEDS_SECTION_ID} data-dbg="section#needs" className={`scroll-mt-16 border-b-2 ${RULE} ${PAPER} ${INK}`}>
@@ -74,7 +73,7 @@ export function EditorialNeeds() {
           <Reveal className="lg:col-span-8">
             <Mono className="text-accent-strong">{f.homeEyebrow}</Mono>
             <h2 className="mt-3 text-[2.1rem] font-black leading-[1.05] tracking-[-0.035em] sm:text-5xl">{f.homeTitle}</h2>
-            <p className="mt-4 max-w-2xl text-[16px] leading-7 opacity-80">{f.sub}</p>
+            <p className="mt-4 max-w-2xl text-[16px] leading-7 opacity-80">{f.homeSub}</p>
           </Reveal>
           <Link
             href="/hoc-theo-nhu-cau"
@@ -99,10 +98,7 @@ export function EditorialNeeds() {
                 >
                   <span className="thcn-ul self-start text-xl font-black leading-snug tracking-tight">&ldquo;{copy.need}&rdquo;</span>
                   <span className="text-sm leading-6 opacity-80">{copy.promise}</span>
-                  <span className="mt-auto border-t border-current/20 pt-3 text-[13px] leading-6 opacity-90">
-                    {g.flows[id].firstBuild}
-                  </span>
-                  <span className="inline-flex items-center gap-2 text-[13px] font-black uppercase tracking-wide text-accent-strong group-hover:text-brand-300 dark:group-hover:text-brand-700">
+                  <span className="mt-auto inline-flex items-center gap-2 text-[13px] font-black uppercase tracking-wide text-accent-strong group-hover:text-brand-300 dark:group-hover:text-brand-700">
                     {f.openFlow}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </span>
